@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import { get } from "node:http";
 import assert from "node:assert/strict";
-import { mkdir, writeFile, readFile } from "node:fs/promises";
+import fs, { mkdir, writeFile, readFile } from "node:fs/promises";
+import { syncBuiltinESMExports } from "node:module";
 import path from "node:path";
 import { once } from "node:events";
 import { temporary, config } from "./helpers.mjs";
@@ -84,8 +85,15 @@ test("first boot provisions immediately and a paired device waits two minutes", 
   assert.equal(shouldProvision({ offlineSince: 0, now: 119999, paired: true }), false);
   assert.equal(shouldProvision({ offlineSince: 0, now: 120000, paired: true }), true);
 });
-test("local HTTP API rejects missing token, foreign origin and DNS rebinding; reset requires elapsed hold", async () => {
+test("local HTTP API rejects missing token, foreign origin and DNS rebinding; reset requires elapsed hold", async (context) => {
   const t = await temporary();
+  const serial = "00000000abcdef01";
+  const readActualFile = readFile;
+  const readHardware = context.mock.method(fs, "readFile", async (file, options) => {
+    if (file === "/proc/device-tree/serial-number") return serial + "\0";
+    return readActualFile(file, options);
+  });
+  syncBuiltinESMExports();
   let agent;
   try {
     const c = config(t.dir);
@@ -152,9 +160,11 @@ test("local HTTP API rejects missing token, foreign origin and DNS rebinding; re
       "/local/wifi/scan",
       "/local/wifi/status",
       "/local/brightness",
-      "/local/device-info",
     ])
-      assert.equal((await request(route)).status, 200);
+      assert.equal((await request(route)).status, 200, route);
+    const info = await request("/local/device-info");
+    assert.equal(info.status, 200);
+    assert.equal((await info.json()).serial, serial);
     assert.equal(
       (
         await request("/local/wifi/connect", {
@@ -267,6 +277,8 @@ test("local HTTP API rejects missing token, foreign origin and DNS rebinding; re
       400,
     );
   } finally {
+    readHardware.mock.restore();
+    syncBuiltinESMExports();
     if (agent) await agent.close();
     await t.cleanup();
   }
