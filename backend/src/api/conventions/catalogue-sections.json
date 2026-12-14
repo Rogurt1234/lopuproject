@@ -1,0 +1,64 @@
+{
+  "version": 27,
+  "operation": "GET /catalog/features",
+  "samples": {
+    "news": {
+      "kind": "fragment",
+      "operation": "GET /news",
+      "pointer": "/properties/items/items",
+      "fields": ["title", "summary", "source", "url", "publishedAt"],
+      "rename": {
+        "source": "sourceName"
+      }
+    },
+    "weather": {
+      "kind": "weather-cache"
+    },
+    "electricity": {
+      "kind": "fragment",
+      "operation": "GET /electricity",
+      "pointer": "/properties/prices/items"
+    },
+    "markets": {
+      "kind": "fragment",
+      "operation": "GET /markets",
+      "pointer": "/properties/quotes/items"
+    },
+    "currency": {
+      "kind": "fragment",
+      "operation": "GET /currency",
+      "pointer": "",
+      "fields": ["base", "date", "rates"]
+    },
+    "map": {
+      "kind": "fragment",
+      "operation": "GET /events",
+      "pointer": "/properties/events/items",
+      "fields": ["title", "location", "importance"]
+    },
+    "baltic": {
+      "kind": "grid-cache"
+    },
+    "signals": {
+      "kind": "fragment",
+      "operation": "GET /signals/central-banks",
+      "pointer": "/properties/banks/items",
+      "fields": ["rates", "nextMeeting"]
+    },
+    "transport": {
+      "kind": "fragment",
+      "operation": "GET /transport/departures",
+      "pointer": "/anyOf/1/properties/departures"
+    },
+    "calendar": {
+      "kind": "fragment",
+      "operation": "GET /me/agenda",
+      "pointer": ""
+    },
+    "digest": {
+      "kind": "fragment",
+      "operation": "GET /me/digest/today",
+      "pointer": "/properties/content"
+    }
+  }
+}

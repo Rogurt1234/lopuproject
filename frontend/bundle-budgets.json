@@ -1,0 +1,42 @@
+{
+  "$comment": "Initial JavaScript per entry after gzip (1 KB = 1000 B): the listed manifest keys plus their static imports.",
+  "budgets": [
+    {
+      "name": "display (/ekraan)",
+      "keys": [
+        "index.html",
+        "src/entries/display.tsx"
+      ],
+      "limit": 180000
+    },
+    {
+      "name": "overview (/)",
+      "keys": [
+        "index.html",
+        "src/main.tsx"
+      ],
+      "limit": 250000
+    },
+    {
+      "name": "registration (/registreeru, before the stop map)",
+      "keys": [
+        "index.html",
+        "src/main.tsx",
+        "src/register/RegisterPage.tsx"
+      ],
+      "limit": 200000
+    },
+    {
+      "name": "phone remote (/r/:token)",
+      "keys": [
+        "index.html",
+        "src/entries/remote.tsx"
+      ],
+      "limit": 120000
+    }
+  ],
+  "portal": {
+    "file": "portal/index.html",
+    "limit": 30000
+  }
+}

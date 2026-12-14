@@ -1,0 +1,6 @@
+FROM postgres:17-alpine
+RUN apk add --no-cache nodejs bash
+WORKDIR /app
+COPY scripts/postgres-tools.mjs scripts/pg-backup.mjs scripts/pg-restore.mjs scripts/backup.sh scripts/restore.sh ./scripts/
+RUN printf '0 2 * * * node /app/scripts/pg-backup.mjs\n' > /etc/crontabs/root
+CMD ["crond", "-f", "-l", "6"]

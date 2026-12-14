@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- The fonts of the first paint (headlines, body text), fetched in parallel with the app. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/newsreader/files/newsreader-latin-600-normal.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- "Lisa avakuvale": the owner's screen settings as an app (start_url /seaded/seadmed). -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/hommik-180.png" />
+    <meta name="theme-color" content="#f9f9f8" />
+    <title>Hommik</title>
+    <script>
+      (function () {
+        var theme = 'system';
+        try { theme = localStorage.getItem('hommik.theme') || 'system'; } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') theme = 'system';
+        var dark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) {
+          document.documentElement.classList.add('dark');
+          document.querySelector('meta[name="theme-color"]').content = '#111110';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- One page, three apps: the wall display and the phone remote load only their own code. -->
+    <script type="module">
+      const path = window.location.pathname;
+      if (path === '/ekraan' || path.startsWith('/ekraan/')) import('/src/entries/display.tsx');
+      else if (path.startsWith('/r/')) import('/src/entries/remote.tsx');
+      else import('/src/main.tsx');
+    </script>
+  </body>
+</html>

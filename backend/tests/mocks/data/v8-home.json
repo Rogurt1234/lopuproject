@@ -1,0 +1,1033 @@
+{
+  "endpointFixtures": {
+    "GET /me/integrations": "integrations",
+    "GET /me/integrations/homeassistant": "homeassistant",
+    "PUT /me/integrations/homeassistant": "connected",
+    "DELETE /me/integrations/homeassistant": "noContent",
+    "GET /me/integrations/homeassistant/entities": "haEntities",
+    "POST /me/integrations/homeassistant/services": "haService",
+    "GET /me/integrations/indoor": "indoor",
+    "GET /me/integrations/shelly": "shellies",
+    "POST /me/integrations/shelly": "shellyConnected",
+    "POST /me/integrations/shelly/discover": "discovery",
+    "GET /me/integrations/shelly/:id": "shelly",
+    "DELETE /me/integrations/shelly/:id": "noContent",
+    "POST /me/integrations/shelly/:id/switch": "service",
+    "GET /me/integrations/actions/:id": "service",
+    "GET /me/automations": "rules",
+    "POST /me/automations": "rule",
+    "GET /me/automations/:id": "rule",
+    "PATCH /me/automations/:id": "rule",
+    "DELETE /me/automations/:id": "noContent",
+    "GET /me/automations/:id/schedule": "schedule",
+    "POST /me/automations/:id/override": "rule",
+    "GET /me/automations/:id/actions": "actions",
+    "GET /me/automations/savings": "savings",
+    "GET /devices/:id/home": "deviceHome",
+    "POST /devices/:id/home/actions": "service",
+    "POST /devices/:id/automations/:ruleId/override": "rule",
+    "POST /devices/:id/home-commands/claim": "claim",
+    "POST /devices/:id/home-commands/:commandId/result": "noContent"
+  },
+  "responses": {
+    "integrations": {
+      "integrations": [
+        {
+          "id": "fixture-ha",
+          "kind": "homeassistant",
+          "name": "Kodu",
+          "transport": "public",
+          "url": "https://ha.example.com/",
+          "deviceId": null,
+          "connected": true,
+          "automationReady": true,
+          "indoorTemperatureEntityId": "sensor.indoor_temperature",
+          "indoorHumidityEntityId": "sensor.indoor_humidity",
+          "lastSuccessAt": "2026-12-01T08:00:00Z",
+          "lastError": null,
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        },
+        {
+          "id": "fixture-shelly",
+          "kind": "shelly",
+          "name": "Boileri pistik",
+          "transport": "agent",
+          "url": "http://192.168.1.50/",
+          "deviceId": "fixture-wall-display",
+          "connected": true,
+          "automationReady": true,
+          "indoorTemperatureEntityId": null,
+          "indoorHumidityEntityId": null,
+          "lastSuccessAt": "2026-12-01T08:00:00Z",
+          "lastError": null,
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "homeassistant": {
+      "integration": {
+        "id": "fixture-ha",
+        "kind": "homeassistant",
+        "name": "Kodu",
+        "transport": "public",
+        "url": "https://ha.example.com/",
+        "deviceId": null,
+        "connected": true,
+        "automationReady": true,
+        "indoorTemperatureEntityId": "sensor.indoor_temperature",
+        "indoorHumidityEntityId": "sensor.indoor_humidity",
+        "lastSuccessAt": "2026-12-01T08:00:00Z",
+        "lastError": null,
+        "createdAt": "2026-12-01T08:00:00Z",
+        "updatedAt": "2026-12-01T08:00:00Z"
+      },
+      "available": true,
+      "reason": null,
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "connected": {
+      "integration": {
+        "id": "fixture-ha",
+        "kind": "homeassistant",
+        "name": "Kodu",
+        "transport": "public",
+        "url": "https://ha.example.com/",
+        "deviceId": null,
+        "connected": true,
+        "automationReady": true,
+        "indoorTemperatureEntityId": "sensor.indoor_temperature",
+        "indoorHumidityEntityId": "sensor.indoor_humidity",
+        "lastSuccessAt": "2026-12-01T08:00:00Z",
+        "lastError": null,
+        "createdAt": "2026-12-01T08:00:00Z",
+        "updatedAt": "2026-12-01T08:00:00Z"
+      },
+      "action": {
+        "id": "fixture-home-action",
+        "integrationId": "fixture-ha",
+        "entityId": null,
+        "kind": "refresh",
+        "status": "succeeded",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "finishedAt": "2026-12-01T08:00:00Z",
+        "error": null,
+        "result": {
+          "kind": "refresh",
+          "entities": [
+            {
+              "integrationId": "fixture-ha",
+              "id": "sensor.indoor_temperature",
+              "name": "Elutoa temperatuur",
+              "domain": "sensor",
+              "state": "21.4",
+              "unit": "°C",
+              "deviceClass": "temperature",
+              "temperatureC": 21.4,
+              "targetC": null,
+              "minC": null,
+              "maxC": null,
+              "humidityPct": null,
+              "powerW": null,
+              "energyKwh": null,
+              "available": true,
+              "updatedAt": "2026-12-01T08:00:00Z",
+              "stale": false
+            },
+            {
+              "integrationId": "fixture-ha",
+              "id": "sensor.indoor_humidity",
+              "name": "Elutoa õhuniiskus",
+              "domain": "sensor",
+              "state": "42",
+              "unit": "%",
+              "deviceClass": "humidity",
+              "temperatureC": null,
+              "targetC": null,
+              "minC": null,
+              "maxC": null,
+              "humidityPct": 42,
+              "powerW": null,
+              "energyKwh": null,
+              "available": true,
+              "updatedAt": "2026-12-01T08:00:00Z",
+              "stale": false
+            },
+            {
+              "integrationId": "fixture-ha",
+              "id": "switch.boiler",
+              "name": "Boiler HA",
+              "domain": "switch",
+              "state": "off",
+              "unit": null,
+              "deviceClass": null,
+              "temperatureC": null,
+              "targetC": null,
+              "minC": null,
+              "maxC": null,
+              "humidityPct": null,
+              "powerW": null,
+              "energyKwh": null,
+              "available": true,
+              "updatedAt": "2026-12-01T08:00:00Z",
+              "stale": false
+            },
+            {
+              "integrationId": "fixture-ha",
+              "id": "light.kitchen",
+              "name": "Kitchen",
+              "domain": "light",
+              "state": "on",
+              "unit": null,
+              "deviceClass": null,
+              "temperatureC": null,
+              "targetC": null,
+              "minC": null,
+              "maxC": null,
+              "humidityPct": null,
+              "powerW": null,
+              "energyKwh": null,
+              "available": true,
+              "updatedAt": "2026-12-01T08:00:00Z",
+              "stale": false
+            },
+            {
+              "integrationId": "fixture-ha",
+              "id": "climate.office",
+              "name": "Office",
+              "domain": "climate",
+              "state": "heat",
+              "unit": "°C",
+              "deviceClass": "temperature",
+              "temperatureC": 21,
+              "targetC": 22,
+              "minC": 5,
+              "maxC": 30,
+              "humidityPct": null,
+              "powerW": null,
+              "energyKwh": null,
+              "available": true,
+              "updatedAt": "2026-12-01T08:00:00Z",
+              "stale": false
+            }
+          ],
+          "truncated": false,
+          "automationReady": true
+        }
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "haEntities": {
+      "items": [
+        {
+          "integrationId": "fixture-ha",
+          "id": "sensor.indoor_temperature",
+          "name": "Elutoa temperatuur",
+          "domain": "sensor",
+          "state": "21.4",
+          "unit": "°C",
+          "deviceClass": "temperature",
+          "temperatureC": 21.4,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "sensor.indoor_humidity",
+          "name": "Elutoa õhuniiskus",
+          "domain": "sensor",
+          "state": "42",
+          "unit": "%",
+          "deviceClass": "humidity",
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": 42,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "switch.boiler",
+          "name": "Boiler HA",
+          "domain": "switch",
+          "state": "off",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "light.kitchen",
+          "name": "Kitchen",
+          "domain": "light",
+          "state": "on",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "climate.office",
+          "name": "Office",
+          "domain": "climate",
+          "state": "heat",
+          "unit": "°C",
+          "deviceClass": "temperature",
+          "temperatureC": 21,
+          "targetC": 22,
+          "minC": 5,
+          "maxC": 30,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        }
+      ],
+      "truncated": false,
+      "available": true,
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "service": {
+      "action": {
+        "id": "fixture-home-action",
+        "integrationId": "fixture-shelly",
+        "entityId": "switch:0",
+        "kind": "switch",
+        "status": "succeeded",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "finishedAt": "2026-12-01T08:00:00Z",
+        "error": null,
+        "result": {
+          "kind": "service",
+          "entity": {
+            "integrationId": "fixture-shelly",
+            "id": "switch:0",
+            "name": "Boileri pistik",
+            "domain": "switch",
+            "state": "off",
+            "unit": null,
+            "deviceClass": null,
+            "temperatureC": null,
+            "targetC": null,
+            "minC": null,
+            "maxC": null,
+            "humidityPct": null,
+            "powerW": 0,
+            "energyKwh": 1234.5,
+            "available": true,
+            "updatedAt": "2026-12-01T08:00:00Z",
+            "stale": false
+          }
+        }
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "indoor": {
+      "temperatureC": 21.4,
+      "humidityPct": 42,
+      "available": true,
+      "sensors": [
+        {
+          "integrationId": "fixture-ha",
+          "entityId": "sensor.indoor_temperature",
+          "kind": "temperature",
+          "available": true
+        },
+        {
+          "integrationId": "fixture-ha",
+          "entityId": "sensor.indoor_humidity",
+          "kind": "humidity",
+          "available": true
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "shellies": {
+      "integrations": [
+        {
+          "id": "fixture-shelly",
+          "kind": "shelly",
+          "name": "Boileri pistik",
+          "transport": "agent",
+          "url": "http://192.168.1.50/",
+          "deviceId": "fixture-wall-display",
+          "connected": true,
+          "automationReady": true,
+          "indoorTemperatureEntityId": null,
+          "indoorHumidityEntityId": null,
+          "lastSuccessAt": "2026-12-01T08:00:00Z",
+          "lastError": null,
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "shellyConnected": {
+      "integration": {
+        "id": "fixture-shelly",
+        "kind": "shelly",
+        "name": "Boileri pistik",
+        "transport": "agent",
+        "url": "http://192.168.1.50/",
+        "deviceId": "fixture-wall-display",
+        "connected": true,
+        "automationReady": true,
+        "indoorTemperatureEntityId": null,
+        "indoorHumidityEntityId": null,
+        "lastSuccessAt": "2026-12-01T08:00:00Z",
+        "lastError": null,
+        "createdAt": "2026-12-01T08:00:00Z",
+        "updatedAt": "2026-12-01T08:00:00Z"
+      },
+      "action": {
+        "id": "fixture-home-action",
+        "integrationId": "fixture-shelly",
+        "entityId": "switch:0",
+        "kind": "switch",
+        "status": "succeeded",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "finishedAt": "2026-12-01T08:00:00Z",
+        "error": null,
+        "result": {
+          "kind": "service",
+          "entity": {
+            "integrationId": "fixture-shelly",
+            "id": "switch:0",
+            "name": "Boileri pistik",
+            "domain": "switch",
+            "state": "off",
+            "unit": null,
+            "deviceClass": null,
+            "temperatureC": null,
+            "targetC": null,
+            "minC": null,
+            "maxC": null,
+            "humidityPct": null,
+            "powerW": 0,
+            "energyKwh": 1234.5,
+            "available": true,
+            "updatedAt": "2026-12-01T08:00:00Z",
+            "stale": false
+          }
+        }
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "shelly": {
+      "integration": {
+        "id": "fixture-shelly",
+        "kind": "shelly",
+        "name": "Boileri pistik",
+        "transport": "agent",
+        "url": "http://192.168.1.50/",
+        "deviceId": "fixture-wall-display",
+        "connected": true,
+        "automationReady": true,
+        "indoorTemperatureEntityId": null,
+        "indoorHumidityEntityId": null,
+        "lastSuccessAt": "2026-12-01T08:00:00Z",
+        "lastError": null,
+        "createdAt": "2026-12-01T08:00:00Z",
+        "updatedAt": "2026-12-01T08:00:00Z"
+      },
+      "items": [
+        {
+          "integrationId": "fixture-shelly",
+          "id": "switch:0",
+          "name": "Boileri pistik",
+          "domain": "switch",
+          "state": "off",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": 0,
+          "energyKwh": 1234.5,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "discovery": {
+      "action": {
+        "id": "fixture-discovery-action",
+        "integrationId": null,
+        "entityId": null,
+        "kind": "discover",
+        "status": "succeeded",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "finishedAt": "2026-12-01T08:00:00Z",
+        "error": null,
+        "result": {
+          "kind": "discovery",
+          "devices": [
+            {
+              "name": "Boileri pistik",
+              "url": "http://192.168.1.50/",
+              "model": "Shelly Plus 1PM",
+              "mac": "AA:BB:CC:DD:EE:FF",
+              "gen": 2
+            }
+          ]
+        }
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "rules": {
+      "rules": [
+        {
+          "id": "fixture-boiler-rule",
+          "integrationId": "fixture-shelly",
+          "entityId": "switch:0",
+          "name": "Boiler neljal odaval tunnil",
+          "kind": "cheapest_hours",
+          "enabled": true,
+          "params": {
+            "hours": 4,
+            "targetKwh": null,
+            "powerKw": 2,
+            "powerEntityId": null,
+            "energyEntityId": null,
+            "windowFrom": "00:00",
+            "windowTo": "00:00",
+            "priceLimitCentsKwh": null,
+            "minOnMinutesPerDay": 30,
+            "maxRuntimeMinutes": 120
+          },
+          "override": {
+            "mode": "auto",
+            "until": null
+          },
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "rule": {
+      "rule": {
+        "id": "fixture-boiler-rule",
+        "integrationId": "fixture-shelly",
+        "entityId": "switch:0",
+        "name": "Boiler neljal odaval tunnil",
+        "kind": "cheapest_hours",
+        "enabled": true,
+        "params": {
+          "hours": 4,
+          "targetKwh": null,
+          "powerKw": 2,
+          "powerEntityId": null,
+          "energyEntityId": null,
+          "windowFrom": "00:00",
+          "windowTo": "00:00",
+          "priceLimitCentsKwh": null,
+          "minOnMinutesPerDay": 30,
+          "maxRuntimeMinutes": 120
+        },
+        "override": {
+          "mode": "auto",
+          "until": null
+        },
+        "createdAt": "2026-12-01T08:00:00Z",
+        "updatedAt": "2026-12-01T08:00:00Z"
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "schedule": {
+      "ruleId": "fixture-boiler-rule",
+      "date": "2026-12-01",
+      "timezone": "Europe/Tallinn",
+      "status": "planned",
+      "reason": null,
+      "intervals": [
+        {
+          "from": "2026-11-30T22:00:00Z",
+          "to": "2026-12-01T00:00:00Z",
+          "avgFinalCentsKwh": 12.4,
+          "kwh": 4,
+          "costEur": 0.496,
+          "reason": "cheapest"
+        },
+        {
+          "from": "2026-12-01T01:00:00Z",
+          "to": "2026-12-01T03:00:00Z",
+          "avgFinalCentsKwh": 12.4,
+          "kwh": 4,
+          "costEur": 0.496,
+          "reason": "cheapest"
+        }
+      ],
+      "expectedKwh": 8,
+      "totalCostEur": 0.992,
+      "uniformCostEur": 1.4,
+      "expectedSavingsEur": 0.408,
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "actions": {
+      "items": [
+        {
+          "id": "fixture-auto-action",
+          "ruleId": "fixture-boiler-rule",
+          "on": true,
+          "plannedAt": "2026-12-01T01:00:00Z",
+          "expiresAt": "2026-12-01T03:00:00Z",
+          "status": "succeeded",
+          "attempts": 1,
+          "finishedAt": "2026-12-01T01:00:01Z",
+          "error": null
+        }
+      ],
+      "nextCursor": null,
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "savings": {
+      "month": "2026-12",
+      "rules": [
+        {
+          "ruleId": "fixture-boiler-rule",
+          "name": "Boiler neljal odaval tunnil",
+          "measuredKwh": 38,
+          "shiftedKwh": 24,
+          "actualCostEur": 4.78,
+          "uniformCostEur": 6.92,
+          "savingsEur": 2.14,
+          "measurement": "meter",
+          "coverageMinutes": 960,
+          "projectedSavingsEur": 4.2
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "deviceHome": {
+      "integrations": [
+        {
+          "id": "fixture-ha",
+          "kind": "homeassistant",
+          "name": "Kodu",
+          "transport": "public",
+          "url": "https://ha.example.com/",
+          "deviceId": null,
+          "connected": true,
+          "automationReady": true,
+          "indoorTemperatureEntityId": "sensor.indoor_temperature",
+          "indoorHumidityEntityId": "sensor.indoor_humidity",
+          "lastSuccessAt": "2026-12-01T08:00:00Z",
+          "lastError": null,
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        },
+        {
+          "id": "fixture-shelly",
+          "kind": "shelly",
+          "name": "Boileri pistik",
+          "transport": "agent",
+          "url": "http://192.168.1.50/",
+          "deviceId": "fixture-wall-display",
+          "connected": true,
+          "automationReady": true,
+          "indoorTemperatureEntityId": null,
+          "indoorHumidityEntityId": null,
+          "lastSuccessAt": "2026-12-01T08:00:00Z",
+          "lastError": null,
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        }
+      ],
+      "entities": [
+        {
+          "integrationId": "fixture-ha",
+          "id": "sensor.indoor_temperature",
+          "name": "Elutoa temperatuur",
+          "domain": "sensor",
+          "state": "21.4",
+          "unit": "°C",
+          "deviceClass": "temperature",
+          "temperatureC": 21.4,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "sensor.indoor_humidity",
+          "name": "Elutoa õhuniiskus",
+          "domain": "sensor",
+          "state": "42",
+          "unit": "%",
+          "deviceClass": "humidity",
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": 42,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "switch.boiler",
+          "name": "Boiler HA",
+          "domain": "switch",
+          "state": "off",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "light.kitchen",
+          "name": "Kitchen",
+          "domain": "light",
+          "state": "on",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "climate.office",
+          "name": "Office",
+          "domain": "climate",
+          "state": "heat",
+          "unit": "°C",
+          "deviceClass": "temperature",
+          "temperatureC": 21,
+          "targetC": 22,
+          "minC": 5,
+          "maxC": 30,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-shelly",
+          "id": "switch:0",
+          "name": "Boileri pistik",
+          "domain": "switch",
+          "state": "off",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": 0,
+          "energyKwh": 1234.5,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        }
+      ],
+      "automations": [
+        {
+          "id": "fixture-boiler-rule",
+          "integrationId": "fixture-shelly",
+          "entityId": "switch:0",
+          "name": "Boiler neljal odaval tunnil",
+          "kind": "cheapest_hours",
+          "enabled": true,
+          "params": {
+            "hours": 4,
+            "targetKwh": null,
+            "powerKw": 2,
+            "powerEntityId": null,
+            "energyEntityId": null,
+            "windowFrom": "00:00",
+            "windowTo": "00:00",
+            "priceLimitCentsKwh": null,
+            "minOnMinutesPerDay": 30,
+            "maxRuntimeMinutes": 120
+          },
+          "override": {
+            "mode": "auto",
+            "until": null
+          },
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        }
+      ],
+      "indoor": {
+        "temperatureC": 21.4,
+        "humidityPct": 42,
+        "available": true,
+        "sensors": [
+          {
+            "integrationId": "fixture-ha",
+            "entityId": "sensor.indoor_temperature",
+            "kind": "temperature",
+            "available": true
+          },
+          {
+            "integrationId": "fixture-ha",
+            "entityId": "sensor.indoor_humidity",
+            "kind": "humidity",
+            "available": true
+          }
+        ],
+        "updatedAt": "2026-12-01T08:00:00Z",
+        "stale": false
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "claim": {
+      "commands": [
+        {
+          "id": "fixture-home-command",
+          "claimToken": "d2aabefe-08e8-48d0-bb11-d9ebd312eb03",
+          "preferred": [],
+          "generation": 1,
+          "integrationId": "fixture-shelly",
+          "kind": "shelly",
+          "operation": "refresh",
+          "url": "http://192.168.1.50/",
+          "secret": null,
+          "entityId": null,
+          "on": null,
+          "temperatureC": null,
+          "maxRuntimeSeconds": null,
+          "expiresAt": "2026-12-01T08:01:00Z",
+          "serverTime": "2026-12-01T08:00:00Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "noContent": null,
+    "haService": {
+      "action": {
+        "id": "fixture-home-action",
+        "integrationId": "fixture-ha",
+        "entityId": "switch.boiler",
+        "kind": "switch",
+        "status": "succeeded",
+        "createdAt": "2026-12-01T08:00:00Z",
+        "finishedAt": "2026-12-01T08:00:00Z",
+        "error": null,
+        "result": {
+          "kind": "service",
+          "entity": {
+            "integrationId": "fixture-ha",
+            "id": "switch.boiler",
+            "name": "Boiler HA",
+            "domain": "switch",
+            "state": "off",
+            "unit": null,
+            "deviceClass": null,
+            "temperatureC": null,
+            "targetC": null,
+            "minC": null,
+            "maxC": null,
+            "humidityPct": null,
+            "powerW": null,
+            "energyKwh": null,
+            "available": true,
+            "updatedAt": "2026-12-01T08:00:00Z",
+            "stale": false
+          }
+        }
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "homeUpdated": {
+      "integrationId": "fixture-ha",
+      "entities": [
+        {
+          "integrationId": "fixture-ha",
+          "id": "sensor.indoor_temperature",
+          "name": "Elutoa temperatuur",
+          "domain": "sensor",
+          "state": "21.4",
+          "unit": "°C",
+          "deviceClass": "temperature",
+          "temperatureC": 21.4,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "sensor.indoor_humidity",
+          "name": "Elutoa õhuniiskus",
+          "domain": "sensor",
+          "state": "42",
+          "unit": "%",
+          "deviceClass": "humidity",
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": 42,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "switch.boiler",
+          "name": "Boiler HA",
+          "domain": "switch",
+          "state": "off",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "light.kitchen",
+          "name": "Kitchen",
+          "domain": "light",
+          "state": "on",
+          "unit": null,
+          "deviceClass": null,
+          "temperatureC": null,
+          "targetC": null,
+          "minC": null,
+          "maxC": null,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        },
+        {
+          "integrationId": "fixture-ha",
+          "id": "climate.office",
+          "name": "Office",
+          "domain": "climate",
+          "state": "heat",
+          "unit": "°C",
+          "deviceClass": "temperature",
+          "temperatureC": 21,
+          "targetC": 22,
+          "minC": 5,
+          "maxC": 30,
+          "humidityPct": null,
+          "powerW": null,
+          "energyKwh": null,
+          "available": true,
+          "updatedAt": "2026-12-01T08:00:00Z",
+          "stale": false
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "automationUpdated": {
+      "ruleId": "fixture-boiler-rule",
+      "reason": "schedule",
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    }
+  },
+  "streamFixtures": {
+    "home.updated": "homeUpdated",
+    "device.home.updated": "homeUpdated",
+    "automation.updated": "automationUpdated"
+  }
+}

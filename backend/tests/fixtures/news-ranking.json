@@ -1,0 +1,95 @@
+[
+  {
+    "title": "Parliament approves a national energy reform",
+    "category": "politics",
+    "topic": "estonia",
+    "cluster": "energy",
+    "sources": ["err-et", "err-en", "postimees", "delfi"],
+    "ageHours": 2
+  },
+  {
+    "title": "International summit agrees a ceasefire",
+    "category": "world",
+    "topic": "world",
+    "cluster": "summit",
+    "sources": ["bbc", "reuters"],
+    "ageHours": 1
+  },
+  {
+    "title": "Local banks reduce mortgage interest rates",
+    "category": "economy",
+    "topic": "business",
+    "sources": ["postimees"],
+    "ageHours": 1
+  },
+  {
+    "title": "University discovers a new antibiotic compound",
+    "category": "science",
+    "topic": "science",
+    "sources": ["err-et"],
+    "ageHours": 1
+  },
+  {
+    "title": "National theatre opens its winter season",
+    "category": "culture",
+    "topic": "culture",
+    "sources": ["delfi"],
+    "ageHours": 1
+  },
+  {
+    "title": "Estonian runner wins European championship",
+    "category": "sport",
+    "topic": "sports",
+    "sources": ["bbc"],
+    "ageHours": 1
+  },
+  {
+    "title": "Software company releases a security patch",
+    "category": "tech",
+    "topic": "technology",
+    "sources": ["reuters"],
+    "ageHours": 1
+  },
+  {
+    "title": "Museum uncovers a medieval painting",
+    "category": "culture",
+    "topic": "culture",
+    "sources": ["err-et"],
+    "ageHours": 2
+  },
+  {
+    "title": "Railway investment receives European funding",
+    "category": "economy",
+    "topic": "business",
+    "sources": ["delfi"],
+    "ageHours": 2
+  },
+  {
+    "title": "Space telescope identifies a distant planet",
+    "category": "science",
+    "topic": "science",
+    "sources": ["postimees"],
+    "ageHours": 2
+  },
+  {
+    "title": "Sponsored: the ultimate buying guide",
+    "category": "tech",
+    "topic": "technology",
+    "sources": ["postimees"],
+    "ageHours": 0
+  },
+  {
+    "title": "Press release: a partner product launches",
+    "category": "economy",
+    "topic": "business",
+    "sources": ["delfi"],
+    "ageHours": 0
+  },
+  {
+    "title": "Yesterday's guide reappears in the feed",
+    "category": "culture",
+    "topic": "culture",
+    "sources": ["bbc"],
+    "ageHours": 120
+  }
+]

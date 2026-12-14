@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "sources": [
+      {
+        "id": "err-et",
+        "name": "ERR Uudised",
+        "kind": "rss",
+        "unit": "articles",
+        "available": true,
+        "paused": false,
+        "state": "warning",
+        "issues": ["silent"],
+        "metrics": {
+          "itemsLastHour": 0,
+          "itemsLast3Hours": 0,
+          "baselineItemsPerHour": 3,
+          "baselineHours": 168,
+          "parseErrorRate": 0,
+          "duplicateRate": 0.02,
+          "invalidItemRate": 0,
+          "sampleCount": 144,
+          "lastSuccessAt": "2026-12-04T00:00:00.000Z",
+          "latestItemAt": "2026-12-03T20:00:00.000Z",
+          "latestItemAgeSeconds": 14400
+        }
+      }
+    ],
+    "windowHours": 24,
+    "policy": {
+      "baselineDays": 7,
+      "minimumBaselineHours": 24,
+      "minimumBaselineSamples": 12,
+      "silentHours": 3,
+      "floodMultiplier": 5,
+      "floodMinimumItems": 20,
+      "parseErrorThreshold": 0.2,
+      "duplicateThreshold": 0.8,
+      "sampleRetentionDays": 14,
+      "alertRetentionDays": 90,
+      "spotEurMwh": {
+        "min": -1000,
+        "max": 10000
+      },
+      "temperatureC": {
+        "min": -100,
+        "max": 65
+      },
+      "windMs": {
+        "min": 0,
+        "max": 150
+      }
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "alerts": {
+    "alerts": [
+      {
+        "id": "fixture-quality-alert",
+        "sourceId": "err-et",
+        "code": "silent",
+        "severity": "warning",
+        "text": {
+          "et": "Allikast pole saabunud uusi kirjeid.",
+          "en": "No new items have arrived from the source."
+        },
+        "openedAt": "2026-12-03T23:00:00.000Z",
+        "lastSeenAt": "2026-12-04T00:00:00.000Z",
+        "acknowledgedAt": null,
+        "resolvedAt": null
+      }
+    ],
+    "nextCursor": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "acknowledged": {
+    "alert": {
+      "id": "fixture-quality-alert",
+      "sourceId": "err-et",
+      "code": "silent",
+      "severity": "warning",
+      "text": {
+        "et": "Allikast pole saabunud uusi kirjeid.",
+        "en": "No new items have arrived from the source."
+      },
+      "openedAt": "2026-12-03T23:00:00.000Z",
+      "lastSeenAt": "2026-12-04T00:00:00.000Z",
+      "acknowledgedAt": "2026-12-04T00:01:00.000Z",
+      "resolvedAt": null
+    },
+    "updatedAt": "2026-12-04T00:01:00.000Z",
+    "stale": false
+  }
+}

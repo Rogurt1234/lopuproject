@@ -1,0 +1,58 @@
+{
+  "titles": {
+    "automation.finished": {
+      "et": "Automaatika käivitus lõppes",
+      "en": "Automation run finished"
+    },
+    "notification.created": {
+      "et": "Uus teavitus",
+      "en": "New notification"
+    },
+    "parcel.saved": {
+      "et": "Paki järjehoidja salvestatud",
+      "en": "Parcel bookmark saved"
+    },
+    "invitation.accepted": {
+      "et": "Kutse vastu võetud",
+      "en": "Invitation accepted"
+    },
+    "device.action": {
+      "et": "Seadme käsk registreeritud",
+      "en": "Device command recorded"
+    },
+    "home.finished": {
+      "et": "Koduseadme käsk lõppes",
+      "en": "Home command finished"
+    },
+    "calendar.created": {
+      "et": "Kalendrisündmuse loomine salvestatud",
+      "en": "Calendar event creation recorded"
+    }
+  },
+  "coverage": {
+    "payments": {
+      "available": false,
+      "reason": "NOT_IMPLEMENTED",
+      "message": {
+        "et": "Maksete ajalugu pole saadaval.",
+        "en": "Payment history is unavailable."
+      }
+    },
+    "parcelMovements": {
+      "available": false,
+      "reason": "NO_VERIFIED_FREE_API",
+      "message": {
+        "et": "Pakkide automaatset liikumisajalugu pole saadaval.",
+        "en": "Automatic parcel movement history is unavailable."
+      }
+    },
+    "deviceUpdates": {
+      "available": false,
+      "reason": "NO_VERIFIED_HISTORY",
+      "message": {
+        "et": "Kinnitatud paigaldusajalugu pole saadaval.",
+        "en": "Verified installation history is unavailable."
+      }
+    }
+  }
+}

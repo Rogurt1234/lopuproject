@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="et">
+  <meta charset="utf-8" /><title>Hommik simulated display test client</title>
+  <body>
+    <main id="scene" data-sequence="0">Loading</main>
+    <output id="offline"></output>
+    <script>
+      const scene = document.querySelector('#scene'),
+        status = document.querySelector('#offline');
+      let index = 0,
+        scenes = [];
+      window.displayTest = { rotations: 0, connections: 0, reconnects: 0, errors: 0, requests: 0 };
+      const source = new EventSource('/api/v1/stream');
+      source.onopen = () => {
+        if (window.displayTest.connections++) window.displayTest.reconnects++;
+      };
+      source.onerror = () => window.displayTest.errors++;
+      async function refresh() {
+        try {
+          const local = await fetch('/local/status').then((r) => r.json());
+          if (!local.deviceId) return;
+          const response = await fetch('/api/v1/devices/' + local.deviceId + '/feed');
+          if (!response.ok) throw Error('Feed unavailable');
+          const feed = await response.json();
+          scenes = feed.scenes;
+          window.displayTest.requests++;
+        } catch {
+          window.displayTest.errors++;
+        }
+      }
+      async function rotate() {
+        if (!scenes.length) return;
+        const item = scenes[index++ % scenes.length];
+        scene.textContent = item.data.headline ?? item.type;
+        scene.dataset.sequence = String(++window.displayTest.rotations);
+        scene.dataset.type = item.type;
+        const statusValue = await fetch('/local/status').then((r) => r.json());
+        status.textContent = statusValue.statusText_et;
+      }
+      refresh();
+      setInterval(refresh, 30000);
+      setInterval(rotate, 1000);
+    </script>
+  </body>
+</html>

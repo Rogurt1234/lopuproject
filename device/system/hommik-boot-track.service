@@ -1,0 +1,13 @@
+[Unit]
+Description=Record rapid power cycles for Hommik reset
+After=local-fs.target systemd-timesyncd.service
+Before=systemd-user-sessions.service
+RequiresMountsFor=/var/lib/hommik
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/node /usr/local/libexec/hommik-boot-tracker.mjs boot
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

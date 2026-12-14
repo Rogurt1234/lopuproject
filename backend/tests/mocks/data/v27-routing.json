@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "path": "/api/v1/CITIES",
+      "status": 404,
+      "body": {
+        "error": {
+          "code": "NOT_FOUND",
+          "message": "Endpoint not found."
+        }
+      }
+    },
+    {
+      "path": "/API/V1/cities",
+      "status": 404,
+      "body": {
+        "error": {
+          "code": "NOT_FOUND",
+          "message": "Endpoint not found."
+        }
+      }
+    }
+  ]
+}

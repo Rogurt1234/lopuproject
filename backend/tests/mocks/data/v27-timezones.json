@@ -1,0 +1,62 @@
+{
+  "version": 27,
+  "cases": [
+    {
+      "now": "2026-12-04T22:30:00Z",
+      "timezone": "Asia/Tokyo",
+      "date": "2026-12-05",
+      "from": "2026-12-04T15:00:00.000Z",
+      "to": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "now": "2026-12-04T22:30:00Z",
+      "timezone": "America/New_York",
+      "date": "2026-12-04",
+      "from": "2026-12-04T05:00:00.000Z",
+      "to": "2026-12-05T05:00:00.000Z"
+    },
+    {
+      "now": "2026-12-04T22:30:00Z",
+      "timezone": "Pacific/Kiritimati",
+      "date": "2026-12-05",
+      "from": "2026-12-04T10:00:00.000Z",
+      "to": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "now": "2026-12-04T22:30:00Z",
+      "timezone": "UTC",
+      "date": "2026-12-04",
+      "from": "2026-12-04T00:00:00.000Z",
+      "to": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "now": "2027-03-28T12:00:00Z",
+      "timezone": "Europe/Tallinn",
+      "date": "2027-03-28",
+      "from": "2027-03-27T22:00:00.000Z",
+      "to": "2027-03-28T21:00:00.000Z"
+    },
+    {
+      "now": "2027-10-31T12:00:00Z",
+      "timezone": "Europe/Tallinn",
+      "date": "2027-10-31",
+      "from": "2027-10-30T21:00:00.000Z",
+      "to": "2027-10-31T22:00:00.000Z"
+    },
+    {
+      "now": "2027-03-14T12:00:00Z",
+      "timezone": "America/New_York",
+      "date": "2027-03-14",
+      "from": "2027-03-14T05:00:00.000Z",
+      "to": "2027-03-15T04:00:00.000Z"
+    }
+  ],
+  "nameday": {
+    "data": { "date": "2026-12-05", "names": [] },
+    "updatedAt": "2026-12-04T22:30:00.000Z",
+    "stale": false,
+    "locale": "en",
+    "timezone": "Asia/Tokyo",
+    "source": { "id": "hommik:nameday", "type": "derived", "observedAt": null }
+  }
+}

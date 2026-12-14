@@ -1,0 +1,9 @@
+{
+  "id": "interrupted-job-example",
+  "name": "news",
+  "status": "failed",
+  "trigger": "cron",
+  "startedAt": "2026-12-03T08:00:00.000Z",
+  "finishedAt": "2026-12-03T08:16:00.000Z",
+  "error": "JOB_INTERRUPTED"
+}

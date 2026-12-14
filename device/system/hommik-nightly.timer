@@ -1,0 +1,10 @@
+[Unit]
+Description=Restart Hommik at 04:00 local time
+
+[Timer]
+OnCalendar=*-*-* 04:00:00
+Persistent=true
+Unit=hommik-nightly.service
+
+[Install]
+WantedBy=timers.target

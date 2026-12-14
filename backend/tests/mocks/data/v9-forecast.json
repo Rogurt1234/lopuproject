@@ -1,0 +1,667 @@
+{
+  "notice": "Fixtures are development examples, never measured forecast accuracy.",
+  "endpointFixtures": {
+    "GET /electricity/forecast": "forecast",
+    "GET /electricity/forecast/accuracy": "accuracy",
+    "GET /electricity/forecast/summary": "summary",
+    "GET /electricity/forecast/best-days": "bestDays",
+    "GET /me/forecast-settings": "settings",
+    "PUT /me/forecast-settings": "settings",
+    "GET /admin/forecast": "admin"
+  },
+  "streamFixtures": {
+    "electricity.forecast.updated": "stream"
+  },
+  "responses": {
+    "forecast": {
+      "area": "ee",
+      "unit": "EUR/MWh",
+      "timezone": "Europe/Tallinn",
+      "resolutionMinutes": null,
+      "modelVersion": "fixture-lightgbm-v9",
+      "engine": "lightgbm",
+      "generatedAt": "2026-12-01T08:00:00.000Z",
+      "available": true,
+      "slots": [
+        {
+          "from": "2026-12-02T00:00:00.000Z",
+          "to": "2026-12-02T01:00:00.000Z",
+          "p10": 20,
+          "p50": 45,
+          "p90": 90,
+          "finalCentsKwhP50": 11.5,
+          "confidence": "medium",
+          "source": "forecast",
+          "modelVersion": "fixture-lightgbm-v9"
+        },
+        {
+          "from": "2026-12-03T00:00:00.000Z",
+          "to": "2026-12-03T00:15:00.000Z",
+          "p10": 50,
+          "p50": 50,
+          "p90": 50,
+          "finalCentsKwhP50": 11.5,
+          "confidence": "high",
+          "source": "official",
+          "modelVersion": null
+        }
+      ],
+      "missingDates": [],
+      "warnings": ["MOCK_FIXTURE_NOT_BACKTEST_EVIDENCE"],
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "stale": false,
+      "forecastAvailable": true
+    },
+    "accuracy": {
+      "area": "ee",
+      "unit": "EUR/MWh",
+      "modelVersion": "fixture-lightgbm-v9",
+      "evaluatedAt": "2026-12-01T08:00:00.000Z",
+      "period": {
+        "from": "2025-12-01",
+        "to": "2026-11-30"
+      },
+      "method": "walk-forward",
+      "originHourUtc": 8,
+      "weatherPolicy": "as-issued-only",
+      "metrics": [
+        {
+          "horizon": 1,
+          "samples": 8760,
+          "days": 365,
+          "mae": 18.2,
+          "rmse": 31.1,
+          "coverageP10P90": 0.81,
+          "cheapest3hHitRate": 0.3,
+          "yesterday": {
+            "mae": 27.8,
+            "rmse": 48.2,
+            "cheapest3hHitRate": 0.18
+          },
+          "lastWeek": {
+            "mae": 30.3,
+            "rmse": 51.4,
+            "cheapest3hHitRate": 0.15
+          },
+          "beatsBothBaselines": true,
+          "deployedEngine": "lightgbm"
+        },
+        {
+          "horizon": 2,
+          "samples": 8760,
+          "days": 365,
+          "mae": 18.2,
+          "rmse": 31.1,
+          "coverageP10P90": 0.81,
+          "cheapest3hHitRate": 0.3,
+          "yesterday": {
+            "mae": 27.8,
+            "rmse": 48.2,
+            "cheapest3hHitRate": 0.18
+          },
+          "lastWeek": {
+            "mae": 30.3,
+            "rmse": 51.4,
+            "cheapest3hHitRate": 0.15
+          },
+          "beatsBothBaselines": true,
+          "deployedEngine": "lightgbm"
+        },
+        {
+          "horizon": 3,
+          "samples": 8760,
+          "days": 365,
+          "mae": 18.2,
+          "rmse": 31.1,
+          "coverageP10P90": 0.81,
+          "cheapest3hHitRate": 0.3,
+          "yesterday": {
+            "mae": 27.8,
+            "rmse": 48.2,
+            "cheapest3hHitRate": 0.18
+          },
+          "lastWeek": {
+            "mae": 30.3,
+            "rmse": 51.4,
+            "cheapest3hHitRate": 0.15
+          },
+          "beatsBothBaselines": true,
+          "deployedEngine": "lightgbm"
+        },
+        {
+          "horizon": 4,
+          "samples": 8760,
+          "days": 365,
+          "mae": 18.2,
+          "rmse": 31.1,
+          "coverageP10P90": 0.81,
+          "cheapest3hHitRate": 0.3,
+          "yesterday": {
+            "mae": 27.8,
+            "rmse": 48.2,
+            "cheapest3hHitRate": 0.18
+          },
+          "lastWeek": {
+            "mae": 30.3,
+            "rmse": 51.4,
+            "cheapest3hHitRate": 0.15
+          },
+          "beatsBothBaselines": true,
+          "deployedEngine": "lightgbm"
+        },
+        {
+          "horizon": 5,
+          "samples": 8760,
+          "days": 365,
+          "mae": 18.2,
+          "rmse": 31.1,
+          "coverageP10P90": 0.81,
+          "cheapest3hHitRate": 0.3,
+          "yesterday": {
+            "mae": 27.8,
+            "rmse": 48.2,
+            "cheapest3hHitRate": 0.18
+          },
+          "lastWeek": {
+            "mae": 30.3,
+            "rmse": 51.4,
+            "cheapest3hHitRate": 0.15
+          },
+          "beatsBothBaselines": true,
+          "deployedEngine": "lightgbm"
+        },
+        {
+          "horizon": 6,
+          "samples": 8760,
+          "days": 365,
+          "mae": 18.2,
+          "rmse": 31.1,
+          "coverageP10P90": 0.81,
+          "cheapest3hHitRate": 0.3,
+          "yesterday": {
+            "mae": 27.8,
+            "rmse": 48.2,
+            "cheapest3hHitRate": 0.18
+          },
+          "lastWeek": {
+            "mae": 30.3,
+            "rmse": 51.4,
+            "cheapest3hHitRate": 0.15
+          },
+          "beatsBothBaselines": true,
+          "deployedEngine": "lightgbm"
+        },
+        {
+          "horizon": 7,
+          "samples": 8760,
+          "days": 365,
+          "mae": 18.2,
+          "rmse": 31.1,
+          "coverageP10P90": 0.81,
+          "cheapest3hHitRate": 0.3,
+          "yesterday": {
+            "mae": 27.8,
+            "rmse": 48.2,
+            "cheapest3hHitRate": 0.18
+          },
+          "lastWeek": {
+            "mae": 30.3,
+            "rmse": 51.4,
+            "cheapest3hHitRate": 0.15
+          },
+          "beatsBothBaselines": true,
+          "deployedEngine": "lightgbm"
+        }
+      ],
+      "available": true,
+      "warnings": ["MOCK_FIXTURE_NOT_BACKTEST_EVIDENCE"],
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "stale": false
+    },
+    "summary": {
+      "language": "et",
+      "days": [
+        {
+          "date": "2026-12-02",
+          "source": "forecast",
+          "avgSpotEurMwh": 45,
+          "avgFinalCentsKwh": 11.5,
+          "minFinalCentsKwh": 9,
+          "maxFinalCentsKwh": 18,
+          "confidence": "medium",
+          "outlook": "cheap",
+          "text": "Kolmapäeva prognoos: keskmiselt ligikaudu 11,5 s/kWh; ebakindlus keskmine."
+        }
+      ],
+      "modelVersion": "fixture-lightgbm-v9",
+      "generatedAt": "2026-12-01T08:00:00.000Z",
+      "available": true,
+      "warnings": [],
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "stale": false,
+      "forecastAvailable": true
+    },
+    "bestDays": {
+      "windows": [
+        {
+          "date": "2026-12-02",
+          "from": "2026-12-02T00:00:00.000Z",
+          "to": "2026-12-02T03:00:00.000Z",
+          "hours": 3,
+          "kwh": 6,
+          "avgFinalCentsKwhP50": 11.5,
+          "costEurP50": 0.69,
+          "costEurP10": 0.5,
+          "costEurP90": 1.04,
+          "source": "forecast",
+          "confidence": "medium"
+        }
+      ],
+      "modelVersion": "fixture-lightgbm-v9",
+      "generatedAt": "2026-12-01T08:00:00.000Z",
+      "available": true,
+      "warnings": [],
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "stale": false,
+      "forecastAvailable": true
+    },
+    "settings": {
+      "settings": {
+        "notifyChanges": false,
+        "minChangeCentsKwh": 2,
+        "minChangePercent": 25
+      },
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "stale": false
+    },
+    "admin": {
+      "sources": [
+        {
+          "id": "elering-prices",
+          "name": "Elering prices",
+          "configured": true,
+          "available": true,
+          "lastAttemptAt": "2026-12-01T08:00:00.000Z",
+          "lastSuccessAt": "2026-12-01T08:00:00.000Z",
+          "lastError": null,
+          "attribution": "Elering / Nord Pool",
+          "licenseUrl": "https://dashboard.elering.ee/",
+          "gaps": []
+        }
+      ],
+      "datasets": [
+        {
+          "kind": "price",
+          "area": "EE",
+          "rows": 26280,
+          "from": "2023-12-01T00:00:00.000Z",
+          "to": "2026-12-01T00:00:00.000Z"
+        }
+      ],
+      "models": [
+        {
+          "version": "fixture-lightgbm-v9",
+          "status": "active",
+          "createdAt": "2026-12-01T08:00:00.000Z",
+          "trainedThrough": "2026-11-30T00:00:00.000Z",
+          "reason": null
+        }
+      ],
+      "runs": [
+        {
+          "id": "fixture-backfill",
+          "kind": "backfill",
+          "status": "success",
+          "startedAt": "2026-12-01T08:00:00.000Z",
+          "finishedAt": "2026-12-01T08:00:00.000Z",
+          "error": null
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "stale": false
+    },
+    "stream": {
+      "area": "ee",
+      "modelVersion": "fixture-lightgbm-v9",
+      "generatedAt": "2026-12-01T08:00:00.000Z",
+      "dates": ["2026-12-02"],
+      "updatedAt": "2026-12-01T08:00:00.000Z",
+      "stale": false
+    },
+    "automationParams": {
+      "planning": "deadline",
+      "deadline": "2026-12-04T20:00:00.000Z",
+      "allowForecast": true
+    },
+    "scheduleAdditions": {
+      "basis": "forecast",
+      "tentative": true,
+      "deadline": "2026-12-04T20:00:00.000Z",
+      "modelVersion": "fixture-lightgbm-v9",
+      "status": "planned"
+    },
+    "notification": {
+      "type": "forecast",
+      "data": {
+        "date": "2026-12-02",
+        "previousFinalCentsKwh": 8,
+        "currentFinalCentsKwh": 11.5,
+        "changePercent": 43.75,
+        "suggestedWindow": {
+          "date": "2026-12-02",
+          "from": "2026-12-02T00:00:00.000Z",
+          "to": "2026-12-02T03:00:00.000Z",
+          "hours": 3,
+          "kwh": 6,
+          "avgFinalCentsKwhP50": 11.5,
+          "costEurP50": 0.69,
+          "costEurP10": 0.5,
+          "costEurP90": 1.04,
+          "source": "forecast",
+          "confidence": "medium"
+        }
+      }
+    },
+    "minimumOnly": {
+      "basis": "official",
+      "tentative": false,
+      "deadline": "2026-12-04T20:00:00.000Z",
+      "modelVersion": "fixture-lightgbm-v9",
+      "status": "partial",
+      "reason": "FUTURE_PRICES_UNAVAILABLE_MINIMUM_ONLY"
+    },
+    "deadlineRule": {
+      "rule": {
+        "id": "fixture-boiler-rule",
+        "integrationId": "fixture-shelly",
+        "entityId": "switch:0",
+        "name": "Boiler neljal odaval tunnil",
+        "kind": "cheapest_hours",
+        "enabled": true,
+        "params": {
+          "hours": 2,
+          "targetKwh": null,
+          "powerKw": 2,
+          "powerEntityId": null,
+          "energyEntityId": null,
+          "windowFrom": "00:00",
+          "windowTo": "00:00",
+          "priceLimitCentsKwh": null,
+          "minOnMinutesPerDay": 0,
+          "maxRuntimeMinutes": 120,
+          "planning": "deadline",
+          "deadline": "2026-12-04T20:00:00.000Z",
+          "allowForecast": true
+        },
+        "override": {
+          "mode": "auto",
+          "until": null
+        },
+        "createdAt": "2026-12-01T08:00:00Z",
+        "updatedAt": "2026-12-01T08:00:00Z"
+      },
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "deadlineRules": {
+      "rules": [
+        {
+          "id": "fixture-boiler-rule",
+          "integrationId": "fixture-shelly",
+          "entityId": "switch:0",
+          "name": "Boiler neljal odaval tunnil",
+          "kind": "cheapest_hours",
+          "enabled": true,
+          "params": {
+            "hours": 2,
+            "targetKwh": null,
+            "powerKw": 2,
+            "powerEntityId": null,
+            "energyEntityId": null,
+            "windowFrom": "00:00",
+            "windowTo": "00:00",
+            "priceLimitCentsKwh": null,
+            "minOnMinutesPerDay": 0,
+            "maxRuntimeMinutes": 120,
+            "planning": "deadline",
+            "deadline": "2026-12-04T20:00:00.000Z",
+            "allowForecast": true
+          },
+          "override": {
+            "mode": "auto",
+            "until": null
+          },
+          "createdAt": "2026-12-01T08:00:00Z",
+          "updatedAt": "2026-12-01T08:00:00Z"
+        }
+      ],
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false
+    },
+    "deadlineSchedule": {
+      "ruleId": "fixture-boiler-rule",
+      "date": "2026-12-01",
+      "timezone": "Europe/Tallinn",
+      "status": "planned",
+      "reason": null,
+      "intervals": [
+        {
+          "from": "2026-11-30T22:00:00Z",
+          "to": "2026-12-01T00:00:00Z",
+          "avgFinalCentsKwh": 12.4,
+          "kwh": 4,
+          "costEur": 0.496,
+          "reason": "cheapest"
+        },
+        {
+          "from": "2026-12-01T01:00:00Z",
+          "to": "2026-12-01T03:00:00Z",
+          "avgFinalCentsKwh": 12.4,
+          "kwh": 4,
+          "costEur": 0.496,
+          "reason": "cheapest"
+        }
+      ],
+      "expectedKwh": 8,
+      "totalCostEur": 0.992,
+      "uniformCostEur": 1.4,
+      "expectedSavingsEur": 0.408,
+      "updatedAt": "2026-12-01T08:00:00Z",
+      "stale": false,
+      "basis": "forecast",
+      "tentative": true,
+      "deadline": "2026-12-04T20:00:00.000Z",
+      "modelVersion": "fixture-lightgbm-v9"
+    },
+    "weeklyFeed": {
+      "deviceId": "fixture-wall-display",
+      "generation": 1,
+      "planId": "fixture-plan",
+      "scenes": [
+        {
+          "id": "fixture-scene-news",
+          "type": "news",
+          "durationSec": 30,
+          "createdAt": "2026-11-30T10:00:00Z",
+          "expiresAt": "2026-11-30T10:30:00Z",
+          "majorUpdate": false,
+          "articleIds": ["fixture-err-et-0"],
+          "data": {
+            "articleId": "fixture-err-et-0",
+            "storyId": null,
+            "headline": "Demo: Eesti taastuvenergia tootmine kasvas",
+            "summary": "Demo: Eesti taastuvenergia tootmine kasvas. Elektrivõrgu andmed avaldati täna hommikul.",
+            "summarySentences": [
+              {
+                "text": "Demo: Eesti taastuvenergia tootmine kasvas.",
+                "articleId": "fixture-err-et-0"
+              },
+              {
+                "text": "Elektrivõrgu andmed avaldati täna hommikul.",
+                "articleId": "fixture-err-et-0"
+              }
+            ],
+            "source": "err-et",
+            "sourceName": "ERR Uudised",
+            "time": "2026-11-30T09:55:00Z",
+            "imageUrl": null,
+            "shortUrl": "http://localhost:3001/api/v1/s/fixture-story",
+            "importance": 65
+          }
+        },
+        {
+          "id": "fixture-weekly-electricity",
+          "type": "electricity-week",
+          "durationSec": 20,
+          "createdAt": "2026-11-30T10:00:00Z",
+          "expiresAt": "2026-11-30T10:30:00Z",
+          "majorUpdate": false,
+          "articleIds": [],
+          "data": {
+            "language": "et",
+            "days": [
+              {
+                "date": "2026-12-02",
+                "source": "forecast",
+                "avgSpotEurMwh": 45,
+                "avgFinalCentsKwh": 11.5,
+                "minFinalCentsKwh": 9,
+                "maxFinalCentsKwh": 18,
+                "confidence": "medium",
+                "outlook": "cheap",
+                "text": "Kolmapäeva prognoos: keskmiselt ligikaudu 11,5 s/kWh; ebakindlus keskmine."
+              }
+            ],
+            "modelVersion": "fixture-lightgbm-v9",
+            "generatedAt": "2026-12-01T08:00:00.000Z",
+            "available": true,
+            "warnings": [],
+            "updatedAt": "2026-12-01T08:00:00.000Z",
+            "stale": false,
+            "forecastAvailable": true
+          }
+        }
+      ],
+      "displaySettings": {
+        "orientation": "portrait",
+        "rotationDegrees": 0,
+        "screenSize": {
+          "widthPx": 720,
+          "heightPx": 1280,
+          "diagonalInch": 7
+        },
+        "scenes": [
+          {
+            "type": "news",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "weather",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "electricity",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "markets",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "world-event",
+            "enabled": true,
+            "durationSec": 40
+          },
+          {
+            "type": "baltic",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "transport",
+            "enabled": true,
+            "durationSec": 20
+          },
+          {
+            "type": "calendar",
+            "enabled": true,
+            "durationSec": 15
+          },
+          {
+            "type": "digest",
+            "enabled": true,
+            "durationSec": 40
+          },
+          {
+            "type": "signals",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "electricity-week",
+            "enabled": true,
+            "durationSec": 20
+          }
+        ],
+        "sceneOrder": "smart",
+        "fixedZones": {
+          "top": "clock-weather-electricity",
+          "bottom": "ticker"
+        },
+        "idleReturnSec": 30,
+        "nightMode": {
+          "enabled": true,
+          "from": "23:00",
+          "to": "06:30",
+          "behaviour": "dim",
+          "brightness": 10
+        },
+        "dayBrightness": 80,
+        "performance": "auto",
+        "burnInProtection": true,
+        "revision": 1,
+        "updatedAt": "2026-11-30T10:00:00Z"
+      },
+      "generatedAt": "2026-11-30T10:00:00Z",
+      "validUntil": "2026-11-30T10:30:00Z",
+      "ownerLeaseExpiresAt": "2026-12-01T10:00:00Z",
+      "available": true,
+      "updatedAt": "2026-11-30T10:00:00Z",
+      "stale": false
+    }
+  },
+  "internalEndpointFixtures": {
+    "POST /plan": {
+      "request": {
+        "prices": [10, 5, 8, 2],
+        "groups": [0, 0, 1, 1],
+        "contiguous": [false, true, true, true],
+        "minimum": {
+          "0": 1,
+          "1": 1
+        },
+        "needed": 2,
+        "maxRun": 1,
+        "initialRun": 0
+      },
+      "response": {
+        "status": "planned",
+        "selected": [1, 3],
+        "objective": 7,
+        "reason": null
+      }
+    }
+  },
+  "changedEndpointFixtures": {
+    "GET /me/automations": "deadlineRules",
+    "POST /me/automations": "deadlineRule",
+    "GET /me/automations/:id": "deadlineRule",
+    "PATCH /me/automations/:id": "deadlineRule",
+    "GET /me/automations/:id/schedule": "deadlineSchedule",
+    "GET /devices/:id/feed": "weeklyFeed"
+  }
+}

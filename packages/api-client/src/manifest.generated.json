@@ -1,0 +1,3624 @@
+{
+  "version": "47.0.0",
+  "schemaSha256": "0d99558d4762fde16c1ebf76cc9b081d6356d4da51b9fb9babec9476088eaf55",
+  "operations": [
+    {
+      "id": "deleteApiV1AdminBroadcastsById",
+      "method": "delete",
+      "path": "/api/v1/admin/broadcasts/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1AdminBroadcastsById"
+    },
+    {
+      "id": "deleteApiV1AdminCuratedStoriesByStoryId",
+      "method": "delete",
+      "path": "/api/v1/admin/curated-stories/{storyId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1AdminCuratedStoriesByStoryId"
+    },
+    {
+      "id": "deleteApiV1AdminEmailSuppressionsById",
+      "method": "delete",
+      "path": "/api/v1/admin/email/suppressions/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1AdminEmailSuppressionsById"
+    },
+    {
+      "id": "deleteApiV1AdminFeatureFlagsById",
+      "method": "delete",
+      "path": "/api/v1/admin/feature-flags/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1AdminFeatureFlagsById"
+    },
+    {
+      "id": "deleteApiV1HouseholdsById",
+      "method": "delete",
+      "path": "/api/v1/households/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsById"
+    },
+    {
+      "id": "deleteApiV1HouseholdsByIdDevicesByDeviceId",
+      "method": "delete",
+      "path": "/api/v1/households/{id}/devices/{deviceId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsByIdDevicesByDeviceId"
+    },
+    {
+      "id": "deleteApiV1HouseholdsByIdInvitesByInviteId",
+      "method": "delete",
+      "path": "/api/v1/households/{id}/invites/{inviteId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsByIdInvitesByInviteId"
+    },
+    {
+      "id": "deleteApiV1HouseholdsByIdListsByListId",
+      "method": "delete",
+      "path": "/api/v1/households/{id}/lists/{listId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsByIdListsByListId"
+    },
+    {
+      "id": "deleteApiV1HouseholdsByIdListsByListIdItemsByItemId",
+      "method": "delete",
+      "path": "/api/v1/households/{id}/lists/{listId}/items/{itemId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsByIdListsByListIdItemsByItemId"
+    },
+    {
+      "id": "deleteApiV1HouseholdsByIdMembersByUserId",
+      "method": "delete",
+      "path": "/api/v1/households/{id}/members/{userId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsByIdMembersByUserId"
+    },
+    {
+      "id": "deleteApiV1HouseholdsByIdNotesByNoteId",
+      "method": "delete",
+      "path": "/api/v1/households/{id}/notes/{noteId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsByIdNotesByNoteId"
+    },
+    {
+      "id": "deleteApiV1HouseholdsByIdRemindersByReminderId",
+      "method": "delete",
+      "path": "/api/v1/households/{id}/reminders/{reminderId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1HouseholdsByIdRemindersByReminderId"
+    },
+    {
+      "id": "deleteApiV1Me",
+      "method": "delete",
+      "path": "/api/v1/me",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1Me"
+    },
+    {
+      "id": "deleteApiV1MeAlertRules",
+      "method": "delete",
+      "path": "/api/v1/me/alert-rules",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeAlertRules"
+    },
+    {
+      "id": "deleteApiV1MeAlertRulesById",
+      "method": "delete",
+      "path": "/api/v1/me/alert-rules/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeAlertRulesById"
+    },
+    {
+      "id": "deleteApiV1MeAlertsById",
+      "method": "delete",
+      "path": "/api/v1/me/alerts/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeAlertsById"
+    },
+    {
+      "id": "deleteApiV1MeAutomationsById",
+      "method": "delete",
+      "path": "/api/v1/me/automations/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeAutomationsById"
+    },
+    {
+      "id": "deleteApiV1MeCalendarsById",
+      "method": "delete",
+      "path": "/api/v1/me/calendars/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeCalendarsById"
+    },
+    {
+      "id": "deleteApiV1MeCalendarsConnectionsById",
+      "method": "delete",
+      "path": "/api/v1/me/calendars/connections/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeCalendarsConnectionsById"
+    },
+    {
+      "id": "deleteApiV1MeDevicesById",
+      "method": "delete",
+      "path": "/api/v1/me/devices/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeDevicesById"
+    },
+    {
+      "id": "deleteApiV1MeDevicesByIdLogConsentsByConsentId",
+      "method": "delete",
+      "path": "/api/v1/me/devices/{id}/log-consents/{consentId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeDevicesByIdLogConsentsByConsentId"
+    },
+    {
+      "id": "deleteApiV1MeHistory",
+      "method": "delete",
+      "path": "/api/v1/me/history",
+      "required": false,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeHistory"
+    },
+    {
+      "id": "deleteApiV1MeImagesById",
+      "method": "delete",
+      "path": "/api/v1/me/images/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeImagesById"
+    },
+    {
+      "id": "deleteApiV1MeIntegrationsHomeassistant",
+      "method": "delete",
+      "path": "/api/v1/me/integrations/homeassistant",
+      "required": false,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeIntegrationsHomeassistant"
+    },
+    {
+      "id": "deleteApiV1MeIntegrationsShellyById",
+      "method": "delete",
+      "path": "/api/v1/me/integrations/shelly/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeIntegrationsShellyById"
+    },
+    {
+      "id": "deleteApiV1MeNewsFiltersById",
+      "method": "delete",
+      "path": "/api/v1/me/news-filters/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeNewsFiltersById"
+    },
+    {
+      "id": "deleteApiV1MeParcelsById",
+      "method": "delete",
+      "path": "/api/v1/me/parcels/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeParcelsById"
+    },
+    {
+      "id": "deleteApiV1MePortfolioById",
+      "method": "delete",
+      "path": "/api/v1/me/portfolio/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MePortfolioById"
+    },
+    {
+      "id": "deleteApiV1MePushSubscriptionsById",
+      "method": "delete",
+      "path": "/api/v1/me/push-subscriptions/{id}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MePushSubscriptionsById"
+    },
+    {
+      "id": "deleteApiV1MeSavedByArticleId",
+      "method": "delete",
+      "path": "/api/v1/me/saved/{articleId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeSavedByArticleId"
+    },
+    {
+      "id": "deleteApiV1MeStopsByStopId",
+      "method": "delete",
+      "path": "/api/v1/me/stops/{stopId}",
+      "required": true,
+      "representation": "empty",
+      "hook": "useDeleteApiV1MeStopsByStopId"
+    },
+    {
+      "id": "getApiOpenapiJson",
+      "method": "get",
+      "path": "/api/openapi.json",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiOpenapiJson"
+    },
+    {
+      "id": "getApiV1AdminAnalytics",
+      "method": "get",
+      "path": "/api/v1/admin/analytics",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminAnalytics",
+      "canonicalHook": "useGetApiV1AdminAnalyticsV2"
+    },
+    {
+      "id": "getApiV1AdminAuditLog",
+      "method": "get",
+      "path": "/api/v1/admin/audit-log",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminAuditLog",
+      "canonicalHook": "useGetApiV1AdminAuditLogV2"
+    },
+    {
+      "id": "getApiV1AdminBroadcasts",
+      "method": "get",
+      "path": "/api/v1/admin/broadcasts",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminBroadcasts",
+      "canonicalHook": "useGetApiV1AdminBroadcastsV2"
+    },
+    {
+      "id": "getApiV1AdminClassifierExamples",
+      "method": "get",
+      "path": "/api/v1/admin/classifier-examples",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminClassifierExamples",
+      "canonicalHook": "useGetApiV1AdminClassifierExamplesV2"
+    },
+    {
+      "id": "getApiV1AdminClassifiersAccuracy",
+      "method": "get",
+      "path": "/api/v1/admin/classifiers/accuracy",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminClassifiersAccuracy",
+      "canonicalHook": "useGetApiV1AdminClassifiersAccuracyV2"
+    },
+    {
+      "id": "getApiV1AdminClassifiersStatus",
+      "method": "get",
+      "path": "/api/v1/admin/classifiers/status",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminClassifiersStatus",
+      "canonicalHook": "useGetApiV1AdminClassifiersStatusV2"
+    },
+    {
+      "id": "getApiV1AdminClientErrors",
+      "method": "get",
+      "path": "/api/v1/admin/client-errors",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminClientErrors",
+      "canonicalHook": "useGetApiV1AdminClientErrorsV2"
+    },
+    {
+      "id": "getApiV1AdminCuratedStories",
+      "method": "get",
+      "path": "/api/v1/admin/curated-stories",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminCuratedStories",
+      "canonicalHook": "useGetApiV1AdminCuratedStoriesV2"
+    },
+    {
+      "id": "getApiV1AdminDataQuality",
+      "method": "get",
+      "path": "/api/v1/admin/data-quality",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDataQuality",
+      "canonicalHook": "useGetApiV1AdminDataQualityV2"
+    },
+    {
+      "id": "getApiV1AdminDataQualityAlerts",
+      "method": "get",
+      "path": "/api/v1/admin/data-quality/alerts",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDataQualityAlerts",
+      "canonicalHook": "useGetApiV1AdminDataQualityAlertsV2"
+    },
+    {
+      "id": "getApiV1AdminDataSources",
+      "method": "get",
+      "path": "/api/v1/admin/data-sources",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDataSources",
+      "canonicalHook": "useGetApiV1AdminDataSourcesV2"
+    },
+    {
+      "id": "getApiV1AdminDeadLetters",
+      "method": "get",
+      "path": "/api/v1/admin/dead-letters",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDeadLetters",
+      "canonicalHook": "useGetApiV1AdminDeadLettersV2"
+    },
+    {
+      "id": "getApiV1AdminDeviceReleases",
+      "method": "get",
+      "path": "/api/v1/admin/device-releases",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDeviceReleases",
+      "canonicalHook": "useGetApiV1AdminDeviceReleasesV2"
+    },
+    {
+      "id": "getApiV1AdminDevices",
+      "method": "get",
+      "path": "/api/v1/admin/devices",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDevices",
+      "canonicalHook": "useGetApiV1AdminDevicesV2"
+    },
+    {
+      "id": "getApiV1AdminDevicesById",
+      "method": "get",
+      "path": "/api/v1/admin/devices/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDevicesById",
+      "canonicalHook": "useGetApiV1AdminDevicesByIdV2"
+    },
+    {
+      "id": "getApiV1AdminDevicesByIdLogRequests",
+      "method": "get",
+      "path": "/api/v1/admin/devices/{id}/log-requests",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDevicesByIdLogRequests",
+      "canonicalHook": "useGetApiV1AdminDevicesByIdLogRequestsV2"
+    },
+    {
+      "id": "getApiV1AdminDevicesByIdLogRequestsByRequestId",
+      "method": "get",
+      "path": "/api/v1/admin/devices/{id}/log-requests/{requestId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminDevicesByIdLogRequestsByRequestId",
+      "canonicalHook": "useGetApiV1AdminDevicesByIdLogRequestsByRequestIdV2"
+    },
+    {
+      "id": "getApiV1AdminEmailDeliveries",
+      "method": "get",
+      "path": "/api/v1/admin/email/deliveries",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminEmailDeliveries",
+      "canonicalHook": "useGetApiV1AdminEmailDeliveriesV2"
+    },
+    {
+      "id": "getApiV1AdminEmailSuppressions",
+      "method": "get",
+      "path": "/api/v1/admin/email/suppressions",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminEmailSuppressions",
+      "canonicalHook": "useGetApiV1AdminEmailSuppressionsV2"
+    },
+    {
+      "id": "getApiV1AdminExperiments",
+      "method": "get",
+      "path": "/api/v1/admin/experiments",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminExperiments",
+      "canonicalHook": "useGetApiV1AdminExperimentsV2"
+    },
+    {
+      "id": "getApiV1AdminExperimentsByIdResults",
+      "method": "get",
+      "path": "/api/v1/admin/experiments/{id}/results",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminExperimentsByIdResults",
+      "canonicalHook": "useGetApiV1AdminExperimentsByIdResultsV2"
+    },
+    {
+      "id": "getApiV1AdminFeatureFlags",
+      "method": "get",
+      "path": "/api/v1/admin/feature-flags",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminFeatureFlags",
+      "canonicalHook": "useGetApiV1AdminFeatureFlagsV2"
+    },
+    {
+      "id": "getApiV1AdminFeatureFlagsCatalog",
+      "method": "get",
+      "path": "/api/v1/admin/feature-flags/catalog",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminFeatureFlagsCatalog",
+      "canonicalHook": "useGetApiV1AdminFeatureFlagsCatalogV2"
+    },
+    {
+      "id": "getApiV1AdminFeatureFlagsEvaluate",
+      "method": "get",
+      "path": "/api/v1/admin/feature-flags/evaluate",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminFeatureFlagsEvaluate",
+      "canonicalHook": "useGetApiV1AdminFeatureFlagsEvaluateV2"
+    },
+    {
+      "id": "getApiV1AdminFeedback",
+      "method": "get",
+      "path": "/api/v1/admin/feedback",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminFeedback",
+      "canonicalHook": "useGetApiV1AdminFeedbackV2"
+    },
+    {
+      "id": "getApiV1AdminFeeds",
+      "method": "get",
+      "path": "/api/v1/admin/feeds",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminFeeds",
+      "canonicalHook": "useGetApiV1AdminFeedsV2"
+    },
+    {
+      "id": "getApiV1AdminForecast",
+      "method": "get",
+      "path": "/api/v1/admin/forecast",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminForecast",
+      "canonicalHook": "useGetApiV1AdminForecastV2"
+    },
+    {
+      "id": "getApiV1AdminJobCatalog",
+      "method": "get",
+      "path": "/api/v1/admin/job-catalog",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminJobCatalog",
+      "canonicalHook": "useGetApiV1AdminJobCatalogV2"
+    },
+    {
+      "id": "getApiV1AdminJobRequests",
+      "method": "get",
+      "path": "/api/v1/admin/job-requests",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminJobRequests",
+      "canonicalHook": "useGetApiV1AdminJobRequestsV2"
+    },
+    {
+      "id": "getApiV1AdminJobs",
+      "method": "get",
+      "path": "/api/v1/admin/jobs",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminJobs",
+      "canonicalHook": "useGetApiV1AdminJobsV2"
+    },
+    {
+      "id": "getApiV1AdminOnboardingFunnel",
+      "method": "get",
+      "path": "/api/v1/admin/onboarding/funnel",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminOnboardingFunnel",
+      "canonicalHook": "useGetApiV1AdminOnboardingFunnelV2"
+    },
+    {
+      "id": "getApiV1AdminStatsDevices",
+      "method": "get",
+      "path": "/api/v1/admin/stats/devices",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminStatsDevices",
+      "canonicalHook": "useGetApiV1AdminStatsDevicesV2"
+    },
+    {
+      "id": "getApiV1AdminStatsOnboarding",
+      "method": "get",
+      "path": "/api/v1/admin/stats/onboarding",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminStatsOnboarding",
+      "canonicalHook": "useGetApiV1AdminStatsOnboardingV2"
+    },
+    {
+      "id": "getApiV1AdminStatsStorage",
+      "method": "get",
+      "path": "/api/v1/admin/stats/storage",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminStatsStorage",
+      "canonicalHook": "useGetApiV1AdminStatsStorageV2"
+    },
+    {
+      "id": "getApiV1AdminStatsSystem",
+      "method": "get",
+      "path": "/api/v1/admin/stats/system",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminStatsSystem",
+      "canonicalHook": "useGetApiV1AdminStatsSystemV2"
+    },
+    {
+      "id": "getApiV1AdminStatsUsage",
+      "method": "get",
+      "path": "/api/v1/admin/stats/usage",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminStatsUsage",
+      "canonicalHook": "useGetApiV1AdminStatsUsageV2"
+    },
+    {
+      "id": "getApiV1AdminStatsUsers",
+      "method": "get",
+      "path": "/api/v1/admin/stats/users",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminStatsUsers",
+      "canonicalHook": "useGetApiV1AdminStatsUsersV2"
+    },
+    {
+      "id": "getApiV1AdminStatus",
+      "method": "get",
+      "path": "/api/v1/admin/status",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminStatus",
+      "canonicalHook": "useGetApiV1AdminStatusV2"
+    },
+    {
+      "id": "getApiV1AdminUsers",
+      "method": "get",
+      "path": "/api/v1/admin/users",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1AdminUsers",
+      "canonicalHook": "useGetApiV1AdminUsersV2"
+    },
+    {
+      "id": "getApiV1AuthMe",
+      "method": "get",
+      "path": "/api/v1/auth/me",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1AuthMe",
+      "canonicalHook": "useGetApiV1AuthMeV2"
+    },
+    {
+      "id": "getApiV1BalticGrid",
+      "method": "get",
+      "path": "/api/v1/baltic/grid",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1BalticGrid",
+      "canonicalHook": "useGetApiV1BalticGridV2"
+    },
+    {
+      "id": "getApiV1BalticIncidents",
+      "method": "get",
+      "path": "/api/v1/baltic/incidents",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1BalticIncidents",
+      "canonicalHook": "useGetApiV1BalticIncidentsV2"
+    },
+    {
+      "id": "getApiV1BalticInterconnectors",
+      "method": "get",
+      "path": "/api/v1/baltic/interconnectors",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1BalticInterconnectors",
+      "canonicalHook": "useGetApiV1BalticInterconnectorsV2"
+    },
+    {
+      "id": "getApiV1BalticShips",
+      "method": "get",
+      "path": "/api/v1/baltic/ships",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1BalticShips",
+      "canonicalHook": "useGetApiV1BalticShipsV2"
+    },
+    {
+      "id": "getApiV1CalendarHolidays",
+      "method": "get",
+      "path": "/api/v1/calendar/holidays",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CalendarHolidays",
+      "canonicalHook": "useGetApiV1CalendarHolidaysV2"
+    },
+    {
+      "id": "getApiV1CalendarToday",
+      "method": "get",
+      "path": "/api/v1/calendar/today",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CalendarToday",
+      "canonicalHook": "useGetApiV1CalendarTodayV2"
+    },
+    {
+      "id": "getApiV1Capabilities",
+      "method": "get",
+      "path": "/api/v1/capabilities",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Capabilities",
+      "canonicalHook": "useGetApiV1CapabilitiesV2"
+    },
+    {
+      "id": "getApiV1CatalogEnergy",
+      "method": "get",
+      "path": "/api/v1/catalog/energy",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CatalogEnergy",
+      "canonicalHook": "useGetApiV1CatalogEnergyV2"
+    },
+    {
+      "id": "getApiV1CatalogFeatures",
+      "method": "get",
+      "path": "/api/v1/catalog/features",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CatalogFeatures",
+      "canonicalHook": "useGetApiV1CatalogFeaturesV2"
+    },
+    {
+      "id": "getApiV1CatalogI18n",
+      "method": "get",
+      "path": "/api/v1/catalog/i18n",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CatalogI18n",
+      "canonicalHook": "useGetApiV1CatalogI18nV2"
+    },
+    {
+      "id": "getApiV1CatalogMap",
+      "method": "get",
+      "path": "/api/v1/catalog/map",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CatalogMap",
+      "canonicalHook": "useGetApiV1CatalogMapV2"
+    },
+    {
+      "id": "getApiV1CatalogMarketsPresets",
+      "method": "get",
+      "path": "/api/v1/catalog/markets/presets",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CatalogMarketsPresets",
+      "canonicalHook": "useGetApiV1CatalogMarketsPresetsV2"
+    },
+    {
+      "id": "getApiV1CatalogNews",
+      "method": "get",
+      "path": "/api/v1/catalog/news",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CatalogNews",
+      "canonicalHook": "useGetApiV1CatalogNewsV2"
+    },
+    {
+      "id": "getApiV1Chokepoints",
+      "method": "get",
+      "path": "/api/v1/chokepoints",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Chokepoints",
+      "canonicalHook": "useGetApiV1ChokepointsV2"
+    },
+    {
+      "id": "getApiV1Cities",
+      "method": "get",
+      "path": "/api/v1/cities",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Cities",
+      "canonicalHook": "useGetApiV1CitiesV2"
+    },
+    {
+      "id": "getApiV1CitiesNearest",
+      "method": "get",
+      "path": "/api/v1/cities/nearest",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1CitiesNearest",
+      "canonicalHook": "useGetApiV1CitiesNearestV2"
+    },
+    {
+      "id": "getApiV1CountriesByIso2",
+      "method": "get",
+      "path": "/api/v1/countries/{iso2}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1CountriesByIso2",
+      "canonicalHook": "useGetApiV1CountriesByIso2V2"
+    },
+    {
+      "id": "getApiV1CountriesByIso2Timeline",
+      "method": "get",
+      "path": "/api/v1/countries/{iso2}/timeline",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1CountriesByIso2Timeline",
+      "canonicalHook": "useGetApiV1CountriesByIso2TimelineV2"
+    },
+    {
+      "id": "getApiV1Currency",
+      "method": "get",
+      "path": "/api/v1/currency",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Currency",
+      "canonicalHook": "useGetApiV1CurrencyV2"
+    },
+    {
+      "id": "getApiV1CurrencyConvert",
+      "method": "get",
+      "path": "/api/v1/currency/convert",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CurrencyConvert",
+      "canonicalHook": "useGetApiV1CurrencyConvertV2"
+    },
+    {
+      "id": "getApiV1CurrencyHistory",
+      "method": "get",
+      "path": "/api/v1/currency/history",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1CurrencyHistory",
+      "canonicalHook": "useGetApiV1CurrencyHistoryV2"
+    },
+    {
+      "id": "getApiV1Dashboard",
+      "method": "get",
+      "path": "/api/v1/dashboard",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Dashboard",
+      "canonicalHook": "useGetApiV1DashboardV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdActions",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/actions",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdActions",
+      "canonicalHook": "useGetApiV1DevicesByIdActionsV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdAgenda",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/agenda",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdAgenda",
+      "canonicalHook": "useGetApiV1DevicesByIdAgendaV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdAnalyticsSettings",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/analytics-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdAnalyticsSettings",
+      "canonicalHook": "useGetApiV1DevicesByIdAnalyticsSettingsV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdBroadcasts",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/broadcasts",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdBroadcasts",
+      "canonicalHook": "useGetApiV1DevicesByIdBroadcastsV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdDisplaySettings",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/display-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdDisplaySettings",
+      "canonicalHook": "useGetApiV1DevicesByIdDisplaySettingsV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdExperiments",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/experiments",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdExperiments",
+      "canonicalHook": "useGetApiV1DevicesByIdExperimentsV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdFeatureFlags",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/feature-flags",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdFeatureFlags",
+      "canonicalHook": "useGetApiV1DevicesByIdFeatureFlagsV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdFeed",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/feed",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdFeed",
+      "canonicalHook": "useGetApiV1DevicesByIdFeedV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdHome",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/home",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdHome",
+      "canonicalHook": "useGetApiV1DevicesByIdHomeV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdHousehold",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/household",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdHousehold",
+      "canonicalHook": "useGetApiV1DevicesByIdHouseholdV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdImages",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/images",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdImages",
+      "canonicalHook": "useGetApiV1DevicesByIdImagesV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdLogRequests",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/log-requests",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdLogRequests",
+      "canonicalHook": "useGetApiV1DevicesByIdLogRequestsV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdReleases",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/releases",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdReleases",
+      "canonicalHook": "useGetApiV1DevicesByIdReleasesV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdRemoteQr",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/remote-qr",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdRemoteQr",
+      "canonicalHook": "useGetApiV1DevicesByIdRemoteQrV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdStatus",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/status",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdStatus",
+      "canonicalHook": "useGetApiV1DevicesByIdStatusV2"
+    },
+    {
+      "id": "getApiV1DevicesByIdUpdate",
+      "method": "get",
+      "path": "/api/v1/devices/{id}/update",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1DevicesByIdUpdate",
+      "canonicalHook": "useGetApiV1DevicesByIdUpdateV2"
+    },
+    {
+      "id": "getApiV1DisplayImageByKeyByVariant",
+      "method": "get",
+      "path": "/api/v1/display/image/{key}/{variant}",
+      "required": true,
+      "representation": "binary",
+      "hook": "useGetApiV1DisplayImageByKeyByVariant"
+    },
+    {
+      "id": "getApiV1DisplayMapById",
+      "method": "get",
+      "path": "/api/v1/display/map/{id}",
+      "required": true,
+      "representation": "binary",
+      "hook": "useGetApiV1DisplayMapById"
+    },
+    {
+      "id": "getApiV1Electricity",
+      "method": "get",
+      "path": "/api/v1/electricity",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Electricity",
+      "canonicalHook": "useGetApiV1ElectricityV2"
+    },
+    {
+      "id": "getApiV1ElectricityAppliances",
+      "method": "get",
+      "path": "/api/v1/electricity/appliances",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityAppliances",
+      "canonicalHook": "useGetApiV1ElectricityAppliancesV2"
+    },
+    {
+      "id": "getApiV1ElectricityCost",
+      "method": "get",
+      "path": "/api/v1/electricity/cost",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityCost",
+      "canonicalHook": "useGetApiV1ElectricityCostV2"
+    },
+    {
+      "id": "getApiV1ElectricityForecast",
+      "method": "get",
+      "path": "/api/v1/electricity/forecast",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityForecast",
+      "canonicalHook": "useGetApiV1ElectricityForecastV2"
+    },
+    {
+      "id": "getApiV1ElectricityForecastAccuracy",
+      "method": "get",
+      "path": "/api/v1/electricity/forecast/accuracy",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityForecastAccuracy",
+      "canonicalHook": "useGetApiV1ElectricityForecastAccuracyV2"
+    },
+    {
+      "id": "getApiV1ElectricityForecastBestDays",
+      "method": "get",
+      "path": "/api/v1/electricity/forecast/best-days",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityForecastBestDays",
+      "canonicalHook": "useGetApiV1ElectricityForecastBestDaysV2"
+    },
+    {
+      "id": "getApiV1ElectricityForecastSummary",
+      "method": "get",
+      "path": "/api/v1/electricity/forecast/summary",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityForecastSummary",
+      "canonicalHook": "useGetApiV1ElectricityForecastSummaryV2"
+    },
+    {
+      "id": "getApiV1ElectricityMonth",
+      "method": "get",
+      "path": "/api/v1/electricity/month",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityMonth",
+      "canonicalHook": "useGetApiV1ElectricityMonthV2"
+    },
+    {
+      "id": "getApiV1ElectricityMonthlyEstimate",
+      "method": "get",
+      "path": "/api/v1/electricity/monthly-estimate",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityMonthlyEstimate",
+      "canonicalHook": "useGetApiV1ElectricityMonthlyEstimateV2"
+    },
+    {
+      "id": "getApiV1ElectricityNowSummary",
+      "method": "get",
+      "path": "/api/v1/electricity/now-summary",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityNowSummary",
+      "canonicalHook": "useGetApiV1ElectricityNowSummaryV2"
+    },
+    {
+      "id": "getApiV1ElectricityPlan",
+      "method": "get",
+      "path": "/api/v1/electricity/plan",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityPlan",
+      "canonicalHook": "useGetApiV1ElectricityPlanV2"
+    },
+    {
+      "id": "getApiV1ElectricityStats",
+      "method": "get",
+      "path": "/api/v1/electricity/stats",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityStats",
+      "canonicalHook": "useGetApiV1ElectricityStatsV2"
+    },
+    {
+      "id": "getApiV1ElectricityTariffs",
+      "method": "get",
+      "path": "/api/v1/electricity/tariffs",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityTariffs",
+      "canonicalHook": "useGetApiV1ElectricityTariffsV2"
+    },
+    {
+      "id": "getApiV1ElectricityWindow",
+      "method": "get",
+      "path": "/api/v1/electricity/window",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ElectricityWindow",
+      "canonicalHook": "useGetApiV1ElectricityWindowV2"
+    },
+    {
+      "id": "getApiV1EmailUnsubscribe",
+      "method": "get",
+      "path": "/api/v1/email/unsubscribe",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1EmailUnsubscribe",
+      "canonicalHook": "useGetApiV1EmailUnsubscribeV2"
+    },
+    {
+      "id": "getApiV1Events",
+      "method": "get",
+      "path": "/api/v1/events",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Events",
+      "canonicalHook": "useGetApiV1EventsV2"
+    },
+    {
+      "id": "getApiV1EventsByIdBriefing",
+      "method": "get",
+      "path": "/api/v1/events/{id}/briefing",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1EventsByIdBriefing",
+      "canonicalHook": "useGetApiV1EventsByIdBriefingV2"
+    },
+    {
+      "id": "getApiV1EventsByIdBriefingAudio",
+      "method": "get",
+      "path": "/api/v1/events/{id}/briefing/audio",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1EventsByIdBriefingAudio",
+      "canonicalHook": "useGetApiV1EventsByIdBriefingAudioV2"
+    },
+    {
+      "id": "getApiV1GeoReverse",
+      "method": "get",
+      "path": "/api/v1/geo/reverse",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1GeoReverse",
+      "canonicalHook": "useGetApiV1GeoReverseV2"
+    },
+    {
+      "id": "getApiV1GeoSearch",
+      "method": "get",
+      "path": "/api/v1/geo/search",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1GeoSearch",
+      "canonicalHook": "useGetApiV1GeoSearchV2"
+    },
+    {
+      "id": "getApiV1Health",
+      "method": "get",
+      "path": "/api/v1/health",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Health"
+    },
+    {
+      "id": "getApiV1HouseholdsById",
+      "method": "get",
+      "path": "/api/v1/households/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1HouseholdsById",
+      "canonicalHook": "useGetApiV1HouseholdsByIdV2"
+    },
+    {
+      "id": "getApiV1HouseholdsByIdInvites",
+      "method": "get",
+      "path": "/api/v1/households/{id}/invites",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1HouseholdsByIdInvites",
+      "canonicalHook": "useGetApiV1HouseholdsByIdInvitesV2"
+    },
+    {
+      "id": "getApiV1HouseholdsByIdSpace",
+      "method": "get",
+      "path": "/api/v1/households/{id}/space",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1HouseholdsByIdSpace",
+      "canonicalHook": "useGetApiV1HouseholdsByIdSpaceV2"
+    },
+    {
+      "id": "getApiV1I18nByLang",
+      "method": "get",
+      "path": "/api/v1/i18n/{lang}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1I18nByLang",
+      "canonicalHook": "useGetApiV1I18nByLangV2"
+    },
+    {
+      "id": "getApiV1Img",
+      "method": "get",
+      "path": "/api/v1/img",
+      "required": false,
+      "representation": "binary",
+      "hook": "useGetApiV1Img"
+    },
+    {
+      "id": "getApiV1ImgInfo",
+      "method": "get",
+      "path": "/api/v1/img/info",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ImgInfo",
+      "canonicalHook": "useGetApiV1ImgInfoV2"
+    },
+    {
+      "id": "getApiV1Layers",
+      "method": "get",
+      "path": "/api/v1/layers",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Layers",
+      "canonicalHook": "useGetApiV1LayersV2"
+    },
+    {
+      "id": "getApiV1LayersById",
+      "method": "get",
+      "path": "/api/v1/layers/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1LayersById",
+      "canonicalHook": "useGetApiV1LayersByIdV2"
+    },
+    {
+      "id": "getApiV1MapBasemap",
+      "method": "get",
+      "path": "/api/v1/map/basemap",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MapBasemap",
+      "canonicalHook": "useGetApiV1MapBasemapV2"
+    },
+    {
+      "id": "getApiV1MapEstonia",
+      "method": "get",
+      "path": "/api/v1/map/estonia",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MapEstonia",
+      "canonicalHook": "useGetApiV1MapEstoniaV2"
+    },
+    {
+      "id": "getApiV1MapEstoniaPmtiles",
+      "method": "get",
+      "path": "/api/v1/map/estonia.pmtiles",
+      "required": false,
+      "representation": "binary",
+      "hook": "useGetApiV1MapEstoniaPmtiles"
+    },
+    {
+      "id": "getApiV1MapStyleJson",
+      "method": "get",
+      "path": "/api/v1/map/style.json",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MapStyleJson",
+      "canonicalHook": "useGetApiV1MapStyleJsonV2"
+    },
+    {
+      "id": "getApiV1MapTilesByZByXByYMvt",
+      "method": "get",
+      "path": "/api/v1/map/tiles/{z}/{x}/{y}.mvt",
+      "required": true,
+      "representation": "binary",
+      "hook": "useGetApiV1MapTilesByZByXByYMvt"
+    },
+    {
+      "id": "getApiV1MapWorldPmtiles",
+      "method": "get",
+      "path": "/api/v1/map/world.pmtiles",
+      "required": false,
+      "representation": "binary",
+      "hook": "useGetApiV1MapWorldPmtiles"
+    },
+    {
+      "id": "getApiV1Markets",
+      "method": "get",
+      "path": "/api/v1/markets",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Markets",
+      "canonicalHook": "useGetApiV1MarketsV2"
+    },
+    {
+      "id": "getApiV1MarketsBySymbol",
+      "method": "get",
+      "path": "/api/v1/markets/{symbol}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsBySymbol",
+      "canonicalHook": "useGetApiV1MarketsBySymbolV2"
+    },
+    {
+      "id": "getApiV1MarketsBySymbolCandles",
+      "method": "get",
+      "path": "/api/v1/markets/{symbol}/candles",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsBySymbolCandles",
+      "canonicalHook": "useGetApiV1MarketsBySymbolCandlesV2"
+    },
+    {
+      "id": "getApiV1MarketsBySymbolNews",
+      "method": "get",
+      "path": "/api/v1/markets/{symbol}/news",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsBySymbolNews",
+      "canonicalHook": "useGetApiV1MarketsBySymbolNewsV2"
+    },
+    {
+      "id": "getApiV1MarketsBySymbolProfile",
+      "method": "get",
+      "path": "/api/v1/markets/{symbol}/profile",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsBySymbolProfile",
+      "canonicalHook": "useGetApiV1MarketsBySymbolProfileV2"
+    },
+    {
+      "id": "getApiV1MarketsHeatmap",
+      "method": "get",
+      "path": "/api/v1/markets/heatmap",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsHeatmap",
+      "canonicalHook": "useGetApiV1MarketsHeatmapV2"
+    },
+    {
+      "id": "getApiV1MarketsMovers",
+      "method": "get",
+      "path": "/api/v1/markets/movers",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsMovers",
+      "canonicalHook": "useGetApiV1MarketsMoversV2"
+    },
+    {
+      "id": "getApiV1MarketsSearch",
+      "method": "get",
+      "path": "/api/v1/markets/search",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsSearch",
+      "canonicalHook": "useGetApiV1MarketsSearchV2"
+    },
+    {
+      "id": "getApiV1MarketsWhatif",
+      "method": "get",
+      "path": "/api/v1/markets/whatif",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MarketsWhatif",
+      "canonicalHook": "useGetApiV1MarketsWhatifV2"
+    },
+    {
+      "id": "getApiV1MeActivity",
+      "method": "get",
+      "path": "/api/v1/me/activity",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeActivity",
+      "canonicalHook": "useGetApiV1MeActivityV2"
+    },
+    {
+      "id": "getApiV1MeAdminAccess",
+      "method": "get",
+      "path": "/api/v1/me/admin-access",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAdminAccess",
+      "canonicalHook": "useGetApiV1MeAdminAccessV2"
+    },
+    {
+      "id": "getApiV1MeAdminMode",
+      "method": "get",
+      "path": "/api/v1/me/admin-mode",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAdminMode",
+      "canonicalHook": "useGetApiV1MeAdminModeV2"
+    },
+    {
+      "id": "getApiV1MeAgenda",
+      "method": "get",
+      "path": "/api/v1/me/agenda",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAgenda",
+      "canonicalHook": "useGetApiV1MeAgendaV2"
+    },
+    {
+      "id": "getApiV1MeAgendaNext",
+      "method": "get",
+      "path": "/api/v1/me/agenda/next",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAgendaNext",
+      "canonicalHook": "useGetApiV1MeAgendaNextV2"
+    },
+    {
+      "id": "getApiV1MeAlertRules",
+      "method": "get",
+      "path": "/api/v1/me/alert-rules",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAlertRules",
+      "canonicalHook": "useGetApiV1MeAlertRulesV2"
+    },
+    {
+      "id": "getApiV1MeAlerts",
+      "method": "get",
+      "path": "/api/v1/me/alerts",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAlerts",
+      "canonicalHook": "useGetApiV1MeAlertsV2"
+    },
+    {
+      "id": "getApiV1MeAnalyticsSettings",
+      "method": "get",
+      "path": "/api/v1/me/analytics-settings",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAnalyticsSettings",
+      "canonicalHook": "useGetApiV1MeAnalyticsSettingsV2"
+    },
+    {
+      "id": "getApiV1MeAutomations",
+      "method": "get",
+      "path": "/api/v1/me/automations",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAutomations",
+      "canonicalHook": "useGetApiV1MeAutomationsV2"
+    },
+    {
+      "id": "getApiV1MeAutomationsById",
+      "method": "get",
+      "path": "/api/v1/me/automations/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAutomationsById",
+      "canonicalHook": "useGetApiV1MeAutomationsByIdV2"
+    },
+    {
+      "id": "getApiV1MeAutomationsByIdActions",
+      "method": "get",
+      "path": "/api/v1/me/automations/{id}/actions",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAutomationsByIdActions",
+      "canonicalHook": "useGetApiV1MeAutomationsByIdActionsV2"
+    },
+    {
+      "id": "getApiV1MeAutomationsByIdSchedule",
+      "method": "get",
+      "path": "/api/v1/me/automations/{id}/schedule",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAutomationsByIdSchedule",
+      "canonicalHook": "useGetApiV1MeAutomationsByIdScheduleV2"
+    },
+    {
+      "id": "getApiV1MeAutomationsSavings",
+      "method": "get",
+      "path": "/api/v1/me/automations/savings",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeAutomationsSavings",
+      "canonicalHook": "useGetApiV1MeAutomationsSavingsV2"
+    },
+    {
+      "id": "getApiV1MeCalendarsById",
+      "method": "get",
+      "path": "/api/v1/me/calendars/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeCalendarsById",
+      "canonicalHook": "useGetApiV1MeCalendarsByIdV2"
+    },
+    {
+      "id": "getApiV1MeCalendarsConnections",
+      "method": "get",
+      "path": "/api/v1/me/calendars/connections",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeCalendarsConnections",
+      "canonicalHook": "useGetApiV1MeCalendarsConnectionsV2"
+    },
+    {
+      "id": "getApiV1MeCalendarsOauthGoogleCallback",
+      "method": "get",
+      "path": "/api/v1/me/calendars/oauth/google/callback",
+      "required": false,
+      "representation": "redirect",
+      "hook": "useGetApiV1MeCalendarsOauthGoogleCallback"
+    },
+    {
+      "id": "getApiV1MeClockSettings",
+      "method": "get",
+      "path": "/api/v1/me/clock-settings",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeClockSettings",
+      "canonicalHook": "useGetApiV1MeClockSettingsV2"
+    },
+    {
+      "id": "getApiV1MeDevices",
+      "method": "get",
+      "path": "/api/v1/me/devices",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeDevices",
+      "canonicalHook": "useGetApiV1MeDevicesV2"
+    },
+    {
+      "id": "getApiV1MeDevicesById",
+      "method": "get",
+      "path": "/api/v1/me/devices/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeDevicesById",
+      "canonicalHook": "useGetApiV1MeDevicesByIdV2"
+    },
+    {
+      "id": "getApiV1MeDevicesByIdCommandsByActionId",
+      "method": "get",
+      "path": "/api/v1/me/devices/{id}/commands/{actionId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeDevicesByIdCommandsByActionId",
+      "canonicalHook": "useGetApiV1MeDevicesByIdCommandsByActionIdV2"
+    },
+    {
+      "id": "getApiV1MeDevicesByIdLogConsents",
+      "method": "get",
+      "path": "/api/v1/me/devices/{id}/log-consents",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeDevicesByIdLogConsents",
+      "canonicalHook": "useGetApiV1MeDevicesByIdLogConsentsV2"
+    },
+    {
+      "id": "getApiV1MediaByKeyWebp",
+      "method": "get",
+      "path": "/api/v1/media/{key}.webp",
+      "required": true,
+      "representation": "binary",
+      "hook": "useGetApiV1MediaByKeyWebp"
+    },
+    {
+      "id": "getApiV1MeDigestToday",
+      "method": "get",
+      "path": "/api/v1/me/digest/today",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeDigestToday",
+      "canonicalHook": "useGetApiV1MeDigestTodayV2"
+    },
+    {
+      "id": "getApiV1MeDigestTodayAudio",
+      "method": "get",
+      "path": "/api/v1/me/digest/today/audio",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeDigestTodayAudio",
+      "canonicalHook": "useGetApiV1MeDigestTodayAudioV2"
+    },
+    {
+      "id": "getApiV1MeEmailSettings",
+      "method": "get",
+      "path": "/api/v1/me/email-settings",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeEmailSettings",
+      "canonicalHook": "useGetApiV1MeEmailSettingsV2"
+    },
+    {
+      "id": "getApiV1MeEnergySettings",
+      "method": "get",
+      "path": "/api/v1/me/energy-settings",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeEnergySettings",
+      "canonicalHook": "useGetApiV1MeEnergySettingsV2"
+    },
+    {
+      "id": "getApiV1MeExperiments",
+      "method": "get",
+      "path": "/api/v1/me/experiments",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeExperiments",
+      "canonicalHook": "useGetApiV1MeExperimentsV2"
+    },
+    {
+      "id": "getApiV1MeExport",
+      "method": "get",
+      "path": "/api/v1/me/export",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeExport"
+    },
+    {
+      "id": "getApiV1MeFeatureFlags",
+      "method": "get",
+      "path": "/api/v1/me/feature-flags",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeFeatureFlags",
+      "canonicalHook": "useGetApiV1MeFeatureFlagsV2"
+    },
+    {
+      "id": "getApiV1MeFeedback",
+      "method": "get",
+      "path": "/api/v1/me/feedback",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeFeedback",
+      "canonicalHook": "useGetApiV1MeFeedbackV2"
+    },
+    {
+      "id": "getApiV1MeForecastSettings",
+      "method": "get",
+      "path": "/api/v1/me/forecast-settings",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeForecastSettings",
+      "canonicalHook": "useGetApiV1MeForecastSettingsV2"
+    },
+    {
+      "id": "getApiV1MeHistory",
+      "method": "get",
+      "path": "/api/v1/me/history",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeHistory",
+      "canonicalHook": "useGetApiV1MeHistoryV2"
+    },
+    {
+      "id": "getApiV1MeHouseholds",
+      "method": "get",
+      "path": "/api/v1/me/households",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeHouseholds",
+      "canonicalHook": "useGetApiV1MeHouseholdsV2"
+    },
+    {
+      "id": "getApiV1MeImages",
+      "method": "get",
+      "path": "/api/v1/me/images",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeImages",
+      "canonicalHook": "useGetApiV1MeImagesV2"
+    },
+    {
+      "id": "getApiV1MeIntegrations",
+      "method": "get",
+      "path": "/api/v1/me/integrations",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeIntegrations",
+      "canonicalHook": "useGetApiV1MeIntegrationsV2"
+    },
+    {
+      "id": "getApiV1MeIntegrationsActionsById",
+      "method": "get",
+      "path": "/api/v1/me/integrations/actions/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeIntegrationsActionsById",
+      "canonicalHook": "useGetApiV1MeIntegrationsActionsByIdV2"
+    },
+    {
+      "id": "getApiV1MeIntegrationsHomeassistant",
+      "method": "get",
+      "path": "/api/v1/me/integrations/homeassistant",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeIntegrationsHomeassistant",
+      "canonicalHook": "useGetApiV1MeIntegrationsHomeassistantV2"
+    },
+    {
+      "id": "getApiV1MeIntegrationsHomeassistantEntities",
+      "method": "get",
+      "path": "/api/v1/me/integrations/homeassistant/entities",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeIntegrationsHomeassistantEntities",
+      "canonicalHook": "useGetApiV1MeIntegrationsHomeassistantEntitiesV2"
+    },
+    {
+      "id": "getApiV1MeIntegrationsIndoor",
+      "method": "get",
+      "path": "/api/v1/me/integrations/indoor",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeIntegrationsIndoor",
+      "canonicalHook": "useGetApiV1MeIntegrationsIndoorV2"
+    },
+    {
+      "id": "getApiV1MeIntegrationsShelly",
+      "method": "get",
+      "path": "/api/v1/me/integrations/shelly",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeIntegrationsShelly",
+      "canonicalHook": "useGetApiV1MeIntegrationsShellyV2"
+    },
+    {
+      "id": "getApiV1MeIntegrationsShellyById",
+      "method": "get",
+      "path": "/api/v1/me/integrations/shelly/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeIntegrationsShellyById",
+      "canonicalHook": "useGetApiV1MeIntegrationsShellyByIdV2"
+    },
+    {
+      "id": "getApiV1MeLoan",
+      "method": "get",
+      "path": "/api/v1/me/loan",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeLoan",
+      "canonicalHook": "useGetApiV1MeLoanV2"
+    },
+    {
+      "id": "getApiV1MeNewsFilters",
+      "method": "get",
+      "path": "/api/v1/me/news-filters",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeNewsFilters",
+      "canonicalHook": "useGetApiV1MeNewsFiltersV2"
+    },
+    {
+      "id": "getApiV1MeNotifications",
+      "method": "get",
+      "path": "/api/v1/me/notifications",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeNotifications",
+      "canonicalHook": "useGetApiV1MeNotificationsV2"
+    },
+    {
+      "id": "getApiV1MeParcels",
+      "method": "get",
+      "path": "/api/v1/me/parcels",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeParcels",
+      "canonicalHook": "useGetApiV1MeParcelsV2"
+    },
+    {
+      "id": "getApiV1MePortfolio",
+      "method": "get",
+      "path": "/api/v1/me/portfolio",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MePortfolio",
+      "canonicalHook": "useGetApiV1MePortfolioV2"
+    },
+    {
+      "id": "getApiV1MePreferences",
+      "method": "get",
+      "path": "/api/v1/me/preferences",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MePreferences",
+      "canonicalHook": "useGetApiV1MePreferencesV2"
+    },
+    {
+      "id": "getApiV1MePushSettings",
+      "method": "get",
+      "path": "/api/v1/me/push-settings",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MePushSettings",
+      "canonicalHook": "useGetApiV1MePushSettingsV2"
+    },
+    {
+      "id": "getApiV1MePushSubscriptions",
+      "method": "get",
+      "path": "/api/v1/me/push-subscriptions",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MePushSubscriptions",
+      "canonicalHook": "useGetApiV1MePushSubscriptionsV2"
+    },
+    {
+      "id": "getApiV1MeRecommendations",
+      "method": "get",
+      "path": "/api/v1/me/recommendations",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeRecommendations",
+      "canonicalHook": "useGetApiV1MeRecommendationsV2"
+    },
+    {
+      "id": "getApiV1MeSaved",
+      "method": "get",
+      "path": "/api/v1/me/saved",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeSaved",
+      "canonicalHook": "useGetApiV1MeSavedV2"
+    },
+    {
+      "id": "getApiV1MeSetupNext",
+      "method": "get",
+      "path": "/api/v1/me/setup/next",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeSetupNext",
+      "canonicalHook": "useGetApiV1MeSetupNextV2"
+    },
+    {
+      "id": "getApiV1MeStops",
+      "method": "get",
+      "path": "/api/v1/me/stops",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeStops",
+      "canonicalHook": "useGetApiV1MeStopsV2"
+    },
+    {
+      "id": "getApiV1MeTransportFavourites",
+      "method": "get",
+      "path": "/api/v1/me/transport/favourites",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1MeTransportFavourites",
+      "canonicalHook": "useGetApiV1MeTransportFavouritesV2"
+    },
+    {
+      "id": "getApiV1Nameday",
+      "method": "get",
+      "path": "/api/v1/nameday",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Nameday",
+      "canonicalHook": "useGetApiV1NamedayV2"
+    },
+    {
+      "id": "getApiV1NarrationAudioById",
+      "method": "get",
+      "path": "/api/v1/narration/audio/{id}",
+      "required": true,
+      "representation": "binary",
+      "hook": "useGetApiV1NarrationAudioById"
+    },
+    {
+      "id": "getApiV1News",
+      "method": "get",
+      "path": "/api/v1/news",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1News",
+      "canonicalHook": "useGetApiV1NewsV2"
+    },
+    {
+      "id": "getApiV1NewsByIdTranslation",
+      "method": "get",
+      "path": "/api/v1/news/{id}/translation",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1NewsByIdTranslation",
+      "canonicalHook": "useGetApiV1NewsByIdTranslationV2"
+    },
+    {
+      "id": "getApiV1NewsSources",
+      "method": "get",
+      "path": "/api/v1/news/sources",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1NewsSources",
+      "canonicalHook": "useGetApiV1NewsSourcesV2"
+    },
+    {
+      "id": "getApiV1NewsStories",
+      "method": "get",
+      "path": "/api/v1/news/stories",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1NewsStories",
+      "canonicalHook": "useGetApiV1NewsStoriesV2"
+    },
+    {
+      "id": "getApiV1NewsStoriesByIdCoverage",
+      "method": "get",
+      "path": "/api/v1/news/stories/{id}/coverage",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1NewsStoriesByIdCoverage",
+      "canonicalHook": "useGetApiV1NewsStoriesByIdCoverageV2"
+    },
+    {
+      "id": "getApiV1NewsStoriesByIdSummary",
+      "method": "get",
+      "path": "/api/v1/news/stories/{id}/summary",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1NewsStoriesByIdSummary",
+      "canonicalHook": "useGetApiV1NewsStoriesByIdSummaryV2"
+    },
+    {
+      "id": "getApiV1NewsTrending",
+      "method": "get",
+      "path": "/api/v1/news/trending",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1NewsTrending",
+      "canonicalHook": "useGetApiV1NewsTrendingV2"
+    },
+    {
+      "id": "getApiV1Onboarding",
+      "method": "get",
+      "path": "/api/v1/onboarding",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Onboarding",
+      "canonicalHook": "useGetApiV1OnboardingV2"
+    },
+    {
+      "id": "getApiV1OnboardingDraftsByIdGeoReverse",
+      "method": "get",
+      "path": "/api/v1/onboarding/drafts/{id}/geo/reverse",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1OnboardingDraftsByIdGeoReverse",
+      "canonicalHook": "useGetApiV1OnboardingDraftsByIdGeoReverseV2"
+    },
+    {
+      "id": "getApiV1OnboardingDraftsByIdGeoSearch",
+      "method": "get",
+      "path": "/api/v1/onboarding/drafts/{id}/geo/search",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1OnboardingDraftsByIdGeoSearch",
+      "canonicalHook": "useGetApiV1OnboardingDraftsByIdGeoSearchV2"
+    },
+    {
+      "id": "getApiV1OnboardingDraftsByIdPreview",
+      "method": "get",
+      "path": "/api/v1/onboarding/drafts/{id}/preview",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1OnboardingDraftsByIdPreview",
+      "canonicalHook": "useGetApiV1OnboardingDraftsByIdPreviewV2"
+    },
+    {
+      "id": "getApiV1OnboardingDraftsByIdTransportFavourites",
+      "method": "get",
+      "path": "/api/v1/onboarding/drafts/{id}/transport/favourites",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1OnboardingDraftsByIdTransportFavourites",
+      "canonicalHook": "useGetApiV1OnboardingDraftsByIdTransportFavouritesV2"
+    },
+    {
+      "id": "getApiV1OnboardingQuestions",
+      "method": "get",
+      "path": "/api/v1/onboarding/questions",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1OnboardingQuestions",
+      "canonicalHook": "useGetApiV1OnboardingQuestionsV2"
+    },
+    {
+      "id": "getApiV1ParcelsCarriers",
+      "method": "get",
+      "path": "/api/v1/parcels/carriers",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ParcelsCarriers",
+      "canonicalHook": "useGetApiV1ParcelsCarriersV2"
+    },
+    {
+      "id": "getApiV1Presets",
+      "method": "get",
+      "path": "/api/v1/presets",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Presets",
+      "canonicalHook": "useGetApiV1PresetsV2"
+    },
+    {
+      "id": "getApiV1PublicIntro",
+      "method": "get",
+      "path": "/api/v1/public/intro",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1PublicIntro",
+      "canonicalHook": "useGetApiV1PublicIntroV2"
+    },
+    {
+      "id": "getApiV1PushKey",
+      "method": "get",
+      "path": "/api/v1/push/key",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1PushKey",
+      "canonicalHook": "useGetApiV1PushKeyV2"
+    },
+    {
+      "id": "getApiV1RByToken",
+      "method": "get",
+      "path": "/api/v1/r/{token}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1RByToken",
+      "canonicalHook": "useGetApiV1RByTokenV2"
+    },
+    {
+      "id": "getApiV1ReferenceCoverageRegions",
+      "method": "get",
+      "path": "/api/v1/reference/coverage-regions",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ReferenceCoverageRegions",
+      "canonicalHook": "useGetApiV1ReferenceCoverageRegionsV2"
+    },
+    {
+      "id": "getApiV1ReferenceOfficialSources",
+      "method": "get",
+      "path": "/api/v1/reference/official-sources",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1ReferenceOfficialSources",
+      "canonicalHook": "useGetApiV1ReferenceOfficialSourcesV2"
+    },
+    {
+      "id": "getApiV1Releases",
+      "method": "get",
+      "path": "/api/v1/releases",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1Releases",
+      "canonicalHook": "useGetApiV1ReleasesV2"
+    },
+    {
+      "id": "getApiV1RemoteByDeviceId",
+      "method": "get",
+      "path": "/api/v1/remote/{deviceId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1RemoteByDeviceId",
+      "canonicalHook": "useGetApiV1RemoteByDeviceIdV2"
+    },
+    {
+      "id": "getApiV1RemoteByDeviceIdGeoSearch",
+      "method": "get",
+      "path": "/api/v1/remote/{deviceId}/geo/search",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1RemoteByDeviceIdGeoSearch",
+      "canonicalHook": "useGetApiV1RemoteByDeviceIdGeoSearchV2"
+    },
+    {
+      "id": "getApiV1SByCode",
+      "method": "get",
+      "path": "/api/v1/s/{code}",
+      "required": true,
+      "representation": "redirect",
+      "hook": "useGetApiV1SByCode"
+    },
+    {
+      "id": "getApiV1Screen",
+      "method": "get",
+      "path": "/api/v1/screen",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1Screen",
+      "canonicalHook": "useGetApiV1ScreenV2"
+    },
+    {
+      "id": "getApiV1Search",
+      "method": "get",
+      "path": "/api/v1/search",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1Search",
+      "canonicalHook": "useGetApiV1SearchV2"
+    },
+    {
+      "id": "getApiV1SettingsSchema",
+      "method": "get",
+      "path": "/api/v1/settings/schema",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1SettingsSchema",
+      "canonicalHook": "useGetApiV1SettingsSchemaV2"
+    },
+    {
+      "id": "getApiV1SetupByToken",
+      "method": "get",
+      "path": "/api/v1/setup/{token}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1SetupByToken",
+      "canonicalHook": "useGetApiV1SetupByTokenV2"
+    },
+    {
+      "id": "getApiV1SignalsCentralBanks",
+      "method": "get",
+      "path": "/api/v1/signals/central-banks",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1SignalsCentralBanks",
+      "canonicalHook": "useGetApiV1SignalsCentralBanksV2"
+    },
+    {
+      "id": "getApiV1SignalsCommodities",
+      "method": "get",
+      "path": "/api/v1/signals/commodities",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1SignalsCommodities",
+      "canonicalHook": "useGetApiV1SignalsCommoditiesV2"
+    },
+    {
+      "id": "getApiV1SignalsEuribor",
+      "method": "get",
+      "path": "/api/v1/signals/euribor",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1SignalsEuribor",
+      "canonicalHook": "useGetApiV1SignalsEuriborV2"
+    },
+    {
+      "id": "getApiV1SignalsMacro",
+      "method": "get",
+      "path": "/api/v1/signals/macro",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1SignalsMacro",
+      "canonicalHook": "useGetApiV1SignalsMacroV2"
+    },
+    {
+      "id": "getApiV1Stream",
+      "method": "get",
+      "path": "/api/v1/stream",
+      "required": false,
+      "representation": "stream",
+      "hook": "useGetApiV1Stream"
+    },
+    {
+      "id": "getApiV1Time",
+      "method": "get",
+      "path": "/api/v1/time",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1Time",
+      "canonicalHook": "useGetApiV1TimeV2"
+    },
+    {
+      "id": "getApiV1TimelineSummary",
+      "method": "get",
+      "path": "/api/v1/timeline/summary",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1TimelineSummary",
+      "canonicalHook": "useGetApiV1TimelineSummaryV2"
+    },
+    {
+      "id": "getApiV1TransportAirport",
+      "method": "get",
+      "path": "/api/v1/transport/airport",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportAirport",
+      "canonicalHook": "useGetApiV1TransportAirportV2"
+    },
+    {
+      "id": "getApiV1TransportDepartures",
+      "method": "get",
+      "path": "/api/v1/transport/departures",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportDepartures",
+      "canonicalHook": "useGetApiV1TransportDeparturesV2"
+    },
+    {
+      "id": "getApiV1TransportLinesByIdShape",
+      "method": "get",
+      "path": "/api/v1/transport/lines/{id}/shape",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportLinesByIdShape",
+      "canonicalHook": "useGetApiV1TransportLinesByIdShapeV2"
+    },
+    {
+      "id": "getApiV1TransportStatus",
+      "method": "get",
+      "path": "/api/v1/transport/status",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportStatus",
+      "canonicalHook": "useGetApiV1TransportStatusV2"
+    },
+    {
+      "id": "getApiV1TransportStops",
+      "method": "get",
+      "path": "/api/v1/transport/stops",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportStops",
+      "canonicalHook": "useGetApiV1TransportStopsV2"
+    },
+    {
+      "id": "getApiV1TransportStopsById",
+      "method": "get",
+      "path": "/api/v1/transport/stops/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportStopsById",
+      "canonicalHook": "useGetApiV1TransportStopsByIdV2"
+    },
+    {
+      "id": "getApiV1TransportStopsNearby",
+      "method": "get",
+      "path": "/api/v1/transport/stops/nearby",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportStopsNearby",
+      "canonicalHook": "useGetApiV1TransportStopsNearbyV2"
+    },
+    {
+      "id": "getApiV1TransportStopsViewport",
+      "method": "get",
+      "path": "/api/v1/transport/stops/viewport",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportStopsViewport",
+      "canonicalHook": "useGetApiV1TransportStopsViewportV2"
+    },
+    {
+      "id": "getApiV1TransportVehicles",
+      "method": "get",
+      "path": "/api/v1/transport/vehicles",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1TransportVehicles",
+      "canonicalHook": "useGetApiV1TransportVehiclesV2"
+    },
+    {
+      "id": "getApiV1Weather",
+      "method": "get",
+      "path": "/api/v1/weather",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1Weather",
+      "canonicalHook": "useGetApiV1WeatherV2"
+    },
+    {
+      "id": "getApiV1WeatherCompare",
+      "method": "get",
+      "path": "/api/v1/weather/compare",
+      "required": true,
+      "representation": "application/json",
+      "hook": "useGetApiV1WeatherCompare",
+      "canonicalHook": "useGetApiV1WeatherCompareV2"
+    },
+    {
+      "id": "getApiV1WeatherNature",
+      "method": "get",
+      "path": "/api/v1/weather/nature",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1WeatherNature",
+      "canonicalHook": "useGetApiV1WeatherNatureV2"
+    },
+    {
+      "id": "getApiV1WeatherNowcast",
+      "method": "get",
+      "path": "/api/v1/weather/nowcast",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1WeatherNowcast",
+      "canonicalHook": "useGetApiV1WeatherNowcastV2"
+    },
+    {
+      "id": "getApiV1WeatherRadar",
+      "method": "get",
+      "path": "/api/v1/weather/radar",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetApiV1WeatherRadar",
+      "canonicalHook": "useGetApiV1WeatherRadarV2"
+    },
+    {
+      "id": "getApiV1WeatherRadarTilesByTimeByZByXByYPng",
+      "method": "get",
+      "path": "/api/v1/weather/radar/tiles/{time}/{z}/{x}/{y}.png",
+      "required": true,
+      "representation": "binary",
+      "hook": "useGetApiV1WeatherRadarTilesByTimeByZByXByYPng"
+    },
+    {
+      "id": "getHealth",
+      "method": "get",
+      "path": "/health",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetHealth"
+    },
+    {
+      "id": "getHealthReady",
+      "method": "get",
+      "path": "/health/ready",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetHealthReady"
+    },
+    {
+      "id": "getHealthStartup",
+      "method": "get",
+      "path": "/health/startup",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetHealthStartup"
+    },
+    {
+      "id": "getLive",
+      "method": "get",
+      "path": "/live",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetLive"
+    },
+    {
+      "id": "getMetrics",
+      "method": "get",
+      "path": "/metrics",
+      "required": false,
+      "representation": "text/plain",
+      "hook": "useGetMetrics"
+    },
+    {
+      "id": "getReady",
+      "method": "get",
+      "path": "/ready",
+      "required": false,
+      "representation": "application/json",
+      "hook": "useGetReady"
+    },
+    {
+      "id": "patchApiV1AdminDeviceReleasesById",
+      "method": "patch",
+      "path": "/api/v1/admin/device-releases/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1AdminDeviceReleasesById",
+      "canonicalHook": "usePatchApiV1AdminDeviceReleasesByIdV2"
+    },
+    {
+      "id": "patchApiV1AdminExperimentsById",
+      "method": "patch",
+      "path": "/api/v1/admin/experiments/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1AdminExperimentsById",
+      "canonicalHook": "usePatchApiV1AdminExperimentsByIdV2"
+    },
+    {
+      "id": "patchApiV1AdminFeedbackById",
+      "method": "patch",
+      "path": "/api/v1/admin/feedback/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1AdminFeedbackById",
+      "canonicalHook": "usePatchApiV1AdminFeedbackByIdV2"
+    },
+    {
+      "id": "patchApiV1AdminUsersById",
+      "method": "patch",
+      "path": "/api/v1/admin/users/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1AdminUsersById",
+      "canonicalHook": "usePatchApiV1AdminUsersByIdV2"
+    },
+    {
+      "id": "patchApiV1HouseholdsById",
+      "method": "patch",
+      "path": "/api/v1/households/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1HouseholdsById",
+      "canonicalHook": "usePatchApiV1HouseholdsByIdV2"
+    },
+    {
+      "id": "patchApiV1HouseholdsByIdListsByListId",
+      "method": "patch",
+      "path": "/api/v1/households/{id}/lists/{listId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1HouseholdsByIdListsByListId",
+      "canonicalHook": "usePatchApiV1HouseholdsByIdListsByListIdV2"
+    },
+    {
+      "id": "patchApiV1HouseholdsByIdListsByListIdItemsByItemId",
+      "method": "patch",
+      "path": "/api/v1/households/{id}/lists/{listId}/items/{itemId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1HouseholdsByIdListsByListIdItemsByItemId",
+      "canonicalHook": "usePatchApiV1HouseholdsByIdListsByListIdItemsByItemIdV2"
+    },
+    {
+      "id": "patchApiV1HouseholdsByIdNotesByNoteId",
+      "method": "patch",
+      "path": "/api/v1/households/{id}/notes/{noteId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1HouseholdsByIdNotesByNoteId",
+      "canonicalHook": "usePatchApiV1HouseholdsByIdNotesByNoteIdV2"
+    },
+    {
+      "id": "patchApiV1HouseholdsByIdRemindersByReminderId",
+      "method": "patch",
+      "path": "/api/v1/households/{id}/reminders/{reminderId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1HouseholdsByIdRemindersByReminderId",
+      "canonicalHook": "usePatchApiV1HouseholdsByIdRemindersByReminderIdV2"
+    },
+    {
+      "id": "patchApiV1MeAutomationsById",
+      "method": "patch",
+      "path": "/api/v1/me/automations/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1MeAutomationsById",
+      "canonicalHook": "usePatchApiV1MeAutomationsByIdV2",
+      "moneyHook": "usePatchApiV1MeAutomationsByIdMoney"
+    },
+    {
+      "id": "patchApiV1MeCalendarsById",
+      "method": "patch",
+      "path": "/api/v1/me/calendars/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1MeCalendarsById",
+      "canonicalHook": "usePatchApiV1MeCalendarsByIdV2"
+    },
+    {
+      "id": "patchApiV1MeCalendarsConnectionsById",
+      "method": "patch",
+      "path": "/api/v1/me/calendars/connections/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1MeCalendarsConnectionsById",
+      "canonicalHook": "usePatchApiV1MeCalendarsConnectionsByIdV2"
+    },
+    {
+      "id": "patchApiV1MeDevicesById",
+      "method": "patch",
+      "path": "/api/v1/me/devices/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1MeDevicesById",
+      "canonicalHook": "usePatchApiV1MeDevicesByIdV2"
+    },
+    {
+      "id": "patchApiV1MeImagesById",
+      "method": "patch",
+      "path": "/api/v1/me/images/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1MeImagesById",
+      "canonicalHook": "usePatchApiV1MeImagesByIdV2"
+    },
+    {
+      "id": "patchApiV1MeNotificationsById",
+      "method": "patch",
+      "path": "/api/v1/me/notifications/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1MeNotificationsById",
+      "canonicalHook": "usePatchApiV1MeNotificationsByIdV2"
+    },
+    {
+      "id": "patchApiV1RemoteByDeviceIdProfile",
+      "method": "patch",
+      "path": "/api/v1/remote/{deviceId}/profile",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePatchApiV1RemoteByDeviceIdProfile",
+      "canonicalHook": "usePatchApiV1RemoteByDeviceIdProfileV2"
+    },
+    {
+      "id": "postApiV1AdminBroadcasts",
+      "method": "post",
+      "path": "/api/v1/admin/broadcasts",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminBroadcasts",
+      "canonicalHook": "usePostApiV1AdminBroadcastsV2"
+    },
+    {
+      "id": "postApiV1AdminClassifiersRetrain",
+      "method": "post",
+      "path": "/api/v1/admin/classifiers/retrain",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminClassifiersRetrain",
+      "canonicalHook": "usePostApiV1AdminClassifiersRetrainV2"
+    },
+    {
+      "id": "postApiV1AdminDataQualityAlertsByIdAck",
+      "method": "post",
+      "path": "/api/v1/admin/data-quality/alerts/{id}/ack",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminDataQualityAlertsByIdAck",
+      "canonicalHook": "usePostApiV1AdminDataQualityAlertsByIdAckV2"
+    },
+    {
+      "id": "postApiV1AdminDeviceReleases",
+      "method": "post",
+      "path": "/api/v1/admin/device-releases",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminDeviceReleases",
+      "canonicalHook": "usePostApiV1AdminDeviceReleasesV2"
+    },
+    {
+      "id": "postApiV1AdminDevicesByIdLogRequests",
+      "method": "post",
+      "path": "/api/v1/admin/devices/{id}/log-requests",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminDevicesByIdLogRequests",
+      "canonicalHook": "usePostApiV1AdminDevicesByIdLogRequestsV2"
+    },
+    {
+      "id": "postApiV1AdminExperiments",
+      "method": "post",
+      "path": "/api/v1/admin/experiments",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminExperiments",
+      "canonicalHook": "usePostApiV1AdminExperimentsV2"
+    },
+    {
+      "id": "postApiV1AdminFeatureFlags",
+      "method": "post",
+      "path": "/api/v1/admin/feature-flags",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminFeatureFlags",
+      "canonicalHook": "usePostApiV1AdminFeatureFlagsV2"
+    },
+    {
+      "id": "postApiV1AdminJobsByNameRuns",
+      "method": "post",
+      "path": "/api/v1/admin/jobs/{name}/runs",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminJobsByNameRuns",
+      "canonicalHook": "usePostApiV1AdminJobsByNameRunsV2"
+    },
+    {
+      "id": "postApiV1AdminReleases",
+      "method": "post",
+      "path": "/api/v1/admin/releases",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminReleases",
+      "canonicalHook": "usePostApiV1AdminReleasesV2"
+    },
+    {
+      "id": "postApiV1AdminTariffsComponents",
+      "method": "post",
+      "path": "/api/v1/admin/tariffs/components",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminTariffsComponents",
+      "canonicalHook": "usePostApiV1AdminTariffsComponentsV2",
+      "moneyHook": "usePostApiV1AdminTariffsComponentsMoney"
+    },
+    {
+      "id": "postApiV1AdminTariffsNetwork",
+      "method": "post",
+      "path": "/api/v1/admin/tariffs/network",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AdminTariffsNetwork",
+      "canonicalHook": "usePostApiV1AdminTariffsNetworkV2",
+      "moneyHook": "usePostApiV1AdminTariffsNetworkMoney"
+    },
+    {
+      "id": "postApiV1AnalyticsEvents",
+      "method": "post",
+      "path": "/api/v1/analytics/events",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AnalyticsEvents",
+      "canonicalHook": "usePostApiV1AnalyticsEventsV2"
+    },
+    {
+      "id": "postApiV1AuthForgot",
+      "method": "post",
+      "path": "/api/v1/auth/forgot",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AuthForgot",
+      "canonicalHook": "usePostApiV1AuthForgotV2"
+    },
+    {
+      "id": "postApiV1AuthLogin",
+      "method": "post",
+      "path": "/api/v1/auth/login",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AuthLogin",
+      "canonicalHook": "usePostApiV1AuthLoginV2"
+    },
+    {
+      "id": "postApiV1AuthLogout",
+      "method": "post",
+      "path": "/api/v1/auth/logout",
+      "required": false,
+      "representation": "empty",
+      "hook": "usePostApiV1AuthLogout"
+    },
+    {
+      "id": "postApiV1AuthRegister",
+      "method": "post",
+      "path": "/api/v1/auth/register",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AuthRegister",
+      "canonicalHook": "usePostApiV1AuthRegisterV2"
+    },
+    {
+      "id": "postApiV1AuthResendVerification",
+      "method": "post",
+      "path": "/api/v1/auth/resend-verification",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AuthResendVerification",
+      "canonicalHook": "usePostApiV1AuthResendVerificationV2"
+    },
+    {
+      "id": "postApiV1AuthReset",
+      "method": "post",
+      "path": "/api/v1/auth/reset",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AuthReset",
+      "canonicalHook": "usePostApiV1AuthResetV2"
+    },
+    {
+      "id": "postApiV1AuthVerifyEmail",
+      "method": "post",
+      "path": "/api/v1/auth/verify-email",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1AuthVerifyEmail",
+      "canonicalHook": "usePostApiV1AuthVerifyEmailV2"
+    },
+    {
+      "id": "postApiV1ClientErrors",
+      "method": "post",
+      "path": "/api/v1/client-errors",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1ClientErrors",
+      "canonicalHook": "usePostApiV1ClientErrorsV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdActions",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/actions",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdActions",
+      "canonicalHook": "usePostApiV1DevicesByIdActionsV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdActionsByActionIdAck",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/actions/{actionId}/ack",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdActionsByActionIdAck",
+      "canonicalHook": "usePostApiV1DevicesByIdActionsByActionIdAckV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdAnalyticsEvents",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/analytics/events",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdAnalyticsEvents",
+      "canonicalHook": "usePostApiV1DevicesByIdAnalyticsEventsV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdAutomationsByRuleIdOverride",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/automations/{ruleId}/override",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdAutomationsByRuleIdOverride",
+      "canonicalHook": "usePostApiV1DevicesByIdAutomationsByRuleIdOverrideV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdCoverage",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/coverage",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdCoverage",
+      "canonicalHook": "usePostApiV1DevicesByIdCoverageV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdEvents",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/events",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdEvents",
+      "canonicalHook": "usePostApiV1DevicesByIdEventsV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdExperimentsByExperimentIdEvents",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/experiments/{experimentId}/events",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdExperimentsByExperimentIdEvents",
+      "canonicalHook": "usePostApiV1DevicesByIdExperimentsByExperimentIdEventsV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdFeedback",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/feedback",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdFeedback",
+      "canonicalHook": "usePostApiV1DevicesByIdFeedbackV2",
+      "moneyHook": "usePostApiV1DevicesByIdFeedbackMoney"
+    },
+    {
+      "id": "postApiV1DevicesByIdHeartbeat",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/heartbeat",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdHeartbeat",
+      "canonicalHook": "usePostApiV1DevicesByIdHeartbeatV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdHomeActions",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/home/actions",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdHomeActions",
+      "canonicalHook": "usePostApiV1DevicesByIdHomeActionsV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdHomeCommandsByCommandIdResult",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/home-commands/{commandId}/result",
+      "required": true,
+      "representation": "empty",
+      "hook": "usePostApiV1DevicesByIdHomeCommandsByCommandIdResult"
+    },
+    {
+      "id": "postApiV1DevicesByIdHomeCommandsClaim",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/home-commands/claim",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdHomeCommandsClaim",
+      "canonicalHook": "usePostApiV1DevicesByIdHomeCommandsClaimV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdHouseholdActions",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/household/actions",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdHouseholdActions",
+      "canonicalHook": "usePostApiV1DevicesByIdHouseholdActionsV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdImagesByImageIdUrl",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/images/{imageId}/url",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdImagesByImageIdUrl",
+      "canonicalHook": "usePostApiV1DevicesByIdImagesByImageIdUrlV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdLogRequestsByRequestIdResult",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/log-requests/{requestId}/result",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdLogRequestsByRequestIdResult",
+      "canonicalHook": "usePostApiV1DevicesByIdLogRequestsByRequestIdResultV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdNarration",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/narration",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdNarration",
+      "canonicalHook": "usePostApiV1DevicesByIdNarrationV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdNowShowing",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/now-showing",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdNowShowing",
+      "canonicalHook": "usePostApiV1DevicesByIdNowShowingV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdReleasesByReleaseIdSeen",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/releases/{releaseId}/seen",
+      "required": true,
+      "representation": "empty",
+      "hook": "usePostApiV1DevicesByIdReleasesByReleaseIdSeen"
+    },
+    {
+      "id": "postApiV1DevicesByIdRotationByTrialIdAck",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/rotation/{trialId}/ack",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdRotationByTrialIdAck",
+      "canonicalHook": "usePostApiV1DevicesByIdRotationByTrialIdAckV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdSetupCredential",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/setup-credential",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdSetupCredential",
+      "canonicalHook": "usePostApiV1DevicesByIdSetupCredentialV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdSetupSession",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/setup-session",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdSetupSession",
+      "canonicalHook": "usePostApiV1DevicesByIdSetupSessionV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdStorySummary",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/story-summary",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdStorySummary",
+      "canonicalHook": "usePostApiV1DevicesByIdStorySummaryV2"
+    },
+    {
+      "id": "postApiV1DevicesByIdTranslations",
+      "method": "post",
+      "path": "/api/v1/devices/{id}/translations",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesByIdTranslations",
+      "canonicalHook": "usePostApiV1DevicesByIdTranslationsV2"
+    },
+    {
+      "id": "postApiV1DevicesPair",
+      "method": "post",
+      "path": "/api/v1/devices/pair",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesPair",
+      "canonicalHook": "usePostApiV1DevicesPairV2"
+    },
+    {
+      "id": "postApiV1DevicesPairingCode",
+      "method": "post",
+      "path": "/api/v1/devices/pairing-code",
+      "required": false,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesPairingCode",
+      "canonicalHook": "usePostApiV1DevicesPairingCodeV2"
+    },
+    {
+      "id": "postApiV1DevicesRegister",
+      "method": "post",
+      "path": "/api/v1/devices/register",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1DevicesRegister",
+      "canonicalHook": "usePostApiV1DevicesRegisterV2"
+    },
+    {
+      "id": "postApiV1EmailBounces",
+      "method": "post",
+      "path": "/api/v1/email/bounces",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1EmailBounces",
+      "canonicalHook": "usePostApiV1EmailBouncesV2"
+    },
+    {
+      "id": "postApiV1EmailUnsubscribe",
+      "method": "post",
+      "path": "/api/v1/email/unsubscribe",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1EmailUnsubscribe",
+      "canonicalHook": "usePostApiV1EmailUnsubscribeV2"
+    },
+    {
+      "id": "postApiV1HouseholdsByIdInvites",
+      "method": "post",
+      "path": "/api/v1/households/{id}/invites",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1HouseholdsByIdInvites",
+      "canonicalHook": "usePostApiV1HouseholdsByIdInvitesV2"
+    },
+    {
+      "id": "postApiV1HouseholdsByIdLists",
+      "method": "post",
+      "path": "/api/v1/households/{id}/lists",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1HouseholdsByIdLists",
+      "canonicalHook": "usePostApiV1HouseholdsByIdListsV2"
+    },
+    {
+      "id": "postApiV1HouseholdsByIdListsByListIdItems",
+      "method": "post",
+      "path": "/api/v1/households/{id}/lists/{listId}/items",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1HouseholdsByIdListsByListIdItems",
+      "canonicalHook": "usePostApiV1HouseholdsByIdListsByListIdItemsV2"
+    },
+    {
+      "id": "postApiV1HouseholdsByIdNotes",
+      "method": "post",
+      "path": "/api/v1/households/{id}/notes",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1HouseholdsByIdNotes",
+      "canonicalHook": "usePostApiV1HouseholdsByIdNotesV2"
+    },
+    {
+      "id": "postApiV1HouseholdsByIdNoticesByNoticeIdRead",
+      "method": "post",
+      "path": "/api/v1/households/{id}/notices/{noticeId}/read",
+      "required": true,
+      "representation": "empty",
+      "hook": "usePostApiV1HouseholdsByIdNoticesByNoticeIdRead"
+    },
+    {
+      "id": "postApiV1HouseholdsByIdReminders",
+      "method": "post",
+      "path": "/api/v1/households/{id}/reminders",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1HouseholdsByIdReminders",
+      "canonicalHook": "usePostApiV1HouseholdsByIdRemindersV2"
+    },
+    {
+      "id": "postApiV1HouseholdsByIdTransfer",
+      "method": "post",
+      "path": "/api/v1/households/{id}/transfer",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1HouseholdsByIdTransfer",
+      "canonicalHook": "usePostApiV1HouseholdsByIdTransferV2"
+    },
+    {
+      "id": "postApiV1MeAlertRules",
+      "method": "post",
+      "path": "/api/v1/me/alert-rules",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeAlertRules",
+      "canonicalHook": "usePostApiV1MeAlertRulesV2"
+    },
+    {
+      "id": "postApiV1MeAlerts",
+      "method": "post",
+      "path": "/api/v1/me/alerts",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeAlerts",
+      "canonicalHook": "usePostApiV1MeAlertsV2",
+      "moneyHook": "usePostApiV1MeAlertsMoney"
+    },
+    {
+      "id": "postApiV1MeAutomations",
+      "method": "post",
+      "path": "/api/v1/me/automations",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeAutomations",
+      "canonicalHook": "usePostApiV1MeAutomationsV2",
+      "moneyHook": "usePostApiV1MeAutomationsMoney"
+    },
+    {
+      "id": "postApiV1MeAutomationsByIdOverride",
+      "method": "post",
+      "path": "/api/v1/me/automations/{id}/override",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeAutomationsByIdOverride",
+      "canonicalHook": "usePostApiV1MeAutomationsByIdOverrideV2"
+    },
+    {
+      "id": "postApiV1MeCalendars",
+      "method": "post",
+      "path": "/api/v1/me/calendars",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeCalendars",
+      "canonicalHook": "usePostApiV1MeCalendarsV2"
+    },
+    {
+      "id": "postApiV1MeCalendarsByIdTest",
+      "method": "post",
+      "path": "/api/v1/me/calendars/{id}/test",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeCalendarsByIdTest",
+      "canonicalHook": "usePostApiV1MeCalendarsByIdTestV2"
+    },
+    {
+      "id": "postApiV1MeCalendarsConnectionsByIdEvents",
+      "method": "post",
+      "path": "/api/v1/me/calendars/connections/{id}/events",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeCalendarsConnectionsByIdEvents",
+      "canonicalHook": "usePostApiV1MeCalendarsConnectionsByIdEventsV2"
+    },
+    {
+      "id": "postApiV1MeCalendarsIcs",
+      "method": "post",
+      "path": "/api/v1/me/calendars/ics",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeCalendarsIcs",
+      "canonicalHook": "usePostApiV1MeCalendarsIcsV2"
+    },
+    {
+      "id": "postApiV1MeCalendarsOauthByProviderComplete",
+      "method": "post",
+      "path": "/api/v1/me/calendars/oauth/{provider}/complete",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeCalendarsOauthByProviderComplete",
+      "canonicalHook": "usePostApiV1MeCalendarsOauthByProviderCompleteV2"
+    },
+    {
+      "id": "postApiV1MeCalendarsOauthByProviderStart",
+      "method": "post",
+      "path": "/api/v1/me/calendars/oauth/{provider}/start",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeCalendarsOauthByProviderStart",
+      "canonicalHook": "usePostApiV1MeCalendarsOauthByProviderStartV2"
+    },
+    {
+      "id": "postApiV1MeDevicesByIdCommandsByCommand",
+      "method": "post",
+      "path": "/api/v1/me/devices/{id}/commands/{command}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeDevicesByIdCommandsByCommand",
+      "canonicalHook": "usePostApiV1MeDevicesByIdCommandsByCommandV2"
+    },
+    {
+      "id": "postApiV1MeDevicesByIdHistoryByChangeIdRestore",
+      "method": "post",
+      "path": "/api/v1/me/devices/{id}/history/{changeId}/restore",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeDevicesByIdHistoryByChangeIdRestore",
+      "canonicalHook": "usePostApiV1MeDevicesByIdHistoryByChangeIdRestoreV2"
+    },
+    {
+      "id": "postApiV1MeDevicesByIdLogConsents",
+      "method": "post",
+      "path": "/api/v1/me/devices/{id}/log-consents",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeDevicesByIdLogConsents",
+      "canonicalHook": "usePostApiV1MeDevicesByIdLogConsentsV2"
+    },
+    {
+      "id": "postApiV1MeDevicesByIdRotationByTrialIdConfirm",
+      "method": "post",
+      "path": "/api/v1/me/devices/{id}/rotation/{trialId}/confirm",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeDevicesByIdRotationByTrialIdConfirm",
+      "canonicalHook": "usePostApiV1MeDevicesByIdRotationByTrialIdConfirmV2"
+    },
+    {
+      "id": "postApiV1MeExperimentsByIdEvents",
+      "method": "post",
+      "path": "/api/v1/me/experiments/{id}/events",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeExperimentsByIdEvents",
+      "canonicalHook": "usePostApiV1MeExperimentsByIdEventsV2"
+    },
+    {
+      "id": "postApiV1MeFeedback",
+      "method": "post",
+      "path": "/api/v1/me/feedback",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeFeedback",
+      "canonicalHook": "usePostApiV1MeFeedbackV2",
+      "moneyHook": "usePostApiV1MeFeedbackMoney"
+    },
+    {
+      "id": "postApiV1MeHistory",
+      "method": "post",
+      "path": "/api/v1/me/history",
+      "required": true,
+      "representation": "empty",
+      "hook": "usePostApiV1MeHistory"
+    },
+    {
+      "id": "postApiV1MeHouseholdInvitesAccept",
+      "method": "post",
+      "path": "/api/v1/me/household-invites/accept",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeHouseholdInvitesAccept",
+      "canonicalHook": "usePostApiV1MeHouseholdInvitesAcceptV2"
+    },
+    {
+      "id": "postApiV1MeHouseholds",
+      "method": "post",
+      "path": "/api/v1/me/households",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeHouseholds",
+      "canonicalHook": "usePostApiV1MeHouseholdsV2"
+    },
+    {
+      "id": "postApiV1MeImages",
+      "method": "post",
+      "path": "/api/v1/me/images",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeImages",
+      "canonicalHook": "usePostApiV1MeImagesV2"
+    },
+    {
+      "id": "postApiV1MeImagesByIdUrl",
+      "method": "post",
+      "path": "/api/v1/me/images/{id}/url",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeImagesByIdUrl",
+      "canonicalHook": "usePostApiV1MeImagesByIdUrlV2"
+    },
+    {
+      "id": "postApiV1MeIntegrationsHomeassistantServices",
+      "method": "post",
+      "path": "/api/v1/me/integrations/homeassistant/services",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeIntegrationsHomeassistantServices",
+      "canonicalHook": "usePostApiV1MeIntegrationsHomeassistantServicesV2"
+    },
+    {
+      "id": "postApiV1MeIntegrationsShelly",
+      "method": "post",
+      "path": "/api/v1/me/integrations/shelly",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeIntegrationsShelly",
+      "canonicalHook": "usePostApiV1MeIntegrationsShellyV2"
+    },
+    {
+      "id": "postApiV1MeIntegrationsShellyByIdSwitch",
+      "method": "post",
+      "path": "/api/v1/me/integrations/shelly/{id}/switch",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeIntegrationsShellyByIdSwitch",
+      "canonicalHook": "usePostApiV1MeIntegrationsShellyByIdSwitchV2"
+    },
+    {
+      "id": "postApiV1MeIntegrationsShellyDiscover",
+      "method": "post",
+      "path": "/api/v1/me/integrations/shelly/discover",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeIntegrationsShellyDiscover",
+      "canonicalHook": "usePostApiV1MeIntegrationsShellyDiscoverV2"
+    },
+    {
+      "id": "postApiV1MeNewsFilters",
+      "method": "post",
+      "path": "/api/v1/me/news-filters",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeNewsFilters",
+      "canonicalHook": "usePostApiV1MeNewsFiltersV2"
+    },
+    {
+      "id": "postApiV1MeNotificationsByIdRead",
+      "method": "post",
+      "path": "/api/v1/me/notifications/{id}/read",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeNotificationsByIdRead",
+      "canonicalHook": "usePostApiV1MeNotificationsByIdReadV2"
+    },
+    {
+      "id": "postApiV1MeParcels",
+      "method": "post",
+      "path": "/api/v1/me/parcels",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeParcels",
+      "canonicalHook": "usePostApiV1MeParcelsV2"
+    },
+    {
+      "id": "postApiV1MePortfolio",
+      "method": "post",
+      "path": "/api/v1/me/portfolio",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MePortfolio",
+      "canonicalHook": "usePostApiV1MePortfolioV2",
+      "moneyHook": "usePostApiV1MePortfolioMoney"
+    },
+    {
+      "id": "postApiV1MePushSubscriptions",
+      "method": "post",
+      "path": "/api/v1/me/push-subscriptions",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MePushSubscriptions",
+      "canonicalHook": "usePostApiV1MePushSubscriptionsV2"
+    },
+    {
+      "id": "postApiV1MeSaved",
+      "method": "post",
+      "path": "/api/v1/me/saved",
+      "required": true,
+      "representation": "empty",
+      "hook": "usePostApiV1MeSaved"
+    },
+    {
+      "id": "postApiV1MeStops",
+      "method": "post",
+      "path": "/api/v1/me/stops",
+      "required": true,
+      "representation": "empty",
+      "hook": "usePostApiV1MeStops"
+    },
+    {
+      "id": "postApiV1MeUsage",
+      "method": "post",
+      "path": "/api/v1/me/usage",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1MeUsage",
+      "canonicalHook": "usePostApiV1MeUsageV2"
+    },
+    {
+      "id": "postApiV1NewsTranslations",
+      "method": "post",
+      "path": "/api/v1/news/translations",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1NewsTranslations",
+      "canonicalHook": "usePostApiV1NewsTranslationsV2"
+    },
+    {
+      "id": "postApiV1OnboardingAddress",
+      "method": "post",
+      "path": "/api/v1/onboarding/address",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1OnboardingAddress",
+      "canonicalHook": "usePostApiV1OnboardingAddressV2"
+    },
+    {
+      "id": "postApiV1OnboardingComplete",
+      "method": "post",
+      "path": "/api/v1/onboarding/complete",
+      "required": false,
+      "representation": "application/json",
+      "hook": "usePostApiV1OnboardingComplete",
+      "canonicalHook": "usePostApiV1OnboardingCompleteV2"
+    },
+    {
+      "id": "postApiV1OnboardingDrafts",
+      "method": "post",
+      "path": "/api/v1/onboarding/drafts",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1OnboardingDrafts",
+      "canonicalHook": "usePostApiV1OnboardingDraftsV2"
+    },
+    {
+      "id": "postApiV1OnboardingDraftsByIdCalendarsTest",
+      "method": "post",
+      "path": "/api/v1/onboarding/drafts/{id}/calendars/test",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1OnboardingDraftsByIdCalendarsTest",
+      "canonicalHook": "usePostApiV1OnboardingDraftsByIdCalendarsTestV2"
+    },
+    {
+      "id": "postApiV1OnboardingPreview",
+      "method": "post",
+      "path": "/api/v1/onboarding/preview",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1OnboardingPreview",
+      "canonicalHook": "usePostApiV1OnboardingPreviewV2",
+      "moneyHook": "usePostApiV1OnboardingPreviewMoney"
+    },
+    {
+      "id": "postApiV1OnboardingSkip",
+      "method": "post",
+      "path": "/api/v1/onboarding/skip",
+      "required": false,
+      "representation": "application/json",
+      "hook": "usePostApiV1OnboardingSkip",
+      "canonicalHook": "usePostApiV1OnboardingSkipV2"
+    },
+    {
+      "id": "postApiV1RemoteByDeviceIdUndo",
+      "method": "post",
+      "path": "/api/v1/remote/{deviceId}/undo",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1RemoteByDeviceIdUndo",
+      "canonicalHook": "usePostApiV1RemoteByDeviceIdUndoV2"
+    },
+    {
+      "id": "postApiV1SetupByCode",
+      "method": "post",
+      "path": "/api/v1/setup/by-code",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1SetupByCode",
+      "canonicalHook": "usePostApiV1SetupByCodeV2"
+    },
+    {
+      "id": "postApiV1SetupClaim",
+      "method": "post",
+      "path": "/api/v1/setup/claim",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1SetupClaim",
+      "canonicalHook": "usePostApiV1SetupClaimV2"
+    },
+    {
+      "id": "postApiV1SetupDraft",
+      "method": "post",
+      "path": "/api/v1/setup/draft",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePostApiV1SetupDraft",
+      "canonicalHook": "usePostApiV1SetupDraftV2"
+    },
+    {
+      "id": "putApiV1AdminCuratedStoriesByStoryId",
+      "method": "put",
+      "path": "/api/v1/admin/curated-stories/{storyId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1AdminCuratedStoriesByStoryId",
+      "canonicalHook": "usePutApiV1AdminCuratedStoriesByStoryIdV2"
+    },
+    {
+      "id": "putApiV1AdminFeatureFlagsById",
+      "method": "put",
+      "path": "/api/v1/admin/feature-flags/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1AdminFeatureFlagsById",
+      "canonicalHook": "usePutApiV1AdminFeatureFlagsByIdV2"
+    },
+    {
+      "id": "putApiV1AdminFeedbackByIdLabel",
+      "method": "put",
+      "path": "/api/v1/admin/feedback/{id}/label",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1AdminFeedbackByIdLabel",
+      "canonicalHook": "usePutApiV1AdminFeedbackByIdLabelV2"
+    },
+    {
+      "id": "putApiV1DevicesByIdDisplaySettings",
+      "method": "put",
+      "path": "/api/v1/devices/{id}/display-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1DevicesByIdDisplaySettings",
+      "canonicalHook": "usePutApiV1DevicesByIdDisplaySettingsV2"
+    },
+    {
+      "id": "putApiV1HouseholdsByIdDevicesByDeviceId",
+      "method": "put",
+      "path": "/api/v1/households/{id}/devices/{deviceId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1HouseholdsByIdDevicesByDeviceId",
+      "canonicalHook": "usePutApiV1HouseholdsByIdDevicesByDeviceIdV2"
+    },
+    {
+      "id": "putApiV1MeAdminMode",
+      "method": "put",
+      "path": "/api/v1/me/admin-mode",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeAdminMode",
+      "canonicalHook": "usePutApiV1MeAdminModeV2"
+    },
+    {
+      "id": "putApiV1MeAlertRules",
+      "method": "put",
+      "path": "/api/v1/me/alert-rules",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeAlertRules",
+      "canonicalHook": "usePutApiV1MeAlertRulesV2"
+    },
+    {
+      "id": "putApiV1MeAlertRulesById",
+      "method": "put",
+      "path": "/api/v1/me/alert-rules/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeAlertRulesById",
+      "canonicalHook": "usePutApiV1MeAlertRulesByIdV2"
+    },
+    {
+      "id": "putApiV1MeAnalyticsSettings",
+      "method": "put",
+      "path": "/api/v1/me/analytics-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeAnalyticsSettings",
+      "canonicalHook": "usePutApiV1MeAnalyticsSettingsV2"
+    },
+    {
+      "id": "putApiV1MeClockSettings",
+      "method": "put",
+      "path": "/api/v1/me/clock-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeClockSettings",
+      "canonicalHook": "usePutApiV1MeClockSettingsV2"
+    },
+    {
+      "id": "putApiV1MeEmailSettings",
+      "method": "put",
+      "path": "/api/v1/me/email-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeEmailSettings",
+      "canonicalHook": "usePutApiV1MeEmailSettingsV2"
+    },
+    {
+      "id": "putApiV1MeEnergySettings",
+      "method": "put",
+      "path": "/api/v1/me/energy-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeEnergySettings",
+      "canonicalHook": "usePutApiV1MeEnergySettingsV2",
+      "moneyHook": "usePutApiV1MeEnergySettingsMoney"
+    },
+    {
+      "id": "putApiV1MeForecastSettings",
+      "method": "put",
+      "path": "/api/v1/me/forecast-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeForecastSettings",
+      "canonicalHook": "usePutApiV1MeForecastSettingsV2",
+      "moneyHook": "usePutApiV1MeForecastSettingsMoney"
+    },
+    {
+      "id": "putApiV1MeIntegrationsHomeassistant",
+      "method": "put",
+      "path": "/api/v1/me/integrations/homeassistant",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeIntegrationsHomeassistant",
+      "canonicalHook": "usePutApiV1MeIntegrationsHomeassistantV2"
+    },
+    {
+      "id": "putApiV1MeLoan",
+      "method": "put",
+      "path": "/api/v1/me/loan",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeLoan",
+      "canonicalHook": "usePutApiV1MeLoanV2"
+    },
+    {
+      "id": "putApiV1MePortfolioById",
+      "method": "put",
+      "path": "/api/v1/me/portfolio/{id}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MePortfolioById",
+      "canonicalHook": "usePutApiV1MePortfolioByIdV2",
+      "moneyHook": "usePutApiV1MePortfolioByIdMoney"
+    },
+    {
+      "id": "putApiV1MePreferences",
+      "method": "put",
+      "path": "/api/v1/me/preferences",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MePreferences",
+      "canonicalHook": "usePutApiV1MePreferencesV2",
+      "moneyHook": "usePutApiV1MePreferencesMoney"
+    },
+    {
+      "id": "putApiV1MePushSettings",
+      "method": "put",
+      "path": "/api/v1/me/push-settings",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MePushSettings",
+      "canonicalHook": "usePutApiV1MePushSettingsV2"
+    },
+    {
+      "id": "putApiV1MeStopsByStopId",
+      "method": "put",
+      "path": "/api/v1/me/stops/{stopId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeStopsByStopId",
+      "canonicalHook": "usePutApiV1MeStopsByStopIdV2"
+    },
+    {
+      "id": "putApiV1MeTransportFavourites",
+      "method": "put",
+      "path": "/api/v1/me/transport/favourites",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1MeTransportFavourites",
+      "canonicalHook": "usePutApiV1MeTransportFavouritesV2"
+    },
+    {
+      "id": "putApiV1OnboardingAnswersByQuestionId",
+      "method": "put",
+      "path": "/api/v1/onboarding/answers/{questionId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1OnboardingAnswersByQuestionId",
+      "canonicalHook": "usePutApiV1OnboardingAnswersByQuestionIdV2"
+    },
+    {
+      "id": "putApiV1OnboardingDraftsByIdStepsByStep",
+      "method": "put",
+      "path": "/api/v1/onboarding/drafts/{id}/steps/{step}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1OnboardingDraftsByIdStepsByStep",
+      "canonicalHook": "usePutApiV1OnboardingDraftsByIdStepsByStepV2"
+    },
+    {
+      "id": "putApiV1OnboardingDraftsByIdTransportFavourites",
+      "method": "put",
+      "path": "/api/v1/onboarding/drafts/{id}/transport/favourites",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1OnboardingDraftsByIdTransportFavourites",
+      "canonicalHook": "usePutApiV1OnboardingDraftsByIdTransportFavouritesV2"
+    },
+    {
+      "id": "putApiV1OnboardingStepsByStepId",
+      "method": "put",
+      "path": "/api/v1/onboarding/steps/{stepId}",
+      "required": true,
+      "representation": "application/json",
+      "hook": "usePutApiV1OnboardingStepsByStepId",
+      "canonicalHook": "usePutApiV1OnboardingStepsByStepIdV2",
+      "moneyHook": "usePutApiV1OnboardingStepsByStepIdMoney"
+    }
+  ]
+}

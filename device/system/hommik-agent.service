@@ -1,0 +1,23 @@
+[Unit]
+Description=Hommik loopback device agent
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=notify
+NotifyAccess=all
+WorkingDirectory=/var/lib/hommik/current
+ExecStart=/usr/bin/node /var/lib/hommik/current/agent/server.mjs
+Environment=HOMMIK_CONFIG=/var/lib/hommik/config.json
+Environment=WAYLAND_DISPLAY=wayland-0
+Restart=always
+RestartSec=2
+WatchdogSec=45
+TimeoutStartSec=30
+UMask=0077
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/hommik /sys/class/backlight /sys/devices /run/user
+
+[Install]
+WantedBy=default.target

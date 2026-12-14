@@ -1,0 +1,32 @@
+{
+  "deviceId": "demo-display",
+  "action": {
+    "id": "command-1",
+    "command": "identify",
+    "status": "queued",
+    "createdAt": "2026-12-08T17:10:00.000Z",
+    "expiresAt": "2026-12-08T17:10:30.000Z",
+    "message": null
+  },
+  "confirmation": { "id": "factory-confirm-1", "expiresAt": "2026-12-08T17:10:30.000Z" },
+  "timedOut": {
+    "id": "command-1",
+    "command": "identify",
+    "status": "timed_out",
+    "createdAt": "2026-12-08T17:10:00.000Z",
+    "expiresAt": "2026-12-08T17:10:30.000Z",
+    "message": "Ekraan ei vasta"
+  },
+  "rotation": {
+    "deviceId": "demo-display",
+    "generation": 1,
+    "updatedAt": "2026-12-08T17:10:00.000Z",
+    "trial": {
+      "id": "trial-1",
+      "orientation": "portrait",
+      "rotationDegrees": 90,
+      "applied": false,
+      "expiresAt": "2026-12-08T17:10:30.000Z"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE "GazetteerCountry" ADD COLUMN "nameRu" TEXT NOT NULL DEFAULT '';
+ALTER TABLE "GazetteerCity" ADD COLUMN "nameRu" TEXT NOT NULL DEFAULT '';

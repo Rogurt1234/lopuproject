@@ -1,0 +1,85 @@
+{
+  "version": 27,
+  "mediaType": "application/vnd.hommik.v2+json",
+  "operations": {
+    "PUT /me/forecast-settings": {
+      "kind": "direct"
+    },
+    "POST /me/automations": {
+      "kind": "direct"
+    },
+    "PATCH /me/automations/:id": {
+      "kind": "direct"
+    },
+    "PUT /me/energy-settings": {
+      "kind": "direct"
+    },
+    "POST /admin/tariffs/components": {
+      "kind": "direct"
+    },
+    "POST /admin/tariffs/network": {
+      "kind": "direct"
+    },
+    "POST /me/alerts": {
+      "kind": "direct"
+    },
+    "POST /me/portfolio": {
+      "kind": "direct"
+    },
+    "PUT /me/portfolio/:id": {
+      "kind": "direct"
+    },
+    "POST /me/feedback": {
+      "kind": "direct"
+    },
+    "POST /devices/:id/feedback": {
+      "kind": "direct"
+    },
+    "PUT /me/preferences": {
+      "kind": "preferences"
+    },
+    "POST /onboarding/preview": {
+      "kind": "preferences",
+      "wrapper": "preferences"
+    },
+    "PUT /onboarding/steps/:stepId": {
+      "kind": "step",
+      "wrapper": "data",
+      "parameter": "stepId"
+    }
+  },
+  "preferenceSource": "GET /me/preferences",
+  "preferenceFields": [
+    "location",
+    "features",
+    "news",
+    "energy",
+    "markets",
+    "map",
+    "transport",
+    "notifications",
+    "display",
+    "readingHistoryEnabled"
+  ],
+  "steps": [
+    "location",
+    "features",
+    "news",
+    "energy",
+    "markets",
+    "map",
+    "transport",
+    "notifications",
+    "display"
+  ],
+  "error": {
+    "code": "UNSUPPORTED_MEDIA_TYPE",
+    "httpStatuses": [415],
+    "meaning": "The request body media type is not supported by this operation.",
+    "recovery": "correct",
+    "messages": {
+      "et": "Selle päringu sisutüüp pole toetatud.",
+      "en": "The request body media type is not supported."
+    }
+  }
+}

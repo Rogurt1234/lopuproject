@@ -1,0 +1,351 @@
+{
+  "requirements": {
+    "data.electricity": {
+      "regions": ["EE"]
+    },
+    "data.transport": {
+      "regions": ["EE"]
+    },
+    "integration.forecast": {
+      "regions": ["EE"]
+    },
+    "layer.wildfires": {
+      "allOf": ["integration.firms"]
+    },
+    "layer.flights": {
+      "allOf": ["integration.opensky"]
+    },
+    "layer.ships": {
+      "allOf": ["integration.ais"]
+    },
+    "data.translations": {
+      "anyOf": ["integration.tartunlp-translation", "integration.argos-translation"]
+    },
+    "data.narration": {
+      "anyOf": ["integration.tartunlp-tts", "narration.browser-fallback"]
+    },
+    "narration.browser-fallback": {
+      "clientCheck": "speechSynthesis"
+    },
+    "data.classifier-learning": {
+      "auth": "admin"
+    }
+  },
+  "extras": [
+    {
+      "id": "account.saved",
+      "name": {
+        "et": "Loe hiljem",
+        "en": "Read later"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": true
+    },
+    {
+      "id": "account.preferences",
+      "name": {
+        "et": "Isiklikud seaded",
+        "en": "Personal settings"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": true
+    },
+    {
+      "id": "household",
+      "name": {
+        "et": "Leibkond",
+        "en": "Household"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": true
+    },
+    {
+      "id": "home.automations",
+      "name": {
+        "et": "Kodu automaatika",
+        "en": "Home automations"
+      },
+      "requires": {
+        "auth": "user",
+        "allOf": ["integration.smart-home"],
+        "connection": "home"
+      },
+      "implemented": true
+    },
+    {
+      "id": "calendar.personal",
+      "name": {
+        "et": "Isiklik kalender",
+        "en": "Personal calendar"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": true
+    },
+    {
+      "id": "devices.pair",
+      "name": {
+        "et": "Ekraani sidumine",
+        "en": "Pair a display"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": true
+    },
+    {
+      "id": "markets.global",
+      "name": {
+        "et": "Üleilmsed börsihinnad",
+        "en": "Global market quotes"
+      },
+      "requires": {
+        "allOf": ["data.markets"],
+        "anyOf": ["integration.finnhub", "integration.alpha-vantage"]
+      },
+      "implemented": true
+    },
+    {
+      "id": "hardware.backlight",
+      "name": {
+        "et": "Ekraani taustvalgus",
+        "en": "Display backlight"
+      },
+      "requires": {
+        "auth": "device",
+        "hardware": "backlight"
+      },
+      "implemented": true
+    },
+    {
+      "id": "hardware.touch",
+      "name": {
+        "et": "Puuteekraan",
+        "en": "Touchscreen"
+      },
+      "requires": {
+        "auth": "device",
+        "hardware": "touch"
+      },
+      "implemented": true
+    },
+    {
+      "id": "photos",
+      "name": {
+        "et": "Fotod",
+        "en": "Photos"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": false
+    },
+    {
+      "id": "solar.setup",
+      "name": {
+        "et": "Päikesejaama seadistus",
+        "en": "Solar installation setup"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": false
+    },
+    {
+      "id": "loan",
+      "name": {
+        "et": "Kodulaen",
+        "en": "Home loan"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": false
+    },
+    {
+      "id": "support.tickets",
+      "name": {
+        "et": "Kasutajatugi",
+        "en": "Support tickets"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": false
+    },
+    {
+      "id": "support.rma",
+      "name": {
+        "et": "Seadme tagastus",
+        "en": "Device returns"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": false
+    },
+    {
+      "id": "referrals",
+      "name": {
+        "et": "Soovitused sõpradele",
+        "en": "Referrals"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": false
+    },
+    {
+      "id": "billing.subscription",
+      "name": {
+        "et": "Tellimus",
+        "en": "Subscription"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": false
+    },
+    {
+      "id": "organization.management",
+      "name": {
+        "et": "Organisatsiooni haldus",
+        "en": "Organization management"
+      },
+      "requires": {
+        "auth": "user",
+        "organization": true
+      },
+      "implemented": false
+    },
+    {
+      "id": "admin.console",
+      "name": {
+        "et": "Haldus",
+        "en": "Administration"
+      },
+      "requires": {
+        "auth": "admin"
+      },
+      "implemented": true
+    },
+    {
+      "id": "images.storage",
+      "name": {
+        "et": "Piltide talletamine",
+        "en": "Image storage"
+      },
+      "requires": {
+        "auth": "user"
+      },
+      "implemented": true
+    },
+    {
+      "id": "images.display",
+      "name": {
+        "et": "Piltide jagamine ekraaniga",
+        "en": "Display image sharing"
+      },
+      "requires": {
+        "auth": "paired-device"
+      },
+      "implemented": true
+    },
+    {
+      "id": "diagnostics.client-errors",
+      "name": {
+        "et": "Veateadete saatmine",
+        "en": "Client error reporting"
+      },
+      "requires": {
+        "auth": "none"
+      },
+      "implemented": true
+    }
+  ],
+  "reasons": {
+    "SIGN_IN_REQUIRED": {
+      "et": "Logi selle funktsiooni kasutamiseks sisse.",
+      "en": "Sign in to use this feature."
+    },
+    "ADMIN_REQUIRED": {
+      "et": "Vajalik on administraatori õigus.",
+      "en": "Administrator access is required."
+    },
+    "DEVICE_REQUIRED": {
+      "et": "Vali oma ekraan või kasuta seadme ühendust.",
+      "en": "Select your display or use a device connection."
+    },
+    "PAIRING_REQUIRED": {
+      "et": "Seo ekraan esmalt oma kontoga.",
+      "en": "Pair the display with your account first."
+    },
+    "ORGANIZATION_REQUIRED": {
+      "et": "Vajalik on kinnitatud organisatsiooni liikmesus.",
+      "en": "Verified organization membership is required."
+    },
+    "REGION_UNSUPPORTED": {
+      "et": "See funktsioon pole valitud riigis saadaval.",
+      "en": "This feature is unavailable in the selected country."
+    },
+    "MISSING_KEY": {
+      "et": "Andmeallika võti on seadistamata.",
+      "en": "A data source key is not configured."
+    },
+    "CONFIGURATION_REQUIRED": {
+      "et": "Serveri vajalik seadistus on puudu.",
+      "en": "Required server configuration is missing."
+    },
+    "LICENSE_REQUIRED": {
+      "et": "Andmeallika kasutusluba vajab kinnitamist.",
+      "en": "Data source usage permission needs confirmation."
+    },
+    "FEATURE_DISABLED": {
+      "et": "See funktsioon on välja lülitatud.",
+      "en": "This feature is disabled."
+    },
+    "ROLLOUT_EXCLUDED": {
+      "et": "See funktsioon pole sellele kontole või seadmele veel avatud.",
+      "en": "This feature has not been enabled for this account or device yet."
+    },
+    "FLAGS_UNAVAILABLE": {
+      "et": "Funktsioonide seaded pole ajutiselt saadaval.",
+      "en": "Feature settings are temporarily unavailable."
+    },
+    "ACCOUNT_DISABLED": {
+      "et": "See konto on välja lülitatud.",
+      "en": "This account is disabled."
+    },
+    "CONNECTION_REQUIRED": {
+      "et": "Ühenda automaatikaks valmis nutikodu.",
+      "en": "Connect a smart home that is ready for automations."
+    },
+    "DEPENDENCY_UNAVAILABLE": {
+      "et": "Vajalik seotud funktsioon pole saadaval.",
+      "en": "A required related feature is unavailable."
+    },
+    "HARDWARE_UNKNOWN": {
+      "et": "Seade pole selle riistvara tuge teatanud.",
+      "en": "The device has not reported support for this hardware."
+    },
+    "HARDWARE_NOT_DETECTED": {
+      "et": "Vajalikku riistvara ei tuvastatud.",
+      "en": "The required hardware was not detected."
+    },
+    "PLAN_NOT_INCLUDED": {
+      "et": "Praegune pakett seda funktsiooni ei sisalda.",
+      "en": "The current plan does not include this feature."
+    },
+    "NOT_IMPLEMENTED": {
+      "et": "Selle funktsiooni serveritugi pole veel valmis.",
+      "en": "Backend support for this feature is not implemented yet."
+    }
+  }
+}

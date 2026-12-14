@@ -1,0 +1,27 @@
+{
+  "importedAt": "2026-11-30T16:51:54.247Z",
+  "sources": [
+    {
+      "id": "boundaries",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+      "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f"
+    },
+    {
+      "id": "countries",
+      "url": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
+      "sha256": "c48c0d479fc71799c8f5b1b1a6eee4a4a6a86f626c29b9db62b542bf1b8d8741"
+    },
+    {
+      "id": "geonames",
+      "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+      "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04"
+    }
+  ],
+  "licenses": {
+    "boundaries": "Public domain / Natural Earth",
+    "countries": "ODbL-1.0 / mledoze countries",
+    "geonames": "CC-BY-4.0 / GeoNames"
+  },
+  "boundaries": 175,
+  "countries": 250
+}

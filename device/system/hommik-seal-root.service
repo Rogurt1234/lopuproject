@@ -1,0 +1,12 @@
+[Unit]
+Description=Seal Hommik root filesystem once data storage is mounted
+After=local-fs.target
+ConditionPathExists=!/var/lib/hommik/root-sealed
+RequiresMountsFor=/var/lib/hommik
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/hommik-seal-root
+
+[Install]
+WantedBy=multi-user.target

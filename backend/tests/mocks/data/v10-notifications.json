@@ -1,0 +1,10 @@
+{
+  "rule": {
+    "type": "electricity",
+    "params": { "direction": "below", "threshold": 15 },
+    "minSeverity": 50,
+    "enabled": true
+  },
+  "preferences": { "notifications": { "emailEnabled": false } },
+  "unread": { "unreadCount": 1, "updatedAt": "2026-12-01T12:00:00Z", "stale": false }
+}

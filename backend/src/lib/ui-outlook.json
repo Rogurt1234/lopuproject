@@ -1,0 +1,34 @@
+{
+  "published": {
+    "et": "avaldatud hind",
+    "en": "published price"
+  },
+  "forecast": {
+    "et": "prognoos",
+    "en": "forecast"
+  },
+  "mixed": {
+    "et": "osaliselt prognoos",
+    "en": "partly forecast"
+  },
+  "cheap": {
+    "et": "soodne",
+    "en": "cheap"
+  },
+  "typical": {
+    "et": "tavapärane",
+    "en": "typical"
+  },
+  "expensive": {
+    "et": "kallis",
+    "en": "expensive"
+  },
+  "uncertain": {
+    "et": "Prognoos on ebakindel; tegelik hind võib erineda.",
+    "en": "The forecast is uncertain; the actual price may differ."
+  },
+  "template": {
+    "et": "{date}: {basis}; keskmiselt {price} s/kWh ({outlook}). {uncertain}",
+    "en": "{date}: {basis}; average {price} c/kWh ({outlook}). {uncertain}"
+  }
+}

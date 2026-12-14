@@ -1,0 +1,41 @@
+{
+  "session": {
+    "setupUrl": "https://hommik.example/seo/FEU-HuzmiTHI6pqJYoqArw",
+    "shortCode": "K7Q-4MP",
+    "expiresAt": "2026-12-08T17:30:00.000Z"
+  },
+  "available": {
+    "suggestedName": "Hommik-7A42",
+    "model": "Raspberry Pi 5",
+    "screenSize": { "widthPx": 720, "heightPx": 1280, "diagonalInch": 7 },
+    "orientation": "portrait",
+    "status": "available",
+    "expiresAt": "2026-12-08T17:30:00.000Z"
+  },
+  "setupCredential": {
+    "deviceId": "demo-display",
+    "deviceToken": "4242424242424242424242424242424242424242424242424242424242424242",
+    "generation": 1
+  },
+  "opened": {
+    "deviceId": "demo-display",
+    "generation": 0,
+    "updatedAt": "2026-12-08T17:01:00.000Z"
+  },
+  "progress": {
+    "deviceId": "demo-display",
+    "generation": 0,
+    "updatedAt": "2026-12-08T17:01:00.000Z",
+    "step": "opened"
+  },
+  "issue": {
+    "bootId": "479bf280-fc89-480e-8898-ad718bfcadb3",
+    "model": "Raspberry Pi 5",
+    "screenSize": { "widthPx": 720, "heightPx": 1280, "diagonalInch": 7 },
+    "orientation": "portrait"
+  },
+  "errors": {
+    "expired": { "error": { "code": "SETUP_EXPIRED", "message": "Setup link is invalid or expired." } },
+    "bound": { "error": { "code": "SETUP_IN_USE", "message": "Seda ekraani seadistatakse juba teises telefonis." } }
+  }
+}

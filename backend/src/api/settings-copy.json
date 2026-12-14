@@ -1,0 +1,1262 @@
+{
+  "version": 1,
+  "values": {
+    "auto": {
+      "et": "Automaatne",
+      "en": "Automatic"
+    },
+    "baltic": {
+      "et": "Läänemeri",
+      "en": "Baltic Sea"
+    },
+    "cables": {
+      "et": "Kaablid ja torujuhtmed",
+      "en": "Cables and pipelines"
+    },
+    "calendar": {
+      "et": "Kalender",
+      "en": "Calendar"
+    },
+    "clock-only": {
+      "et": "Ainult kell",
+      "en": "Clock only"
+    },
+    "clock-weather-electricity": {
+      "et": "Kell, ilm ja elekter",
+      "en": "Clock, weather and electricity"
+    },
+    "comfortable": {
+      "et": "Avar",
+      "en": "Comfortable"
+    },
+    "compact": {
+      "et": "Kompaktne",
+      "en": "Compact"
+    },
+    "conflict": {
+      "et": "Konfliktisündmused",
+      "en": "Conflict events"
+    },
+    "currency": {
+      "et": "Valuutad",
+      "en": "Currency"
+    },
+    "dark": {
+      "et": "Tume",
+      "en": "Dark"
+    },
+    "digest": {
+      "et": "Hommikukokkuvõte",
+      "en": "Morning digest"
+    },
+    "dim": {
+      "et": "Hämarda",
+      "en": "Dim"
+    },
+    "disasters": {
+      "et": "Katastroofihoiatused",
+      "en": "Disaster alerts"
+    },
+    "earthquakes": {
+      "et": "Maavärinad",
+      "en": "Earthquakes"
+    },
+    "electricity": {
+      "et": "Elekter",
+      "en": "Electricity"
+    },
+    "electricity-week": {
+      "et": "Nädala elekter",
+      "en": "Electricity this week"
+    },
+    "email": {
+      "et": "E-post",
+      "en": "Email"
+    },
+    "en": {
+      "et": "inglise",
+      "en": "English"
+    },
+    "energy": {
+      "et": "Energiarajatised",
+      "en": "Energy infrastructure"
+    },
+    "et": {
+      "et": "eesti",
+      "en": "Estonian"
+    },
+    "fixed": {
+      "et": "Fikseeritud",
+      "en": "Fixed"
+    },
+    "flights": {
+      "et": "Lennud",
+      "en": "Flights"
+    },
+    "full": {
+      "et": "Täisrežiim",
+      "en": "Full mode"
+    },
+    "in-app": {
+      "et": "Rakenduses",
+      "en": "In app"
+    },
+    "landscape": {
+      "et": "Rõhtne",
+      "en": "Landscape"
+    },
+    "light": {
+      "et": "Hele",
+      "en": "Light"
+    },
+    "lite": {
+      "et": "Kergrežiim",
+      "en": "Lite mode"
+    },
+    "map": {
+      "et": "Kaart",
+      "en": "Map"
+    },
+    "markets": {
+      "et": "Turud",
+      "en": "Markets"
+    },
+    "natural": {
+      "et": "Loodussündmused",
+      "en": "Natural events"
+    },
+    "news": {
+      "et": "Uudised",
+      "en": "News"
+    },
+    "news-events": {
+      "et": "Uudissündmused",
+      "en": "News events"
+    },
+    "none": {
+      "et": "Puudub",
+      "en": "None"
+    },
+    "off": {
+      "et": "Väljas",
+      "en": "Off"
+    },
+    "on": {
+      "et": "Sees",
+      "en": "On"
+    },
+    "portrait": {
+      "et": "Püstine",
+      "en": "Portrait"
+    },
+    "push": {
+      "et": "Tõuketeade",
+      "en": "Push notification"
+    },
+    "ships": {
+      "et": "Laevad",
+      "en": "Ships"
+    },
+    "signals": {
+      "et": "Signaalid",
+      "en": "Signals"
+    },
+    "smart": {
+      "et": "Nutikas",
+      "en": "Smart"
+    },
+    "spot": {
+      "et": "Börsihind",
+      "en": "Spot price"
+    },
+    "system": {
+      "et": "Süsteemi järgi",
+      "en": "Follow system"
+    },
+    "ticker": {
+      "et": "Uudisteriba",
+      "en": "Ticker"
+    },
+    "transport": {
+      "et": "Transport",
+      "en": "Transport"
+    },
+    "weather": {
+      "et": "Ilm",
+      "en": "Weather"
+    },
+    "weather-alerts": {
+      "et": "Ilmahoiatused",
+      "en": "Weather warnings"
+    },
+    "wildfires": {
+      "et": "Aktiivsed tulekahjud",
+      "en": "Active fires"
+    },
+    "world-event": {
+      "et": "Maailmasündmus",
+      "en": "World event"
+    },
+    "true": {
+      "et": "Jah",
+      "en": "Yes"
+    },
+    "false": {
+      "et": "Ei",
+      "en": "No"
+    }
+  },
+  "aliases": {
+    "push.quietHours.from": "notifications.quietHours.from",
+    "push.quietHours.to": "notifications.quietHours.to",
+    "device-analytics.enabled": "analytics.enabled"
+  },
+  "sections": {
+    "display": {
+      "label": {
+        "et": "Kuva ja keel",
+        "en": "Display and language"
+      },
+      "help": {
+        "et": "Kasutajaliidese keel, välimus ja ligipääsetavuse eelistused.",
+        "en": "Interface language, appearance and accessibility preferences."
+      }
+    },
+    "privacy": {
+      "label": {
+        "et": "Privaatsus",
+        "en": "Privacy"
+      },
+      "help": {
+        "et": "Lugemisajalugu ja analüütika nõusolek on eraldi valikud.",
+        "en": "Reading history and analytics consent are separate choices."
+      }
+    },
+    "email": {
+      "label": {
+        "et": "E-post",
+        "en": "Email"
+      },
+      "help": {
+        "et": "Vali saadetavate e-kirjade liigid; edastus sõltub teenuse saadavusest.",
+        "en": "Choose email categories; delivery depends on service availability."
+      }
+    },
+    "push": {
+      "label": {
+        "et": "Tõuketeated",
+        "en": "Push notifications"
+      },
+      "help": {
+        "et": "Vali kategooriad; brauser küsib teadete kuvamiseks eraldi luba.",
+        "en": "Choose categories; the browser separately asks permission to show notifications."
+      }
+    },
+    "analytics": {
+      "label": {
+        "et": "Analüütika nõusolek",
+        "en": "Analytics consent"
+      },
+      "help": {
+        "et": "Nõusolek on vabatahtlik ja vaikimisi välja lülitatud.",
+        "en": "Consent is optional and disabled by default."
+      }
+    },
+    "forecast": {
+      "label": {
+        "et": "Elektriprognoosi teated",
+        "en": "Electricity forecast alerts"
+      },
+      "help": {
+        "et": "Teatamiseks peavad täidetud olema mõlemad muutuse piirid.",
+        "en": "Both change thresholds must be met for a notification."
+      }
+    },
+    "device-display": {
+      "label": {
+        "et": "Seadme ekraan",
+        "en": "Device display"
+      },
+      "help": {
+        "et": "Seotud ekraani kuvaeelistused; riistvaratugi võib erineda.",
+        "en": "Display preferences for a paired screen; hardware support may vary."
+      }
+    },
+    "device-analytics": {
+      "label": {
+        "et": "Seadme analüütika",
+        "en": "Device analytics"
+      },
+      "help": {
+        "et": "Seade pärib omaniku nõusoleku; muuta saab omanik oma kontol.",
+        "en": "The device inherits owner consent; the owner changes it in their account."
+      }
+    },
+    "location": {
+      "label": {
+        "et": "Asukoht",
+        "en": "Location"
+      },
+      "help": {
+        "et": "Kohaliku info, ilma ja ajavööndi vaikevalikud.",
+        "en": "Defaults for local information, weather and time zone."
+      }
+    },
+    "features": {
+      "label": {
+        "et": "Töölaua paneelid",
+        "en": "Dashboard panels"
+      },
+      "help": {
+        "et": "Paneelide saadavus sõltub konto ja seadme võimalustest.",
+        "en": "Panel availability depends on your account and device capabilities."
+      }
+    },
+    "news": {
+      "label": {
+        "et": "Uudised",
+        "en": "News"
+      },
+      "help": {
+        "et": "Allikad, keeled, teemad ja isiklikud peitmisvalikud.",
+        "en": "Sources, languages, topics and personal hiding preferences."
+      }
+    },
+    "energy": {
+      "label": {
+        "et": "Elekter",
+        "en": "Electricity"
+      },
+      "help": {
+        "et": "Lepingu andmed lõpphinna arvutamiseks; energiahinnad on ilma käibemaksuta.",
+        "en": "Contract details for final prices; energy inputs exclude VAT."
+      }
+    },
+    "markets": {
+      "label": {
+        "et": "Turud",
+        "en": "Markets"
+      },
+      "help": {
+        "et": "Jälgimisnimekiri ja kuvaeelistused; saadavus sõltub andmeallikast.",
+        "en": "Watchlist and display preferences; availability depends on the source."
+      }
+    },
+    "map": {
+      "label": {
+        "et": "Kaart",
+        "en": "Map"
+      },
+      "help": {
+        "et": "Kaardi esialgne vaade, kihid ja huvipiirkonnad.",
+        "en": "Initial map view, layers and regions of interest."
+      }
+    },
+    "transport": {
+      "label": {
+        "et": "Transport",
+        "en": "Transport"
+      },
+      "help": {
+        "et": "Valitud peatused ilmuvad väljumiste ülevaates.",
+        "en": "Selected stops appear in your departures overview."
+      }
+    },
+    "notifications": {
+      "label": {
+        "et": "Teavitused",
+        "en": "Notifications"
+      },
+      "help": {
+        "et": "Hinnapiirid ja ajastus ei anna brauseri ega e-posti luba.",
+        "en": "Thresholds and schedules do not grant browser or email permission."
+      }
+    }
+  },
+  "fields": {
+    "device.nightMode.brightness": {
+      "label": {
+        "et": "Öine heledus",
+        "en": "Night brightness"
+      },
+      "help": {
+        "et": "Öörežiimi soovitud heledus protsentides, kui tugi on olemas.",
+        "en": "Desired night brightness percentage when supported."
+      }
+    },
+    "device.dayBrightness": {
+      "label": {
+        "et": "Päevane heledus",
+        "en": "Day brightness"
+      },
+      "help": {
+        "et": "Päevase vaate soovitud heledus protsentides.",
+        "en": "Desired daytime display brightness percentage."
+      }
+    },
+    "device.performance": {
+      "label": {
+        "et": "Jõudlusrežiim",
+        "en": "Performance mode"
+      },
+      "help": {
+        "et": "Automaatne valik jätab sobiva koormuse valimise ekraanile.",
+        "en": "Automatic lets the display choose an appropriate workload."
+      }
+    },
+    "device.burnInProtection": {
+      "label": {
+        "et": "Sissepõlemise kaitse",
+        "en": "Burn-in protection"
+      },
+      "help": {
+        "et": "Salvesta eelistus, et püsiva pildi asukoht veidi muutuks.",
+        "en": "Request slight shifts of persistent screen content."
+      }
+    },
+    "device.scenes[].type": {
+      "label": {
+        "et": "Stseeni tüüp",
+        "en": "Scene type"
+      },
+      "help": {
+        "et": "Iga stseeni tüüp tohib loendis olla ainult ühe korra.",
+        "en": "Each scene type may occur only once in the list."
+      }
+    },
+    "device.scenes[].enabled": {
+      "label": {
+        "et": "Stseen lubatud",
+        "en": "Scene enabled"
+      },
+      "help": {
+        "et": "Lubatud stseen vajab ka vastava sisu saadavust.",
+        "en": "An enabled scene also needs its content to be available."
+      }
+    },
+    "device.scenes[].durationSec": {
+      "label": {
+        "et": "Stseeni kestus",
+        "en": "Scene duration"
+      },
+      "help": {
+        "et": "Kestus sekundites; eri stseenidel võivad olla erinevad vaikeväärtused.",
+        "en": "Duration in seconds; different scenes may have different defaults."
+      }
+    },
+    "device.nightMode.enabled": {
+      "label": {
+        "et": "Öörežiim",
+        "en": "Night mode"
+      },
+      "help": {
+        "et": "Luba ekraani seadistatud öörežiim.",
+        "en": "Enable the display's configured night mode."
+      }
+    },
+    "device.nightMode.from": {
+      "label": {
+        "et": "Öörežiimi algus",
+        "en": "Night mode start"
+      },
+      "help": {
+        "et": "Öörežiimi algus omaniku kohalikus ajas.",
+        "en": "Night-mode start in the owner's local time."
+      }
+    },
+    "device.nightMode.to": {
+      "label": {
+        "et": "Öörežiimi lõpp",
+        "en": "Night mode end"
+      },
+      "help": {
+        "et": "Öörežiimi lõpp võib olla järgmisel päeval.",
+        "en": "Night mode may end on the following day."
+      }
+    },
+    "device.nightMode.behaviour": {
+      "label": {
+        "et": "Öörežiimi käitumine",
+        "en": "Night mode behaviour"
+      },
+      "help": {
+        "et": "Vali hämardamine, ainult kell või väljalülitatud ekraan.",
+        "en": "Choose dimming, clock only or screen off."
+      }
+    },
+    "device.orientation": {
+      "label": {
+        "et": "Ekraani asend",
+        "en": "Screen orientation"
+      },
+      "help": {
+        "et": "Vali püst- või rõhtpaigutus.",
+        "en": "Choose portrait or landscape layout."
+      }
+    },
+    "device.rotationDegrees": {
+      "label": {
+        "et": "Ekraani pöördenurk",
+        "en": "Screen rotation"
+      },
+      "help": {
+        "et": "Soovitud pöördenurk kraadides; riistvaratugi kontrollitakse eraldi.",
+        "en": "Desired rotation in degrees; hardware support is checked separately."
+      }
+    },
+    "device.screenSize.widthPx": {
+      "label": {
+        "et": "Ekraani laius",
+        "en": "Screen width"
+      },
+      "help": {
+        "et": "Seadistatud laius pikslites; vaikimisi väärtus pole riistvaramõõtmine.",
+        "en": "Configured width in pixels; the default is not a hardware measurement."
+      }
+    },
+    "device.screenSize.heightPx": {
+      "label": {
+        "et": "Ekraani kõrgus",
+        "en": "Screen height"
+      },
+      "help": {
+        "et": "Seadistatud kõrgus pikslites; kontrolli oma ekraani andmeid.",
+        "en": "Configured height in pixels; check your screen's specifications."
+      }
+    },
+    "device.screenSize.diagonalInch": {
+      "label": {
+        "et": "Ekraani diagonaal",
+        "en": "Screen diagonal"
+      },
+      "help": {
+        "et": "Käsitsi määratud diagonaal tollides; tühi tähendab teadmata.",
+        "en": "Manually configured diagonal in inches; empty means unknown."
+      }
+    },
+    "device.scenes": {
+      "label": {
+        "et": "Ekraani stseenid",
+        "en": "Display scenes"
+      },
+      "help": {
+        "et": "Vali ekraanil näidatavad vaated ja nende kestus.",
+        "en": "Choose the views shown on the display and their duration."
+      }
+    },
+    "device.sceneOrder": {
+      "label": {
+        "et": "Stseenide järjekord",
+        "en": "Scene order"
+      },
+      "help": {
+        "et": "Vali nutikas järjestus või seadistatud püsijärjekord.",
+        "en": "Choose smart ordering or the configured fixed order."
+      }
+    },
+    "device.fixedZones.top": {
+      "label": {
+        "et": "Püsiv ülaosa",
+        "en": "Fixed top area"
+      },
+      "help": {
+        "et": "Ülaosa sisaldab kella, ilma ja elektrihinda.",
+        "en": "The top area contains the clock, weather and electricity price."
+      }
+    },
+    "device.fixedZones.bottom": {
+      "label": {
+        "et": "Püsiv alaosa",
+        "en": "Fixed bottom area"
+      },
+      "help": {
+        "et": "Vali uudisteriba või peida püsiv alaosa.",
+        "en": "Choose a ticker or hide the fixed bottom area."
+      }
+    },
+    "device.idleReturnSec": {
+      "label": {
+        "et": "Tagasipöördumise viivitus",
+        "en": "Idle return delay"
+      },
+      "help": {
+        "et": "Tegevusetuse sekundid enne automaatsele vaatele naasmist.",
+        "en": "Idle seconds before returning to the automatic view."
+      }
+    },
+    "email.categories.digest": {
+      "label": {
+        "et": "Hommikukokkuvõte e-postiga",
+        "en": "Digest email"
+      },
+      "help": {
+        "et": "Saada lubatud hommikukokkuvõte seadistatud e-postiteenusega.",
+        "en": "Send an opted-in digest through configured email delivery."
+      }
+    },
+    "email.categories.alerts": {
+      "label": {
+        "et": "Teated e-postiga",
+        "en": "Alert email"
+      },
+      "help": {
+        "et": "Saada sinu lubatud teated e-postiga.",
+        "en": "Send your opted-in alerts by email."
+      }
+    },
+    "email.categories.invites": {
+      "label": {
+        "et": "Kutsed e-postiga",
+        "en": "Invitation email"
+      },
+      "help": {
+        "et": "Võta vastu leibkonna kutsete e-kirju.",
+        "en": "Receive household invitation emails."
+      }
+    },
+    "email.categories.weeklyRecap": {
+      "label": {
+        "et": "Nädalakokkuvõte e-postiga",
+        "en": "Weekly recap email"
+      },
+      "help": {
+        "et": "Salvestab eelistuse; automaatne nädalakokkuvõte pole veel saadaval.",
+        "en": "Saves the preference; automatic weekly recaps are not yet available."
+      }
+    },
+    "push.categories.electricity": {
+      "label": {
+        "et": "Elektriteated",
+        "en": "Electricity alerts"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.world": {
+      "label": {
+        "et": "Maailmasündmused",
+        "en": "World events"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.transport": {
+      "label": {
+        "et": "Transporditeated",
+        "en": "Transport alerts"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.calendar": {
+      "label": {
+        "et": "Kalendriteated",
+        "en": "Calendar alerts"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.household": {
+      "label": {
+        "et": "Leibkonna teated",
+        "en": "Household alerts"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.automation": {
+      "label": {
+        "et": "Automaatikateated",
+        "en": "Automation alerts"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.forecast": {
+      "label": {
+        "et": "Prognoositeated",
+        "en": "Forecast alerts"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.digest": {
+      "label": {
+        "et": "Hommikukokkuvõte",
+        "en": "Morning digest"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "push.categories.system": {
+      "label": {
+        "et": "Süsteemiteated",
+        "en": "System alerts"
+      },
+      "help": {
+        "et": "Luba selle kategooria tõuketeated; brauseriluba on eraldi.",
+        "en": "Opt in to this push category; browser permission is separate."
+      }
+    },
+    "display.language": {
+      "label": {
+        "et": "Keel",
+        "en": "Language"
+      },
+      "help": {
+        "et": "Salvestatav keelevalik on praegu eesti, inglise või vene.",
+        "en": "Saved language choices currently are Estonian, English or Russian."
+      }
+    },
+    "display.theme": {
+      "label": {
+        "et": "Värviteema",
+        "en": "Colour theme"
+      },
+      "help": {
+        "et": "Süsteemne teema järgib seadme heledat või tumedat režiimi.",
+        "en": "System theme follows the device's light or dark mode."
+      }
+    },
+    "display.density": {
+      "label": {
+        "et": "Paigutuse tihedus",
+        "en": "Layout density"
+      },
+      "help": {
+        "et": "Vali kompaktsem või avaram eelistatud paigutus.",
+        "en": "Choose a preferred compact or spacious layout."
+      }
+    },
+    "display.reducedMotion": {
+      "label": {
+        "et": "Vähendatud animatsioon",
+        "en": "Reduced motion"
+      },
+      "help": {
+        "et": "Süsteemne valik järgib seadme ligipääsetavuse eelistust.",
+        "en": "System follows the device's accessibility preference."
+      }
+    },
+    "display.narrationVoice": {
+      "label": {
+        "et": "Ettelugemise hääl",
+        "en": "Narration voice"
+      },
+      "help": {
+        "et": "Soovitud brauserihääl; selle olemasolu kontrollib brauser.",
+        "en": "Preferred browser voice; the browser checks its availability."
+      }
+    },
+    "readingHistoryEnabled": {
+      "label": {
+        "et": "Isiklik lugemisajalugu",
+        "en": "Personal reading history"
+      },
+      "help": {
+        "et": "Lubab isiklikku lugemisajalugu; analüütika nõusolek on eraldi.",
+        "en": "Enables personal reading history; analytics consent is separate."
+      }
+    },
+    "analytics.enabled": {
+      "label": {
+        "et": "Koondanalüütika nõusolek",
+        "en": "Aggregate analytics consent"
+      },
+      "help": {
+        "et": "Vajab teadlikku nõusolekut; muudab omaniku ühiskasutatavat valikut.",
+        "en": "Requires deliberate consent; changes the owner's shared preference."
+      }
+    },
+    "forecast.notifyChanges": {
+      "label": {
+        "et": "Teavita prognoosi muutusest",
+        "en": "Notify forecast changes"
+      },
+      "help": {
+        "et": "Luba hinnaprognoosi oluliste muutuste teated.",
+        "en": "Enable notifications of significant price-forecast changes."
+      }
+    },
+    "forecast.minChangeCentsKwh": {
+      "label": {
+        "et": "Muutuse piir sentides",
+        "en": "Change threshold in cents"
+      },
+      "help": {
+        "et": "Teatamiseks peavad täidetud olema nii sendi- kui protsendipiir.",
+        "en": "Both the cents and percentage thresholds must be met."
+      }
+    },
+    "forecast.minChangePercent": {
+      "label": {
+        "et": "Muutuse piir protsentides",
+        "en": "Percentage change threshold"
+      },
+      "help": {
+        "et": "Suhteline muutus peab täitma selle piiri koos sendipiiriga.",
+        "en": "Relative change must meet this and the cents threshold."
+      }
+    },
+    "notifications.emailEnabled": {
+      "label": {
+        "et": "Teated e-postiga",
+        "en": "Email alerts"
+      },
+      "help": {
+        "et": "Luba teavituste e-post; edastus vajab seadistatud teenust.",
+        "en": "Enable alert email; delivery needs a configured service."
+      }
+    },
+    "notifications.electricityBelowCents": {
+      "label": {
+        "et": "Odava elektri piir",
+        "en": "Cheap-electricity threshold"
+      },
+      "help": {
+        "et": "Odava hinna teavituspiir; tühi väärtus lülitab selle välja.",
+        "en": "Cheap-price alert threshold; leave empty to disable it."
+      }
+    },
+    "notifications.electricityAboveCents": {
+      "label": {
+        "et": "Kalli elektri piir",
+        "en": "Expensive-electricity threshold"
+      },
+      "help": {
+        "et": "Kalli hinna teavituspiir; tühi väärtus lülitab selle välja.",
+        "en": "High-price alert threshold; leave empty to disable it."
+      }
+    },
+    "notifications.breakingMinImportance": {
+      "label": {
+        "et": "Kiiruudise olulisus",
+        "en": "Breaking-news importance"
+      },
+      "help": {
+        "et": "Minimaalne sündmuse olulisus; tühi väärtus lülitab piiri välja.",
+        "en": "Minimum event importance; leave empty to disable the threshold."
+      }
+    },
+    "notifications.quietHours.from": {
+      "label": {
+        "et": "Vaikse aja algus",
+        "en": "Quiet hours start"
+      },
+      "help": {
+        "et": "Vaikse aja algus asukoha kohalikus ajas.",
+        "en": "Start of quiet hours in the location's time zone."
+      }
+    },
+    "notifications.quietHours.to": {
+      "label": {
+        "et": "Vaikse aja lõpp",
+        "en": "Quiet hours end"
+      },
+      "help": {
+        "et": "Vaikse aja lõpp võib olla järgmisel päeval.",
+        "en": "Quiet hours may end on the following day."
+      }
+    },
+    "notifications.digest.enabled": {
+      "label": {
+        "et": "Hommikukokkuvõte",
+        "en": "Morning digest"
+      },
+      "help": {
+        "et": "Luba ajastatud kokkuvõte valitud kanalis.",
+        "en": "Enable a scheduled digest in the selected channel."
+      }
+    },
+    "notifications.digest.time": {
+      "label": {
+        "et": "Kokkuvõtte kellaaeg",
+        "en": "Digest time"
+      },
+      "help": {
+        "et": "Kokkuvõtte soovitud aeg asukoha kohalikus ajas.",
+        "en": "Preferred digest time in the location's time zone."
+      }
+    },
+    "notifications.digest.channel": {
+      "label": {
+        "et": "Kokkuvõtte kanal",
+        "en": "Digest channel"
+      },
+      "help": {
+        "et": "Väline kanal vajab teenuse saadavust ja eraldi luba.",
+        "en": "External channels need service availability and separate permission."
+      }
+    },
+    "markets.watchlist": {
+      "label": {
+        "et": "Väärtpaberite jälgimisnimekiri",
+        "en": "Stock watchlist"
+      },
+      "help": {
+        "et": "Vali väärtpaberid, mille hindu soovid jälgida.",
+        "en": "Choose the securities whose prices you want to follow."
+      }
+    },
+    "markets.presets": {
+      "label": {
+        "et": "Turgude valmiskogud",
+        "en": "Market presets"
+      },
+      "help": {
+        "et": "Vali eelkoostatud väärtpaberite rühmad.",
+        "en": "Choose prepared groups of securities."
+      }
+    },
+    "markets.showCrypto": {
+      "label": {
+        "et": "Näita krüptovarasid",
+        "en": "Show cryptoassets"
+      },
+      "help": {
+        "et": "Näita krüptovarasid ainult siis, kui andmed on saadaval.",
+        "en": "Show cryptoassets only when data is available."
+      }
+    },
+    "markets.showCommodities": {
+      "label": {
+        "et": "Näita tooraineid",
+        "en": "Show commodities"
+      },
+      "help": {
+        "et": "Näita tooraineandmeid vastavalt allikate saadavusele.",
+        "en": "Show commodity data according to source availability."
+      }
+    },
+    "markets.baseCurrency": {
+      "label": {
+        "et": "Baasvaluuta",
+        "en": "Base currency"
+      },
+      "help": {
+        "et": "Eelistatud valuuta; noteering säilitab oma algse valuuta.",
+        "en": "Preferred currency; quotes retain their original currency."
+      }
+    },
+    "map.layers": {
+      "label": {
+        "et": "Kaardikihid",
+        "en": "Map layers"
+      },
+      "help": {
+        "et": "Vali kaardil vaikimisi nähtavad kihid.",
+        "en": "Choose which map layers are visible by default."
+      }
+    },
+    "map.regionsOfInterest": {
+      "label": {
+        "et": "Huvipiirkonnad",
+        "en": "Regions of interest"
+      },
+      "help": {
+        "et": "Vali piirkonnad, mille sündmusi soovid jälgida.",
+        "en": "Choose regions whose events you want to follow."
+      }
+    },
+    "map.defaultView.bbox": {
+      "label": {
+        "et": "Kaardi piirid",
+        "en": "Map bounds"
+      },
+      "help": {
+        "et": "Järjekord: lääs, lõuna, ida, põhi; koordinaadid kraadides.",
+        "en": "Order: west, south, east, north; coordinates in degrees."
+      }
+    },
+    "map.defaultView.zoom": {
+      "label": {
+        "et": "Kaardi suum",
+        "en": "Map zoom"
+      },
+      "help": {
+        "et": "Suurem väärtus näitab väiksemat piirkonda lähemalt.",
+        "en": "A larger value shows a smaller area in more detail."
+      }
+    },
+    "transport.favouriteStops": {
+      "label": {
+        "et": "Lemmikpeatused",
+        "en": "Favourite stops"
+      },
+      "help": {
+        "et": "Lisa peatused, mille väljumisi soovid kiirelt näha.",
+        "en": "Add stops whose departures you want to see quickly."
+      }
+    },
+    "location.homeAddress": {
+      "label": { "et": "Salvestatud koduaadress", "en": "Saved home address" },
+      "help": {
+        "et": "Aadress salvestatakse ainult sinu nõusolekul. Peatuste leidmiseks ei pea aadressi säilitama.",
+        "en": "The address is stored only with your consent. Finding nearby stops does not require retaining it."
+      }
+    },
+    "location.addressStorageConsent": {
+      "label": { "et": "Luba aadressi salvestamine", "en": "Allow address storage" },
+      "help": {
+        "et": "Nõusoleku eemaldamine kustutab salvestatud aadressi; lemmikpeatused jäävad alles.",
+        "en": "Withdrawing consent clears the saved address and retains favourite stops."
+      }
+    },
+    "location.cityId": {
+      "label": {
+        "et": "Linn",
+        "en": "City"
+      },
+      "help": {
+        "et": "Ilma ja kohaliku info vaikimisi linn.",
+        "en": "Default city for weather and local information."
+      }
+    },
+    "location.lat": {
+      "label": {
+        "et": "Laiuskraad",
+        "en": "Latitude"
+      },
+      "help": {
+        "et": "Käsitsi valitud asukoha laiuskraad.",
+        "en": "Latitude of the manually selected location."
+      }
+    },
+    "location.lon": {
+      "label": {
+        "et": "Pikkuskraad",
+        "en": "Longitude"
+      },
+      "help": {
+        "et": "Käsitsi valitud asukoha pikkuskraad.",
+        "en": "Longitude of the manually selected location."
+      }
+    },
+    "location.timezone": {
+      "label": {
+        "et": "Ajavöönd",
+        "en": "Time zone"
+      },
+      "help": {
+        "et": "Määrab päeva alguse ja vaiksete tundide kohaliku aja.",
+        "en": "Sets local day boundaries and quiet-hour times."
+      }
+    },
+    "location.useGeolocation": {
+      "label": {
+        "et": "Kasuta seadme asukohta",
+        "en": "Use device location"
+      },
+      "help": {
+        "et": "Brauser küsib asukohale juurdepääsuks eraldi luba.",
+        "en": "Your browser asks separate permission to access your location."
+      }
+    },
+    "features.enabled": {
+      "label": {
+        "et": "Nähtavad paneelid",
+        "en": "Visible panels"
+      },
+      "help": {
+        "et": "Vali töölaual nähtavad paneelid ja nende järjekord.",
+        "en": "Choose dashboard panels and their order."
+      }
+    },
+    "features.hidden": {
+      "label": {
+        "et": "Peidetud paneelid",
+        "en": "Hidden panels"
+      },
+      "help": {
+        "et": "Paneel ei saa olla korraga nähtav ja peidetud.",
+        "en": "A panel cannot be both visible and hidden."
+      }
+    },
+    "news.regionBalance": {
+      "label": {
+        "et": "Eesti ja maailma tasakaal",
+        "en": "Estonia–world balance"
+      },
+      "help": {
+        "et": "0 valib Eesti allikad, 100 maailma allikad.",
+        "en": "0 selects Estonian sources; 100 selects world sources."
+      }
+    },
+    "news.categories": {
+      "label": {
+        "et": "Uudiste teemad",
+        "en": "News topics"
+      },
+      "help": {
+        "et": "Tühi valik jätab kõik teemad lubatuks.",
+        "en": "An empty selection allows all topics."
+      }
+    },
+    "news.sources": {
+      "label": {
+        "et": "Uudiste allikad",
+        "en": "News sources"
+      },
+      "help": {
+        "et": "Vali väljaanded, mille uudiseid soovid lugeda.",
+        "en": "Choose the outlets whose news you want to read."
+      }
+    },
+    "news.languages": {
+      "label": {
+        "et": "Allikate keeled",
+        "en": "Source languages"
+      },
+      "help": {
+        "et": "Filtreerib allika algkeelt, mitte tõlke keelt.",
+        "en": "Filters the source language, not the translation language."
+      }
+    },
+    "news.mutedKeywords": {
+      "label": {
+        "et": "Peidetud märksõnad",
+        "en": "Muted keywords"
+      },
+      "help": {
+        "et": "Vähenda nende märksõnadega lugude nähtavust.",
+        "en": "Reduce visibility of stories matching these keywords."
+      }
+    },
+    "news.mutedSources": {
+      "label": {
+        "et": "Peidetud allikad",
+        "en": "Muted sources"
+      },
+      "help": {
+        "et": "Jäta valitud väljaannete lood isiklikust voost välja.",
+        "en": "Exclude selected outlets from the personal feed."
+      }
+    },
+    "news.mutedCategories": {
+      "label": {
+        "et": "Peidetud teemad",
+        "en": "Muted topics"
+      },
+      "help": {
+        "et": "Jäta valitud teemad isiklikust voost välja.",
+        "en": "Exclude selected topics from the personal feed."
+      }
+    },
+    "energy.operator": {
+      "label": {
+        "et": "Võrguettevõtja",
+        "en": "Network operator"
+      },
+      "help": {
+        "et": "Vali oma arvel märgitud võrguettevõtja.",
+        "en": "Choose the network operator shown on your bill."
+      }
+    },
+    "energy.package": {
+      "label": {
+        "et": "Võrgupakett",
+        "en": "Network package"
+      },
+      "help": {
+        "et": "Pakett peab kuuluma valitud võrguettevõtjale.",
+        "en": "The package must belong to the selected operator."
+      }
+    },
+    "energy.fuseAmps": {
+      "label": {
+        "et": "Peakaitsme suurus",
+        "en": "Main fuse size"
+      },
+      "help": {
+        "et": "Arvel olev peakaitse määrab paketi kuutasu.",
+        "en": "The billed main fuse affects the monthly network fee."
+      }
+    },
+    "energy.phaseCount": {
+      "label": {
+        "et": "Faaside arv",
+        "en": "Number of phases"
+      },
+      "help": {
+        "et": "Vali liitumise ühe- või kolmefaasiline ühendus.",
+        "en": "Choose the connection's single or three phases."
+      }
+    },
+    "energy.contract": {
+      "label": {
+        "et": "Elektrileping",
+        "en": "Electricity contract"
+      },
+      "help": {
+        "et": "Börsileping kasutab turuhinda; fikseeritud leping sinu hinda.",
+        "en": "Spot uses market prices; fixed uses your contracted price."
+      }
+    },
+    "energy.sellerMarginCentsKwh": {
+      "label": {
+        "et": "Müüja marginaal",
+        "en": "Seller margin"
+      },
+      "help": {
+        "et": "Müüja juurdehindlus sentides kWh kohta ilma käibemaksuta.",
+        "en": "Seller margin in cents per kWh excluding VAT."
+      }
+    },
+    "energy.fixedPriceCentsKwh": {
+      "label": {
+        "et": "Fikseeritud energiahind",
+        "en": "Fixed energy price"
+      },
+      "help": {
+        "et": "Vajalik fikseeritud lepingule; hind on ilma käibemaksuta.",
+        "en": "Required for a fixed contract; price excludes VAT."
+      }
+    },
+    "energy.monthlyConsumptionKwh": {
+      "label": {
+        "et": "Kuu tarbimine",
+        "en": "Monthly consumption"
+      },
+      "help": {
+        "et": "Kasuta hinnangu jaoks oma eeldatavat kuu tarbimist.",
+        "en": "Use expected monthly consumption for bill estimates."
+      }
+    },
+    "energy.showVat": {
+      "label": {
+        "et": "Näita käibemaksu",
+        "en": "Show VAT"
+      },
+      "help": {
+        "et": "Lõpphinnad sisaldavad alati käibemaksu.",
+        "en": "Final prices always include VAT."
+      }
+    },
+    "energy.paysForElectricity": {
+      "label": {
+        "et": "Elektrikulud on minu kanda",
+        "en": "I pay for electricity"
+      },
+      "help": {
+        "et": "Kohanda elektrikulude valikute nähtavust.",
+        "en": "Adjust visibility of electricity-cost options."
+      }
+    }
+  }
+}

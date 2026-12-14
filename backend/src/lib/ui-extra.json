@@ -1,0 +1,28 @@
+{
+  "special": {
+    "section.selfTrade": {
+      "et": "Kaubavahetus Eestiga ei kohaldu Eesti enda kohta.",
+      "en": "Trade with Estonia is not applicable to Estonia."
+    },
+    "section.noCapital": {
+      "et": "Sellel riigil puudub pealinna ilma asukoht.",
+      "en": "This country has no capital-weather location."
+    },
+    "section.signInDigest": {
+      "et": "Hommikukokkuvõtte nägemiseks logi sisse.",
+      "en": "Sign in to see your morning digest."
+    },
+    "section.noObservation": {
+      "et": "Selle jaotise kohta pole andmeid.",
+      "en": "No observation is available for this section."
+    },
+    "section.schemaError": {
+      "et": "Serveri vastus oli ootamatu.",
+      "en": "Unexpected response from the server."
+    },
+    "section.disabled": {
+      "et": "See funktsioon on välja lülitatud.",
+      "en": "This feature is disabled."
+    }
+  }
+}

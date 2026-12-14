@@ -1,0 +1,140 @@
+{
+  "input": {
+    "version": "7.2.5",
+    "channel": "stable",
+    "title": {
+      "et": "Mis on uut",
+      "en": "What's new"
+    },
+    "notes": {
+      "et": ["Uuenduse järel saab lugeda lühikesi muudatusteateid."],
+      "en": ["Read short release notes after an update."]
+    },
+    "publishedAt": "2026-12-03T08:00:00.000Z"
+  },
+  "release": {
+    "version": "7.2.5",
+    "channel": "stable",
+    "title": {
+      "et": "Mis on uut",
+      "en": "What's new"
+    },
+    "notes": {
+      "et": ["Uuenduse järel saab lugeda lühikesi muudatusteateid."],
+      "en": ["Read short release notes after an update."]
+    },
+    "publishedAt": "2026-12-03T08:00:00.000Z",
+    "id": "fixture-release-notes-725"
+  },
+  "list": {
+    "releases": [
+      {
+        "version": "7.2.5",
+        "channel": "stable",
+        "title": {
+          "et": "Mis on uut",
+          "en": "What's new"
+        },
+        "notes": {
+          "et": ["Uuenduse järel saab lugeda lühikesi muudatusteateid."],
+          "en": ["Read short release notes after an update."]
+        },
+        "publishedAt": "2026-12-03T08:00:00.000Z",
+        "id": "fixture-release-notes-725"
+      }
+    ],
+    "nextCursor": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "created": {
+    "release": {
+      "version": "7.2.5",
+      "channel": "stable",
+      "title": {
+        "et": "Mis on uut",
+        "en": "What's new"
+      },
+      "notes": {
+        "et": ["Uuenduse järel saab lugeda lühikesi muudatusteateid."],
+        "en": ["Read short release notes after an update."]
+      },
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "id": "fixture-release-notes-725"
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "device": {
+    "releases": [
+      {
+        "version": "7.2.5",
+        "channel": "stable",
+        "title": {
+          "et": "Mis on uut",
+          "en": "What's new"
+        },
+        "notes": {
+          "et": ["Uuenduse järel saab lugeda lühikesi muudatusteateid."],
+          "en": ["Read short release notes after an update."]
+        },
+        "publishedAt": "2026-12-03T08:00:00.000Z",
+        "id": "fixture-release-notes-725"
+      }
+    ],
+    "version": "7.2.5",
+    "channel": "stable",
+    "generation": 1,
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "seen": {
+    "version": "7.2.5",
+    "channel": "stable"
+  },
+  "emptyDevice": {
+    "releases": [],
+    "version": "7.2.5",
+    "channel": "stable",
+    "generation": 1,
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "local": {
+    "releases": [
+      {
+        "version": "7.2.5",
+        "channel": "stable",
+        "title": {
+          "et": "Mis on uut",
+          "en": "What's new"
+        },
+        "notes": {
+          "et": ["Uuenduse järel saab lugeda lühikesi muudatusteateid."],
+          "en": ["Read short release notes after an update."]
+        },
+        "publishedAt": "2026-12-03T08:00:00.000Z",
+        "id": "fixture-release-notes-725"
+      }
+    ],
+    "version": "7.2.5",
+    "generation": 1,
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "localBlocked": {
+    "releases": [],
+    "version": "7.2.5",
+    "generation": 1,
+    "available": false,
+    "reason": "UPDATE_NOT_CONFIRMED",
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  }
+}

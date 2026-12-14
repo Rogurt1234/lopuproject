@@ -1,0 +1,7 @@
+{
+  "source": "https://raw.githubusercontent.com/unicode-org/cldr/main/common/supplemental/windowsZones.xml",
+  "checkedAt": "2026-12-01T09:12:41.364Z",
+  "sha256": "5f902f94106a396cb7774f0b0e1ca4dfecb686494045350c0b4935d378e3913b",
+  "license": "Unicode-3.0",
+  "entries": 142
+}

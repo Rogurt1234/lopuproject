@@ -1,0 +1,9 @@
+{
+  "missingKeyReason": {
+    "sourceId": "aisstream",
+    "code": "KEY_NOT_CONFIGURED",
+    "message_et": "Selle andmeallika API võti on seadistamata.",
+    "message_en": "An API key has not been configured for this source."
+  },
+  "availableReasons": []
+}

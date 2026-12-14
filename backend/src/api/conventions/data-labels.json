@@ -1,0 +1,452 @@
+{
+  "version": 27,
+  "operations": {
+    "GET /onboarding/drafts/:id/preview": [
+      { "pointer": "/properties/weather/properties/current", "kind": "weather" },
+      { "pointer": "/properties/weather/properties/hourly/items", "kind": "weather" },
+      { "pointer": "/properties/weather/properties/daily/items", "kind": "weather" }
+    ],
+    "GET /admin/feature-flags/catalog": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /calendar/holidays": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /electricity/forecast/summary": [
+      {
+        "pointer": "/properties/days/items",
+        "kind": "outlook"
+      }
+    ],
+    "GET /devices/:id/feed": [
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/commodities/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/content/properties/forecast/properties/days/items",
+        "kind": "outlook"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/content/properties/weather/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/content/properties/weather/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/content/properties/weather/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/days/items",
+        "kind": "outlook"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/grid/properties/mix/items",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/macro/properties/indicators/items",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/sections/properties/forecast/properties/data/properties/days/items",
+        "kind": "outlook"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/sections/properties/weather/properties/data/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/sections/properties/weather/properties/data/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/scenes/items/properties/data/properties/sections/properties/weather/properties/data/properties/hourly/items",
+        "kind": "weather"
+      }
+    ],
+    "POST /onboarding/preview": [
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/weather/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/weather/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/weather/properties/hourly/items",
+        "kind": "weather"
+      }
+    ],
+    "GET /catalog/features": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["description", "name"]
+      },
+      {
+        "pointer": "/properties/items/items/properties/sample/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/items/items/properties/sample/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/items/items/properties/sample/properties/forecast/properties/days/items",
+        "kind": "outlook"
+      },
+      {
+        "pointer": "/properties/items/items/properties/sample/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/items/items/properties/sample/properties/weather/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/items/items/properties/sample/properties/weather/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/items/items/properties/sample/properties/weather/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/digest/properties/data/properties/forecast/properties/days/items",
+        "kind": "outlook"
+      },
+      {
+        "pointer": "/properties/sections/properties/digest/properties/data/properties/weather/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/digest/properties/data/properties/weather/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/digest/properties/data/properties/weather/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/hourly/items",
+        "kind": "weather"
+      }
+    ],
+    "GET /catalog/news": [
+      {
+        "pointer": "/properties/categories/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /catalog/markets/presets": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /catalog/energy": [
+      {
+        "pointer": "/properties/components/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/operators/properties/items/items",
+        "kind": "labels",
+        "fields": ["billHint"]
+      }
+    ],
+    "GET /catalog/map": [
+      {
+        "pointer": "/properties/layers/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/layers/properties/items/items/properties/unavailableReasons/items",
+        "kind": "labels",
+        "fields": ["message"]
+      },
+      {
+        "pointer": "/properties/presets/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /presets": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /chokepoints": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /electricity/tariffs": [
+      {
+        "pointer": "/properties/components/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "POST /admin/tariffs/components": [
+      {
+        "pointer": "/properties/component",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /layers": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/items/items/properties/unavailableReasons/items",
+        "kind": "labels",
+        "fields": ["message"]
+      }
+    ],
+    "GET /layers/:id": [
+      {
+        "pointer": "/properties/unavailableReasons/items",
+        "kind": "labels",
+        "fields": ["message"]
+      }
+    ],
+    "GET /baltic/grid": [
+      {
+        "pointer": "/properties/mix/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /baltic/ships": [
+      {
+        "pointer": "/properties/byType/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /countries/:iso2": [
+      {
+        "pointer": "",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/indicators/properties/items/items",
+        "kind": "country-indicator"
+      },
+      {
+        "pointer": "/properties/layers/properties/unavailableReasons/items",
+        "kind": "labels",
+        "fields": ["message"]
+      },
+      {
+        "pointer": "/properties/profile",
+        "kind": "country-profile"
+      },
+      {
+        "pointer": "/properties/sections/properties/indicators/properties/data/properties/items/items",
+        "kind": "country-indicator"
+      },
+      {
+        "pointer": "/properties/sections/properties/layers/properties/data/properties/unavailableReasons/items",
+        "kind": "labels",
+        "fields": ["message"]
+      },
+      {
+        "pointer": "/properties/sections/properties/profile/properties/data",
+        "kind": "country-profile"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data",
+        "kind": "labels",
+        "fields": ["description"]
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/weather",
+        "kind": "labels",
+        "fields": ["description"]
+      },
+      {
+        "pointer": "/properties/weather",
+        "kind": "weather"
+      }
+    ],
+    "GET /signals/commodities": [
+      {
+        "pointer": "/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /signals/macro": [
+      {
+        "pointer": "/properties/indicators/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /dashboard": [
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/hourly/items",
+        "kind": "weather"
+      }
+    ],
+    "GET /search": [
+      {
+        "pointer": "/properties/groups/properties/countries/properties/items/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ],
+    "GET /weather": [
+      {
+        "pointer": "/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/hourly/items",
+        "kind": "weather"
+      }
+    ],
+    "GET /weather/compare": [
+      {
+        "pointer": "/properties/cities/items/properties/current",
+        "kind": "weather"
+      }
+    ],
+    "GET /me/digest/today": [
+      {
+        "pointer": "/properties/content/properties/forecast/properties/days/items",
+        "kind": "outlook"
+      },
+      {
+        "pointer": "/properties/content/properties/weather/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/content/properties/weather/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/content/properties/weather/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/forecast/properties/data/properties/days/items",
+        "kind": "outlook"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/hourly/items",
+        "kind": "weather"
+      }
+    ],
+    "GET /screen": [
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/current",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/hourly/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/weather/properties/data/properties/daily/items",
+        "kind": "weather"
+      },
+      {
+        "pointer": "/properties/sections/properties/signals/properties/data/properties/macro/items",
+        "kind": "labels",
+        "fields": ["name"]
+      },
+      {
+        "pointer": "/properties/sections/properties/signals/properties/data/properties/commodities/items",
+        "kind": "labels",
+        "fields": ["name"]
+      }
+    ]
+  }
+}

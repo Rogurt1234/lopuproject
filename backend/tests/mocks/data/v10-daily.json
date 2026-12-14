@@ -1,0 +1,72 @@
+{
+  "stops": [
+    {
+      "id": "gtfs:fixture-tartu",
+      "name": "Kaubamaja",
+      "lat": 58.3763,
+      "lon": 26.729,
+      "code": "101"
+    },
+    { "id": "gtfs:fixture-parnu", "name": "Teater", "lat": 58.386, "lon": 24.498, "code": "201" },
+    {
+      "id": "gtfs:fixture-virtsu",
+      "name": "Virtsu sadam",
+      "lat": 58.57,
+      "lon": 23.51,
+      "code": "301"
+    }
+  ],
+  "airport": [
+    {
+      "id": "fixture-flight",
+      "number": "AY1012",
+      "airline": "Finnair",
+      "destination": "Helsinki",
+      "scheduledAt": "2026-12-01T10:55:00.000Z",
+      "estimatedAt": null,
+      "status": "Scheduled"
+    }
+  ],
+  "roads": {
+    "weather": [
+      {
+        "id": "fixture-road-weather",
+        "name": "Tallinn",
+        "lat": 59.42,
+        "lon": 24.75,
+        "airTempC": -1,
+        "roadTempC": -2,
+        "surface": "ICE",
+        "observedAt": "2026-12-01T10:00:00.000Z"
+      }
+    ],
+    "warnings": [],
+    "iceRoads": [
+      {
+        "id": "fixture-ice",
+        "description": "Closed",
+        "open": false,
+        "maxWeightTonnes": null,
+        "updatedAt": null
+      }
+    ]
+  },
+  "radar": {
+    "generated": 1796119200,
+    "host": "https://tilecache.rainviewer.com",
+    "radar": { "past": [{ "time": 1796119200, "path": "/v2/radar/fixture" }] }
+  },
+  "radarTile": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIHWP4z8DwHwAFgAI/ScLttAAAAABJRU5ErkJggg==",
+  "kp": {
+    "current": { "time": "2026-12-01T10:00:00.000Z", "kp": 5.33 },
+    "forecast": [{ "time": "2026-12-01T12:00:00.000Z", "kp": 5, "kind": "predicted" }]
+  },
+  "air": {
+    "pm25": 5,
+    "pm10": 9,
+    "europeanAqi": 18,
+    "alderPollen": 0,
+    "birchPollen": 0,
+    "grassPollen": 0
+  }
+}

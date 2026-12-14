@@ -1,0 +1,105 @@
+{
+  "deviceHeaders": { "X-Hommik-Generation": "1" },
+  "input": {
+    "requestId": "f7da7a90-2035-491f-a89a-a32bd3f76695",
+    "itemType": "article",
+    "itemId": "fixture-err-et-0",
+    "issue": "category",
+    "comment": "See lugu käsitleb teadust.",
+    "context": {
+      "title": "Teadlased esitlesid uut uuringut",
+      "sourceId": "err-et",
+      "expectedCategory": "science",
+      "expectedCountry": null,
+      "expectedPriceCentsKwh": null
+    }
+  },
+  "labelInput": {
+    "articleId": "fixture-err-et-0",
+    "correction": {
+      "kind": "category",
+      "category": "science"
+    }
+  },
+  "submission": {
+    "feedback": {
+      "id": "fixture-feedback-submission",
+      "reporterKind": "user",
+      "itemType": "article",
+      "itemId": "fixture-err-et-0",
+      "issue": "category",
+      "comment": "See lugu käsitleb teadust.",
+      "context": {
+        "title": "Teadlased esitlesid uut uuringut",
+        "sourceId": "err-et",
+        "expectedCategory": "science",
+        "expectedCountry": null,
+        "expectedPriceCentsKwh": null
+      },
+      "status": "open",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "deviceSubmission": {
+    "feedback": {
+      "id": "fixture-feedback-device",
+      "reporterKind": "device",
+      "itemType": "weather",
+      "itemId": "tallinn",
+      "issue": "other",
+      "comment": "Ilm vajab kontrollimist.",
+      "context": {
+        "title": null,
+        "sourceId": null,
+        "expectedCategory": null,
+        "expectedCountry": null,
+        "expectedPriceCentsKwh": null
+      },
+      "status": "open",
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "mine": {
+    "items": [],
+    "nextCursor": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "labelled": {
+    "example": {
+      "id": "fixture-classifier-example",
+      "feedbackId": "fixture-feedback-submission",
+      "articleId": "fixture-err-et-0",
+      "kind": "category",
+      "category": "science",
+      "countryIso2": null,
+      "location": null,
+      "language": "et",
+      "contentHash": "f1f79aa655a41b15f8d7ba57746d6faef29dd36b20481f9b5f9e3ad5b0ac9d23",
+      "title": "Teadlased esitlesid uut uuringut",
+      "summary": "Uurimisrühm avaldas oma töö tulemused.",
+      "current": true,
+      "createdAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "cleared": {
+    "example": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "examples": {
+    "examples": [],
+    "nextCursor": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  }
+}

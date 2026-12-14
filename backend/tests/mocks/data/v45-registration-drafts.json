@@ -1,0 +1,58 @@
+{
+  "created": {
+    "draftId": "5f42df47-0c55-43c6-8a17-6d3d8b210533",
+    "draftToken": "0ca65d59c48ef87d3617bf9099726995272fadd627e6d1bc45d746b9930d551f"
+  },
+  "step": { "action": "completed", "data": { "cityId": "tartu" } },
+  "status": {
+    "step": "location",
+    "status": "completed",
+    "revision": 1,
+    "updatedAt": "2026-12-08T17:00:00.000Z"
+  },
+  "preview": {
+    "layout": "portrait",
+    "revision": 1,
+    "city": { "id": "tartu", "name": "Tartu", "lat": 58.378, "lon": 26.729 },
+    "theme": "system",
+    "weather": {
+      "current": {
+        "tempC": -2,
+        "feelsLikeC": -6,
+        "windMs": 5,
+        "windDir": 315,
+        "precipMm": 0.1,
+        "code": 71
+      },
+      "hourly": [{ "time": "2026-12-08T17:00:00.000Z", "tempC": -2, "precipProb": 38, "code": 71 }],
+      "daily": [
+        {
+          "date": "2026-12-08",
+          "minC": -5,
+          "maxC": 0,
+          "precipMm": 1.4,
+          "code": 71,
+          "sunrise": "2026-12-08T06:55:00.000Z",
+          "sunset": "2026-12-08T13:22:00.000Z"
+        }
+      ]
+    },
+    "electricity": null,
+    "departures": null,
+    "agenda": [],
+    "news": [],
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "stale": true
+  },
+  "calendar": {
+    "url": "https://calendar.example/private/example.ics",
+    "name": "Pere",
+    "wallPrivacy": "title_only"
+  },
+  "next": { "action": "connect_display", "path": "/alusta" },
+  "funnel": {
+    "steps": [
+      { "step": "location", "started": 4, "completed": 3, "skipped": 1, "totalDurationMs": 60000 }
+    ]
+  }
+}

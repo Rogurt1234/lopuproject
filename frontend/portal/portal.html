@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="et" data-screen="%HOMMIK_SCREEN%">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Hommik · WiFi</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="bar">
+  <p class="brand"><b>Hommik</b> · <span id="screen-name" data-i18n="screen"></span></p>
+  <button type="button" id="lang" class="quiet small" lang="en">English</button>
+</header>
+<main>
+  <section id="view-list" aria-labelledby="list-title">
+    <p class="step" data-i18n="step"></p>
+    <h1 id="list-title" data-i18n="listTitle"></h1>
+    <p class="lead" data-i18n="listLead"></p>
+    <p id="list-error" class="error" role="alert" hidden></p>
+    <p id="list-status" class="status" role="status" aria-live="polite"></p>
+    <ul id="networks" class="networks"></ul>
+    <div class="row">
+      <button type="button" id="refresh" class="quiet" data-i18n="refresh"></button>
+      <button type="button" id="hidden" class="quiet" data-i18n="hidden"></button>
+    </div>
+  </section>
+
+  <section id="view-join" aria-labelledby="join-title" hidden>
+    <button type="button" id="back" class="link" data-i18n="back"></button>
+    <h1 id="join-title"></h1>
+    <p id="join-error" class="error" role="alert" hidden></p>
+    <form id="join" novalidate>
+      <div id="ssid-field" class="field" hidden>
+        <label for="ssid" data-i18n="ssidLabel"></label>
+        <input id="ssid" name="ssid" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="32">
+      </div>
+      <div id="password-field" class="field">
+        <label for="password" data-i18n="passwordLabel"></label>
+        <div class="password">
+          <input id="password" name="password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" maxlength="64">
+          <button type="button" id="show" class="quiet small" aria-controls="password" aria-pressed="false" data-i18n="show"></button>
+        </div>
+        <p id="password-hint" class="hint" data-i18n="passwordHint"></p>
+      </div>
+      <button type="submit" id="connect" class="primary" data-i18n="connect"></button>
+    </form>
+  </section>
+
+  <section id="view-progress" aria-labelledby="progress-title" hidden>
+    <h1 id="progress-title"></h1>
+    <p id="progress-lead" class="lead" role="status" aria-live="polite"></p>
+    <ol class="stages">
+      <li data-i18n="stage1"></li>
+      <li data-i18n="stage2"></li>
+      <li data-i18n="stage3"></li>
+    </ol>
+  </section>
+
+  <section id="view-done" aria-labelledby="done-title" hidden>
+    <h1 id="done-title" data-i18n="doneTitle"></h1>
+    <p class="lead" data-i18n="doneLead"></p>
+    <p class="hint" data-i18n="doneNote"></p>
+  </section>
+</main>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

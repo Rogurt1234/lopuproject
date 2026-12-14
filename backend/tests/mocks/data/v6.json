@@ -1,0 +1,299 @@
+{
+  "onboarding": {
+    "status": "pending",
+    "currentStep": "location",
+    "completedSteps": [],
+    "skippedSteps": [],
+    "shouldPrompt": true
+  },
+  "preferences": {
+    "version": 6,
+    "location": {
+      "cityId": "tallinn",
+      "lat": 59.437,
+      "lon": 24.7536,
+      "timezone": "Europe/Tallinn",
+      "useGeolocation": false
+    },
+    "features": {
+      "enabled": ["news", "weather", "electricity", "markets", "currency"],
+      "hidden": ["map", "baltic", "signals", "transport", "digest"]
+    },
+    "news": {
+      "regionBalance": 50,
+      "categories": [],
+      "sources": ["err-et", "err-en", "bbc"],
+      "languages": ["et", "en"],
+      "mutedKeywords": [],
+      "mutedSources": [],
+      "mutedCategories": []
+    },
+    "energy": {
+      "operator": "elektrilevi",
+      "package": "vork-2",
+      "fuseAmps": 25,
+      "phaseCount": 3,
+      "contract": "spot",
+      "sellerMarginCentsKwh": 0,
+      "fixedPriceCentsKwh": null,
+      "monthlyConsumptionKwh": 250,
+      "showVat": true,
+      "paysForElectricity": true
+    },
+    "markets": {
+      "watchlist": ["TAL1T", "AAPL"],
+      "presets": [],
+      "showCrypto": false,
+      "showCommodities": false,
+      "baseCurrency": "EUR"
+    },
+    "map": {
+      "layers": ["news-events", "earthquakes", "natural"],
+      "regionsOfInterest": ["baltic"],
+      "defaultView": {
+        "bbox": [9, 53, 32, 66],
+        "zoom": 5
+      }
+    },
+    "transport": {
+      "favouriteStops": []
+    },
+    "notifications": {
+      "emailEnabled": false,
+      "electricityBelowCents": null,
+      "electricityAboveCents": null,
+      "breakingMinImportance": null,
+      "quietHours": {
+        "from": "23:00",
+        "to": "07:00"
+      },
+      "digest": {
+        "enabled": false,
+        "time": "07:00",
+        "channel": "in-app"
+      }
+    },
+    "display": {
+      "language": "et",
+      "theme": "system",
+      "density": "comfortable",
+      "reducedMotion": "system",
+      "narrationVoice": null
+    },
+    "readingHistoryEnabled": true,
+    "digestEmailEnabled": false,
+    "city": {
+      "id": "tallinn",
+      "name": "Tallinn",
+      "lat": 59.437,
+      "lon": 24.7536
+    },
+    "sources": ["err-et", "err-en", "bbc"],
+    "topics": [],
+    "watchlist": ["TAL1T", "AAPL"],
+    "layout": ["news", "weather", "electricity", "markets", "currency"],
+    "language": "et"
+  },
+  "user": {
+    "id": "fixture-onboarding-user",
+    "email": "onboarding@hommik.example",
+    "displayName": "Demo reader",
+    "emailVerified": false,
+    "onboardingStatus": "pending",
+    "onboardingCompletedAt": null,
+    "onboardingSkippedAt": null
+  },
+  "accepted": {
+    "accepted": true
+  },
+  "reset": {
+    "reset": true
+  },
+  "features": {
+    "features": [
+      {
+        "id": "electricity",
+        "name_et": "Elektri lõpphind",
+        "name_en": "Final electricity price",
+        "description_et": "Börs, võrk ja maksud ühes hinnas.",
+        "description_en": "Energy, network and taxes in one price.",
+        "requirements": ["energy-package"],
+        "sample": null
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "news": {
+    "categories": [
+      {
+        "id": "world",
+        "name_et": "Maailm",
+        "name_en": "World"
+      }
+    ],
+    "sources": [
+      {
+        "id": "err-et",
+        "name": "ERR Uudised",
+        "region": "ee",
+        "language": "et",
+        "initials": "ER",
+        "logoUrl": null,
+        "articlesPerDay": 42
+      }
+    ],
+    "suggestedMutedTopics": [
+      {
+        "keyword": "demo",
+        "count": 8
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "marketPresets": {
+    "presets": [
+      {
+        "id": "tallinn",
+        "name_et": "Tallinna börs",
+        "name_en": "Tallinn exchange",
+        "symbols": ["TAL1T", "LHV1T", "EEG1T"]
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "nearest": {
+    "city": {
+      "id": "tallinn",
+      "name": "Tallinn",
+      "lat": 59.437,
+      "lon": 24.7536
+    },
+    "timezone": "Europe/Tallinn",
+    "distanceKm": 1.2,
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "preview": {
+    "news": {
+      "items": [],
+      "available": true
+    },
+    "weather": null,
+    "electricity": null,
+    "markets": null,
+    "enabled": ["news", "weather", "electricity", "markets", "currency"],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false,
+    "cacheOnly": true
+  },
+  "export": {
+    "exportedAt": "2026-11-30T10:00:00Z",
+    "savedArticles": [],
+    "history": [],
+    "holdings": [],
+    "alerts": [],
+    "notifications": [],
+    "engagement": [],
+    "devices": [],
+    "user": {
+      "id": "fixture-onboarding-user",
+      "email": "onboarding@hommik.example",
+      "displayName": "Demo reader",
+      "emailVerified": false,
+      "onboardingStatus": "pending",
+      "onboardingCompletedAt": null,
+      "onboardingSkippedAt": null
+    },
+    "preferences": {
+      "version": 6,
+      "location": {
+        "cityId": "tallinn",
+        "lat": 59.437,
+        "lon": 24.7536,
+        "timezone": "Europe/Tallinn",
+        "useGeolocation": false
+      },
+      "features": {
+        "enabled": ["news", "weather", "electricity", "markets", "currency"],
+        "hidden": ["map", "baltic", "signals", "transport", "digest"]
+      },
+      "news": {
+        "regionBalance": 50,
+        "categories": [],
+        "sources": ["err-et", "err-en", "bbc"],
+        "languages": ["et", "en"],
+        "mutedKeywords": [],
+        "mutedSources": [],
+        "mutedCategories": []
+      },
+      "energy": {
+        "operator": "elektrilevi",
+        "package": "vork-2",
+        "fuseAmps": 25,
+        "phaseCount": 3,
+        "contract": "spot",
+        "sellerMarginCentsKwh": 0,
+        "fixedPriceCentsKwh": null,
+        "monthlyConsumptionKwh": 250,
+        "showVat": true,
+        "paysForElectricity": true
+      },
+      "markets": {
+        "watchlist": ["TAL1T", "AAPL"],
+        "presets": [],
+        "showCrypto": false,
+        "showCommodities": false,
+        "baseCurrency": "EUR"
+      },
+      "map": {
+        "layers": ["news-events", "earthquakes", "natural"],
+        "regionsOfInterest": ["baltic"],
+        "defaultView": {
+          "bbox": [9, 53, 32, 66],
+          "zoom": 5
+        }
+      },
+      "transport": {
+        "favouriteStops": []
+      },
+      "notifications": {
+        "emailEnabled": false,
+        "electricityBelowCents": null,
+        "electricityAboveCents": null,
+        "breakingMinImportance": null,
+        "quietHours": {
+          "from": "23:00",
+          "to": "07:00"
+        },
+        "digest": {
+          "enabled": false,
+          "time": "07:00",
+          "channel": "in-app"
+        }
+      },
+      "display": {
+        "language": "et",
+        "theme": "system",
+        "density": "comfortable",
+        "reducedMotion": "system",
+        "narrationVoice": null
+      },
+      "readingHistoryEnabled": true,
+      "digestEmailEnabled": false,
+      "city": {
+        "id": "tallinn",
+        "name": "Tallinn",
+        "lat": 59.437,
+        "lon": 24.7536
+      },
+      "sources": ["err-et", "err-en", "bbc"],
+      "topics": [],
+      "watchlist": ["TAL1T", "AAPL"],
+      "layout": ["news", "weather", "electricity", "markets", "currency"],
+      "language": "et"
+    }
+  }
+}

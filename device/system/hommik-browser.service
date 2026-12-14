@@ -1,0 +1,15 @@
+[Unit]
+Description=Hommik Chromium touchscreen kiosk
+After=hommik-agent.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/local/libexec/hommik-browser
+Restart=always
+RestartSec=2
+KillMode=mixed
+TimeoutStopSec=10
+UMask=0077
+
+[Install]
+WantedBy=default.target

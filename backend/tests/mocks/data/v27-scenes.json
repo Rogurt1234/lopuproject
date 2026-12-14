@@ -1,0 +1,297 @@
+{
+  "native": {
+    "deviceId": "example",
+    "generation": 0,
+    "planId": "example",
+    "scenes": [
+      {
+        "id": "scene-digest-example",
+        "type": "digest",
+        "durationSec": 20,
+        "createdAt": "2026-12-04T05:30:00.000Z",
+        "expiresAt": "2026-12-04T05:40:00.000Z",
+        "majorUpdate": false,
+        "articleIds": [],
+        "data": {
+          "sections": {
+            "stories": {
+              "status": "ok",
+              "data": null
+            },
+            "weather": {
+              "status": "ok",
+              "data": null
+            },
+            "electricity": {
+              "status": "ok",
+              "data": {
+                "hours": 3,
+                "from": "2026-12-04T00:00:00.000Z",
+                "to": "2026-12-04T03:00:00.000Z",
+                "avgPrice": 100,
+                "avgPriceEurMwh": 100,
+                "avgPriceCentsKwh": 10,
+                "avgPriceCentsKwhWithVat": 12.4,
+                "avgFinalCentsKwh": 15
+              }
+            },
+            "portfolio": {
+              "status": "ok",
+              "data": 12.34
+            },
+            "forecast": {
+              "status": "ok",
+              "data": null
+            },
+            "agenda": {
+              "status": "ok",
+              "data": null
+            }
+          },
+          "date": "2026-12-04",
+          "content": {
+            "schemaVersion": 10,
+            "language": "et",
+            "text": "Portfelli muutus 12,34 EUR.",
+            "stories": [],
+            "weather": null,
+            "electricity": {
+              "hours": 3,
+              "from": "2026-12-04T00:00:00.000Z",
+              "to": "2026-12-04T03:00:00.000Z",
+              "avgPrice": 100,
+              "avgPriceEurMwh": 100,
+              "avgPriceCentsKwh": 10,
+              "avgPriceCentsKwhWithVat": 12.4,
+              "avgFinalCentsKwh": 15
+            },
+            "forecast": null,
+            "agenda": null,
+            "portfolioChangeEur": 12.34,
+            "unavailable": []
+          },
+          "createdAt": "2026-12-04T05:30:00.000Z",
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        }
+      }
+    ],
+    "displaySettings": {
+      "orientation": "portrait",
+      "rotationDegrees": 0,
+      "screenSize": {
+        "widthPx": 240,
+        "heightPx": 240,
+        "diagonalInch": null
+      },
+      "scenes": [
+        {
+          "type": "news",
+          "enabled": false,
+          "durationSec": 5
+        }
+      ],
+      "sceneOrder": "smart",
+      "fixedZones": {
+        "top": "clock-weather-electricity",
+        "bottom": "ticker"
+      },
+      "idleReturnSec": 5,
+      "nightMode": {
+        "enabled": false,
+        "from": "07:30",
+        "to": "07:30",
+        "behaviour": "dim",
+        "brightness": 0
+      },
+      "dayBrightness": 0,
+      "performance": "auto",
+      "burnInProtection": false,
+      "revision": 0,
+      "updatedAt": "2026-12-04T05:30:00.000Z"
+    },
+    "generatedAt": "2026-12-04T05:30:00.000Z",
+    "validUntil": "2026-12-04T05:40:00.000Z",
+    "ownerLeaseExpiresAt": "2026-12-04T05:45:00.000Z",
+    "available": true,
+    "updatedAt": "2026-12-04T05:30:00.000Z",
+    "stale": false
+  },
+  "canonical": {
+    "updatedAt": "2026-12-04T05:30:00.000Z",
+    "stale": false,
+    "locale": "et",
+    "timezone": "Europe/Tallinn",
+    "source": {
+      "id": "hommik:devices",
+      "type": "derived",
+      "observedAt": null
+    },
+    "data": {
+      "deviceId": "example",
+      "generation": 0,
+      "planId": "example",
+      "scenes": [
+        {
+          "id": "scene-digest-example",
+          "type": "digest",
+          "durationSec": 20,
+          "createdAt": "2026-12-04T05:30:00.000Z",
+          "expiresAt": "2026-12-04T05:40:00.000Z",
+          "majorUpdate": false,
+          "articleIds": [],
+          "data": {
+            "sections": {
+              "stories": {
+                "status": "unavailable",
+                "error": {
+                  "code": "UPSTREAM_UNAVAILABLE",
+                  "message": "Selle jaotise kohta pole andmeid."
+                }
+              },
+              "weather": {
+                "status": "unavailable",
+                "error": {
+                  "code": "UPSTREAM_UNAVAILABLE",
+                  "message": "Selle jaotise kohta pole andmeid."
+                }
+              },
+              "electricity": {
+                "status": "ok",
+                "data": {
+                  "hours": 3,
+                  "from": "2026-12-04T00:00:00.000Z",
+                  "to": "2026-12-04T03:00:00.000Z",
+                  "averageSpot": {
+                    "amount": 10,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "averageSpotWithVat": {
+                    "amount": 12.4,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": true
+                  },
+                  "averageFinal": {
+                    "amount": 15,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": true
+                  }
+                }
+              },
+              "portfolio": {
+                "status": "ok",
+                "data": {
+                  "amount": 12.34,
+                  "currency": "EUR",
+                  "unit": "currency",
+                  "incVat": null
+                }
+              },
+              "forecast": {
+                "status": "unavailable",
+                "error": {
+                  "code": "UPSTREAM_UNAVAILABLE",
+                  "message": "Selle jaotise kohta pole andmeid."
+                }
+              },
+              "agenda": {
+                "status": "unavailable",
+                "error": {
+                  "code": "UPSTREAM_UNAVAILABLE",
+                  "message": "Selle jaotise kohta pole andmeid."
+                }
+              }
+            },
+            "date": "2026-12-04",
+            "content": {
+              "schemaVersion": 10,
+              "language": "et",
+              "text": "Portfelli muutus 12,34 EUR.",
+              "stories": [],
+              "weather": null,
+              "electricity": {
+                "hours": 3,
+                "from": "2026-12-04T00:00:00.000Z",
+                "to": "2026-12-04T03:00:00.000Z",
+                "averageSpot": {
+                  "amount": 10,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "averageSpotWithVat": {
+                  "amount": 12.4,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": true
+                },
+                "averageFinal": {
+                  "amount": 15,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": true
+                }
+              },
+              "forecast": null,
+              "agenda": null,
+              "portfolioChange": {
+                "amount": 12.34,
+                "currency": "EUR",
+                "unit": "currency",
+                "incVat": null
+              },
+              "unavailable": []
+            },
+            "createdAt": "2026-12-04T05:30:00.000Z",
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          }
+        }
+      ],
+      "displaySettings": {
+        "orientation": "portrait",
+        "rotationDegrees": 0,
+        "screenSize": {
+          "widthPx": 240,
+          "heightPx": 240,
+          "diagonalInch": null
+        },
+        "scenes": [
+          {
+            "type": "news",
+            "enabled": false,
+            "durationSec": 5
+          }
+        ],
+        "sceneOrder": "smart",
+        "fixedZones": {
+          "top": "clock-weather-electricity",
+          "bottom": "ticker"
+        },
+        "idleReturnSec": 5,
+        "nightMode": {
+          "enabled": false,
+          "from": "07:30",
+          "to": "07:30",
+          "behaviour": "dim",
+          "brightness": 0
+        },
+        "dayBrightness": 0,
+        "performance": "auto",
+        "burnInProtection": false,
+        "revision": 0,
+        "updatedAt": "2026-12-04T05:30:00.000Z"
+      },
+      "generatedAt": "2026-12-04T05:30:00.000Z",
+      "validUntil": "2026-12-04T05:40:00.000Z",
+      "ownerLeaseExpiresAt": "2026-12-04T05:45:00.000Z",
+      "available": true,
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": false
+    }
+  }
+}

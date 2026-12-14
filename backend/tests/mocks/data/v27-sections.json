@@ -1,0 +1,604 @@
+{
+  "dashboard": {
+    "native": {
+      "layout": [],
+      "city": {
+        "id": "example",
+        "name": "example",
+        "lat": 0,
+        "lon": 0
+      },
+      "sources": [],
+      "watchlist": [],
+      "sections": {
+        "news": {
+          "status": "ok",
+          "data": {
+            "items": [],
+            "nextCursor": null,
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          }
+        },
+        "weather": {
+          "status": "ok",
+          "data": {
+            "city": {
+              "id": "example",
+              "name": "example",
+              "lat": 0,
+              "lon": 0
+            },
+            "current": {
+              "tempC": 0,
+              "feelsLikeC": 0,
+              "windMs": 0,
+              "windDir": 0,
+              "precipMm": 0,
+              "code": 0,
+              "description": "example"
+            },
+            "hourly": [],
+            "daily": [],
+            "extras": {
+              "airQuality": {
+                "pm25": null,
+                "pm10": null,
+                "europeanAqi": null,
+                "alderPollen": null,
+                "birchPollen": null,
+                "grassPollen": null,
+                "available": false,
+                "stale": false
+              },
+              "sun": {
+                "sunrise": "2026-12-04T05:30:00.000Z",
+                "sunset": "2026-12-04T05:30:00.000Z",
+                "dayLengthMinutes": 0,
+                "uvIndexMax": null
+              },
+              "warnings": [],
+              "warningsAvailable": false,
+              "stale": false
+            },
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          }
+        },
+        "electricity": {
+          "status": "stale",
+          "data": {
+            "area": "ee",
+            "unit": "EUR/MWh",
+            "resolutionMinutes": 15,
+            "vatRate": 0,
+            "current": {
+              "from": "2026-11-30T10:00:00Z",
+              "to": "2026-11-30T10:15:00Z",
+              "spotCentsKwh": 5,
+              "breakdown": {
+                "energy": 5,
+                "sellerMargin": 0,
+                "network": 6.07,
+                "renewable": 0.84,
+                "supplySecurity": 0.758,
+                "balancing": 0.373,
+                "excise": 0.21,
+                "vat": 3.18024
+              },
+              "finalCentsKwh": 16.43124,
+              "networkPeriod": "day",
+              "networkBand": "day",
+              "price": 50,
+              "priceEurMwh": 50,
+              "priceCentsKwh": 5,
+              "priceCentsKwhWithVat": 6.2
+            },
+            "prices": [
+              {
+                "from": "2026-11-30T10:00:00Z",
+                "to": "2026-11-30T10:15:00Z",
+                "spotCentsKwh": 5,
+                "breakdown": {
+                  "energy": 5,
+                  "sellerMargin": 0,
+                  "network": 6.07,
+                  "renewable": 0.84,
+                  "supplySecurity": 0.758,
+                  "balancing": 0.373,
+                  "excise": 0.21,
+                  "vat": 3.18024
+                },
+                "finalCentsKwh": 16.43124,
+                "networkPeriod": "day",
+                "networkBand": "day",
+                "price": 50,
+                "priceEurMwh": 50,
+                "priceCentsKwh": 5,
+                "priceCentsKwhWithVat": 6.2
+              }
+            ],
+            "hourlyAverage": [
+              {
+                "from": "2026-11-30T10:00:00Z",
+                "to": "2026-11-30T10:15:00Z",
+                "spotCentsKwh": 5,
+                "breakdown": {
+                  "energy": 5,
+                  "sellerMargin": 0,
+                  "network": 6.07,
+                  "renewable": 0.84,
+                  "supplySecurity": 0.758,
+                  "balancing": 0.373,
+                  "excise": 0.21,
+                  "vat": 3.18024
+                },
+                "finalCentsKwh": 16.43124,
+                "networkPeriod": "day",
+                "networkBand": "day",
+                "price": 50,
+                "priceEurMwh": 50,
+                "priceCentsKwh": 5,
+                "priceCentsKwhWithVat": 6.2
+              }
+            ],
+            "cheapestWindow": null,
+            "energySettings": {
+              "operator": "example",
+              "package": "example",
+              "fuseAmps": 0,
+              "phaseCount": 1,
+              "contract": "spot",
+              "sellerMarginCentsKwh": 0,
+              "fixedPriceCentsKwh": null,
+              "monthlyConsumptionKwh": null,
+              "showVat": true
+            },
+            "monthlyFixedCosts": {
+              "networkExVatEur": 0,
+              "vatEur": 0,
+              "totalEur": 0
+            },
+            "available": false,
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": true
+          }
+        },
+        "markets": {
+          "status": "ok",
+          "data": {
+            "quotes": [],
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          }
+        },
+        "currency": {
+          "status": "ok",
+          "data": {
+            "base": "EUR",
+            "rates": [],
+            "date": "2026-12-04",
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          }
+        },
+        "nameday": {
+          "status": "ok",
+          "data": {
+            "date": "2026-12-04",
+            "names": []
+          }
+        }
+      },
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": true
+    },
+    "canonical": {
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": true,
+      "locale": "et",
+      "timezone": "Europe/Tallinn",
+      "source": {
+        "id": "hommik:dashboard",
+        "type": "derived",
+        "observedAt": null
+      },
+      "data": {
+        "layout": [],
+        "city": {
+          "id": "example",
+          "name": "example",
+          "lat": 0,
+          "lon": 0
+        },
+        "sources": [],
+        "watchlist": [],
+        "sections": {
+          "news": {
+            "status": "ok",
+            "data": {
+              "items": [],
+              "nextCursor": null,
+              "updatedAt": "2026-12-04T05:30:00.000Z",
+              "stale": false
+            }
+          },
+          "weather": {
+            "status": "ok",
+            "data": {
+              "city": {
+                "id": "example",
+                "name": "example",
+                "lat": 0,
+                "lon": 0
+              },
+              "current": {
+                "tempC": 0,
+                "feelsLikeC": 0,
+                "windMs": 0,
+                "windDir": 0,
+                "precipMm": 0,
+                "code": 0,
+                "description": "example",
+                "localized": {
+                  "description": "Selge"
+                }
+              },
+              "hourly": [],
+              "daily": [],
+              "extras": {
+                "airQuality": {
+                  "pm25": null,
+                  "pm10": null,
+                  "europeanAqi": null,
+                  "alderPollen": null,
+                  "birchPollen": null,
+                  "grassPollen": null,
+                  "available": false,
+                  "stale": false
+                },
+                "sun": {
+                  "sunrise": "2026-12-04T05:30:00.000Z",
+                  "sunset": "2026-12-04T05:30:00.000Z",
+                  "dayLengthMinutes": 0,
+                  "uvIndexMax": null
+                },
+                "warnings": [],
+                "warningsAvailable": false,
+                "stale": false
+              },
+              "updatedAt": "2026-12-04T05:30:00.000Z",
+              "stale": false
+            }
+          },
+          "electricity": {
+            "status": "stale",
+            "data": {
+              "area": "ee",
+              "sourceUnit": "EUR/MWh",
+              "resolutionMinutes": 15,
+              "vatRate": 0,
+              "current": {
+                "from": "2026-11-30T10:00:00Z",
+                "to": "2026-11-30T10:15:00Z",
+                "spotWithVat": {
+                  "amount": 6.2,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": true
+                },
+                "spot": {
+                  "amount": 5,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "breakdown": {
+                  "energy": {
+                    "amount": 5,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "sellerMargin": {
+                    "amount": 0,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "network": {
+                    "amount": 6.07,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "renewable": {
+                    "amount": 0.84,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "supplySecurity": {
+                    "amount": 0.758,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "balancing": {
+                    "amount": 0.373,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "excise": {
+                    "amount": 0.21,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "vat": {
+                    "amount": 3.18024,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": true
+                  }
+                },
+                "final": {
+                  "amount": 16.43124,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": true
+                },
+                "networkPeriod": "day",
+                "networkBand": "day"
+              },
+              "prices": [
+                {
+                  "from": "2026-11-30T10:00:00Z",
+                  "to": "2026-11-30T10:15:00Z",
+                  "spotWithVat": {
+                    "amount": 6.2,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": true
+                  },
+                  "spot": {
+                    "amount": 5,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "breakdown": {
+                    "energy": {
+                      "amount": 5,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "sellerMargin": {
+                      "amount": 0,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "network": {
+                      "amount": 6.07,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "renewable": {
+                      "amount": 0.84,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "supplySecurity": {
+                      "amount": 0.758,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "balancing": {
+                      "amount": 0.373,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "excise": {
+                      "amount": 0.21,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "vat": {
+                      "amount": 3.18024,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": true
+                    }
+                  },
+                  "final": {
+                    "amount": 16.43124,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": true
+                  },
+                  "networkPeriod": "day",
+                  "networkBand": "day"
+                }
+              ],
+              "hourlyAverage": [
+                {
+                  "from": "2026-11-30T10:00:00Z",
+                  "to": "2026-11-30T10:15:00Z",
+                  "spotWithVat": {
+                    "amount": 6.2,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": true
+                  },
+                  "spot": {
+                    "amount": 5,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": false
+                  },
+                  "breakdown": {
+                    "energy": {
+                      "amount": 5,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "sellerMargin": {
+                      "amount": 0,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "network": {
+                      "amount": 6.07,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "renewable": {
+                      "amount": 0.84,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "supplySecurity": {
+                      "amount": 0.758,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "balancing": {
+                      "amount": 0.373,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "excise": {
+                      "amount": 0.21,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": false
+                    },
+                    "vat": {
+                      "amount": 3.18024,
+                      "currency": "EUR",
+                      "unit": "c/kWh",
+                      "incVat": true
+                    }
+                  },
+                  "final": {
+                    "amount": 16.43124,
+                    "currency": "EUR",
+                    "unit": "c/kWh",
+                    "incVat": true
+                  },
+                  "networkPeriod": "day",
+                  "networkBand": "day"
+                }
+              ],
+              "cheapestWindow": null,
+              "energySettings": {
+                "operator": "example",
+                "package": "example",
+                "fuseAmps": 0,
+                "phaseCount": 1,
+                "contract": "spot",
+                "sellerMargin": {
+                  "amount": 0,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "fixedPrice": null,
+                "monthlyConsumptionKwh": null,
+                "showVat": true
+              },
+              "monthlyFixedCosts": {
+                "networkExVat": {
+                  "amount": 0,
+                  "currency": "EUR",
+                  "unit": "currency",
+                  "incVat": false
+                },
+                "vat": {
+                  "amount": 0,
+                  "currency": "EUR",
+                  "unit": "currency",
+                  "incVat": true
+                },
+                "total": {
+                  "amount": 0,
+                  "currency": "EUR",
+                  "unit": "currency",
+                  "incVat": true
+                }
+              },
+              "available": false,
+              "updatedAt": "2026-12-04T05:30:00.000Z",
+              "stale": true
+            }
+          },
+          "markets": {
+            "status": "ok",
+            "data": {
+              "updatedAt": "2026-12-04T05:30:00.000Z",
+              "stale": false,
+              "items": [],
+              "nextCursor": null,
+              "selection": {
+                "kind": "current-view",
+                "size": 0
+              }
+            }
+          },
+          "currency": {
+            "status": "ok",
+            "data": {
+              "base": "EUR",
+              "date": "2026-12-04",
+              "updatedAt": "2026-12-04T05:30:00.000Z",
+              "stale": false,
+              "items": [],
+              "nextCursor": null,
+              "selection": {
+                "kind": "current-view",
+                "size": 0
+              }
+            }
+          },
+          "nameday": {
+            "status": "ok",
+            "data": {
+              "date": "2026-12-04",
+              "names": []
+            }
+          }
+        },
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true
+      }
+    }
+  },
+  "unavailable": {
+    "status": "unavailable",
+    "error": {
+      "code": "FEATURE_DISABLED",
+      "message": "See funktsioon on välja lülitatud."
+    }
+  },
+  "invalid": {
+    "status": "error",
+    "error": {
+      "code": "RESPONSE_SCHEMA_ERROR",
+      "message": "Serveri vastus oli ootamatu."
+    }
+  }
+}

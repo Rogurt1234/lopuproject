@@ -1,0 +1,45 @@
+{
+  "version": 10,
+  "purpose": "Final-price consistency; explicit mock/test data only",
+  "energySettings": {
+    "operator": "elektrilevi",
+    "package": "vork-2",
+    "fuseAmps": 25,
+    "phaseCount": 3,
+    "contract": "spot",
+    "sellerMarginCentsKwh": 0,
+    "fixedPriceCentsKwh": null,
+    "monthlyConsumptionKwh": 250,
+    "showVat": true
+  },
+  "slot": {
+    "from": "2026-11-30T10:00:00Z",
+    "to": "2026-11-30T10:15:00Z",
+    "spotCentsKwh": 5,
+    "breakdown": {
+      "energy": 5,
+      "sellerMargin": 0,
+      "network": 6.07,
+      "renewable": 0.84,
+      "supplySecurity": 0.758,
+      "balancing": 0.373,
+      "excise": 0.21,
+      "vat": 3.18024
+    },
+    "finalCentsKwh": 16.43124,
+    "networkPeriod": "day",
+    "networkBand": "day",
+    "price": 50,
+    "priceEurMwh": 50,
+    "priceCentsKwh": 5,
+    "priceCentsKwhWithVat": 6.2
+  },
+  "consumers": [
+    "GET /electricity",
+    "GET /electricity/window",
+    "POST /onboarding/preview",
+    "GET /catalog/features",
+    "GET /devices/:id/feed",
+    "electricity notifications"
+  ]
+}

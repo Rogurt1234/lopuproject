@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+.env*
+cookies.txt
+*.pem
+*.key
+*.db*
+.test-*
+.verification-tools
+verification
+test-results
+playwright-report
+prisma/.generated

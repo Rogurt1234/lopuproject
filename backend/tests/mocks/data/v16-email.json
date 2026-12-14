@@ -1,0 +1,90 @@
+{
+  "settings": {
+    "categories": {
+      "digest": false,
+      "alerts": false,
+      "invites": true,
+      "weeklyRecap": false
+    },
+    "suppressed": false,
+    "available": false,
+    "reason": "NOT_CONFIGURED",
+    "notice": {
+      "et": "Vali, milliseid e-kirju soovid. Loobumine ei mõjuta konto turvakirju.",
+      "en": "Choose which emails to receive. Unsubscribing does not disable account security emails."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "settingsInput": {
+    "categories": {
+      "alerts": false
+    }
+  },
+  "unsubscribePreview": {
+    "category": "alerts",
+    "canUnsubscribe": true,
+    "notice": {
+      "et": "Vali, milliseid e-kirju soovid. Loobumine ei mõjuta konto turvakirju.",
+      "en": "Choose which emails to receive. Unsubscribing does not disable account security emails."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "unsubscribe": {
+    "category": "alerts",
+    "unsubscribed": true,
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "unsubscribeInput": {
+    "confirm": true
+  },
+  "bounceInput": {
+    "eventId": "33333333-2222-4333-8444-555555555555",
+    "deliveryId": "11111111-2222-4333-8444-555555555555",
+    "type": "hard",
+    "occurredAt": "2026-12-03T08:00:00.000Z"
+  },
+  "bounce": {
+    "accepted": true,
+    "duplicate": false,
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "deliveries": {
+    "items": [
+      {
+        "id": "11111111-2222-4333-8444-555555555555",
+        "template": "alert",
+        "language": "et",
+        "status": "accepted",
+        "attempts": 1,
+        "createdAt": "2026-12-03T08:00:00.000Z",
+        "updatedAt": "2026-12-03T08:00:00.000Z",
+        "acceptedAt": "2026-12-03T08:00:00.000Z",
+        "lastError": null
+      }
+    ],
+    "nextCursor": null,
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "suppressions": {
+    "items": [
+      {
+        "id": "22222222-2222-4333-8444-555555555555",
+        "category": "all",
+        "reason": "hard_bounce",
+        "createdAt": "2026-12-03T08:00:00.000Z",
+        "expiresAt": "2028-01-03T08:00:00.000Z"
+      }
+    ],
+    "nextCursor": null,
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "release": {
+    "status": 204
+  }
+}

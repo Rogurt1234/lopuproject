@@ -1,0 +1,174 @@
+{
+  "pages": [
+    {
+      "id": "dashboard",
+      "requiresLogin": false,
+      "capability": null,
+      "title": {
+        "et": "Avaleht",
+        "en": "Dashboard"
+      }
+    },
+    {
+      "id": "news",
+      "requiresLogin": false,
+      "capability": "data.news",
+      "title": {
+        "et": "Uudised",
+        "en": "News"
+      }
+    },
+    {
+      "id": "electricity",
+      "requiresLogin": false,
+      "capability": "data.electricity",
+      "title": {
+        "et": "Elekter",
+        "en": "Electricity"
+      }
+    },
+    {
+      "id": "markets",
+      "requiresLogin": false,
+      "capability": "data.markets",
+      "title": {
+        "et": "Turud",
+        "en": "Markets"
+      }
+    },
+    {
+      "id": "map",
+      "requiresLogin": false,
+      "capability": null,
+      "title": {
+        "et": "Kaart",
+        "en": "Map"
+      }
+    },
+    {
+      "id": "baltic",
+      "requiresLogin": false,
+      "capability": null,
+      "title": {
+        "et": "Läänemeri",
+        "en": "Baltic Sea"
+      }
+    },
+    {
+      "id": "transport",
+      "requiresLogin": false,
+      "capability": "data.transport",
+      "title": {
+        "et": "Liikumine",
+        "en": "Transport"
+      }
+    },
+    {
+      "id": "signals",
+      "requiresLogin": false,
+      "capability": "data.signals",
+      "title": {
+        "et": "Signaalid",
+        "en": "Signals"
+      }
+    },
+    {
+      "id": "home",
+      "requiresLogin": true,
+      "capability": null,
+      "title": {
+        "et": "Kodu",
+        "en": "Home"
+      }
+    },
+    {
+      "id": "automations",
+      "requiresLogin": true,
+      "capability": null,
+      "title": {
+        "et": "Automaatika",
+        "en": "Automations"
+      }
+    },
+    {
+      "id": "notifications",
+      "requiresLogin": true,
+      "capability": null,
+      "title": {
+        "et": "Teavitused",
+        "en": "Notifications"
+      }
+    },
+    {
+      "id": "saved",
+      "requiresLogin": true,
+      "capability": "data.news",
+      "title": {
+        "et": "Salvestatud lood",
+        "en": "Saved stories"
+      }
+    },
+    {
+      "id": "settings",
+      "requiresLogin": true,
+      "capability": null,
+      "title": {
+        "et": "Seaded",
+        "en": "Settings"
+      }
+    },
+    {
+      "id": "devices",
+      "requiresLogin": true,
+      "capability": null,
+      "title": {
+        "et": "Seadmed",
+        "en": "Devices"
+      }
+    },
+    {
+      "id": "activity",
+      "requiresLogin": true,
+      "capability": null,
+      "title": {
+        "et": "Tegevused",
+        "en": "Activity"
+      }
+    },
+    {
+      "id": "releases",
+      "requiresLogin": false,
+      "capability": null,
+      "title": {
+        "et": "Mis on uut",
+        "en": "What is new"
+      }
+    }
+  ],
+  "commands": [
+    {
+      "id": "night-on",
+      "enabled": true,
+      "title": {
+        "et": "Lülita öörežiimi ajakava sisse",
+        "en": "Enable night-mode schedule"
+      },
+      "help": {
+        "et": "Muuda valitud ekraani öörežiimi ajakava. Säilita kellaajad ja heledus; see valik ei sunni ekraani kohe öörežiimi.",
+        "en": "Change the selected display’s night schedule. Preserve times and brightness; this does not force immediate night mode."
+      }
+    },
+    {
+      "id": "night-off",
+      "enabled": false,
+      "title": {
+        "et": "Lülita öörežiimi ajakava välja",
+        "en": "Disable night-mode schedule"
+      },
+      "help": {
+        "et": "Muuda valitud ekraani öörežiimi ajakava. Säilita kellaajad ja heledus; see valik ei sunni ekraani kohe öörežiimi.",
+        "en": "Change the selected display’s night schedule. Preserve times and brightness; this does not force immediate night mode."
+      }
+    }
+  ]
+}

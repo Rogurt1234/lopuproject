@@ -1,0 +1,319 @@
+{
+  "version": 33,
+  "operation": "GET /search",
+  "request": {
+    "q": "võrgupakett"
+  },
+  "response": {
+    "items": [],
+    "total": 0,
+    "query": "võrgupakett",
+    "language": "et",
+    "groups": {
+      "articles": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      },
+      "stocks": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      },
+      "countries": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      },
+      "stops": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      }
+    },
+    "updatedAt": "2026-12-04T05:30:00.000Z",
+    "stale": false,
+    "results": {
+      "items": [
+        {
+          "description": "Pakett peab kuuluma valitud võrguettevõtjale.",
+          "capability": "data.electricity",
+          "requiresLogin": true,
+          "id": "setting:energy:energy.package",
+          "type": "setting",
+          "title": "Võrgupakett",
+          "target": {
+            "kind": "setting",
+            "sectionId": "energy",
+            "fieldPath": "energy.package"
+          }
+        }
+      ],
+      "nextCursor": null,
+      "locale": "et",
+      "selection": {
+        "kind": "current-view",
+        "size": 1,
+        "perTypeLimit": 100,
+        "householdScanLimit": 500
+      },
+      "privateScope": {
+        "available": false,
+        "reason": "AUTH_REQUIRED"
+      }
+    },
+    "source": {
+      "id": "hommik:search",
+      "type": "derived",
+      "observedAt": "2026-12-04T05:30:00.000Z"
+    }
+  },
+  "canonicalResponse": {
+    "updatedAt": "2026-12-04T05:30:00.000Z",
+    "stale": false,
+    "locale": "et",
+    "timezone": "Europe/Tallinn",
+    "source": {
+      "id": "hommik:search",
+      "type": "derived",
+      "observedAt": null
+    },
+    "data": {
+      "items": [],
+      "total": 0,
+      "query": "võrgupakett",
+      "language": "et",
+      "groups": {
+        "articles": {
+          "items": [],
+          "total": 0,
+          "totalExact": false,
+          "match": "exact"
+        },
+        "stocks": {
+          "items": [],
+          "total": 0,
+          "totalExact": false,
+          "match": "exact"
+        },
+        "countries": {
+          "items": [],
+          "total": 0,
+          "totalExact": false,
+          "match": "exact"
+        },
+        "stops": {
+          "items": [],
+          "total": 0,
+          "totalExact": false,
+          "match": "exact"
+        }
+      },
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": false,
+      "nextCursor": null,
+      "selection": {
+        "kind": "current-view",
+        "size": 0
+      },
+      "results": {
+        "items": [
+          {
+            "description": "Pakett peab kuuluma valitud võrguettevõtjale.",
+            "capability": "data.electricity",
+            "requiresLogin": true,
+            "id": "setting:energy:energy.package",
+            "type": "setting",
+            "title": "Võrgupakett",
+            "target": {
+              "kind": "setting",
+              "sectionId": "energy",
+              "fieldPath": "energy.package"
+            }
+          }
+        ],
+        "nextCursor": null,
+        "locale": "et",
+        "selection": {
+          "kind": "current-view",
+          "size": 1,
+          "perTypeLimit": 100,
+          "householdScanLimit": 500
+        },
+        "privateScope": {
+          "available": false,
+          "reason": "AUTH_REQUIRED"
+        }
+      },
+      "source": {
+        "id": "hommik:search",
+        "type": "derived",
+        "observedAt": "2026-12-04T05:30:00.000Z"
+      }
+    }
+  },
+  "emptyResponse": {
+    "items": [],
+    "total": 0,
+    "query": "võrgupakett",
+    "language": "et",
+    "groups": {
+      "articles": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      },
+      "stocks": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      },
+      "countries": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      },
+      "stops": {
+        "items": [],
+        "total": 0,
+        "totalExact": false,
+        "match": "exact"
+      }
+    },
+    "updatedAt": "2026-12-04T05:30:00.000Z",
+    "stale": false,
+    "results": {
+      "items": [],
+      "nextCursor": null,
+      "locale": "et",
+      "selection": {
+        "kind": "current-view",
+        "size": 0,
+        "perTypeLimit": 100,
+        "householdScanLimit": 500
+      },
+      "privateScope": {
+        "available": false,
+        "reason": "AUTH_REQUIRED"
+      }
+    },
+    "source": {
+      "id": "hommik:search",
+      "type": "derived",
+      "observedAt": "2026-12-04T05:30:00.000Z"
+    }
+  },
+  "resultExamples": [
+    {
+      "description": null,
+      "capability": null,
+      "requiresLogin": false,
+      "id": "article:demo-news",
+      "type": "article",
+      "title": "Eesti uudis",
+      "target": {
+        "kind": "article",
+        "articleId": "demo-news",
+        "url": "https://news.err.ee/"
+      }
+    },
+    {
+      "description": null,
+      "capability": null,
+      "requiresLogin": false,
+      "id": "stock:AAPL",
+      "type": "stock",
+      "title": "Apple",
+      "target": {
+        "kind": "stock",
+        "symbol": "AAPL"
+      }
+    },
+    {
+      "description": null,
+      "capability": null,
+      "requiresLogin": false,
+      "id": "country:EE",
+      "type": "country",
+      "title": "Eesti",
+      "target": {
+        "kind": "country",
+        "iso2": "EE"
+      }
+    },
+    {
+      "description": null,
+      "capability": null,
+      "requiresLogin": false,
+      "id": "stop:demo-stop",
+      "type": "stop",
+      "title": "Vabaduse väljak",
+      "target": {
+        "kind": "stop",
+        "stopId": "demo-stop"
+      }
+    },
+    {
+      "description": null,
+      "capability": "data.electricity",
+      "requiresLogin": false,
+      "id": "page:electricity",
+      "type": "page",
+      "title": "Elekter",
+      "target": {
+        "kind": "page",
+        "pageId": "electricity"
+      }
+    },
+    {
+      "description": "Pakett peab kuuluma valitud võrguettevõtjale.",
+      "capability": "data.electricity",
+      "requiresLogin": true,
+      "id": "setting:energy:energy.package",
+      "type": "setting",
+      "title": "Võrgupakett",
+      "target": {
+        "kind": "setting",
+        "sectionId": "energy",
+        "fieldPath": "energy.package"
+      }
+    },
+    {
+      "description": null,
+      "capability": null,
+      "requiresLogin": true,
+      "id": "command:night-on",
+      "type": "command",
+      "title": "Lülita öörežiimi ajakava sisse",
+      "target": {
+        "kind": "command",
+        "command": "device.night-schedule",
+        "enabled": true,
+        "requiresDeviceSelection": true,
+        "requiresConfirmation": true
+      }
+    },
+    {
+      "description": null,
+      "capability": null,
+      "requiresLogin": true,
+      "id": "household:item:demo-item",
+      "type": "household",
+      "title": "Piim",
+      "target": {
+        "kind": "household",
+        "householdId": "demo-family",
+        "resource": "item",
+        "id": "demo-item",
+        "listId": "demo-shopping"
+      }
+    }
+  ]
+}

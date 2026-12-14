@@ -1,0 +1,29 @@
+{
+  "version": 27,
+  "native": {
+    "GET /settings/schema": "items",
+    "GET /capabilities": "items",
+    "GET /admin/data-quality/alerts": "alerts",
+    "GET /me/feedback": "items",
+    "GET /admin/classifier-examples": "examples",
+    "GET /admin/email/deliveries": "items",
+    "GET /admin/email/suppressions": "items",
+    "GET /admin/experiments": "experiments",
+    "GET /releases": "releases",
+    "GET /admin/classifiers/accuracy": "evaluations",
+    "GET /admin/users": "users",
+    "GET /admin/job-requests": "requests",
+    "GET /admin/audit-log": "items",
+    "GET /admin/broadcasts": "broadcasts",
+    "GET /admin/curated-stories": "items",
+    "GET /admin/feedback": "items",
+    "GET /me/automations/:id/actions": "items",
+    "GET /admin/dead-letters": "items",
+    "GET /admin/devices": "devices",
+    "GET /news": "items",
+    "GET /me/activity": "items",
+    "GET /me/images": "items",
+    "GET /devices/:id/images": "items",
+    "GET /admin/client-errors": "items"
+  }
+}

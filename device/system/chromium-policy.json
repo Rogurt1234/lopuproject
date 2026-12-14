@@ -1,0 +1,16 @@
+{
+  "BrowserSignin": 0,
+  "PasswordManagerEnabled": false,
+  "TranslateEnabled": false,
+  "PrintingEnabled": false,
+  "DeveloperToolsAvailability": 2,
+  "DefaultBrowserSettingEnabled": false,
+  "BrowserGuestModeEnabled": false,
+  "BrowserAddPersonEnabled": false,
+  "DownloadRestrictions": 3,
+  "DefaultPopupsSetting": 2,
+  "URLBlocklist": ["*"],
+  "URLAllowlist": ["http://localhost:8787/*", "http://127.0.0.1:8787/*"],
+  "RestoreOnStartup": 4,
+  "RestoreOnStartupURLs": ["http://localhost:8787/ekraan"]
+}

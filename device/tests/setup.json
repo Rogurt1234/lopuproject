@@ -1,0 +1,165 @@
+{
+  "first_boot": {
+    "state": "first_boot",
+    "paired": false,
+    "network": "none",
+    "hotspot": null,
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": null
+  },
+  "wifi_setup": {
+    "state": "wifi_setup",
+    "paired": false,
+    "network": "none",
+    "hotspot": {
+      "ssid": "Hommik-7A42",
+      "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+      "portalUrl": "http://192.168.88.1",
+      "expiresAt": "2026-12-08T17:20:00.000Z"
+    },
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": null
+  },
+  "connecting": {
+    "state": "connecting",
+    "paired": false,
+    "network": "none",
+    "hotspot": {
+      "ssid": "Hommik-7A42",
+      "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+      "portalUrl": "http://192.168.88.1",
+      "expiresAt": "2026-12-08T17:20:00.000Z"
+    },
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": null
+  },
+  "online_unclaimed": {
+    "state": "online_unclaimed",
+    "paired": false,
+    "network": "wifi",
+    "hotspot": null,
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": {
+      "setupUrl": "https://hommik.example/seo/FEU-HuzmiTHI6pqJYoqArw",
+      "shortCode": "K7Q-4MP",
+      "expiresAt": "2026-12-08T17:30:00.000Z"
+    }
+  },
+  "claimed": {
+    "state": "claimed",
+    "paired": true,
+    "network": "wifi",
+    "hotspot": null,
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": null
+  },
+  "wifi_lost": {
+    "state": "wifi_setup",
+    "paired": true,
+    "network": "none",
+    "hotspot": {
+      "ssid": "Hommik-7A42",
+      "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+      "portalUrl": "http://192.168.88.1",
+      "expiresAt": "2026-12-08T17:20:00.000Z"
+    },
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": null
+  },
+  "power_cycle_reset": {
+    "state": "wifi_setup",
+    "paired": false,
+    "network": "none",
+    "hotspot": {
+      "ssid": "Hommik-7A42",
+      "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+      "portalUrl": "http://192.168.88.1",
+      "expiresAt": "2026-12-08T17:20:00.000Z"
+    },
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": null
+  },
+  "error_wrong_password": {
+    "state": "wifi_setup",
+    "paired": false,
+    "network": "none",
+    "hotspot": {
+      "ssid": "Hommik-7A42",
+      "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+      "portalUrl": "http://192.168.88.1",
+      "expiresAt": "2026-12-08T17:20:00.000Z"
+    },
+    "error": "WRONG_PASSWORD",
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": null
+  },
+  "draft_preview": {
+    "state": "online_unclaimed",
+    "paired": false,
+    "network": "wifi",
+    "hotspot": null,
+    "error": null,
+    "updatedAt": "2026-12-08T17:00:00.000Z",
+    "claimLink": {
+      "setupUrl": "https://hommik.example/seo/FEU-HuzmiTHI6pqJYoqArw",
+      "shortCode": "K7Q-4MP",
+      "expiresAt": "2026-12-08T17:30:00.000Z"
+    },
+    "draftPreview": {
+      "draftId": "5f42df47-0c55-43c6-8a17-6d3d8b210533",
+      "data": {
+        "layout": "portrait",
+        "revision": 1,
+        "city": {
+          "id": "tartu",
+          "name": "Tartu",
+          "lat": 58.378,
+          "lon": 26.729
+        },
+        "theme": "system",
+        "weather": {
+          "current": {
+            "tempC": -2,
+            "feelsLikeC": -6,
+            "windMs": 5,
+            "windDir": 315,
+            "precipMm": 0.1,
+            "code": 71
+          },
+          "hourly": [
+            {
+              "time": "2026-12-08T17:00:00.000Z",
+              "tempC": -2,
+              "precipProb": 38,
+              "code": 71
+            }
+          ],
+          "daily": [
+            {
+              "date": "2026-12-08",
+              "minC": -5,
+              "maxC": 0,
+              "precipMm": 1.4,
+              "code": 71,
+              "sunrise": "2026-12-08T06:55:00.000Z",
+              "sunset": "2026-12-08T13:22:00.000Z"
+            }
+          ]
+        },
+        "electricity": null,
+        "departures": null,
+        "agenda": [],
+        "news": [],
+        "updatedAt": "2026-12-08T17:00:00.000Z",
+        "stale": true
+      }
+    }
+  }
+}

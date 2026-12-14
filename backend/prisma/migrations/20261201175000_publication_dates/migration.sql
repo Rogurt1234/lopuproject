@@ -1,0 +1,2 @@
+ALTER TABLE "Article" ADD COLUMN "publishedAtEstimated" BOOLEAN NOT NULL DEFAULT false;
+ALTER TABLE "NewsSource" ADD COLUMN "timeZone" TEXT NOT NULL DEFAULT 'UTC';

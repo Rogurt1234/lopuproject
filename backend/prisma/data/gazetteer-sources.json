@@ -1,0 +1,22 @@
+{
+  "importedAt": "2026-11-29T21:16:57.490Z",
+  "countries": {
+    "url": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
+    "license": "ODbL-1.0",
+    "sha256": "c48c0d479fc71799c8f5b1b1a6eee4a4a6a86f626c29b9db62b542bf1b8d8741"
+  },
+  "cities": {
+    "url": "https://download.geonames.org/export/dump/cities15000.zip",
+    "license": "CC-BY-4.0",
+    "sha256": "ea63e8a89806d736f63f451359fd66556197f9fb9ecd39b8074005a9b4927d12"
+  },
+  "vocabulary": {
+    "url": "https://teatmik.eki.ee/teatmik/maailma-maade-nimed/",
+    "attribution": "Eesti Keele Instituut / Emakeele Seltsi keeletoimkond; country, inhabitant and capital-name facts",
+    "sha256": "5a49d02f95a64585d1b54c048bcc0aaf12a666098740db793f3b645d44ecebfe"
+  },
+  "selection": "500 largest GeoNames populated places by reported population, plus PPLC capitals and Estonian cities; country/city aliases and Estonian inflections curated in importer",
+  "countryCount": 250,
+  "cityCount": 665,
+  "estonianDemonymCountries": 237
+}

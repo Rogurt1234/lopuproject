@@ -1,0 +1,356 @@
+{
+  "capturedAt": "2026-12-01T17:24:36.690Z",
+  "sources": [
+    {
+      "source": "the-hindu",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 22:41:04 +0530",
+          "isoDate": "2026-12-01T17:11:04.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 22:31:44 +0530",
+          "isoDate": "2026-12-01T17:01:44.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 22:24:27 +0530",
+          "isoDate": "2026-12-01T16:54:27.000Z"
+        }
+      ]
+    },
+    {
+      "source": "cna",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 22:38:00 +0800",
+          "isoDate": "2026-12-01T14:38:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 19:55:30 +0800",
+          "isoDate": "2026-12-01T11:55:30.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 19:02:56 +0800",
+          "isoDate": "2026-12-01T11:02:56.000Z"
+        }
+      ]
+    },
+    {
+      "source": "allafrica",
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 11:53:47 GMT",
+          "isoDate": "2026-12-01T11:53:47.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 06:34:11 GMT",
+          "isoDate": "2026-12-01T06:34:11.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 00:49:36 GMT",
+          "isoDate": "2026-12-01T00:49:36.000Z"
+        }
+      ]
+    },
+    {
+      "source": "buenosaires",
+      "url": "https://www.batimes.com.ar/feed",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:25:27 GMT",
+          "isoDate": "2026-12-01T16:25:27.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 15:54:20 GMT",
+          "isoDate": "2026-12-01T15:54:20.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 14:23:43 GMT",
+          "isoDate": "2026-12-01T14:23:43.000Z"
+        }
+      ]
+    },
+    {
+      "source": "abc-australia",
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:13:45 +0000",
+          "isoDate": "2026-12-01T16:13:45.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 15:05:38 +0000",
+          "isoDate": "2026-12-01T15:05:38.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 13:32:43 +0000",
+          "isoDate": "2026-12-01T13:32:43.000Z"
+        }
+      ]
+    },
+    {
+      "source": "mercopress",
+      "url": "https://en.mercopress.com/rss",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 04:06:00 GMT",
+          "isoDate": "2026-12-01T04:06:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 04:00:00 GMT",
+          "isoDate": "2026-12-01T04:00:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 03:55:00 GMT",
+          "isoDate": "2026-12-01T03:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "source": "err-en",
+      "url": "https://news.err.ee/rss",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 17:46:00 +0200",
+          "isoDate": "2026-12-01T15:46:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 17:28:00 +0200",
+          "isoDate": "2026-12-01T15:28:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 17:14:00 +0200",
+          "isoDate": "2026-12-01T15:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "source": "err-et",
+      "url": "https://www.err.ee/rss",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 19:13:00 +0200",
+          "isoDate": "2026-12-01T17:13:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 19:06:00 +0200",
+          "isoDate": "2026-12-01T17:06:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 18:55:01 +0200",
+          "isoDate": "2026-12-01T16:55:01.000Z"
+        }
+      ]
+    },
+    {
+      "source": "postimees",
+      "url": "https://www.postimees.ee/rss",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 19:04:55 +0200",
+          "isoDate": "2026-12-01T17:04:55.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 19:00:00 +0200",
+          "isoDate": "2026-12-01T17:00:00.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 19:00:00 +0200",
+          "isoDate": "2026-12-01T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "source": "delfi",
+      "url": "https://api.delfi.ee/content-api-feed-exporter/v1/xml?channel[]=077cde60-2055-11ec-9724-0242c0a88502",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 17:00:15 +0000",
+          "isoDate": "2026-12-01T17:00:15.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:55:07 +0000",
+          "isoDate": "2026-12-01T16:55:07.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:38:41 +0000",
+          "isoDate": "2026-12-01T16:38:41.000Z"
+        }
+      ]
+    },
+    {
+      "source": "bbc",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 17:00:47 GMT",
+          "isoDate": "2026-12-01T17:00:47.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 13:46:27 GMT",
+          "isoDate": "2026-12-01T13:46:27.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 12:57:05 GMT",
+          "isoDate": "2026-12-01T12:57:05.000Z"
+        }
+      ]
+    },
+    {
+      "source": "guardian",
+      "url": "https://www.theguardian.com/world/rss",
+      "dates": [
+        {
+          "pubDate": "Mon, 30 Nov 2026 05:00:30 GMT",
+          "isoDate": "2026-11-30T05:00:30.000Z",
+          "dcDate": "2026-11-30T05:00:30Z"
+        },
+        {
+          "pubDate": "Fri, 27 Nov 2026 06:00:56 GMT",
+          "isoDate": "2026-11-27T06:00:56.000Z",
+          "dcDate": "2026-11-27T06:00:56Z"
+        },
+        {
+          "pubDate": "Thu, 26 Nov 2026 12:37:42 GMT",
+          "isoDate": "2026-11-26T12:37:42.000Z",
+          "dcDate": "2026-11-26T12:37:42Z"
+        }
+      ]
+    },
+    {
+      "source": "aljazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:55:03 +0000",
+          "isoDate": "2026-12-01T16:55:03.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:54:09 +0000",
+          "isoDate": "2026-12-01T16:54:09.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:52:29 +0000",
+          "isoDate": "2026-12-01T16:52:29.000Z"
+        }
+      ]
+    },
+    {
+      "source": "dw",
+      "url": "https://rss.dw.com/rdf/rss-en-all",
+      "dates": [
+        {
+          "isoDate": "2026-12-01T17:04:00.000Z",
+          "dcDate": "2026-12-01T17:04:00Z"
+        },
+        {
+          "isoDate": "2026-12-01T16:43:00.000Z",
+          "dcDate": "2026-12-01T16:43:00Z"
+        },
+        {
+          "isoDate": "2026-12-01T15:57:00.000Z",
+          "dcDate": "2026-12-01T15:57:00Z"
+        }
+      ]
+    },
+    {
+      "source": "france24",
+      "url": "https://www.france24.com/en/rss",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:55:34 GMT",
+          "isoDate": "2026-12-01T16:55:34.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:19:08 GMT",
+          "isoDate": "2026-12-01T16:19:08.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 16:17:31 GMT",
+          "isoDate": "2026-12-01T16:17:31.000Z"
+        }
+      ]
+    },
+    {
+      "source": "npr",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 07:12:59 -0500",
+          "isoDate": "2026-12-01T12:12:59.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 05:38:36 -0500",
+          "isoDate": "2026-12-01T10:38:36.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 04:45:02 -0500",
+          "isoDate": "2026-12-01T09:45:02.000Z"
+        }
+      ]
+    },
+    {
+      "source": "ars",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 15:14:44 +0000",
+          "isoDate": "2026-12-01T15:14:44.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 14:15:12 +0000",
+          "isoDate": "2026-12-01T14:15:12.000Z"
+        },
+        {
+          "pubDate": "Mon, 30 Nov 2026 23:29:26 +0000",
+          "isoDate": "2026-11-30T23:29:26.000Z"
+        }
+      ]
+    },
+    {
+      "source": "verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "dates": [
+        {
+          "pubDate": "2026-12-01T17:00:00.000Z",
+          "isoDate": "2026-12-01T17:00:00.000Z",
+          "published": "2026-12-01T12:00:00-05:00",
+          "updated": "2026-12-01T10:51:54-05:00"
+        },
+        {
+          "pubDate": "2026-12-01T16:10:38.000Z",
+          "isoDate": "2026-12-01T16:10:38.000Z",
+          "published": "2026-12-01T11:10:38-05:00",
+          "updated": "2026-12-01T11:10:38-05:00"
+        },
+        {
+          "pubDate": "2026-12-01T16:00:00.000Z",
+          "isoDate": "2026-12-01T16:00:00.000Z",
+          "published": "2026-12-01T11:00:00-05:00",
+          "updated": "2026-12-01T11:11:59-05:00"
+        }
+      ]
+    },
+    {
+      "source": "bbc-business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "dates": [
+        {
+          "pubDate": "Tue, 01 Dec 2026 17:00:47 GMT",
+          "isoDate": "2026-12-01T17:00:47.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 13:54:09 GMT",
+          "isoDate": "2026-12-01T13:54:09.000Z"
+        },
+        {
+          "pubDate": "Tue, 01 Dec 2026 17:05:06 GMT",
+          "isoDate": "2026-12-01T17:05:06.000Z"
+        }
+      ]
+    }
+  ]
+}

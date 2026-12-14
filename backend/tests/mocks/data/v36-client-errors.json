@@ -1,0 +1,474 @@
+{
+  "version": 36,
+  "operations": {
+    "POST /client-errors": {
+      "status": 202,
+      "request": {
+        "body": {
+          "route": "/turud/AAPL?token=EXAMPLE_ONLY#chart",
+          "version": "dev",
+          "kind": "render",
+          "errorName": "TypeError",
+          "message": "Synthetic message discarded.",
+          "stack": "Synthetic stack discarded.",
+          "frames": [
+            {
+              "file": "https://hommik.example/assets/index-Ab12Cd34.js?token=EXAMPLE_ONLY",
+              "line": 48,
+              "column": 12
+            }
+          ]
+        },
+        "headers": {}
+      },
+      "response": {
+        "reportId": "fixture-client-error",
+        "accepted": true,
+        "updatedAt": "2026-12-04T08:00:00.000Z",
+        "stale": false,
+        "source": {
+          "id": "hommik:client-errors",
+          "type": "derived",
+          "observedAt": "2026-12-04T08:00:00.000Z"
+        }
+      },
+      "canonicalResponse": {
+        "data": {
+          "reportId": "fixture-client-error",
+          "accepted": true,
+          "updatedAt": "2026-12-04T08:00:00.000Z",
+          "stale": false,
+          "source": {
+            "id": "hommik:client-errors",
+            "type": "derived",
+            "observedAt": "2026-12-04T08:00:00.000Z"
+          }
+        },
+        "updatedAt": "2026-12-04T08:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:client-errors",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /admin/client-errors": {
+      "status": 200,
+      "request": {
+        "query": {
+          "limit": 20
+        }
+      },
+      "response": {
+        "items": [
+          {
+            "id": "fixture-client-error",
+            "routeTemplate": "/turud/:symbol",
+            "version": "dev",
+            "kind": "render",
+            "errorName": "TypeError",
+            "frames": [
+              {
+                "assetHash": "Ab12Cd34",
+                "line": 48,
+                "column": 12
+              }
+            ],
+            "userId": null,
+            "deviceId": null,
+            "deviceGeneration": null,
+            "createdAt": "2026-12-04T08:00:00.000Z"
+          }
+        ],
+        "nextCursor": null,
+        "retention": {
+          "days": 14,
+          "maxRecords": 10000
+        },
+        "updatedAt": "2026-12-04T08:00:00.000Z",
+        "stale": false,
+        "source": {
+          "id": "hommik:client-errors",
+          "type": "derived",
+          "observedAt": "2026-12-04T08:00:00.000Z"
+        }
+      },
+      "canonicalResponse": {
+        "data": {
+          "items": [
+            {
+              "id": "fixture-client-error",
+              "routeTemplate": "/turud/:symbol",
+              "version": "dev",
+              "kind": "render",
+              "errorName": "TypeError",
+              "frames": [
+                {
+                  "assetHash": "Ab12Cd34",
+                  "line": 48,
+                  "column": 12
+                }
+              ],
+              "userId": null,
+              "deviceId": null,
+              "deviceGeneration": null,
+              "createdAt": "2026-12-04T08:00:00.000Z"
+            }
+          ],
+          "nextCursor": null,
+          "retention": {
+            "days": 14,
+            "maxRecords": 10000
+          },
+          "updatedAt": "2026-12-04T08:00:00.000Z",
+          "stale": false,
+          "source": {
+            "id": "hommik:client-errors",
+            "type": "derived",
+            "observedAt": "2026-12-04T08:00:00.000Z"
+          }
+        },
+        "updatedAt": "2026-12-04T08:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:admin",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    }
+  },
+  "emptyPage": {
+    "items": [],
+    "nextCursor": null,
+    "retention": {
+      "days": 14,
+      "maxRecords": 10000
+    },
+    "updatedAt": "2026-12-04T08:00:00.000Z",
+    "stale": false,
+    "source": {
+      "id": "hommik:client-errors",
+      "type": "derived",
+      "observedAt": "2026-12-04T08:00:00.000Z"
+    }
+  },
+  "deviceInput": {
+    "route": "/turud/AAPL?token=EXAMPLE_ONLY#chart",
+    "version": "dev",
+    "kind": "render",
+    "errorName": "TypeError",
+    "message": "Synthetic message discarded.",
+    "stack": "Synthetic stack discarded.",
+    "frames": [
+      {
+        "file": "https://hommik.example/assets/index-Ab12Cd34.js?token=EXAMPLE_ONLY",
+        "line": 48,
+        "column": 12
+      }
+    ],
+    "deviceId": "fixture-wall-display"
+  },
+  "deviceHeaders": {
+    "x-hommik-generation": 1
+  },
+  "capabilityName": {
+    "et": "Veateadete saatmine",
+    "en": "Client error reporting"
+  },
+  "exportExample": {
+    "schemaVersion": 22,
+    "records": [
+      {
+        "kind": "account",
+        "items": []
+      },
+      {
+        "kind": "sessions",
+        "items": []
+      },
+      {
+        "kind": "securityTokens",
+        "items": []
+      },
+      {
+        "kind": "newsFilters",
+        "items": []
+      },
+      {
+        "kind": "newsRankings",
+        "items": []
+      },
+      {
+        "kind": "interests",
+        "items": []
+      },
+      {
+        "kind": "favoriteStops",
+        "items": []
+      },
+      {
+        "kind": "priceAlerts",
+        "items": []
+      },
+      {
+        "kind": "articleSaves",
+        "items": []
+      },
+      {
+        "kind": "alertRules",
+        "items": []
+      },
+      {
+        "kind": "alertMatches",
+        "items": []
+      },
+      {
+        "kind": "notificationDeliveries",
+        "items": []
+      },
+      {
+        "kind": "pushSubscriptions",
+        "items": []
+      },
+      {
+        "kind": "digests",
+        "items": []
+      },
+      {
+        "kind": "deviceActivity",
+        "items": []
+      },
+      {
+        "kind": "integrations",
+        "items": []
+      },
+      {
+        "kind": "homeActions",
+        "items": []
+      },
+      {
+        "kind": "automationRules",
+        "items": []
+      },
+      {
+        "kind": "automationPlans",
+        "items": []
+      },
+      {
+        "kind": "automationActions",
+        "items": []
+      },
+      {
+        "kind": "automationEnergy",
+        "items": []
+      },
+      {
+        "kind": "automationRuntime",
+        "items": []
+      },
+      {
+        "kind": "calendarConnections",
+        "items": []
+      },
+      {
+        "kind": "calendarSnapshots",
+        "items": []
+      },
+      {
+        "kind": "calendarMutations",
+        "items": []
+      },
+      {
+        "kind": "calendarAuthorizations",
+        "items": []
+      },
+      {
+        "kind": "parcelBookmarks",
+        "items": []
+      },
+      {
+        "kind": "householdMemberships",
+        "items": []
+      },
+      {
+        "kind": "households",
+        "items": []
+      },
+      {
+        "kind": "householdInvitations",
+        "items": []
+      },
+      {
+        "kind": "householdDevices",
+        "items": []
+      },
+      {
+        "kind": "sharedLists",
+        "items": []
+      },
+      {
+        "kind": "sharedItems",
+        "items": []
+      },
+      {
+        "kind": "householdNotes",
+        "items": []
+      },
+      {
+        "kind": "householdReminders",
+        "items": []
+      },
+      {
+        "kind": "householdNotices",
+        "items": []
+      },
+      {
+        "kind": "forecastSettings",
+        "items": []
+      },
+      {
+        "kind": "forecastNotices",
+        "items": []
+      },
+      {
+        "kind": "privateStreamHistory",
+        "items": []
+      },
+      {
+        "kind": "adminActions",
+        "items": []
+      },
+      {
+        "kind": "featureFlags",
+        "items": []
+      },
+      {
+        "kind": "broadcasts",
+        "items": []
+      },
+      {
+        "kind": "storyCurations",
+        "items": []
+      },
+      {
+        "kind": "feedback",
+        "items": []
+      },
+      {
+        "kind": "diagnosticConsents",
+        "items": []
+      },
+      {
+        "kind": "diagnosticRequests",
+        "items": []
+      },
+      {
+        "kind": "adminJobRequests",
+        "items": []
+      },
+      {
+        "kind": "organizationMemberships",
+        "items": []
+      },
+      {
+        "kind": "organizationDevices",
+        "items": []
+      },
+      {
+        "kind": "classifierExamples",
+        "items": []
+      },
+      {
+        "kind": "analyticsConsent",
+        "items": []
+      },
+      {
+        "kind": "emailPreferences",
+        "items": []
+      },
+      {
+        "kind": "emailDeliveries",
+        "items": []
+      },
+      {
+        "kind": "emailSuppressions",
+        "items": []
+      },
+      {
+        "kind": "pushPreferences",
+        "items": []
+      },
+      {
+        "kind": "pushDeliveries",
+        "items": []
+      },
+      {
+        "kind": "releaseAcknowledgements",
+        "items": []
+      },
+      {
+        "kind": "imageAssets",
+        "items": [
+          {
+            "id": "fixture-image-mari",
+            "label": "Õhtune valgus",
+            "sharedWithDevices": false,
+            "width": 128,
+            "height": 96,
+            "bytes": 888,
+            "contentType": "image/webp",
+            "blurhash": "LdI~Y-o#-=xFRQRkozxZ_NoKRif,",
+            "createdAt": "2026-12-04T08:00:00.000Z",
+            "updatedAt": "2026-12-04T08:00:00.000Z",
+            "contentBase64": "UklGRnADAABXRUJQVlA4IGQDAACwFQCdASqAAGAAPl0kkEUjoiGXqycIOAXEoAzq5K4H6EShODRsntk+ej0z3egP2nynPyM+gdlwY0qCGg+Pd53+0yc2svmeQgdfyGuAu2MwF8K6wmQG970bkpI99rjnJnPU6azb5LRgOW+I4be9Rdo+LKIYuRHfOX0cqhacPqBC5E1D2TBWRJygdttvCWMepsjcPSXmC3wsou+CUYQEezO6z4yM0Wm/rHZz48ozw+PScjfVrqhN4AD+/ZdC3AKW7zZbwUPT+gaYTNQAvaKU67iFKKDL5vrd1g7jkc52WIFOKOlqMRih/ZWuLzzy4B1aIzMJrjoKiWzAJcH+uYSBWM/LbZfs48kArMIU0ORybugAg5HOWzII42d8e3QFI7I5i6eaPmoot5xUBGE2o86L/3sdQ8UabGCDotOlQqLMfSup4thiTRNC1qYIi/h+0njy6JXVN4IarL59/dDKomm4k6bWU/b61zRpO/puf/whmzOGE/ILW27GC1s2JpYgMrlW10t2xJLrtW6HUHbmnW4mLarERBp3uAXsfRShynbTAcrSAOaRzjVgP0v2g9ncNmhAaNZ3Z6+SAy4Fk642m5U6JN8i8OymBrOZkh7fyV/UfsGaCw/wdPxTT5KWU2InUxzbHPOo52X+2W9PcqkQryLMexgATI4j5fFNOUGqT+x9/82D+18zAVelR7sCnKLhizx+BuF8I4eE9JyfypodiyV3isYTnF9Dnp2UDTt31A9schRFAS1yOhsc38Joe7L6AMcb0Si2OfUBx17LT4nQi0BoYITZw6U7r6GFuTzG4+QK6xTFuRUhV0D8NxQABzxldaAtLy9W9GD8yolfw8j8PJnrmnrT/eLjIMjd0p15u5VbYcEndWuzCCKL6ZhLSg0vcFlPYGMPLff45VcGQK+FNT3QW27g8bmpIgK7rq6f6GgXggAzcucSx07InCPmqDrlQiKT6TN5vyG2Vbj1oXuKoUl93H4TSmqWZaJBw4tfvnNqcm6wQcEMEU1yiQkNWgeJX/jgIaXtw8bNT6lhkpupKCF9S1HwYHtsN9Ylti/FBXBMJB9+yZaJdBU9DOzgYMfauST6Eguk0mriGB/wG6+NCz/AENz8VygFgPvgKfK5lIGhwV5MuJ3S7EMJoGOF0M0ZOp28BBvIAAAA"
+          }
+        ]
+      },
+      {
+        "kind": "clientErrors",
+        "items": [
+          {
+            "id": "fixture-owned-client-error",
+            "routeTemplate": "/turud/:symbol",
+            "version": "dev",
+            "kind": "render",
+            "errorName": "TypeError",
+            "frames": [
+              {
+                "assetHash": "Ab12Cd34",
+                "line": 48,
+                "column": 12
+              }
+            ],
+            "userId": "fixture-owner",
+            "deviceId": null,
+            "deviceGeneration": null,
+            "createdAt": "2026-12-04T08:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "kind": "questionnaire",
+        "items": []
+      },
+      {
+        "kind": "loanSettings",
+        "items": []
+      }
+    ],
+    "excluded": [
+      "passwordHashes",
+      "authenticationSecrets",
+      "otherUsersPrivateCalendars",
+      "historicalSharedAgenda",
+      "cachedPlaylistPayloads",
+      "privateReplayPayloads"
+    ]
+  }
+}

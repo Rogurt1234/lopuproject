@@ -1,0 +1,459 @@
+{
+  "endpointFixtures": {
+    "GET /catalog/i18n": "i18n",
+    "GET /estonia/sources": "sources",
+    "GET /transport/status": "transitStatus",
+    "GET /transport/stops": "stops",
+    "GET /transport/departures": "departures",
+    "GET /transport/ferries": "ferries",
+    "GET /transport/airport": "airport",
+    "GET /transport/roads": "roads",
+    "GET /weather/radar": "radar",
+    "GET /weather/radar/tiles/:time/:z/:x/:y.png": "radarTile",
+    "GET /weather/nowcast": "nowcast",
+    "GET /weather/nature": "nature",
+    "GET /sports/leagues": "leagues",
+    "GET /sports/teams": "teams",
+    "GET /sports/events": "sports"
+  },
+  "binaryFixtures": ["radarTile"],
+  "responses": {
+    "i18n": {
+      "language": "ru",
+      "messages": {
+        "status.online": "В сети",
+        "status.offline": "Нет связи",
+        "weather.unknown": "Неизвестно",
+        "error.UPSTREAM_UNAVAILABLE": "Источник данных временно недоступен."
+      },
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false
+    },
+    "sources": {
+      "sources": [
+        {
+          "id": "national-gtfs",
+          "name": "Estonian national public transport",
+          "configured": true,
+          "available": true,
+          "attribution": "Regionaal- ja Põllumajandusministeerium / Peatus",
+          "licenseUrl": "https://www.agri.ee/regionaalareng-uhistransport/uhistransport-ja-reisimine/uhistranspordiregistri-avaandmed",
+          "updateInterval": 21600,
+          "lastAttemptAt": "2026-12-01T10:00:00.000Z",
+          "lastSuccessAt": "2026-12-01T10:00:00.000Z",
+          "lastError": null
+        }
+      ],
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false
+    },
+    "transitStatus": {
+      "feeds": [
+        {
+          "id": "national-gtfs",
+          "name": "Estonian national public transport",
+          "sourceUrl": "https://eu-gtfs.remix.com/estonia_unified_gtfs.zip",
+          "importedAt": "2026-12-01T10:00:00.000Z",
+          "coverageFrom": "2026-11-30T22:00:00.000Z",
+          "coverageTo": "2026-12-03T22:00:00.000Z",
+          "stopCount": 3,
+          "tripCount": 2,
+          "available": true,
+          "stale": false,
+          "lastError": null
+        }
+      ],
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false
+    },
+    "stops": {
+      "stops": [
+        {
+          "id": "gtfs:fixture-tartu",
+          "name": "Kaubamaja",
+          "lat": 58.3763,
+          "lon": 26.729,
+          "code": "101"
+        },
+        {
+          "id": "gtfs:fixture-parnu",
+          "name": "Teater",
+          "lat": 58.386,
+          "lon": 24.498,
+          "code": "201"
+        }
+      ],
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false
+    },
+    "departures": {
+      "stop": {
+        "id": "gtfs:fixture-tartu",
+        "name": "Kaubamaja",
+        "lat": 58.3763,
+        "lon": 26.729,
+        "code": "101"
+      },
+      "departures": [
+        {
+          "route": "1",
+          "mode": "bus",
+          "destination": "Annelinn",
+          "scheduledAt": "2026-12-01T10:15:00.000Z",
+          "expectedAt": "2026-12-01T10:15:00.000Z",
+          "delaySeconds": 0,
+          "realtime": false
+        }
+      ],
+      "basis": "schedule",
+      "coverageFrom": "2026-11-30T22:00:00.000Z",
+      "coverageTo": "2026-12-03T22:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "available": true,
+      "attribution": "Regionaal- ja Põllumajandusministeerium / Peatus",
+      "sourceUrl": "https://eu-gtfs.remix.com/estonia_unified_gtfs.zip",
+      "reason": null
+    },
+    "ferries": {
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "available": true,
+      "attribution": "TS Laevad / Praamid",
+      "sourceUrl": "https://www.praamid.ee/",
+      "reason": null,
+      "route": {
+        "id": "saaremaa",
+        "from": "Virtsu",
+        "to": "Kuivastu"
+      },
+      "date": "2026-12-01",
+      "departures": [
+        {
+          "id": "fixture-ferry",
+          "direction": "to-island",
+          "from": "Virtsu",
+          "to": "Kuivastu",
+          "scheduledAt": "2026-12-01T11:00:00.000Z",
+          "arrivalAt": "2026-12-01T11:27:00.000Z",
+          "ship": "Tõll",
+          "freeCarSpaces": null,
+          "capacityUpdatedAt": null,
+          "status": null
+        }
+      ],
+      "capacityAvailable": false
+    },
+    "airport": {
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "available": true,
+      "attribution": "Tallinn Airport",
+      "sourceUrl": "https://airport.ee/en/flights/",
+      "reason": null,
+      "airport": "TLL",
+      "direction": "departures",
+      "date": "2026-12-01",
+      "flights": [
+        {
+          "id": "fixture-flight",
+          "number": "AY1012",
+          "airline": "Finnair",
+          "destination": {
+            "code": "HEL",
+            "name": "Helsinki"
+          },
+          "scheduledAt": "2026-12-01T10:55:00.000Z",
+          "estimatedAt": null,
+          "actualAt": null,
+          "status": "Scheduled",
+          "gate": null,
+          "terminal": null
+        }
+      ]
+    },
+    "roads": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "id": "fixture-road-weather",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [24.75, 59.42]
+          },
+          "properties": {
+            "id": "fixture-road-weather",
+            "layer": "road-conditions",
+            "title": "Tallinn road weather",
+            "severity": 35,
+            "startedAt": "2026-12-01T10:00:00.000Z",
+            "updatedAt": "2026-12-01T10:00:00.000Z",
+            "source": "Transpordiamet / Tark Tee",
+            "sourceUrl": "https://tarktee.ee/",
+            "data": {
+              "kind": "road-weather",
+              "airTempC": -1,
+              "roadTempC": -2,
+              "surface": "icy",
+              "severityDerived": true
+            }
+          }
+        }
+      ],
+      "layer": "road-conditions",
+      "query": {
+        "bbox": null,
+        "from": "2026-11-30T10:00:00.000Z",
+        "to": "2026-12-01T10:00:00.000Z"
+      },
+      "total": 1,
+      "limit": 5000,
+      "truncated": false,
+      "coverage": {
+        "earliest": "2026-12-01T10:00:00.000Z",
+        "latest": "2026-12-01T10:00:00.000Z"
+      },
+      "available": true,
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "attribution": "Transpordiamet / Tark Tee",
+      "unavailableReasons": []
+    },
+    "radar": {
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "available": true,
+      "attribution": "RainViewer — https://www.rainviewer.com/",
+      "sourceUrl": "https://api.rainviewer.com/public/weather-maps.json",
+      "reason": null,
+      "frames": [
+        {
+          "time": "2026-12-01T10:00:00.000Z",
+          "kind": "observed",
+          "tileUrl": "/api/v1/weather/radar/tiles/1796119200/{z}/{x}/{y}.png"
+        }
+      ],
+      "bounds": [-180, -85, 180, 85],
+      "maxZoom": 7,
+      "forecastAvailable": false
+    },
+    "radarTile": {
+      "contentType": "image/png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQIHWP4z8DwHwAFgAI/ScLttAAAAABJRU5ErkJggg=="
+    },
+    "nowcast": {
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "available": true,
+      "attribution": "Open-Meteo / DWD — CC BY 4.0",
+      "sourceUrl": "https://open-meteo.com/",
+      "reason": null,
+      "location": {
+        "lat": 59.437,
+        "lon": 24.7536
+      },
+      "method": "model",
+      "resolutionMinutes": 15,
+      "thresholdMm": 0.1,
+      "slots": [
+        {
+          "time": "2026-12-01T10:00:00.000Z",
+          "precipMm": 0
+        },
+        {
+          "time": "2026-12-01T10:15:00.000Z",
+          "precipMm": 0.2
+        }
+      ],
+      "rainStartsAt": "2026-12-01T10:15:00.000Z",
+      "rainStartsInMinutes": 15
+    },
+    "nature": {
+      "city": {
+        "id": "tallinn",
+        "name": "Tallinn",
+        "lat": 59.437,
+        "lon": 24.7536
+      },
+      "water": {
+        "updatedAt": "2026-12-01T10:00:00.000Z",
+        "stale": false,
+        "available": true,
+        "attribution": "Keskkonnaagentuur — https://www.ilmateenistus.ee/",
+        "sourceUrl": "https://www.ilmateenistus.ee/ilma_andmed/xml/observations.php",
+        "reason": null,
+        "stations": [
+          {
+            "id": "fixture-water",
+            "name": "Tallinn",
+            "lat": 59.47,
+            "lon": 24.74,
+            "tempC": 4.2,
+            "observedAt": "2026-12-01T10:00:00.000Z",
+            "distanceKm": 3.8
+          }
+        ]
+      },
+      "pollen": {
+        "updatedAt": "2026-12-01T10:00:00.000Z",
+        "stale": false,
+        "available": true,
+        "attribution": "Open-Meteo / CAMS — CC BY 4.0",
+        "sourceUrl": "https://open-meteo.com/",
+        "reason": null,
+        "unit": "grains/m³",
+        "hourly": [
+          {
+            "time": "2026-12-01T10:00:00.000Z",
+            "alder": 0,
+            "birch": 0,
+            "grass": 0,
+            "ragweed": 0
+          }
+        ]
+      },
+      "sun": {
+        "updatedAt": "2026-12-01T10:00:00.000Z",
+        "stale": false,
+        "available": true,
+        "attribution": "Open-Meteo — CC BY 4.0",
+        "sourceUrl": "https://open-meteo.com/",
+        "reason": null,
+        "date": "2026-12-01",
+        "sunrise": "2026-12-01T06:52:00.000Z",
+        "sunset": "2026-12-01T13:26:00.000Z",
+        "dayLength": 23640,
+        "changeMinutes": -3.2
+      },
+      "aurora": {
+        "updatedAt": "2026-12-01T10:00:00.000Z",
+        "stale": false,
+        "available": true,
+        "attribution": "NOAA / SWPC",
+        "sourceUrl": "https://services.swpc.noaa.gov/",
+        "reason": null,
+        "kp": 3.3,
+        "observedAt": "2026-12-01T10:00:00.000Z",
+        "forecast": [
+          {
+            "from": "2026-12-01T10:00:00.000Z",
+            "to": "2026-12-01T13:00:00.000Z",
+            "kp": 4
+          }
+        ]
+      },
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false
+    },
+    "leagues": {
+      "leagues": [
+        {
+          "id": "bl1",
+          "name": "Bundesliga",
+          "sport": "football",
+          "country": "DE",
+          "liveCoverage": false,
+          "available": true
+        },
+        {
+          "id": "ee-premium",
+          "name": "Premium liiga",
+          "sport": "football",
+          "country": "EE",
+          "liveCoverage": false,
+          "available": true
+        }
+      ],
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false
+    },
+    "teams": {
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "available": true,
+      "attribution": "TheSportsDB contributors",
+      "sourceUrl": "https://www.thesportsdb.com/free_sports_api",
+      "reason": null,
+      "teams": [
+        {
+          "id": "sportsdb:133967",
+          "name": "Flora Tallinn",
+          "leagueId": "ee-premium",
+          "country": "EE"
+        }
+      ]
+    },
+    "sports": {
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "stale": false,
+      "available": true,
+      "attribution": "OpenLigaDB contributors",
+      "sourceUrl": "https://api.openligadb.de/",
+      "reason": null,
+      "events": [
+        {
+          "id": "fixture-sports-event",
+          "sport": "football",
+          "leagueId": "bl1",
+          "home": {
+            "id": "fixture-home",
+            "name": "Bayern München"
+          },
+          "away": {
+            "id": "fixture-away",
+            "name": "Borussia Dortmund"
+          },
+          "startsAt": "2026-12-01T17:30:00.000Z",
+          "date": "2026-12-01",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "venue": null
+        }
+      ],
+      "liveCoverage": false
+    },
+    "sportsScene": {
+      "type": "sports",
+      "data": {
+        "updatedAt": "2026-12-01T10:00:00.000Z",
+        "stale": false,
+        "available": true,
+        "attribution": "OpenLigaDB contributors",
+        "sourceUrl": "https://api.openligadb.de/",
+        "reason": null,
+        "events": [
+          {
+            "id": "fixture-sports-event",
+            "sport": "football",
+            "leagueId": "bl1",
+            "home": {
+              "id": "fixture-home",
+              "name": "Bayern München"
+            },
+            "away": {
+              "id": "fixture-away",
+              "name": "Borussia Dortmund"
+            },
+            "startsAt": "2026-12-01T17:30:00.000Z",
+            "date": "2026-12-01",
+            "status": "scheduled",
+            "homeScore": null,
+            "awayScore": null,
+            "venue": null
+          }
+        ],
+        "liveCoverage": false
+      }
+    },
+    "auroraRule": {
+      "type": "aurora",
+      "params": {
+        "minKp": 5
+      },
+      "minSeverity": 0,
+      "enabled": true
+    }
+  }
+}

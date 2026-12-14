@@ -1,0 +1,1522 @@
+{
+  "trade": {
+    "native": {
+      "sections": {
+        "profile": {
+          "status": "ok",
+          "data": null
+        },
+        "indicators": {
+          "status": "ok",
+          "data": null
+        },
+        "exchangeRate": {
+          "status": "ok",
+          "data": null
+        },
+        "weather": {
+          "status": "ok",
+          "data": null
+        },
+        "events": {
+          "status": "ok",
+          "data": null
+        },
+        "layers": {
+          "status": "ok",
+          "data": null
+        },
+        "trade": {
+          "status": "ok",
+          "data": null
+        },
+        "travelAdvisory": {
+          "status": "ok",
+          "data": null
+        }
+      },
+      "iso2": "EE",
+      "name": "example",
+      "name_et": "example",
+      "name_en": "example",
+      "language": "et",
+      "profile": {
+        "capital": null,
+        "population": null,
+        "populationYear": null,
+        "currencies": [],
+        "languages": [],
+        "flagSvgUrl": null,
+        "lat": 0,
+        "lon": 0,
+        "source": "example",
+        "sourceUrl": "example",
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "indicators": {
+        "items": [],
+        "source": "example",
+        "sourceUrl": "example",
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "exchangeRate": {
+        "base": "EUR",
+        "code": null,
+        "rate": null,
+        "date": null,
+        "source": "example",
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "weather": {
+        "capital": null,
+        "tempC": null,
+        "windMs": null,
+        "code": null,
+        "description_et": null,
+        "description_en": null,
+        "description": null,
+        "observedAt": null,
+        "source": "example",
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "events": [],
+      "layers": {
+        "type": "FeatureCollection",
+        "features": [],
+        "layer": null,
+        "query": {
+          "bbox": null,
+          "from": "2026-12-04T05:30:00.000Z",
+          "to": "2026-12-04T06:30:00.000Z"
+        },
+        "total": 0,
+        "limit": 1,
+        "truncated": false,
+        "coverage": {
+          "earliest": null,
+          "latest": null
+        },
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false,
+        "attribution": "example",
+        "unavailableReasons": []
+      },
+      "estonia": {
+        "trade": {
+          "year": null,
+          "exportsEur": null,
+          "importsEur": null,
+          "source": "example",
+          "sourceUrl": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        },
+        "travelAdvisory": {
+          "exists": null,
+          "title": null,
+          "url": null,
+          "source": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        }
+      },
+      "available": false,
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": false
+    },
+    "canonical": {
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": false,
+      "locale": "et",
+      "timezone": "Europe/Tallinn",
+      "source": {
+        "id": "hommik:countries",
+        "type": "derived",
+        "observedAt": null
+      },
+      "data": {
+        "sections": {
+          "profile": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "indicators": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "exchangeRate": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "weather": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "events": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "layers": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "trade": {
+            "status": "unavailable",
+            "error": {
+              "code": "NOT_FOUND",
+              "message": "Kaubavahetus Eestiga ei kohaldu Eesti enda kohta."
+            }
+          },
+          "travelAdvisory": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          }
+        },
+        "iso2": "EE",
+        "name": "example",
+        "name_et": "example",
+        "name_en": "example",
+        "language": "et",
+        "profile": {
+          "capital": null,
+          "population": null,
+          "populationYear": null,
+          "currencies": [],
+          "languages": [],
+          "flagSvgUrl": null,
+          "lat": 0,
+          "lon": 0,
+          "source": "example",
+          "sourceUrl": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false,
+          "localized": {
+            "currencies": [],
+            "languages": []
+          }
+        },
+        "indicators": {
+          "items": [],
+          "source": "example",
+          "sourceUrl": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        },
+        "exchangeRate": {
+          "base": "EUR",
+          "code": null,
+          "rate": null,
+          "date": null,
+          "source": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        },
+        "weather": {
+          "capital": null,
+          "tempC": null,
+          "windMs": null,
+          "code": null,
+          "description_et": null,
+          "description_en": null,
+          "description": null,
+          "observedAt": null,
+          "source": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false,
+          "localized": {
+            "description": null
+          }
+        },
+        "layers": {
+          "type": "FeatureCollection",
+          "features": [],
+          "layer": null,
+          "query": {
+            "bbox": null,
+            "from": "2026-12-04T05:30:00.000Z",
+            "to": "2026-12-04T06:30:00.000Z"
+          },
+          "total": 0,
+          "limit": 1,
+          "truncated": false,
+          "coverage": {
+            "earliest": null,
+            "latest": null
+          },
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false,
+          "attribution": "example",
+          "unavailableReasons": []
+        },
+        "estonia": {
+          "trade": {
+            "year": null,
+            "exports": null,
+            "imports": null,
+            "source": "example",
+            "sourceUrl": "example",
+            "available": false,
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          },
+          "travelAdvisory": {
+            "exists": null,
+            "title": null,
+            "url": null,
+            "source": "example",
+            "available": false,
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          }
+        },
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false,
+        "items": [],
+        "nextCursor": null,
+        "selection": {
+          "kind": "current-view",
+          "size": 0
+        },
+        "localized": {
+          "name": "Eesti"
+        }
+      }
+    }
+  },
+  "capital": {
+    "native": {
+      "sections": {
+        "profile": {
+          "status": "ok",
+          "data": null
+        },
+        "indicators": {
+          "status": "ok",
+          "data": null
+        },
+        "exchangeRate": {
+          "status": "ok",
+          "data": null
+        },
+        "weather": {
+          "status": "ok",
+          "data": null
+        },
+        "events": {
+          "status": "ok",
+          "data": null
+        },
+        "layers": {
+          "status": "ok",
+          "data": null
+        },
+        "trade": {
+          "status": "ok",
+          "data": null
+        },
+        "travelAdvisory": {
+          "status": "ok",
+          "data": null
+        }
+      },
+      "iso2": "AQ",
+      "name": "example",
+      "name_et": "example",
+      "name_en": "example",
+      "language": "et",
+      "profile": {
+        "capital": null,
+        "population": null,
+        "populationYear": null,
+        "currencies": [],
+        "languages": [],
+        "flagSvgUrl": null,
+        "lat": 0,
+        "lon": 0,
+        "source": "example",
+        "sourceUrl": "example",
+        "available": true,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "indicators": {
+        "items": [],
+        "source": "example",
+        "sourceUrl": "example",
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "exchangeRate": {
+        "base": "EUR",
+        "code": null,
+        "rate": null,
+        "date": null,
+        "source": "example",
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "weather": {
+        "capital": null,
+        "tempC": null,
+        "windMs": null,
+        "code": null,
+        "description_et": null,
+        "description_en": null,
+        "description": null,
+        "observedAt": null,
+        "source": "example",
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      },
+      "events": [],
+      "layers": {
+        "type": "FeatureCollection",
+        "features": [],
+        "layer": null,
+        "query": {
+          "bbox": null,
+          "from": "2026-12-04T05:30:00.000Z",
+          "to": "2026-12-04T06:30:00.000Z"
+        },
+        "total": 0,
+        "limit": 1,
+        "truncated": false,
+        "coverage": {
+          "earliest": null,
+          "latest": null
+        },
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false,
+        "attribution": "example",
+        "unavailableReasons": []
+      },
+      "estonia": {
+        "trade": {
+          "year": null,
+          "exportsEur": null,
+          "importsEur": null,
+          "source": "example",
+          "sourceUrl": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        },
+        "travelAdvisory": {
+          "exists": null,
+          "title": null,
+          "url": null,
+          "source": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        }
+      },
+      "available": false,
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": false
+    },
+    "canonical": {
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": false,
+      "locale": "et",
+      "timezone": "Europe/Tallinn",
+      "source": {
+        "id": "hommik:countries",
+        "type": "derived",
+        "observedAt": null
+      },
+      "data": {
+        "sections": {
+          "profile": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "indicators": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "exchangeRate": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "weather": {
+            "status": "unavailable",
+            "error": {
+              "code": "NOT_FOUND",
+              "message": "Sellel riigil puudub pealinna ilma asukoht."
+            }
+          },
+          "events": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "layers": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "trade": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          },
+          "travelAdvisory": {
+            "status": "unavailable",
+            "error": {
+              "code": "UPSTREAM_UNAVAILABLE",
+              "message": "Selle jaotise kohta pole andmeid."
+            }
+          }
+        },
+        "iso2": "AQ",
+        "name": "example",
+        "name_et": "example",
+        "name_en": "example",
+        "language": "et",
+        "profile": {
+          "capital": null,
+          "population": null,
+          "populationYear": null,
+          "currencies": [],
+          "languages": [],
+          "flagSvgUrl": null,
+          "lat": 0,
+          "lon": 0,
+          "source": "example",
+          "sourceUrl": "example",
+          "available": true,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false,
+          "localized": {
+            "currencies": [],
+            "languages": []
+          }
+        },
+        "indicators": {
+          "items": [],
+          "source": "example",
+          "sourceUrl": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        },
+        "exchangeRate": {
+          "base": "EUR",
+          "code": null,
+          "rate": null,
+          "date": null,
+          "source": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false
+        },
+        "weather": {
+          "capital": null,
+          "tempC": null,
+          "windMs": null,
+          "code": null,
+          "description_et": null,
+          "description_en": null,
+          "description": null,
+          "observedAt": null,
+          "source": "example",
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false,
+          "localized": {
+            "description": null
+          }
+        },
+        "layers": {
+          "type": "FeatureCollection",
+          "features": [],
+          "layer": null,
+          "query": {
+            "bbox": null,
+            "from": "2026-12-04T05:30:00.000Z",
+            "to": "2026-12-04T06:30:00.000Z"
+          },
+          "total": 0,
+          "limit": 1,
+          "truncated": false,
+          "coverage": {
+            "earliest": null,
+            "latest": null
+          },
+          "available": false,
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": false,
+          "attribution": "example",
+          "unavailableReasons": []
+        },
+        "estonia": {
+          "trade": {
+            "year": null,
+            "exports": null,
+            "imports": null,
+            "source": "example",
+            "sourceUrl": "example",
+            "available": false,
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          },
+          "travelAdvisory": {
+            "exists": null,
+            "title": null,
+            "url": null,
+            "source": "example",
+            "available": false,
+            "updatedAt": "2026-12-04T05:30:00.000Z",
+            "stale": false
+          }
+        },
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false,
+        "items": [],
+        "nextCursor": null,
+        "selection": {
+          "kind": "current-view",
+          "size": 0
+        },
+        "localized": {
+          "name": "Antarktika"
+        }
+      }
+    }
+  },
+  "anonymous": {
+    "context": {
+      "featureSubject": {}
+    },
+    "native": {
+      "sections": {
+        "news": {
+          "status": "ok",
+          "data": {
+            "title": "Muudatused linnaliikluses",
+            "summary": "Avaldati linnaliinide uuendatud väljumisajad.",
+            "source": "Hommiku näidisallikas",
+            "url": "https://example.com/hommik/news",
+            "publishedAt": "2026-12-04T05:30:00Z"
+          }
+        },
+        "weather": {
+          "status": "ok",
+          "data": {
+            "current": {
+              "tempC": 0,
+              "feelsLikeC": 0,
+              "windMs": 0,
+              "windDir": 0,
+              "precipMm": 0,
+              "code": 0
+            },
+            "hourly": [],
+            "daily": []
+          }
+        },
+        "electricity": {
+          "status": "ok",
+          "data": {
+            "from": "2026-11-30T10:00:00Z",
+            "to": "2026-11-30T10:15:00Z",
+            "spotCentsKwh": 5,
+            "breakdown": {
+              "energy": 5,
+              "sellerMargin": 0,
+              "network": 6.07,
+              "renewable": 0.84,
+              "supplySecurity": 0.758,
+              "balancing": 0.373,
+              "excise": 0.21,
+              "vat": 3.18024
+            },
+            "finalCentsKwh": 16.43124,
+            "networkPeriod": "day",
+            "networkBand": "day",
+            "price": 50,
+            "priceEurMwh": 50,
+            "priceCentsKwh": 5,
+            "priceCentsKwhWithVat": 6.2
+          }
+        },
+        "markets": {
+          "status": "ok",
+          "data": {
+            "symbol": "VOD.L",
+            "name": "Vodafone",
+            "exchange": "LSE",
+            "price": 99,
+            "currency": "GBp",
+            "change": -1,
+            "changePct": -1,
+            "sparkline": [98, 99]
+          }
+        },
+        "currency": {
+          "status": "ok",
+          "data": {
+            "base": "EUR",
+            "date": "2026-12-04",
+            "rates": []
+          }
+        },
+        "map": {
+          "status": "ok",
+          "data": {
+            "title": "Ilmastikuhoiatus",
+            "location": {
+              "name": "Tallinn",
+              "lat": 59.437,
+              "lon": 24.7536
+            },
+            "importance": 60
+          }
+        },
+        "baltic": {
+          "status": "ok",
+          "data": {
+            "success": true,
+            "data": {
+              "real": [
+                {
+                  "timestamp": 1796362200,
+                  "production": 1000,
+                  "consumption": 1200,
+                  "system_balance": -200,
+                  "production_renewable": 350,
+                  "solar_energy_production": 50
+                }
+              ]
+            }
+          }
+        },
+        "signals": {
+          "status": "ok",
+          "data": {
+            "rates": [
+              {
+                "id": "deposit",
+                "name": "Deposit facility",
+                "ratePct": 2,
+                "from": "2026-12-01"
+              }
+            ],
+            "nextMeeting": null
+          }
+        },
+        "transport": {
+          "status": "stale",
+          "data": [
+            {
+              "route": "1",
+              "mode": "bus",
+              "destination": "Kesklinn",
+              "scheduledAt": "2026-12-04T05:30:00Z",
+              "expectedAt": "2026-12-04T05:30:00Z",
+              "delaySeconds": 0,
+              "realtime": false
+            }
+          ]
+        },
+        "digest": {
+          "status": "ok",
+          "data": {
+            "schemaVersion": 10,
+            "language": "et",
+            "text": "example",
+            "stories": [],
+            "weather": null,
+            "electricity": null,
+            "forecast": null,
+            "agenda": null,
+            "portfolioChangeEur": 12.34,
+            "unavailable": []
+          }
+        }
+      },
+      "features": [
+        {
+          "id": "news",
+          "name_et": "Uudised",
+          "name_en": "News",
+          "description_et": "Valitud allikate pealkirjad",
+          "description_en": "Headlines from selected sources",
+          "requirements": [],
+          "sample": {
+            "title": "Muudatused linnaliikluses",
+            "summary": "Avaldati linnaliinide uuendatud väljumisajad.",
+            "source": "Hommiku näidisallikas",
+            "url": "https://example.com/hommik/news",
+            "publishedAt": "2026-12-04T05:30:00Z"
+          }
+        },
+        {
+          "id": "weather",
+          "name_et": "Ilm",
+          "name_en": "Weather",
+          "description_et": "Kohalik ilm ja prognoos",
+          "description_en": "Local conditions and forecast",
+          "requirements": [],
+          "sample": {
+            "current": {
+              "tempC": 0,
+              "feelsLikeC": 0,
+              "windMs": 0,
+              "windDir": 0,
+              "precipMm": 0,
+              "code": 0
+            },
+            "hourly": [],
+            "daily": []
+          }
+        },
+        {
+          "id": "electricity",
+          "name_et": "Elekter",
+          "name_en": "Electricity",
+          "description_et": "Elektrihind ja soodsaim aeg",
+          "description_en": "Final prices and cheapest windows",
+          "requirements": ["energy-settings"],
+          "sample": {
+            "from": "2026-11-30T10:00:00Z",
+            "to": "2026-11-30T10:15:00Z",
+            "spotCentsKwh": 5,
+            "breakdown": {
+              "energy": 5,
+              "sellerMargin": 0,
+              "network": 6.07,
+              "renewable": 0.84,
+              "supplySecurity": 0.758,
+              "balancing": 0.373,
+              "excise": 0.21,
+              "vat": 3.18024
+            },
+            "finalCentsKwh": 16.43124,
+            "networkPeriod": "day",
+            "networkBand": "day",
+            "price": 50,
+            "priceEurMwh": 50,
+            "priceCentsKwh": 5,
+            "priceCentsKwhWithVat": 6.2
+          }
+        },
+        {
+          "id": "markets",
+          "name_et": "Turud",
+          "name_en": "Markets",
+          "description_et": "Jälgitavad väärtpaberid",
+          "description_en": "Watched instruments",
+          "requirements": [],
+          "sample": {
+            "symbol": "VOD.L",
+            "name": "Vodafone",
+            "exchange": "LSE",
+            "price": 99,
+            "currency": "GBp",
+            "change": -1,
+            "changePct": -1,
+            "sparkline": [98, 99]
+          }
+        },
+        {
+          "id": "currency",
+          "name_et": "Valuutad",
+          "name_en": "Currency",
+          "description_et": "Euro võrdluskursid",
+          "description_en": "Euro reference rates",
+          "requirements": [],
+          "sample": {
+            "base": "EUR",
+            "date": "2026-12-04",
+            "rates": []
+          }
+        },
+        {
+          "id": "map",
+          "name_et": "Maailmakaart",
+          "name_en": "World map",
+          "description_et": "Sündmused kaardil",
+          "description_en": "Mapped events",
+          "requirements": [],
+          "sample": {
+            "title": "Ilmastikuhoiatus",
+            "location": {
+              "name": "Tallinn",
+              "lat": 59.437,
+              "lon": 24.7536
+            },
+            "importance": 60
+          }
+        },
+        {
+          "id": "baltic",
+          "name_et": "Läänemeri",
+          "name_en": "Baltic Sea",
+          "description_et": "Energia ja ühendused",
+          "description_en": "Energy and connections",
+          "requirements": [],
+          "sample": {
+            "success": true,
+            "data": {
+              "real": [
+                {
+                  "timestamp": 1796362200,
+                  "production": 1000,
+                  "consumption": 1200,
+                  "system_balance": -200,
+                  "production_renewable": 350,
+                  "solar_energy_production": 50
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "signals",
+          "name_et": "Signaalid",
+          "name_en": "Signals",
+          "description_et": "Majandusnäitajad",
+          "description_en": "Economic indicators",
+          "requirements": [],
+          "sample": {
+            "rates": [
+              {
+                "id": "deposit",
+                "name": "Deposit facility",
+                "ratePct": 2,
+                "from": "2026-12-01"
+              }
+            ],
+            "nextMeeting": null
+          }
+        },
+        {
+          "id": "transport",
+          "name_et": "Transport",
+          "name_en": "Transport",
+          "description_et": "Peatuste väljumised",
+          "description_en": "Stop departures",
+          "requirements": ["favouriteStops"],
+          "sample": [
+            {
+              "route": "1",
+              "mode": "bus",
+              "destination": "Kesklinn",
+              "scheduledAt": "2026-12-04T05:30:00Z",
+              "expectedAt": "2026-12-04T05:30:00Z",
+              "delaySeconds": 0,
+              "realtime": false
+            }
+          ]
+        },
+        {
+          "id": "digest",
+          "name_et": "Hommikukokkuvõte",
+          "name_en": "Morning digest",
+          "description_et": "Päeva alguse ülevaade",
+          "description_en": "A briefing to start your day",
+          "requirements": [],
+          "sample": {
+            "schemaVersion": 10,
+            "language": "et",
+            "text": "example",
+            "stories": [],
+            "weather": null,
+            "electricity": null,
+            "forecast": null,
+            "agenda": null,
+            "portfolioChangeEur": 12.34,
+            "unavailable": []
+          }
+        }
+      ],
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": true
+    },
+    "canonical": {
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": true,
+      "locale": "et",
+      "timezone": "Europe/Tallinn",
+      "source": {
+        "id": "hommik:catalog",
+        "type": "derived",
+        "observedAt": null
+      },
+      "data": {
+        "sections": {
+          "news": {
+            "status": "ok",
+            "data": {
+              "title": "Muudatused linnaliikluses",
+              "summary": "Avaldati linnaliinide uuendatud väljumisajad.",
+              "sourceName": "Hommiku näidisallikas",
+              "url": "https://example.com/hommik/news",
+              "publishedAt": "2026-12-04T05:30:00Z"
+            }
+          },
+          "weather": {
+            "status": "ok",
+            "data": {
+              "current": {
+                "tempC": 0,
+                "feelsLikeC": 0,
+                "windMs": 0,
+                "windDir": 0,
+                "precipMm": 0,
+                "code": 0,
+                "localized": {
+                  "description": "Selge"
+                }
+              },
+              "hourly": [],
+              "daily": []
+            }
+          },
+          "electricity": {
+            "status": "ok",
+            "data": {
+              "from": "2026-11-30T10:00:00Z",
+              "to": "2026-11-30T10:15:00Z",
+              "spotWithVat": {
+                "amount": 6.2,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": true
+              },
+              "spot": {
+                "amount": 5,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "breakdown": {
+                "energy": {
+                  "amount": 5,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "sellerMargin": {
+                  "amount": 0,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "network": {
+                  "amount": 6.07,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "renewable": {
+                  "amount": 0.84,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "supplySecurity": {
+                  "amount": 0.758,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "balancing": {
+                  "amount": 0.373,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "excise": {
+                  "amount": 0.21,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "vat": {
+                  "amount": 3.18024,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": true
+                }
+              },
+              "final": {
+                "amount": 16.43124,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": true
+              },
+              "networkPeriod": "day",
+              "networkBand": "day"
+            }
+          },
+          "markets": {
+            "status": "ok",
+            "data": {
+              "symbol": "VOD.L",
+              "name": "Vodafone",
+              "exchange": "LSE",
+              "price": {
+                "amount": 99,
+                "currency": "GBp",
+                "unit": "quote",
+                "incVat": null
+              },
+              "currency": "GBp",
+              "change": {
+                "amount": -1,
+                "currency": "GBp",
+                "unit": "quote",
+                "incVat": null
+              },
+              "changePct": -1,
+              "sparkline": [
+                {
+                  "amount": 98,
+                  "currency": "GBp",
+                  "unit": "quote",
+                  "incVat": null
+                },
+                {
+                  "amount": 99,
+                  "currency": "GBp",
+                  "unit": "quote",
+                  "incVat": null
+                }
+              ]
+            }
+          },
+          "currency": {
+            "status": "ok",
+            "data": {
+              "base": "EUR",
+              "date": "2026-12-04",
+              "rates": []
+            }
+          },
+          "map": {
+            "status": "ok",
+            "data": {
+              "title": "Ilmastikuhoiatus",
+              "location": {
+                "name": "Tallinn",
+                "lat": 59.437,
+                "lon": 24.7536
+              },
+              "importance": 60
+            }
+          },
+          "baltic": {
+            "status": "ok",
+            "data": {
+              "observedAt": "2026-12-04T05:30:00.000Z",
+              "productionMw": 1000,
+              "consumptionMw": 1200,
+              "systemBalanceMw": -200,
+              "renewableMw": 350,
+              "solarMw": 50
+            }
+          },
+          "signals": {
+            "status": "ok",
+            "data": {
+              "rates": [
+                {
+                  "id": "deposit",
+                  "name": "Deposit facility",
+                  "ratePct": 2,
+                  "from": "2026-12-01"
+                }
+              ],
+              "nextMeeting": null
+            }
+          },
+          "transport": {
+            "status": "stale",
+            "data": [
+              {
+                "route": "1",
+                "mode": "bus",
+                "destination": "Kesklinn",
+                "scheduledAt": "2026-12-04T05:30:00Z",
+                "expectedAt": "2026-12-04T05:30:00Z",
+                "delaySeconds": 0,
+                "realtime": false
+              }
+            ]
+          },
+          "digest": {
+            "status": "unavailable",
+            "error": {
+              "code": "AUTH_REQUIRED",
+              "message": "Hommikukokkuvõtte nägemiseks logi sisse."
+            }
+          }
+        },
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true,
+        "items": [
+          {
+            "id": "news",
+            "name_et": "Uudised",
+            "name_en": "News",
+            "description_et": "Valitud allikate pealkirjad",
+            "description_en": "Headlines from selected sources",
+            "requirements": [],
+            "sample": {
+              "title": "Muudatused linnaliikluses",
+              "summary": "Avaldati linnaliinide uuendatud väljumisajad.",
+              "sourceName": "Hommiku näidisallikas",
+              "url": "https://example.com/hommik/news",
+              "publishedAt": "2026-12-04T05:30:00Z"
+            },
+            "localized": {
+              "name": "Uudised",
+              "description": "Valitud allikate pealkirjad"
+            }
+          },
+          {
+            "id": "weather",
+            "name_et": "Ilm",
+            "name_en": "Weather",
+            "description_et": "Kohalik ilm ja prognoos",
+            "description_en": "Local conditions and forecast",
+            "requirements": [],
+            "sample": {
+              "current": {
+                "tempC": 0,
+                "feelsLikeC": 0,
+                "windMs": 0,
+                "windDir": 0,
+                "precipMm": 0,
+                "code": 0,
+                "localized": {
+                  "description": "Selge"
+                }
+              },
+              "hourly": [],
+              "daily": []
+            },
+            "localized": {
+              "name": "Ilm",
+              "description": "Kohalik ilm ja prognoos"
+            }
+          },
+          {
+            "id": "electricity",
+            "name_et": "Elekter",
+            "name_en": "Electricity",
+            "description_et": "Elektrihind ja soodsaim aeg",
+            "description_en": "Final prices and cheapest windows",
+            "requirements": ["energy-settings"],
+            "sample": {
+              "from": "2026-11-30T10:00:00Z",
+              "to": "2026-11-30T10:15:00Z",
+              "spotWithVat": {
+                "amount": 6.2,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": true
+              },
+              "spot": {
+                "amount": 5,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "breakdown": {
+                "energy": {
+                  "amount": 5,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "sellerMargin": {
+                  "amount": 0,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "network": {
+                  "amount": 6.07,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "renewable": {
+                  "amount": 0.84,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "supplySecurity": {
+                  "amount": 0.758,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "balancing": {
+                  "amount": 0.373,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "excise": {
+                  "amount": 0.21,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": false
+                },
+                "vat": {
+                  "amount": 3.18024,
+                  "currency": "EUR",
+                  "unit": "c/kWh",
+                  "incVat": true
+                }
+              },
+              "final": {
+                "amount": 16.43124,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": true
+              },
+              "networkPeriod": "day",
+              "networkBand": "day"
+            },
+            "localized": {
+              "name": "Elekter",
+              "description": "Elektrihind ja soodsaim aeg"
+            }
+          },
+          {
+            "id": "markets",
+            "name_et": "Turud",
+            "name_en": "Markets",
+            "description_et": "Jälgitavad väärtpaberid",
+            "description_en": "Watched instruments",
+            "requirements": [],
+            "sample": {
+              "symbol": "VOD.L",
+              "name": "Vodafone",
+              "exchange": "LSE",
+              "price": {
+                "amount": 99,
+                "currency": "GBp",
+                "unit": "quote",
+                "incVat": null
+              },
+              "currency": "GBp",
+              "change": {
+                "amount": -1,
+                "currency": "GBp",
+                "unit": "quote",
+                "incVat": null
+              },
+              "changePct": -1,
+              "sparkline": [
+                {
+                  "amount": 98,
+                  "currency": "GBp",
+                  "unit": "quote",
+                  "incVat": null
+                },
+                {
+                  "amount": 99,
+                  "currency": "GBp",
+                  "unit": "quote",
+                  "incVat": null
+                }
+              ]
+            },
+            "localized": {
+              "name": "Turud",
+              "description": "Jälgitavad väärtpaberid"
+            }
+          },
+          {
+            "id": "currency",
+            "name_et": "Valuutad",
+            "name_en": "Currency",
+            "description_et": "Euro võrdluskursid",
+            "description_en": "Euro reference rates",
+            "requirements": [],
+            "sample": {
+              "base": "EUR",
+              "date": "2026-12-04",
+              "rates": []
+            },
+            "localized": {
+              "name": "Valuutad",
+              "description": "Euro võrdluskursid"
+            }
+          },
+          {
+            "id": "map",
+            "name_et": "Maailmakaart",
+            "name_en": "World map",
+            "description_et": "Sündmused kaardil",
+            "description_en": "Mapped events",
+            "requirements": [],
+            "sample": {
+              "title": "Ilmastikuhoiatus",
+              "location": {
+                "name": "Tallinn",
+                "lat": 59.437,
+                "lon": 24.7536
+              },
+              "importance": 60
+            },
+            "localized": {
+              "name": "Maailmakaart",
+              "description": "Sündmused kaardil"
+            }
+          },
+          {
+            "id": "baltic",
+            "name_et": "Läänemeri",
+            "name_en": "Baltic Sea",
+            "description_et": "Energia ja ühendused",
+            "description_en": "Energy and connections",
+            "requirements": [],
+            "sample": {
+              "observedAt": "2026-12-04T05:30:00.000Z",
+              "productionMw": 1000,
+              "consumptionMw": 1200,
+              "systemBalanceMw": -200,
+              "renewableMw": 350,
+              "solarMw": 50
+            },
+            "localized": {
+              "name": "Läänemeri",
+              "description": "Energia ja ühendused"
+            }
+          },
+          {
+            "id": "signals",
+            "name_et": "Signaalid",
+            "name_en": "Signals",
+            "description_et": "Majandusnäitajad",
+            "description_en": "Economic indicators",
+            "requirements": [],
+            "sample": {
+              "rates": [
+                {
+                  "id": "deposit",
+                  "name": "Deposit facility",
+                  "ratePct": 2,
+                  "from": "2026-12-01"
+                }
+              ],
+              "nextMeeting": null
+            },
+            "localized": {
+              "name": "Signaalid",
+              "description": "Majandusnäitajad"
+            }
+          },
+          {
+            "id": "transport",
+            "name_et": "Transport",
+            "name_en": "Transport",
+            "description_et": "Peatuste väljumised",
+            "description_en": "Stop departures",
+            "requirements": ["favouriteStops"],
+            "sample": [
+              {
+                "route": "1",
+                "mode": "bus",
+                "destination": "Kesklinn",
+                "scheduledAt": "2026-12-04T05:30:00Z",
+                "expectedAt": "2026-12-04T05:30:00Z",
+                "delaySeconds": 0,
+                "realtime": false
+              }
+            ],
+            "localized": {
+              "name": "Transport",
+              "description": "Peatuste väljumised"
+            }
+          },
+          {
+            "id": "digest",
+            "name_et": "Hommikukokkuvõte",
+            "name_en": "Morning digest",
+            "description_et": "Päeva alguse ülevaade",
+            "description_en": "A briefing to start your day",
+            "requirements": [],
+            "sample": null,
+            "localized": {
+              "name": "Hommikukokkuvõte",
+              "description": "Päeva alguse ülevaade"
+            }
+          }
+        ],
+        "nextCursor": null,
+        "selection": {
+          "kind": "current-view",
+          "size": 10
+        }
+      }
+    }
+  }
+}

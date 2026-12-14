@@ -1,0 +1,30 @@
+{
+  "input": {
+    "texts": [
+      "The train arrives in Tallinn.",
+      "The sea is calm."
+    ],
+    "source": "en",
+    "target": "et"
+  },
+  "response": {
+    "translations": [
+      "Rong saabub Tallinnasse.",
+      "Meri on rahulik."
+    ],
+    "provider": "argos"
+  },
+  "health": {
+    "available": false,
+    "reason": "MODEL_NOT_INSTALLED",
+    "provider": "argos",
+    "engineVersion": null,
+    "pairs": []
+  },
+  "busy": {
+    "error": {
+      "code": "TRANSLATION_BUSY",
+      "message": "The translation worker is busy."
+    }
+  }
+}

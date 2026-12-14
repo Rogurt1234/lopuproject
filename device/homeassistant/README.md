@@ -1,0 +1,11 @@
+# Home Assistant bounded switching
+
+Merge `packages: !include_dir_named packages` into the existing `homeassistant:` section of HA's configuration, copy `hommik.yaml` to `packages/hommik.yaml`, run HA's configuration check and restart. Keep the helper's restored state: do not add `initial` to `input_text.hommik_controlled_loads`. Connect Hommik using your instance URL and a long-lived token. Public connections require trusted HTTPS; private instances use your paired Pi bridge and port 80, 443 or 8123. Tokens are encrypted on the server and never placed in the browser or Pi display cache.
+
+Check `input_text.hommik_controlled_loads`, `script.hommik_safe_switch` and `script.hommik_load_guard` exist. On a relay suitable for a supervised test, create a short Hommik rule and verify ON, timed OFF, explicit OFF and restart recovery. Hommik exposes automation readiness only after observing the main script service and persistent helper. Ordinary HA lights, switches, temperatures and sensors work without this package.
+
+The short guard script serializes registry changes and physical service calls; concurrent loads cannot overwrite each other's registry entry. A newer run token prevents an older timer from switching off its replacement. Automatic ON must fit in the persistent 255-character helper before the relay is energized. There is a five-rule account limit; unusually long entity IDs may fill the helper sooner, in which case ON fails visibly.
+
+The main script handles the requested timeout. A minute watchdog turns off expired entries after script reloads, and restart cleanup turns off retained loads. HA must be running for software timers and watchdogs to execute. The package does not provide an independent hardware cutoff while HA is down. Shelly Gen2+ automation uses the relay's `toggle_after` timer directly.
+
+Official references checked 2026-12-01: [scripts](https://www.home-assistant.io/integrations/script/), [persistent input text](https://www.home-assistant.io/integrations/input_text/), [packages](https://www.home-assistant.io/docs/configuration/packages/). Authenticated interoperability and physical relay timing require a user's instance; no hardware was available in this workspace.

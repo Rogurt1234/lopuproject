@@ -1,0 +1,108 @@
+{
+  "purpose": "Synthetic provider-format test fixtures. All numeric values are fictional; never production fallback.",
+  "records": [
+    {
+      "endpoint": "quote",
+      "data": {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "close": "100.50",
+        "previous_close": "100.00",
+        "change": "0.50",
+        "percent_change": "0.50",
+        "volume": "12345",
+        "fifty_two_week": {
+          "low": "80",
+          "high": "120"
+        }
+      }
+    },
+    {
+      "endpoint": "time_series",
+      "data": {
+        "meta": {
+          "symbol": "AAPL",
+          "currency": "USD",
+          "exchange_timezone": "America/New_York"
+        },
+        "values": [
+          {
+            "datetime": "2026-12-05",
+            "open": "100",
+            "high": "102",
+            "low": "98",
+            "close": "101",
+            "volume": "1000"
+          },
+          {
+            "datetime": "2026-12-04",
+            "open": "99",
+            "high": "101",
+            "low": "97",
+            "close": "100",
+            "volume": "1001"
+          },
+          {
+            "datetime": "2026-12-03",
+            "open": "98",
+            "high": "100",
+            "low": "96",
+            "close": "99",
+            "volume": "1002"
+          },
+          {
+            "datetime": "2026-12-02",
+            "open": "97",
+            "high": "99",
+            "low": "95",
+            "close": "98",
+            "volume": "1003"
+          },
+          {
+            "datetime": "2026-12-01",
+            "open": "96",
+            "high": "98",
+            "low": "94",
+            "close": "97",
+            "volume": "1004"
+          }
+        ],
+        "status": "ok"
+      }
+    },
+    {
+      "endpoint": "profile",
+      "data": {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "exchange": "NASDAQ",
+        "sector": "Technology",
+        "industry": "Consumer Electronics"
+      }
+    },
+    {
+      "endpoint": "statistics",
+      "data": {
+        "meta": {
+          "symbol": "AAPL",
+          "currency": "USD"
+        },
+        "statistics": {
+          "valuations_metrics": {
+            "market_capitalization": 1000000000,
+            "trailing_pe": 20
+          },
+          "stock_price_summary": {
+            "fifty_two_week_low": 80,
+            "fifty_two_week_high": 120
+          },
+          "dividends_and_splits": {
+            "forward_annual_dividend_yield": 0.02
+          }
+        }
+      }
+    }
+  ]
+}

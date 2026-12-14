@@ -1,0 +1,49 @@
+{
+  "deviceId": "demo-display",
+  "qr": {
+    "url": "https://hommik.example/r/DAJF25m0NXylwS3H",
+    "validFrom": "2026-12-08T17:00:00.000Z",
+    "expiresAt": "2026-12-08T17:32:00.000Z",
+    "rotateAt": "2026-12-08T17:30:00.000Z"
+  },
+  "opened": {
+    "deviceId": "demo-display",
+    "rights": "view",
+    "expiresAt": "2026-12-08T17:40:00.000Z"
+  },
+  "profile": {
+    "scenes": [
+      { "type": "news", "enabled": true, "durationSec": 20 },
+      { "type": "weather", "enabled": true, "durationSec": 15 }
+    ],
+    "sceneOrder": "fixed",
+    "dayBrightness": 75,
+    "nightMode": { "enabled": true, "from": "23:00", "to": "07:00", "behaviour": "dim", "brightness": 12 },
+    "speed": "normal",
+    "news": { "regionBalance": 75, "categories": [], "sources": ["err-et"], "mutedKeywords": [], "mutedSources": [], "mutedCategories": [] },
+    "markets": { "watchlist": ["TAL1T", "AAPL"], "heatmaps": { "baltic": true, "us": true, "eu": false } },
+    "transport": { "favourites": [{ "stopId": "1627" }] },
+    "weather": { "cityId": "tallinn" },
+    "clockStyle": "splitflap",
+    "theme": "dark"
+  },
+  "nowShowing": [{
+    "sceneId": "weather-tallinn", "title": "Tallinn",
+    "shownAt": "2026-12-08T17:10:00.000Z",
+    "phoneUrl": "https://hommik.example/ilm?city=tallinn"
+  }],
+  "attention": [{ "id": "offline", "title": "Ekraan ei vasta" }],
+  "change": {
+    "id": "change-1", "source": "qr", "fields": ["dayBrightness"], "changedAt": "2026-12-08T17:10:00.000Z"
+  },
+  "saved": { "dayBrightness": 75 },
+  "owner": {
+    "mode": "everyone_view", "lockedUntil": null, "notifications": "daily",
+    "scansByDay": [{ "date": "2026-12-08", "count": 3 }],
+    "qrChangeCount": 1,
+    "mostChanged": [{ "field": "dayBrightness", "count": 1 }]
+  },
+  "event": {
+    "deviceId": "demo-display", "generation": 1, "revision": 2, "updatedAt": "2026-12-08T17:10:00.000Z"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "0": {
+    "et": "Selge",
+    "en": "Clear sky"
+  },
+  "1": {
+    "et": "Peamiselt selge",
+    "en": "Mainly clear"
+  },
+  "2": {
+    "et": "Osaliselt pilves",
+    "en": "Partly cloudy"
+  },
+  "3": {
+    "et": "Pilves",
+    "en": "Overcast"
+  },
+  "45": {
+    "et": "Udu",
+    "en": "Fog"
+  },
+  "48": {
+    "et": "Härmatisega udu",
+    "en": "Depositing rime fog"
+  },
+  "51": {
+    "et": "Nõrk uduvihm",
+    "en": "Light drizzle"
+  },
+  "53": {
+    "et": "Uduvihm",
+    "en": "Moderate drizzle"
+  },
+  "55": {
+    "et": "Tugev uduvihm",
+    "en": "Dense drizzle"
+  },
+  "56": {
+    "et": "Nõrk jäätuv uduvihm",
+    "en": "Light freezing drizzle"
+  },
+  "57": {
+    "et": "Tugev jäätuv uduvihm",
+    "en": "Dense freezing drizzle"
+  },
+  "61": {
+    "et": "Nõrk vihm",
+    "en": "Slight rain"
+  },
+  "63": {
+    "et": "Vihm",
+    "en": "Moderate rain"
+  },
+  "65": {
+    "et": "Tugev vihm",
+    "en": "Heavy rain"
+  },
+  "66": {
+    "et": "Nõrk jäätuv vihm",
+    "en": "Light freezing rain"
+  },
+  "67": {
+    "et": "Tugev jäätuv vihm",
+    "en": "Heavy freezing rain"
+  },
+  "71": {
+    "et": "Nõrk lumesadu",
+    "en": "Slight snowfall"
+  },
+  "73": {
+    "et": "Lumesadu",
+    "en": "Moderate snowfall"
+  },
+  "75": {
+    "et": "Tugev lumesadu",
+    "en": "Heavy snowfall"
+  },
+  "77": {
+    "et": "Lumeterad",
+    "en": "Snow grains"
+  },
+  "80": {
+    "et": "Nõrgad vihmahood",
+    "en": "Slight rain showers"
+  },
+  "81": {
+    "et": "Vihmahood",
+    "en": "Moderate rain showers"
+  },
+  "82": {
+    "et": "Tugevad vihmahood",
+    "en": "Violent rain showers"
+  },
+  "85": {
+    "et": "Nõrgad lumehood",
+    "en": "Slight snow showers"
+  },
+  "86": {
+    "et": "Tugevad lumehood",
+    "en": "Heavy snow showers"
+  },
+  "95": {
+    "et": "Äike",
+    "en": "Thunderstorm"
+  },
+  "96": {
+    "et": "Äike nõrga rahega",
+    "en": "Thunderstorm with slight hail"
+  },
+  "99": {
+    "et": "Äike tugeva rahega",
+    "en": "Thunderstorm with heavy hail"
+  }
+}

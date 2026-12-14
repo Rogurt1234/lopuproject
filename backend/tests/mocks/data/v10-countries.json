@@ -1,0 +1,21 @@
+{
+  "country": "FI",
+  "presentations": {
+    "et": {
+      "name": "Soome",
+      "capital": "Helsingi",
+      "currency": "euro",
+      "language": "soome",
+      "weather": "Pilves",
+      "gdp": "SKP"
+    },
+    "en": {
+      "name": "Finland",
+      "capital": "Helsinki",
+      "currency": "Euro",
+      "language": "Finnish",
+      "weather": "Overcast",
+      "gdp": "GDP"
+    }
+  }
+}

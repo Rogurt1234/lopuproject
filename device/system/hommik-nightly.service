@@ -1,0 +1,6 @@
+[Unit]
+Description=Hommik nightly soft restart
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl --user restart hommik-browser.service hommik-agent.service

@@ -1,0 +1,568 @@
+{
+  "version": 38,
+  "notice": "Illustrative fixtures for explicit mock/test mode only. No real-data fallback.",
+  "operations": {
+    "GET /transport/stops/nearby": {
+      "status": 200,
+      "request": {
+        "query": {
+          "lat": 59.437,
+          "lon": 24.7536,
+          "radius": 1000,
+          "limit": 10
+        }
+      },
+      "response": {
+        "available": true,
+        "reason": null,
+        "source": "Tallinn transport",
+        "sourceUrl": "https://transport.tallinn.ee/",
+        "attribution": "Tallinn transport / originating operator",
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "origin": {
+          "lat": 59.437,
+          "lon": 24.7536
+        },
+        "radiusMeters": 1000,
+        "walkingEstimate": "straight-line",
+        "stops": [
+          {
+            "id": "1627",
+            "name": "Viru",
+            "lat": 59.437,
+            "lon": 24.7536,
+            "code": "1627",
+            "distanceMeters": 210,
+            "walkingMinutes": 3,
+            "lines": [
+              {
+                "id": "tal:bus:18",
+                "shortName": "18",
+                "type": "bus",
+                "color": null,
+                "directions": [
+                  {
+                    "id": "0",
+                    "headsign": "Viru keskus"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "canonicalResponse": {
+        "data": {
+          "origin": {
+            "lat": 59.437,
+            "lon": 24.7536
+          },
+          "radiusMeters": 1000,
+          "walkingEstimate": "straight-line",
+          "stops": [
+            {
+              "id": "1627",
+              "name": "Viru",
+              "lat": 59.437,
+              "lon": 24.7536,
+              "code": "1627",
+              "distanceMeters": 210,
+              "walkingMinutes": 3,
+              "lines": [
+                {
+                  "id": "tal:bus:18",
+                  "shortName": "18",
+                  "type": "bus",
+                  "color": null,
+                  "directions": [
+                    {
+                      "id": "0",
+                      "headsign": "Viru keskus"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "available": true,
+          "reason": null,
+          "source": "Tallinn transport",
+          "sourceUrl": "https://transport.tallinn.ee/",
+          "attribution": "Tallinn transport / originating operator",
+          "updatedAt": "2026-12-05T06:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:transport",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /transport/departures": {
+      "status": 200,
+      "request": {
+        "query": {
+          "stopIds": "1627"
+        }
+      },
+      "response": {
+        "available": true,
+        "reason": null,
+        "source": "Tallinn transport",
+        "sourceUrl": "https://transport.tallinn.ee/",
+        "attribution": "Tallinn transport / originating operator",
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "stops": [
+          {
+            "stop": {
+              "id": "1627",
+              "name": "Viru",
+              "lat": 59.437,
+              "lon": 24.7536,
+              "code": "1627"
+            },
+            "walking": {
+              "minutes": null,
+              "distanceMeters": null,
+              "weatherExtraMinutes": 0,
+              "origin": null,
+              "reason": "ORIGIN_REQUIRED"
+            },
+            "departures": [
+              {
+                "lineId": "tal:bus:18",
+                "route": "18",
+                "directionId": "0",
+                "headsign": "Viru keskus",
+                "type": "bus",
+                "color": null,
+                "scheduledAt": "2026-12-05T06:05:00.000Z",
+                "realtimeAt": "2026-12-05T06:06:00.000Z",
+                "minutesUntil": 6,
+                "isRealtime": true,
+                "delaySeconds": 60,
+                "vehicleId": null,
+                "leaveIn": null
+              }
+            ],
+            "available": true,
+            "reason": null,
+            "updatedAt": "2026-12-05T06:00:00.000Z",
+            "stale": false
+          }
+        ]
+      },
+      "canonicalResponse": {
+        "data": {
+          "stops": [
+            {
+              "stop": {
+                "id": "1627",
+                "name": "Viru",
+                "lat": 59.437,
+                "lon": 24.7536,
+                "code": "1627"
+              },
+              "walking": {
+                "minutes": null,
+                "distanceMeters": null,
+                "weatherExtraMinutes": 0,
+                "origin": null,
+                "reason": "ORIGIN_REQUIRED"
+              },
+              "departures": [
+                {
+                  "lineId": "tal:bus:18",
+                  "route": "18",
+                  "directionId": "0",
+                  "headsign": "Viru keskus",
+                  "type": "bus",
+                  "color": null,
+                  "scheduledAt": "2026-12-05T06:05:00.000Z",
+                  "realtimeAt": "2026-12-05T06:06:00.000Z",
+                  "minutesUntil": 6,
+                  "isRealtime": true,
+                  "delaySeconds": 60,
+                  "vehicleId": null,
+                  "leaveIn": null
+                }
+              ],
+              "available": true,
+              "reason": null,
+              "updatedAt": "2026-12-05T06:00:00.000Z",
+              "stale": false
+            }
+          ],
+          "available": true,
+          "reason": null,
+          "source": "Tallinn transport",
+          "sourceUrl": "https://transport.tallinn.ee/",
+          "attribution": "Tallinn transport / originating operator",
+          "updatedAt": "2026-12-05T06:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:transport",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /transport/vehicles": {
+      "status": 200,
+      "request": {
+        "query": {
+          "lines": "tal:tram:T1"
+        }
+      },
+      "response": {
+        "available": true,
+        "reason": null,
+        "source": "Tallinn transport",
+        "sourceUrl": "https://transport.tallinn.ee/",
+        "attribution": "Tallinn transport / originating operator",
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "vehicles": [
+          {
+            "id": "tram:103",
+            "lineId": "tal:tram:T1",
+            "line": "T1",
+            "headsign": null,
+            "type": "tram",
+            "color": null,
+            "lat": 59.45509,
+            "lon": 24.68122,
+            "heading": 135,
+            "speedKmh": null,
+            "delaySeconds": null,
+            "nextStop": null,
+            "observedAt": "2026-12-05T06:00:00.000Z"
+          }
+        ],
+        "lastUpdateAt": "2026-12-05T06:00:00.000Z"
+      },
+      "canonicalResponse": {
+        "data": {
+          "vehicles": [
+            {
+              "id": "tram:103",
+              "lineId": "tal:tram:T1",
+              "line": "T1",
+              "headsign": null,
+              "type": "tram",
+              "color": null,
+              "lat": 59.45509,
+              "lon": 24.68122,
+              "heading": 135,
+              "speedKmh": null,
+              "delaySeconds": null,
+              "nextStop": null,
+              "observedAt": "2026-12-05T06:00:00.000Z"
+            }
+          ],
+          "lastUpdateAt": "2026-12-05T06:00:00.000Z",
+          "available": true,
+          "reason": null,
+          "source": "Tallinn transport",
+          "sourceUrl": "https://transport.tallinn.ee/",
+          "attribution": "Tallinn transport / originating operator",
+          "updatedAt": "2026-12-05T06:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:transport",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /transport/lines/:id/shape": {
+      "status": 200,
+      "request": {
+        "params": {
+          "id": "tal:bus:18"
+        }
+      },
+      "response": {
+        "available": true,
+        "reason": null,
+        "source": "Tallinn transport",
+        "sourceUrl": "https://transport.tallinn.ee/",
+        "attribution": "Tallinn transport / originating operator",
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "type": "FeatureCollection",
+        "line": {
+          "id": "tal:bus:18",
+          "shortName": "18",
+          "type": "bus",
+          "color": null,
+          "directions": [
+            {
+              "id": "0",
+              "headsign": "Viru keskus"
+            }
+          ]
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "id": "mock-route-18-outbound",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [24.7536, 59.437],
+                [24.7546, 59.438],
+                [24.756, 59.44]
+              ]
+            },
+            "properties": {
+              "lineId": "tal:bus:18",
+              "shapeId": "mock-route-18",
+              "directionId": "0",
+              "headsign": "Viru keskus",
+              "color": null
+            }
+          }
+        ]
+      },
+      "canonicalResponse": {
+        "data": {
+          "type": "FeatureCollection",
+          "line": {
+            "id": "tal:bus:18",
+            "shortName": "18",
+            "type": "bus",
+            "color": null,
+            "directions": [
+              {
+                "id": "0",
+                "headsign": "Viru keskus"
+              }
+            ]
+          },
+          "features": [
+            {
+              "type": "Feature",
+              "id": "mock-route-18-outbound",
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [24.7536, 59.437],
+                  [24.7546, 59.438],
+                  [24.756, 59.44]
+                ]
+              },
+              "properties": {
+                "lineId": "tal:bus:18",
+                "shapeId": "mock-route-18",
+                "directionId": "0",
+                "headsign": "Viru keskus",
+                "color": null
+              }
+            }
+          ],
+          "available": true,
+          "reason": null,
+          "source": "Tallinn transport",
+          "sourceUrl": "https://transport.tallinn.ee/",
+          "attribution": "Tallinn transport / originating operator",
+          "updatedAt": "2026-12-05T06:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:transport",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /me/stops": {
+      "status": 200,
+      "request": {},
+      "response": {
+        "stops": [
+          {
+            "id": "1627",
+            "name": "Viru",
+            "lat": 59.437,
+            "lon": 24.7536,
+            "code": "1627",
+            "lineIds": ["tal:bus:18"],
+            "directionIds": ["0"]
+          }
+        ]
+      },
+      "canonicalResponse": {
+        "data": {
+          "items": [
+            {
+              "id": "1627",
+              "name": "Viru",
+              "lat": 59.437,
+              "lon": 24.7536,
+              "code": "1627",
+              "lineIds": ["tal:bus:18"],
+              "directionIds": ["0"]
+            }
+          ],
+          "nextCursor": null,
+          "selection": {
+            "kind": "current-view",
+            "size": 1
+          }
+        },
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:me",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "PUT /me/stops/:stopId": {
+      "status": 200,
+      "request": {
+        "params": {
+          "stopId": "1627"
+        },
+        "body": {
+          "lineIds": ["tal:bus:18"],
+          "directionIds": ["0"]
+        }
+      },
+      "response": {
+        "stop": {
+          "id": "1627",
+          "name": "Viru",
+          "lat": 59.437,
+          "lon": 24.7536,
+          "code": "1627",
+          "lineIds": ["tal:bus:18"],
+          "directionIds": ["0"]
+        },
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "stop": {
+            "id": "1627",
+            "name": "Viru",
+            "lat": 59.437,
+            "lon": 24.7536,
+            "code": "1627",
+            "lineIds": ["tal:bus:18"],
+            "directionIds": ["0"]
+          },
+          "updatedAt": "2026-12-05T06:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T06:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:me",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    }
+  },
+  "events": {
+    "transport.vehicles": {
+      "vehicles": [
+        {
+          "id": "tram:103",
+          "lineId": "tal:tram:T1",
+          "line": "T1",
+          "headsign": null,
+          "type": "tram",
+          "color": null,
+          "lat": 59.45509,
+          "lon": 24.68122,
+          "heading": 135,
+          "speedKmh": null,
+          "delaySeconds": null,
+          "nextStop": null,
+          "observedAt": "2026-12-05T06:00:00.000Z"
+        }
+      ],
+      "reset": true,
+      "updatedAt": "2026-12-05T06:00:00.000Z",
+      "stale": false
+    },
+    "transport.departures": {
+      "available": true,
+      "reason": null,
+      "source": "Tallinn transport",
+      "sourceUrl": "https://transport.tallinn.ee/",
+      "attribution": "Tallinn transport / originating operator",
+      "updatedAt": "2026-12-05T06:00:00.000Z",
+      "stale": false,
+      "stops": [
+        {
+          "stop": {
+            "id": "1627",
+            "name": "Viru",
+            "lat": 59.437,
+            "lon": 24.7536,
+            "code": "1627"
+          },
+          "walking": {
+            "minutes": null,
+            "distanceMeters": null,
+            "weatherExtraMinutes": 0,
+            "origin": null,
+            "reason": "ORIGIN_REQUIRED"
+          },
+          "departures": [
+            {
+              "lineId": "tal:bus:18",
+              "route": "18",
+              "directionId": "0",
+              "headsign": "Viru keskus",
+              "type": "bus",
+              "color": null,
+              "scheduledAt": "2026-12-05T06:05:00.000Z",
+              "realtimeAt": "2026-12-05T06:06:00.000Z",
+              "minutesUntil": 6,
+              "isRealtime": true,
+              "delaySeconds": 60,
+              "vehicleId": null,
+              "leaveIn": null
+            }
+          ],
+          "available": true,
+          "reason": null,
+          "updatedAt": "2026-12-05T06:00:00.000Z",
+          "stale": false
+        }
+      ]
+    }
+  }
+}

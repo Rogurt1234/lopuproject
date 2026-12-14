@@ -1,0 +1,597 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Hommik Pi setup agent",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/local/setup/state": {
+      "get": {
+        "security": [
+          {
+            "localToken": []
+          },
+          {
+            "localCookie": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SetupState"
+                },
+                "examples": {
+                  "first_boot": {
+                    "value": {
+                      "state": "first_boot",
+                      "paired": false,
+                      "network": "none",
+                      "hotspot": null,
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": null
+                    }
+                  },
+                  "wifi_setup": {
+                    "value": {
+                      "state": "wifi_setup",
+                      "paired": false,
+                      "network": "none",
+                      "hotspot": {
+                        "ssid": "Hommik-7A42",
+                        "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+                        "portalUrl": "http://192.168.88.1",
+                        "expiresAt": "2026-12-08T17:20:00.000Z"
+                      },
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": null
+                    }
+                  },
+                  "connecting": {
+                    "value": {
+                      "state": "connecting",
+                      "paired": false,
+                      "network": "none",
+                      "hotspot": {
+                        "ssid": "Hommik-7A42",
+                        "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+                        "portalUrl": "http://192.168.88.1",
+                        "expiresAt": "2026-12-08T17:20:00.000Z"
+                      },
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": null
+                    }
+                  },
+                  "online_unclaimed": {
+                    "value": {
+                      "state": "online_unclaimed",
+                      "paired": false,
+                      "network": "wifi",
+                      "hotspot": null,
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": {
+                        "setupUrl": "https://hommik.example/seo/FEU-HuzmiTHI6pqJYoqArw",
+                        "shortCode": "K7Q-4MP",
+                        "expiresAt": "2026-12-08T17:30:00.000Z"
+                      }
+                    }
+                  },
+                  "claimed": {
+                    "value": {
+                      "state": "claimed",
+                      "paired": true,
+                      "network": "wifi",
+                      "hotspot": null,
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": null
+                    }
+                  },
+                  "wifi_lost": {
+                    "value": {
+                      "state": "wifi_setup",
+                      "paired": true,
+                      "network": "none",
+                      "hotspot": {
+                        "ssid": "Hommik-7A42",
+                        "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+                        "portalUrl": "http://192.168.88.1",
+                        "expiresAt": "2026-12-08T17:20:00.000Z"
+                      },
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": null
+                    }
+                  },
+                  "power_cycle_reset": {
+                    "value": {
+                      "state": "wifi_setup",
+                      "paired": false,
+                      "network": "none",
+                      "hotspot": {
+                        "ssid": "Hommik-7A42",
+                        "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+                        "portalUrl": "http://192.168.88.1",
+                        "expiresAt": "2026-12-08T17:20:00.000Z"
+                      },
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": null
+                    }
+                  },
+                  "error_wrong_password": {
+                    "value": {
+                      "state": "wifi_setup",
+                      "paired": false,
+                      "network": "none",
+                      "hotspot": {
+                        "ssid": "Hommik-7A42",
+                        "wifiQr": "WIFI:T:WPA;S:Hommik-7A42;P:UE8kwrEHPjNYgxKW;;",
+                        "portalUrl": "http://192.168.88.1",
+                        "expiresAt": "2026-12-08T17:20:00.000Z"
+                      },
+                      "error": "WRONG_PASSWORD",
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": null
+                    }
+                  },
+                  "draft_preview": {
+                    "value": {
+                      "state": "online_unclaimed",
+                      "paired": false,
+                      "network": "wifi",
+                      "hotspot": null,
+                      "error": null,
+                      "updatedAt": "2026-12-08T17:00:00.000Z",
+                      "claimLink": {
+                        "setupUrl": "https://hommik.example/seo/FEU-HuzmiTHI6pqJYoqArw",
+                        "shortCode": "K7Q-4MP",
+                        "expiresAt": "2026-12-08T17:30:00.000Z"
+                      },
+                      "draftPreview": {
+                        "draftId": "5f42df47-0c55-43c6-8a17-6d3d8b210533",
+                        "data": {
+                          "layout": "portrait",
+                          "revision": 1,
+                          "city": {
+                            "id": "tartu",
+                            "name": "Tartu",
+                            "lat": 58.378,
+                            "lon": 26.729
+                          },
+                          "theme": "system",
+                          "weather": {
+                            "current": {
+                              "tempC": -2,
+                              "feelsLikeC": -6,
+                              "windMs": 5,
+                              "windDir": 315,
+                              "precipMm": 0.1,
+                              "code": 71
+                            },
+                            "hourly": [
+                              {
+                                "time": "2026-12-08T17:00:00.000Z",
+                                "tempC": -2,
+                                "precipProb": 38,
+                                "code": 71
+                              }
+                            ],
+                            "daily": [
+                              {
+                                "date": "2026-12-08",
+                                "minC": -5,
+                                "maxC": 0,
+                                "precipMm": 1.4,
+                                "code": 71,
+                                "sunrise": "2026-12-08T06:55:00.000Z",
+                                "sunset": "2026-12-08T13:22:00.000Z"
+                              }
+                            ]
+                          },
+                          "electricity": null,
+                          "departures": null,
+                          "agenda": [],
+                          "news": [],
+                          "updatedAt": "2026-12-08T17:00:00.000Z",
+                          "stale": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Local credential required"
+          }
+        }
+      }
+    },
+    "/local/setup/events": {
+      "get": {
+        "security": [
+          {
+            "localToken": []
+          },
+          {
+            "localCookie": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Initial setup.state event followed by changed snapshots and 25-second heartbeats",
+            "content": {
+              "text/event-stream": {
+                "schema": {
+                  "type": "string"
+                },
+                "x-event-payload": {
+                  "$ref": "#/components/schemas/SetupState"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/portal/networks": {
+      "get": {
+        "parameters": [
+          {
+            "in": "query",
+            "name": "refresh",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PortalNetworks"
+                },
+                "examples": {
+                  "cached": {
+                    "value": {
+                      "networks": [
+                        {
+                          "ssid": "Home Wi-Fi",
+                          "signal": 92,
+                          "security": "wpa2-personal"
+                        }
+                      ],
+                      "scannedAt": "2026-12-08T17:00:00.000Z",
+                      "refreshing": false,
+                      "error": null
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/portal/connect": {
+      "post": {
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "ssid": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 32
+                  },
+                  "password": {
+                    "type": "string",
+                    "maxLength": 64
+                  },
+                  "hidden": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "ssid",
+                  "password"
+                ],
+                "additionalProperties": false
+              },
+              "example": {
+                "ssid": "Home Wi-Fi",
+                "password": "example-password",
+                "hidden": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "state": {
+                      "type": "string",
+                      "enum": [
+                        "connecting"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "state"
+                  ],
+                  "additionalProperties": false
+                },
+                "examples": {
+                  "connecting": {
+                    "value": {
+                      "state": "connecting"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid credentials or unsupported security"
+          },
+          "403": {
+            "description": "Foreign origin"
+          },
+          "409": {
+            "description": "Another connection attempt is active"
+          },
+          "429": {
+            "description": "Rate limited"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "localToken": {
+        "type": "http",
+        "scheme": "bearer"
+      },
+      "localCookie": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "hommik_local"
+      }
+    },
+    "schemas": {
+      "SetupState": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "enum": [
+              "first_boot",
+              "wifi_setup",
+              "connecting",
+              "online_unclaimed",
+              "claimed"
+            ]
+          },
+          "paired": {
+            "type": "boolean"
+          },
+          "network": {
+            "type": "string",
+            "enum": [
+              "none",
+              "ethernet",
+              "wifi"
+            ]
+          },
+          "hotspot": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "ssid": {
+                    "type": "string"
+                  },
+                  "wifiQr": {
+                    "type": "string"
+                  },
+                  "portalUrl": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "expiresAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                },
+                "required": [
+                  "ssid",
+                  "wifiQr",
+                  "portalUrl",
+                  "expiresAt"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "WRONG_PASSWORD",
+                  "NO_DHCP",
+                  "NO_INTERNET",
+                  "UNSUPPORTED_SECURITY",
+                  "CONNECTION_FAILED"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "claimLink": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "setupUrl": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "shortCode": {
+                    "type": "string"
+                  },
+                  "expiresAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                },
+                "required": [
+                  "setupUrl",
+                  "shortCode",
+                  "expiresAt"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "draftPreview": {
+            "description": "Ephemeral preview of the paired phone draft. Present only while this display has a live result.",
+            "type": "object",
+            "properties": {
+              "draftId": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "data": {
+                "$ref": "../backend/openapi.json#/paths/~1api~1v1~1onboarding~1drafts~1{id}~1preview/get/responses/200/content/application~1json/schema"
+              }
+            },
+            "required": [
+              "draftId",
+              "data"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "state",
+          "paired",
+          "network",
+          "hotspot",
+          "error",
+          "updatedAt",
+          "claimLink"
+        ],
+        "additionalProperties": false
+      },
+      "PortalNetworks": {
+        "type": "object",
+        "properties": {
+          "networks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ssid": {
+                  "type": "string"
+                },
+                "signal": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "security": {
+                  "type": "string",
+                  "enum": [
+                    "open",
+                    "wpa2-personal",
+                    "wpa3-personal",
+                    "unsupported"
+                  ]
+                }
+              },
+              "required": [
+                "ssid",
+                "signal",
+                "security"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "scannedAt": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "refreshing": {
+            "type": "boolean"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "WRONG_PASSWORD",
+                  "NO_DHCP",
+                  "NO_INTERNET",
+                  "UNSUPPORTED_SECURITY",
+                  "CONNECTION_FAILED"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "networks",
+          "scannedAt",
+          "refreshing",
+          "error"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

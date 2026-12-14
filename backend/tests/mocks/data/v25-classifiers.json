@@ -1,0 +1,137 @@
+{
+  "status": {
+    "enabled": true,
+    "available": false,
+    "reason": "INSUFFICIENT_LABELS",
+    "reasonText": {
+      "et": "Vaja on rohkem kinnitatud näiteid ja eraldi kontrollandmeid.",
+      "en": "More approved examples and held-out controls are needed."
+    },
+    "models": [
+      {
+        "kind": "category",
+        "available": false,
+        "reason": "INSUFFICIENT_LABELS",
+        "reasonText": {
+          "et": "Vaja on rohkem kinnitatud näiteid ja eraldi kontrollandmeid.",
+          "en": "More approved examples and held-out controls are needed."
+        },
+        "version": null,
+        "ruleCount": 0,
+        "trainedAt": null,
+        "accuracy": null
+      },
+      {
+        "kind": "location",
+        "available": false,
+        "reason": "INSUFFICIENT_LABELS",
+        "reasonText": {
+          "et": "Vaja on rohkem kinnitatud näiteid ja eraldi kontrollandmeid.",
+          "en": "More approved examples and held-out controls are needed."
+        },
+        "version": null,
+        "ruleCount": 0,
+        "trainedAt": null,
+        "accuracy": null
+      }
+    ],
+    "data": {
+      "reviewed": 0,
+      "scanned": 0,
+      "current": 0,
+      "truncated": false
+    },
+    "schedule": {
+      "cron": "0 4 * * 1",
+      "timezone": "Europe/Tallinn",
+      "lastRun": null
+    },
+    "notice": {
+      "et": "Mõõdikud kirjeldavad ülevaadatud avalikke uudisenäiteid, mitte kõigi uudiste täpsust. Kommentaare ega isikuandmeid ei kasutata õppimiseks.",
+      "en": "Metrics describe reviewed public news examples, not population accuracy. Comments and personal data are excluded from learning."
+    },
+    "updatedAt": "2026-12-04T10:00:00.000Z",
+    "stale": false
+  },
+  "history": {
+    "evaluations": [
+      {
+        "id": "fixture-classifier-evaluation",
+        "kind": "category",
+        "mode": "evaluate",
+        "status": "insufficient_data",
+        "decision": "INSUFFICIENT_LABELS",
+        "decisionText": {
+          "et": "Vaja on rohkem kinnitatud näiteid ja eraldi kontrollandmeid.",
+          "en": "More approved examples and held-out controls are needed."
+        },
+        "modelVersion": null,
+        "createdAt": "2026-12-04T10:00:00.000Z",
+        "trainingSamples": 0,
+        "evaluationSamples": 0,
+        "trainingGroups": 0,
+        "evaluationGroups": 0,
+        "controlSamples": 0,
+        "baselineAccuracy": null,
+        "candidateAccuracy": null,
+        "coverage": null,
+        "changedPredictions": 0,
+        "improvedPredictions": 0,
+        "regressedPredictions": 0,
+        "ruleCount": 0,
+        "corpusHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "nextCursor": null,
+    "notice": {
+      "et": "Mõõdikud kirjeldavad ülevaadatud avalikke uudisenäiteid, mitte kõigi uudiste täpsust. Kommentaare ega isikuandmeid ei kasutata õppimiseks.",
+      "en": "Metrics describe reviewed public news examples, not population accuracy. Comments and personal data are excluded from learning."
+    },
+    "updatedAt": "2026-12-04T10:00:00.000Z",
+    "stale": false
+  },
+  "queued": {
+    "request": {
+      "id": "fixture-classifier-request",
+      "name": "classifier-evaluation",
+      "status": "queued",
+      "jobRunId": null,
+      "errorCode": null,
+      "createdAt": "2026-12-04T10:00:00.000Z",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    "updatedAt": "2026-12-04T10:00:00.000Z",
+    "stale": false
+  },
+  "evaluation": {
+    "id": "fixture-classifier-evaluation",
+    "kind": "category",
+    "mode": "evaluate",
+    "status": "insufficient_data",
+    "decision": "INSUFFICIENT_LABELS",
+    "decisionText": {
+      "et": "Vaja on rohkem kinnitatud näiteid ja eraldi kontrollandmeid.",
+      "en": "More approved examples and held-out controls are needed."
+    },
+    "modelVersion": null,
+    "createdAt": "2026-12-04T10:00:00.000Z",
+    "trainingSamples": 0,
+    "evaluationSamples": 0,
+    "trainingGroups": 0,
+    "evaluationGroups": 0,
+    "controlSamples": 0,
+    "baselineAccuracy": null,
+    "candidateAccuracy": null,
+    "coverage": null,
+    "changedPredictions": 0,
+    "improvedPredictions": 0,
+    "regressedPredictions": 0,
+    "ruleCount": 0,
+    "corpusHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "notice": {
+    "et": "Mõõdikud kirjeldavad ülevaadatud avalikke uudisenäiteid, mitte kõigi uudiste täpsust. Kommentaare ega isikuandmeid ei kasutata õppimiseks.",
+    "en": "Metrics describe reviewed public news examples, not population accuracy. Comments and personal data are excluded from learning."
+  }
+}

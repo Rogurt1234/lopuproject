@@ -1,0 +1,33 @@
+{
+  "connection": {
+    "kind": "connected",
+    "connection": {
+      "id": "calendar-family", "kind": "ics", "name": "Pere",
+      "color": "#4b678c", "ownerId": "demo-owner", "ownerName": "Mari",
+      "householdId": null, "displayOnDevices": true,
+      "sourceHost": "calendar.google.com", "sourceHint": "calendar.google.com · …gics",
+      "connected": true, "canCreate": false, "wallPrivacy": "title_only",
+      "enabled": true, "needsReconnect": false,
+      "lastSuccessAt": "2026-12-08T17:00:00.000Z", "lastError": null,
+      "createdAt": "2026-12-08T17:00:00.000Z", "updatedAt": "2026-12-08T17:00:00.000Z"
+    },
+    "updatedAt": "2026-12-08T17:00:00.000Z", "stale": false
+  },
+  "authorization": {
+    "kind": "authorization",
+    "authorizationUrl": "https://accounts.google.com/o/oauth2/v2/auth",
+    "stateExpiresAt": "2026-12-08T17:10:00.000Z",
+    "updatedAt": "2026-12-08T17:00:00.000Z", "stale": false
+  },
+  "input": {
+    "source": "ics", "name": "Pere", "color": "#4b678c",
+    "url": "https://calendar.example/private/example.ics"
+  },
+  "event": {
+    "id": "test-meeting", "calendarIds": ["calendar-family"], "title": "Kohtumine",
+    "description": null, "location": null, "url": null,
+    "from": "2026-12-08T17:10:00.000Z", "to": "2026-12-08T17:40:00.000Z",
+    "allDay": false
+  },
+  "reconnect": { "connected": false, "needsReconnect": true, "lastError": "CALENDAR_AUTH_REQUIRED" }
+}

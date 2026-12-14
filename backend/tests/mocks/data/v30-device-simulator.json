@@ -1,0 +1,78 @@
+{
+  "version": 30,
+  "defaults": {
+    "count": 1,
+    "interval": 30,
+    "once": false
+  },
+  "accepted": [
+    {
+      "args": [
+        "--base=http://127.0.0.1:3102",
+        "--count=3",
+        "--once"
+      ],
+      "options": {
+        "base": "http://127.0.0.1:3102",
+        "count": 3,
+        "interval": 30,
+        "once": true
+      }
+    },
+    {
+      "args": [
+        "--base=http://localhost:3102/",
+        "--count=1",
+        "--interval=5"
+      ],
+      "options": {
+        "base": "http://localhost:3102",
+        "count": 1,
+        "interval": 5,
+        "once": false
+      }
+    }
+  ],
+  "rejected": [
+    [
+      "--count=0"
+    ],
+    [
+      "--count=101"
+    ],
+    [
+      "--count=1.5"
+    ],
+    [
+      "--count=2",
+      "--count=3"
+    ],
+    [
+      "--interval=4"
+    ],
+    [
+      "--interval=3601"
+    ],
+    [
+      "--once=false"
+    ],
+    [
+      "--unknown"
+    ],
+    [
+      "--pair=someone@example.test"
+    ],
+    [
+      "--base=http://user:password@localhost:3102"
+    ],
+    [
+      "--base=http://localhost:3102/api/v1"
+    ],
+    [
+      "--base=file:///tmp/server"
+    ],
+    [
+      "--base=http://localhost:3102?token=private"
+    ]
+  ]
+}

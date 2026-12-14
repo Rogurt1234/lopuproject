@@ -1,0 +1,5619 @@
+[
+  {
+    "iso2": "AW",
+    "iso3": "ABW",
+    "nameEn": "Aruba",
+    "nameEt": "Aruba",
+    "lat": 12.5,
+    "lon": -69.96666666,
+    "capital": "Oranjestad",
+    "aliases": [
+      "Aruba"
+    ],
+    "demonymsEn": [
+      "Aruban"
+    ],
+    "demonymsEt": [
+      "arubalane"
+    ],
+    "nameRu": "Аруба"
+  },
+  {
+    "iso2": "AF",
+    "iso3": "AFG",
+    "nameEn": "Afghanistan",
+    "nameEt": "Afganistan",
+    "lat": 33,
+    "lon": 65,
+    "capital": "Kabul",
+    "aliases": [
+      "Afghanistan",
+      "Islamic Republic of Afghanistan",
+      "Afganistan",
+      "Afganistani Islamivabariik"
+    ],
+    "demonymsEn": [
+      "Afghan"
+    ],
+    "demonymsEt": [
+      "afgaan",
+      "afgaanid",
+      "afganistani",
+      "afganistanlane",
+      "Afgaani"
+    ],
+    "nameRu": "Афганистан"
+  },
+  {
+    "iso2": "AO",
+    "iso3": "AGO",
+    "nameEn": "Angola",
+    "nameEt": "Angola",
+    "lat": -12.5,
+    "lon": 18.5,
+    "capital": "Luanda",
+    "aliases": [
+      "Angola",
+      "Republic of Angola",
+      "Angola Vabariik"
+    ],
+    "demonymsEn": [
+      "Angolan"
+    ],
+    "demonymsEt": [
+      "angolalane"
+    ],
+    "nameRu": "Ангола"
+  },
+  {
+    "iso2": "AI",
+    "iso3": "AIA",
+    "nameEn": "Anguilla",
+    "nameEt": "Anguilla",
+    "lat": 18.25,
+    "lon": -63.16666666,
+    "capital": "The Valley",
+    "aliases": [
+      "Anguilla"
+    ],
+    "demonymsEn": [
+      "Anguillian"
+    ],
+    "demonymsEt": [
+      "anguillalane"
+    ],
+    "nameRu": "Ангилья"
+  },
+  {
+    "iso2": "AX",
+    "iso3": "ALA",
+    "nameEn": "Åland Islands",
+    "nameEt": "Ahvenamaa",
+    "lat": 60.116667,
+    "lon": 19.9,
+    "capital": "Mariehamn",
+    "aliases": [
+      "Åland Islands",
+      "Ahvenamaa",
+      "Ahvenamaa maakond"
+    ],
+    "demonymsEn": [
+      "Ålandish"
+    ],
+    "demonymsEt": [
+      "ahvenamaalane"
+    ],
+    "nameRu": "Аландские о-ва"
+  },
+  {
+    "iso2": "AL",
+    "iso3": "ALB",
+    "nameEn": "Albania",
+    "nameEt": "Albaania",
+    "lat": 41,
+    "lon": 20,
+    "capital": "Tirana",
+    "aliases": [
+      "Albania",
+      "Republic of Albania",
+      "Albaania",
+      "Albaania Vabariik"
+    ],
+    "demonymsEn": [
+      "Albanian"
+    ],
+    "demonymsEt": [
+      "albaanlane",
+      "albaanlased",
+      "albaania"
+    ],
+    "nameRu": "Албания"
+  },
+  {
+    "iso2": "AD",
+    "iso3": "AND",
+    "nameEn": "Andorra",
+    "nameEt": "Andorra",
+    "lat": 42.5,
+    "lon": 1.5,
+    "capital": "Andorra la Vella",
+    "aliases": [
+      "Andorra",
+      "Principality of Andorra",
+      "Andorra Vürstiriik"
+    ],
+    "demonymsEn": [
+      "Andorran"
+    ],
+    "demonymsEt": [
+      "andorralane"
+    ],
+    "nameRu": "Андорра"
+  },
+  {
+    "iso2": "AE",
+    "iso3": "ARE",
+    "nameEn": "United Arab Emirates",
+    "nameEt": "Araabia Ühendemiraadid",
+    "lat": 24,
+    "lon": 54,
+    "capital": "Abu Dhabi",
+    "aliases": [
+      "United Arab Emirates",
+      "Araabia Ühendemiraadid"
+    ],
+    "demonymsEn": [
+      "Emirati"
+    ],
+    "demonymsEt": [
+      "emiraatlane",
+      "emiraatlased",
+      "ühendemiraatlane"
+    ],
+    "nameRu": "ОАЭ"
+  },
+  {
+    "iso2": "AR",
+    "iso3": "ARG",
+    "nameEn": "Argentina",
+    "nameEt": "Argentina",
+    "lat": -34,
+    "lon": -64,
+    "capital": "Buenos Aires",
+    "aliases": [
+      "Argentina",
+      "Argentine Republic",
+      "Argentina Vabariik",
+      "Argentiina"
+    ],
+    "demonymsEn": [
+      "Argentine"
+    ],
+    "demonymsEt": [
+      "argentiinlane",
+      "argentiinlased",
+      "argentiina"
+    ],
+    "nameRu": "Аргентина"
+  },
+  {
+    "iso2": "AM",
+    "iso3": "ARM",
+    "nameEn": "Armenia",
+    "nameEt": "Armeenia",
+    "lat": 40,
+    "lon": 45,
+    "capital": "Yerevan",
+    "aliases": [
+      "Armenia",
+      "Republic of Armenia",
+      "Armeenia",
+      "Armeenia Vabariik"
+    ],
+    "demonymsEn": [
+      "Armenian"
+    ],
+    "demonymsEt": [
+      "armeenlane",
+      "armeenlased",
+      "armeenia"
+    ],
+    "nameRu": "Армения"
+  },
+  {
+    "iso2": "AS",
+    "iso3": "ASM",
+    "nameEn": "American Samoa",
+    "nameEt": "Ameerika Samoa",
+    "lat": -14.33333333,
+    "lon": -170,
+    "capital": "Pago Pago",
+    "aliases": [
+      "American Samoa",
+      "Ameerika Samoa",
+      "Ida-Samoa"
+    ],
+    "demonymsEn": [
+      "American Samoan"
+    ],
+    "demonymsEt": [
+      "idasamoalane",
+      "ida-samoalane"
+    ],
+    "nameRu": "Американское Самоа"
+  },
+  {
+    "iso2": "AQ",
+    "iso3": "ATA",
+    "nameEn": "Antarctica",
+    "nameEt": "Antarktika",
+    "lat": -90,
+    "lon": 0,
+    "capital": null,
+    "aliases": [
+      "Antarctica",
+      "Antarktika"
+    ],
+    "demonymsEn": [
+      "Antarctican"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Антарктида"
+  },
+  {
+    "iso2": "TF",
+    "iso3": "ATF",
+    "nameEn": "French Southern and Antarctic Lands",
+    "nameEt": "Prantsuse Lõunaalad",
+    "lat": -49.25,
+    "lon": 69.167,
+    "capital": "Port-aux-Français",
+    "aliases": [
+      "French Southern and Antarctic Lands",
+      "Territory of the French Southern and Antarctic Lands",
+      "Prantsuse Lõunaalad"
+    ],
+    "demonymsEn": [
+      "French"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Французские Южные территории"
+  },
+  {
+    "iso2": "AG",
+    "iso3": "ATG",
+    "nameEn": "Antigua and Barbuda",
+    "nameEt": "Antigua ja Barbuda",
+    "lat": 17.05,
+    "lon": -61.8,
+    "capital": "Saint John's",
+    "aliases": [
+      "Antigua and Barbuda",
+      "Antigua ja Barbuda"
+    ],
+    "demonymsEn": [
+      "Antiguan, Barbudan"
+    ],
+    "demonymsEt": [
+      "antigualane",
+      "barbudalane"
+    ],
+    "nameRu": "Антигуа и Барбуда"
+  },
+  {
+    "iso2": "AU",
+    "iso3": "AUS",
+    "nameEn": "Australia",
+    "nameEt": "Austraalia",
+    "lat": -27,
+    "lon": 133,
+    "capital": "Canberra",
+    "aliases": [
+      "Australia",
+      "Commonwealth of Australia",
+      "Austraalia",
+      "Austraalia Ühendus"
+    ],
+    "demonymsEn": [
+      "Australian"
+    ],
+    "demonymsEt": [
+      "austraallane",
+      "austraallased",
+      "austraalia"
+    ],
+    "nameRu": "Австралия"
+  },
+  {
+    "iso2": "AT",
+    "iso3": "AUT",
+    "nameEn": "Austria",
+    "nameEt": "Austria",
+    "lat": 47.33333333,
+    "lon": 13.33333333,
+    "capital": "Vienna",
+    "aliases": [
+      "Austria",
+      "Republic of Austria",
+      "Austria Vabariik"
+    ],
+    "demonymsEn": [
+      "Austrian"
+    ],
+    "demonymsEt": [
+      "austerlane",
+      "austerlased",
+      "austria"
+    ],
+    "nameRu": "Австрия"
+  },
+  {
+    "iso2": "AZ",
+    "iso3": "AZE",
+    "nameEn": "Azerbaijan",
+    "nameEt": "Aserbaidžaan",
+    "lat": 40.5,
+    "lon": 47.5,
+    "capital": "Baku",
+    "aliases": [
+      "Azerbaijan",
+      "Republic of Azerbaijan",
+      "Aserbaidžaan",
+      "Aserbaidžaani Vabariik"
+    ],
+    "demonymsEn": [
+      "Azerbaijani"
+    ],
+    "demonymsEt": [
+      "aserbaidžaanlane",
+      "aserbaidžaanlased",
+      "aseri"
+    ],
+    "nameRu": "Азербайджан"
+  },
+  {
+    "iso2": "BI",
+    "iso3": "BDI",
+    "nameEn": "Burundi",
+    "nameEt": "Burundi",
+    "lat": -3.5,
+    "lon": 30,
+    "capital": "Gitega",
+    "aliases": [
+      "Burundi",
+      "Republic of Burundi",
+      "Burundi Vabariik"
+    ],
+    "demonymsEn": [
+      "Burundian"
+    ],
+    "demonymsEt": [
+      "burundilane",
+      "rundi"
+    ],
+    "nameRu": "Бурунди"
+  },
+  {
+    "iso2": "BE",
+    "iso3": "BEL",
+    "nameEn": "Belgium",
+    "nameEt": "Belgia",
+    "lat": 50.83333333,
+    "lon": 4,
+    "capital": "Brussels",
+    "aliases": [
+      "Belgium",
+      "Kingdom of Belgium",
+      "Belgia",
+      "Belgia Kuningriik"
+    ],
+    "demonymsEn": [
+      "Belgian"
+    ],
+    "demonymsEt": [
+      "belglane",
+      "belglased",
+      "belgia"
+    ],
+    "nameRu": "Бельгия"
+  },
+  {
+    "iso2": "BJ",
+    "iso3": "BEN",
+    "nameEn": "Benin",
+    "nameEt": "Benin",
+    "lat": 9.5,
+    "lon": 2.25,
+    "capital": "Porto-Novo",
+    "aliases": [
+      "Benin",
+      "Republic of Benin",
+      "Benini Vabariik"
+    ],
+    "demonymsEn": [
+      "Beninese"
+    ],
+    "demonymsEt": [
+      "beninlane"
+    ],
+    "nameRu": "Бенин"
+  },
+  {
+    "iso2": "BF",
+    "iso3": "BFA",
+    "nameEn": "Burkina Faso",
+    "nameEt": "Burkina Faso",
+    "lat": 13,
+    "lon": -2,
+    "capital": "Ouagadougou",
+    "aliases": [
+      "Burkina Faso"
+    ],
+    "demonymsEn": [
+      "Burkinabe"
+    ],
+    "demonymsEt": [
+      "burkinalane"
+    ],
+    "nameRu": "Буркина-Фасо"
+  },
+  {
+    "iso2": "BD",
+    "iso3": "BGD",
+    "nameEn": "Bangladesh",
+    "nameEt": "Bangladesh",
+    "lat": 24,
+    "lon": 90,
+    "capital": "Dhaka",
+    "aliases": [
+      "Bangladesh",
+      "People's Republic of Bangladesh",
+      "Bangladeshi Rahvavabariik"
+    ],
+    "demonymsEn": [
+      "Bangladeshi"
+    ],
+    "demonymsEt": [
+      "bangladeshlane",
+      "bangladeshlased",
+      "bangladeshi"
+    ],
+    "nameRu": "Бангладеш"
+  },
+  {
+    "iso2": "BG",
+    "iso3": "BGR",
+    "nameEn": "Bulgaria",
+    "nameEt": "Bulgaaria",
+    "lat": 43,
+    "lon": 25,
+    "capital": "Sofia",
+    "aliases": [
+      "Bulgaria",
+      "Republic of Bulgaria",
+      "Bulgaaria",
+      "Bulgaaria Vabariik"
+    ],
+    "demonymsEn": [
+      "Bulgarian"
+    ],
+    "demonymsEt": [
+      "bulgaarlane",
+      "bulgaarlased",
+      "bulgaaria"
+    ],
+    "nameRu": "Болгария"
+  },
+  {
+    "iso2": "BH",
+    "iso3": "BHR",
+    "nameEn": "Bahrain",
+    "nameEt": "Bahrein",
+    "lat": 26,
+    "lon": 50.55,
+    "capital": "Manama",
+    "aliases": [
+      "Bahrain",
+      "Kingdom of Bahrain",
+      "Bahrein",
+      "Bahreini Kuningriik"
+    ],
+    "demonymsEn": [
+      "Bahraini"
+    ],
+    "demonymsEt": [
+      "bahreinlane"
+    ],
+    "nameRu": "Бахрейн"
+  },
+  {
+    "iso2": "BS",
+    "iso3": "BHS",
+    "nameEn": "Bahamas",
+    "nameEt": "Bahama",
+    "lat": 24.25,
+    "lon": -76,
+    "capital": "Nassau",
+    "aliases": [
+      "Bahamas",
+      "Commonwealth of the Bahamas",
+      "Bahama",
+      "Bahama Ühendus",
+      "Bahama saared"
+    ],
+    "demonymsEn": [
+      "Bahamian"
+    ],
+    "demonymsEt": [
+      "bahamalane"
+    ],
+    "nameRu": "Багамы"
+  },
+  {
+    "iso2": "BA",
+    "iso3": "BIH",
+    "nameEn": "Bosnia and Herzegovina",
+    "nameEt": "Bosnia ja Hertsegoviina",
+    "lat": 44,
+    "lon": 18,
+    "capital": "Sarajevo",
+    "aliases": [
+      "Bosnia and Herzegovina",
+      "Bosnia ja Hertsegoviina"
+    ],
+    "demonymsEn": [
+      "Bosnian, Herzegovinian"
+    ],
+    "demonymsEt": [
+      "bosnialane",
+      "bosnialased",
+      "bosnia",
+      "hertsegoviinlane"
+    ],
+    "nameRu": "Босния и Герцеговина"
+  },
+  {
+    "iso2": "BL",
+    "iso3": "BLM",
+    "nameEn": "Saint Barthélemy",
+    "nameEt": "Saint-Barthélemy",
+    "lat": 18.5,
+    "lon": -63.41666666,
+    "capital": "Gustavia",
+    "aliases": [
+      "Saint Barthélemy",
+      "Collectivity of Saint Barthélemy",
+      "Saint-Barthélemy",
+      "Saint-Barthélemy territoriaalühendus"
+    ],
+    "demonymsEn": [
+      "Saint Barthélemy Islander"
+    ],
+    "demonymsEt": [
+      "saintbarthélemylane",
+      "saint-barthélemylane"
+    ],
+    "nameRu": "Сен-Бартелеми"
+  },
+  {
+    "iso2": "SH",
+    "iso3": "SHN",
+    "nameEn": "Saint Helena, Ascension and Tristan da Cunha",
+    "nameEt": "Saint Helena, Ascension ja Tristan da Cunha",
+    "lat": -15.95,
+    "lon": -5.72,
+    "capital": "Jamestown",
+    "aliases": [
+      "Saint Helena, Ascension and Tristan da Cunha",
+      "Saint Helena, Ascension ja Tristan da Cunha"
+    ],
+    "demonymsEn": [
+      "Saint Helenian"
+    ],
+    "demonymsEt": [],
+    "nameRu": "о-в Св. Елены"
+  },
+  {
+    "iso2": "BY",
+    "iso3": "BLR",
+    "nameEn": "Belarus",
+    "nameEt": "Valgevene",
+    "lat": 53,
+    "lon": 28,
+    "capital": "Minsk",
+    "aliases": [
+      "Belarus",
+      "Republic of Belarus",
+      "Valgevene",
+      "Valgevene Vabariik"
+    ],
+    "demonymsEn": [
+      "Belarusian"
+    ],
+    "demonymsEt": [
+      "valgevenelane",
+      "valgevenelased",
+      "valgevene"
+    ],
+    "nameRu": "Беларусь"
+  },
+  {
+    "iso2": "BZ",
+    "iso3": "BLZ",
+    "nameEn": "Belize",
+    "nameEt": "Belize",
+    "lat": 17.25,
+    "lon": -88.75,
+    "capital": "Belmopan",
+    "aliases": [
+      "Belize"
+    ],
+    "demonymsEn": [
+      "Belizean"
+    ],
+    "demonymsEt": [
+      "belize’lane"
+    ],
+    "nameRu": "Белиз"
+  },
+  {
+    "iso2": "BM",
+    "iso3": "BMU",
+    "nameEn": "Bermuda",
+    "nameEt": "Bermuda",
+    "lat": 32.33333333,
+    "lon": -64.75,
+    "capital": "Hamilton",
+    "aliases": [
+      "Bermuda"
+    ],
+    "demonymsEn": [
+      "Bermudian"
+    ],
+    "demonymsEt": [
+      "bermudalane"
+    ],
+    "nameRu": "Бермудские о-ва"
+  },
+  {
+    "iso2": "BO",
+    "iso3": "BOL",
+    "nameEn": "Bolivia",
+    "nameEt": "Boliivia",
+    "lat": -17,
+    "lon": -65,
+    "capital": "Sucre",
+    "aliases": [
+      "Bolivia",
+      "Plurinational State of Bolivia",
+      "Boliivia",
+      "Boliivia Paljurahvuseline Riik"
+    ],
+    "demonymsEn": [
+      "Bolivian"
+    ],
+    "demonymsEt": [
+      "boliivlane"
+    ],
+    "nameRu": "Боливия"
+  },
+  {
+    "iso2": "BQ",
+    "iso3": "BES",
+    "nameEn": "Caribbean Netherlands",
+    "nameEt": "Bonaire, Sint Eustatius ja Saba",
+    "lat": 12.18,
+    "lon": -68.25,
+    "capital": "Kralendijk",
+    "aliases": [
+      "Caribbean Netherlands",
+      "Bonaire, Sint Eustatius and Saba",
+      "Bonaire, Sint Eustatius ja Saba"
+    ],
+    "demonymsEn": [
+      "Dutch"
+    ],
+    "demonymsEt": [
+      "bonairelane",
+      "sinteustatiuslane",
+      "sabalane"
+    ],
+    "nameRu": "Бонэйр, Синт-Эстатиус и Саба"
+  },
+  {
+    "iso2": "BR",
+    "iso3": "BRA",
+    "nameEn": "Brazil",
+    "nameEt": "Brasiilia",
+    "lat": -10,
+    "lon": -55,
+    "capital": "Brasília",
+    "aliases": [
+      "Brazil",
+      "Federative Republic of Brazil",
+      "Brasiilia",
+      "Brasiilia Liitvabariik"
+    ],
+    "demonymsEn": [
+      "Brazilian"
+    ],
+    "demonymsEt": [
+      "brasiillane",
+      "brasiillased",
+      "brasiilia"
+    ],
+    "nameRu": "Бразилия"
+  },
+  {
+    "iso2": "BB",
+    "iso3": "BRB",
+    "nameEn": "Barbados",
+    "nameEt": "Barbados",
+    "lat": 13.16666666,
+    "lon": -59.53333333,
+    "capital": "Bridgetown",
+    "aliases": [
+      "Barbados"
+    ],
+    "demonymsEn": [
+      "Barbadian"
+    ],
+    "demonymsEt": [
+      "barbadoslane"
+    ],
+    "nameRu": "Барбадос"
+  },
+  {
+    "iso2": "BN",
+    "iso3": "BRN",
+    "nameEn": "Brunei",
+    "nameEt": "Brunei",
+    "lat": 4.5,
+    "lon": 114.66666666,
+    "capital": "Bandar Seri Begawan",
+    "aliases": [
+      "Brunei",
+      "Nation of Brunei, Abode of Peace",
+      "Brunei Darussalami Riik"
+    ],
+    "demonymsEn": [
+      "Bruneian"
+    ],
+    "demonymsEt": [
+      "bruneilane"
+    ],
+    "nameRu": "Бруней"
+  },
+  {
+    "iso2": "BT",
+    "iso3": "BTN",
+    "nameEn": "Bhutan",
+    "nameEt": "Bhutan",
+    "lat": 27.5,
+    "lon": 90.5,
+    "capital": "Thimphu",
+    "aliases": [
+      "Bhutan",
+      "Kingdom of Bhutan",
+      "Bhutani Kuningriik"
+    ],
+    "demonymsEn": [
+      "Bhutanese"
+    ],
+    "demonymsEt": [
+      "bhutanlane"
+    ],
+    "nameRu": "Бутан"
+  },
+  {
+    "iso2": "BV",
+    "iso3": "BVT",
+    "nameEn": "Bouvet Island",
+    "nameEt": "Bouvet’ saar",
+    "lat": -54.43333333,
+    "lon": 3.4,
+    "capital": null,
+    "aliases": [
+      "Bouvet Island",
+      "Bouvet’ saar"
+    ],
+    "demonymsEn": [
+      ""
+    ],
+    "demonymsEt": [
+      "bouvet’lane"
+    ],
+    "nameRu": "о-в Буве"
+  },
+  {
+    "iso2": "BW",
+    "iso3": "BWA",
+    "nameEn": "Botswana",
+    "nameEt": "Botswana",
+    "lat": -22,
+    "lon": 24,
+    "capital": "Gaborone",
+    "aliases": [
+      "Botswana",
+      "Republic of Botswana",
+      "Botswana Vabariik"
+    ],
+    "demonymsEn": [
+      "Motswana"
+    ],
+    "demonymsEt": [
+      "botswanalane",
+      "tsvana"
+    ],
+    "nameRu": "Ботсвана"
+  },
+  {
+    "iso2": "CF",
+    "iso3": "CAF",
+    "nameEn": "Central African Republic",
+    "nameEt": "Kesk-Aafrika Vabariik",
+    "lat": 7,
+    "lon": 21,
+    "capital": "Bangui",
+    "aliases": [
+      "Central African Republic",
+      "Kesk-Aafrika Vabariik"
+    ],
+    "demonymsEn": [
+      "Central African"
+    ],
+    "demonymsEt": [
+      "keskaafriklane",
+      "kesk-aafriklane"
+    ],
+    "nameRu": "Центрально-Африканская Республика"
+  },
+  {
+    "iso2": "CA",
+    "iso3": "CAN",
+    "nameEn": "Canada",
+    "nameEt": "Kanada",
+    "lat": 60,
+    "lon": -95,
+    "capital": "Ottawa",
+    "aliases": [
+      "Canada",
+      "Kanada"
+    ],
+    "demonymsEn": [
+      "Canadian"
+    ],
+    "demonymsEt": [
+      "kanadalane",
+      "kanadalased",
+      "kanada"
+    ],
+    "nameRu": "Канада"
+  },
+  {
+    "iso2": "CC",
+    "iso3": "CCK",
+    "nameEn": "Cocos (Keeling) Islands",
+    "nameEt": "Kookossaared",
+    "lat": -12.5,
+    "lon": 96.83333333,
+    "capital": "West Island",
+    "aliases": [
+      "Cocos (Keeling) Islands",
+      "Territory of the Cocos (Keeling) Islands",
+      "Kookossaared",
+      "Kookossaarte ala",
+      "Keelingi saared"
+    ],
+    "demonymsEn": [
+      "Cocos Islander"
+    ],
+    "demonymsEt": [
+      "kookossaarlane"
+    ],
+    "nameRu": "Кокосовые о-ва"
+  },
+  {
+    "iso2": "CH",
+    "iso3": "CHE",
+    "nameEn": "Switzerland",
+    "nameEt": "Šveits",
+    "lat": 47,
+    "lon": 8,
+    "capital": "Bern",
+    "aliases": [
+      "Switzerland",
+      "Swiss Confederation",
+      "Šveits",
+      "Šveitsi Konföderatsioon",
+      "Helveetsia"
+    ],
+    "demonymsEn": [
+      "Swiss"
+    ],
+    "demonymsEt": [
+      "šveitslane",
+      "šveitslased",
+      "šveitsi",
+      "helveetslane"
+    ],
+    "nameRu": "Швейцария"
+  },
+  {
+    "iso2": "CL",
+    "iso3": "CHL",
+    "nameEn": "Chile",
+    "nameEt": "Tšiili",
+    "lat": -30,
+    "lon": -71,
+    "capital": "Santiago",
+    "aliases": [
+      "Chile",
+      "Republic of Chile",
+      "Tšiili",
+      "Tšiili Vabariik"
+    ],
+    "demonymsEn": [
+      "Chilean"
+    ],
+    "demonymsEt": [
+      "tšiillane",
+      "tšiillased",
+      "tšiili"
+    ],
+    "nameRu": "Чили"
+  },
+  {
+    "iso2": "CN",
+    "iso3": "CHN",
+    "nameEn": "China",
+    "nameEt": "Hiina",
+    "lat": 35,
+    "lon": 105,
+    "capital": "Beijing",
+    "aliases": [
+      "China",
+      "People's Republic of China",
+      "Hiina",
+      "Hiina Rahvavabariik",
+      "People’s Republic of China"
+    ],
+    "demonymsEn": [
+      "Chinese"
+    ],
+    "demonymsEt": [
+      "hiinlane",
+      "hiinlased",
+      "hiina"
+    ],
+    "nameRu": "Китай"
+  },
+  {
+    "iso2": "CI",
+    "iso3": "CIV",
+    "nameEn": "Ivory Coast",
+    "nameEt": "Elevandiluurannik",
+    "lat": 8,
+    "lon": -5,
+    "capital": "Yamoussoukro",
+    "aliases": [
+      "Ivory Coast",
+      "Republic of Côte d'Ivoire",
+      "Elevandiluurannik",
+      "Côte d’Ivoire’i Vabariik",
+      "Côte d’Ivoire"
+    ],
+    "demonymsEn": [
+      "Ivorian"
+    ],
+    "demonymsEt": [
+      "elevandiluuranniklane",
+      "côte-d’ivoire’lane"
+    ],
+    "nameRu": "Кот-д’Ивуар"
+  },
+  {
+    "iso2": "CM",
+    "iso3": "CMR",
+    "nameEn": "Cameroon",
+    "nameEt": "Kamerun",
+    "lat": 6,
+    "lon": 12,
+    "capital": "Yaoundé",
+    "aliases": [
+      "Cameroon",
+      "Republic of Cameroon",
+      "Kamerun",
+      "Kameruni Vabariik"
+    ],
+    "demonymsEn": [
+      "Cameroonian"
+    ],
+    "demonymsEt": [
+      "kamerunlane"
+    ],
+    "nameRu": "Камерун"
+  },
+  {
+    "iso2": "CD",
+    "iso3": "COD",
+    "nameEn": "DR Congo",
+    "nameEt": "Kongo DV",
+    "lat": 0,
+    "lon": 25,
+    "capital": "Kinshasa",
+    "aliases": [
+      "DR Congo",
+      "Democratic Republic of the Congo",
+      "Kongo DV",
+      "Kongo Demokraatlik Vabariik",
+      "DRC",
+      "Kongo-Kinshasa",
+      "Kinshasa Kongo"
+    ],
+    "demonymsEn": [
+      "Congolese"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Конго - Киншаса"
+  },
+  {
+    "iso2": "CG",
+    "iso3": "COG",
+    "nameEn": "Congo",
+    "nameEt": "Kongo Vabariik",
+    "lat": -1,
+    "lon": 15,
+    "capital": "Brazzaville",
+    "aliases": [
+      "Congo",
+      "Republic of the Congo",
+      "Kongo Vabariik",
+      "Congo-Brazzaville",
+      "Kongo-Brazzaville",
+      "Brazzaville’i Kongo"
+    ],
+    "demonymsEn": [
+      "Congolese"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Конго - Браззавиль"
+  },
+  {
+    "iso2": "CK",
+    "iso3": "COK",
+    "nameEn": "Cook Islands",
+    "nameEt": "Cooki saared",
+    "lat": -21.23333333,
+    "lon": -159.76666666,
+    "capital": "Avarua",
+    "aliases": [
+      "Cook Islands",
+      "Cooki saared"
+    ],
+    "demonymsEn": [
+      "Cook Islander"
+    ],
+    "demonymsEt": [
+      "cooklane"
+    ],
+    "nameRu": "о-ва Кука"
+  },
+  {
+    "iso2": "CO",
+    "iso3": "COL",
+    "nameEn": "Colombia",
+    "nameEt": "Colombia",
+    "lat": 4,
+    "lon": -72,
+    "capital": "Bogotá",
+    "aliases": [
+      "Colombia",
+      "Republic of Colombia",
+      "Colombia Vabariik",
+      "Kolumbia"
+    ],
+    "demonymsEn": [
+      "Colombian"
+    ],
+    "demonymsEt": [
+      "kolumblane",
+      "kolumblased",
+      "colombia",
+      "kolumbia",
+      "colombialane"
+    ],
+    "nameRu": "Колумбия"
+  },
+  {
+    "iso2": "KM",
+    "iso3": "COM",
+    "nameEn": "Comoros",
+    "nameEt": "Komoorid",
+    "lat": -12.16666666,
+    "lon": 44.25,
+    "capital": "Moroni",
+    "aliases": [
+      "Comoros",
+      "Union of the Comoros",
+      "Komoorid",
+      "Komoori Liit",
+      "Komoori saared"
+    ],
+    "demonymsEn": [
+      "Comoran"
+    ],
+    "demonymsEt": [
+      "komoorlane",
+      "Komoori"
+    ],
+    "nameRu": "Коморы"
+  },
+  {
+    "iso2": "CV",
+    "iso3": "CPV",
+    "nameEn": "Cape Verde",
+    "nameEt": "Roheneemesaared",
+    "lat": 16,
+    "lon": -24,
+    "capital": "Praia",
+    "aliases": [
+      "Cape Verde",
+      "Republic of Cabo Verde",
+      "Roheneemesaared",
+      "Cabo Verde Vabariik",
+      "Cabo Verde"
+    ],
+    "demonymsEn": [
+      "Cape Verdian"
+    ],
+    "demonymsEt": [
+      "roheneemlane",
+      "caboverdelane",
+      "cabo-verdelane"
+    ],
+    "nameRu": "Кабо-Верде"
+  },
+  {
+    "iso2": "CR",
+    "iso3": "CRI",
+    "nameEn": "Costa Rica",
+    "nameEt": "Costa Rica",
+    "lat": 10,
+    "lon": -84,
+    "capital": "San José",
+    "aliases": [
+      "Costa Rica",
+      "Republic of Costa Rica",
+      "Costa Rica Vabariik"
+    ],
+    "demonymsEn": [
+      "Costa Rican"
+    ],
+    "demonymsEt": [
+      "costaricalane",
+      "costa-ricalane"
+    ],
+    "nameRu": "Коста-Рика"
+  },
+  {
+    "iso2": "CU",
+    "iso3": "CUB",
+    "nameEn": "Cuba",
+    "nameEt": "Kuuba",
+    "lat": 21.5,
+    "lon": -80,
+    "capital": "Havana",
+    "aliases": [
+      "Cuba",
+      "Republic of Cuba",
+      "Kuuba",
+      "Kuuba Vabariik"
+    ],
+    "demonymsEn": [
+      "Cuban"
+    ],
+    "demonymsEt": [
+      "kuubalane",
+      "kuubalased",
+      "kuuba"
+    ],
+    "nameRu": "Куба"
+  },
+  {
+    "iso2": "CW",
+    "iso3": "CUW",
+    "nameEn": "Curaçao",
+    "nameEt": "Curaçao",
+    "lat": 12.116667,
+    "lon": -68.933333,
+    "capital": "Willemstad",
+    "aliases": [
+      "Curaçao",
+      "Country of Curaçao"
+    ],
+    "demonymsEn": [
+      "Curaçaoan"
+    ],
+    "demonymsEt": [
+      "curaçaolane"
+    ],
+    "nameRu": "Кюрасао"
+  },
+  {
+    "iso2": "CX",
+    "iso3": "CXR",
+    "nameEn": "Christmas Island",
+    "nameEt": "Jõulusaar",
+    "lat": -10.5,
+    "lon": 105.66666666,
+    "capital": "Flying Fish Cove",
+    "aliases": [
+      "Christmas Island",
+      "Territory of Christmas Island",
+      "Jõulusaar",
+      "Jõulusaare ala"
+    ],
+    "demonymsEn": [
+      "Christmas Islander"
+    ],
+    "demonymsEt": [
+      "jõulusaarlane"
+    ],
+    "nameRu": "о-в Рождества"
+  },
+  {
+    "iso2": "KY",
+    "iso3": "CYM",
+    "nameEn": "Cayman Islands",
+    "nameEt": "Kaimanisaared",
+    "lat": 19.5,
+    "lon": -80.5,
+    "capital": "George Town",
+    "aliases": [
+      "Cayman Islands",
+      "Kaimanisaared"
+    ],
+    "demonymsEn": [
+      "Caymanian"
+    ],
+    "demonymsEt": [
+      "kaimanlane"
+    ],
+    "nameRu": "о-ва Кайман"
+  },
+  {
+    "iso2": "CY",
+    "iso3": "CYP",
+    "nameEn": "Cyprus",
+    "nameEt": "Küpros",
+    "lat": 35,
+    "lon": 33,
+    "capital": "Nicosia",
+    "aliases": [
+      "Cyprus",
+      "Republic of Cyprus",
+      "Küpros",
+      "Küprose Vabariik"
+    ],
+    "demonymsEn": [
+      "Cypriot"
+    ],
+    "demonymsEt": [
+      "küproslane"
+    ],
+    "nameRu": "Кипр"
+  },
+  {
+    "iso2": "CZ",
+    "iso3": "CZE",
+    "nameEn": "Czechia",
+    "nameEt": "Tšehhi",
+    "lat": 49.75,
+    "lon": 15.5,
+    "capital": "Prague",
+    "aliases": [
+      "Czechia",
+      "Czech Republic",
+      "Tšehhi",
+      "Tšehhi Vabariik",
+      "Tšehhimaa"
+    ],
+    "demonymsEn": [
+      "Czech"
+    ],
+    "demonymsEt": [
+      "tšehh",
+      "tšehhid",
+      "tšehhi"
+    ],
+    "nameRu": "Чехия"
+  },
+  {
+    "iso2": "DE",
+    "iso3": "DEU",
+    "nameEn": "Germany",
+    "nameEt": "Saksamaa",
+    "lat": 51,
+    "lon": 9,
+    "capital": "Berlin",
+    "aliases": [
+      "Germany",
+      "Federal Republic of Germany",
+      "Saksamaa",
+      "Saksamaa Liitvabariik"
+    ],
+    "demonymsEn": [
+      "German"
+    ],
+    "demonymsEt": [
+      "sakslane",
+      "sakslased",
+      "saksa",
+      "Saksa"
+    ],
+    "nameRu": "Германия"
+  },
+  {
+    "iso2": "DJ",
+    "iso3": "DJI",
+    "nameEn": "Djibouti",
+    "nameEt": "Djibouti",
+    "lat": 11.5,
+    "lon": 43,
+    "capital": "Djibouti",
+    "aliases": [
+      "Djibouti",
+      "Republic of Djibouti",
+      "Djibouti Vabariik"
+    ],
+    "demonymsEn": [
+      "Djibouti"
+    ],
+    "demonymsEt": [
+      "djiboutilane"
+    ],
+    "nameRu": "Джибути"
+  },
+  {
+    "iso2": "DM",
+    "iso3": "DMA",
+    "nameEn": "Dominica",
+    "nameEt": "Dominica",
+    "lat": 15.41666666,
+    "lon": -61.33333333,
+    "capital": "Roseau",
+    "aliases": [
+      "Dominica",
+      "Commonwealth of Dominica",
+      "Dominica Ühendus"
+    ],
+    "demonymsEn": [
+      "Dominican"
+    ],
+    "demonymsEt": [
+      "dominicalane"
+    ],
+    "nameRu": "Доминика"
+  },
+  {
+    "iso2": "DK",
+    "iso3": "DNK",
+    "nameEn": "Denmark",
+    "nameEt": "Taani",
+    "lat": 56,
+    "lon": 10,
+    "capital": "Copenhagen",
+    "aliases": [
+      "Denmark",
+      "Kingdom of Denmark",
+      "Taani",
+      "Taani Kuningriik"
+    ],
+    "demonymsEn": [
+      "Danish"
+    ],
+    "demonymsEt": [
+      "taanlane",
+      "taanlased",
+      "taani"
+    ],
+    "nameRu": "Дания"
+  },
+  {
+    "iso2": "DO",
+    "iso3": "DOM",
+    "nameEn": "Dominican Republic",
+    "nameEt": "Dominikaani Vabariik",
+    "lat": 19,
+    "lon": -70.66666666,
+    "capital": "Santo Domingo",
+    "aliases": [
+      "Dominican Republic",
+      "Dominikaani Vabariik",
+      "Dominikaani"
+    ],
+    "demonymsEn": [
+      "Dominican"
+    ],
+    "demonymsEt": [
+      "dominikaanlane"
+    ],
+    "nameRu": "Доминиканская Республика"
+  },
+  {
+    "iso2": "DZ",
+    "iso3": "DZA",
+    "nameEn": "Algeria",
+    "nameEt": "Alžeeria",
+    "lat": 28,
+    "lon": 3,
+    "capital": "Algiers",
+    "aliases": [
+      "Algeria",
+      "People's Democratic Republic of Algeria",
+      "Alžeeria",
+      "Alžeeria Demokraatlik Rahvavabariik"
+    ],
+    "demonymsEn": [
+      "Algerian"
+    ],
+    "demonymsEt": [
+      "alžeerlane",
+      "alžeerlased",
+      "alžeeria"
+    ],
+    "nameRu": "Алжир"
+  },
+  {
+    "iso2": "EC",
+    "iso3": "ECU",
+    "nameEn": "Ecuador",
+    "nameEt": "Ecuador",
+    "lat": -2,
+    "lon": -77.5,
+    "capital": "Quito",
+    "aliases": [
+      "Ecuador",
+      "Republic of Ecuador",
+      "Ecuadori Vabariik"
+    ],
+    "demonymsEn": [
+      "Ecuadorean"
+    ],
+    "demonymsEt": [
+      "ecuadorlane"
+    ],
+    "nameRu": "Эквадор"
+  },
+  {
+    "iso2": "EG",
+    "iso3": "EGY",
+    "nameEn": "Egypt",
+    "nameEt": "Egiptus",
+    "lat": 27,
+    "lon": 30,
+    "capital": "Cairo",
+    "aliases": [
+      "Egypt",
+      "Arab Republic of Egypt",
+      "Egiptus",
+      "Egiptuse Araabia Vabariik"
+    ],
+    "demonymsEn": [
+      "Egyptian"
+    ],
+    "demonymsEt": [
+      "egiptlane",
+      "egiptlased",
+      "egiptuse"
+    ],
+    "nameRu": "Египет"
+  },
+  {
+    "iso2": "ER",
+    "iso3": "ERI",
+    "nameEn": "Eritrea",
+    "nameEt": "Eritrea",
+    "lat": 15,
+    "lon": 39,
+    "capital": "Asmara",
+    "aliases": [
+      "Eritrea",
+      "State of Eritrea",
+      "Eritrea Riik"
+    ],
+    "demonymsEn": [
+      "Eritrean"
+    ],
+    "demonymsEt": [
+      "eritrealane"
+    ],
+    "nameRu": "Эритрея"
+  },
+  {
+    "iso2": "EH",
+    "iso3": "ESH",
+    "nameEn": "Western Sahara",
+    "nameEt": "Lääne-Sahara",
+    "lat": 24.5,
+    "lon": -13,
+    "capital": "El Aaiún",
+    "aliases": [
+      "Western Sahara",
+      "Sahrawi Arab Democratic Republic",
+      "Lääne-Sahara"
+    ],
+    "demonymsEn": [
+      "Sahrawi"
+    ],
+    "demonymsEt": [
+      "läänesaharalane",
+      "lääne-saharalane"
+    ],
+    "nameRu": "Западная Сахара"
+  },
+  {
+    "iso2": "ES",
+    "iso3": "ESP",
+    "nameEn": "Spain",
+    "nameEt": "Hispaania",
+    "lat": 40,
+    "lon": -4,
+    "capital": "Madrid",
+    "aliases": [
+      "Spain",
+      "Kingdom of Spain",
+      "Hispaania",
+      "Hispaania Kuningriik"
+    ],
+    "demonymsEn": [
+      "Spanish"
+    ],
+    "demonymsEt": [
+      "hispaanlane",
+      "hispaanlased",
+      "hispaania"
+    ],
+    "nameRu": "Испания"
+  },
+  {
+    "iso2": "EE",
+    "iso3": "EST",
+    "nameEn": "Estonia",
+    "nameEt": "Eesti",
+    "lat": 59,
+    "lon": 26,
+    "capital": "Tallinn",
+    "aliases": [
+      "Estonia",
+      "Republic of Estonia",
+      "Eesti",
+      "Eesti Vabariik"
+    ],
+    "demonymsEn": [
+      "Estonian"
+    ],
+    "demonymsEt": [
+      "eestlane",
+      "eestlased",
+      "eestlaste",
+      "eesti"
+    ],
+    "nameRu": "Эстония"
+  },
+  {
+    "iso2": "ET",
+    "iso3": "ETH",
+    "nameEn": "Ethiopia",
+    "nameEt": "Etioopia",
+    "lat": 8,
+    "lon": 38,
+    "capital": "Addis Ababa",
+    "aliases": [
+      "Ethiopia",
+      "Federal Democratic Republic of Ethiopia",
+      "Etioopia",
+      "Etioopia Demokraatlik Liitvabariik"
+    ],
+    "demonymsEn": [
+      "Ethiopian"
+    ],
+    "demonymsEt": [
+      "etiooplane",
+      "etiooplased",
+      "etioopia"
+    ],
+    "nameRu": "Эфиопия"
+  },
+  {
+    "iso2": "FI",
+    "iso3": "FIN",
+    "nameEn": "Finland",
+    "nameEt": "Soome",
+    "lat": 64,
+    "lon": 26,
+    "capital": "Helsinki",
+    "aliases": [
+      "Finland",
+      "Republic of Finland",
+      "Soome",
+      "Soome Vabariik"
+    ],
+    "demonymsEn": [
+      "Finnish"
+    ],
+    "demonymsEt": [
+      "soomlane",
+      "soomlased",
+      "soome"
+    ],
+    "nameRu": "Финляндия"
+  },
+  {
+    "iso2": "FJ",
+    "iso3": "FJI",
+    "nameEn": "Fiji",
+    "nameEt": "Fidži",
+    "lat": -18,
+    "lon": 175,
+    "capital": "Suva",
+    "aliases": [
+      "Fiji",
+      "Republic of Fiji",
+      "Fidži",
+      "Fidži Vabariik"
+    ],
+    "demonymsEn": [
+      "Fijian"
+    ],
+    "demonymsEt": [
+      "fidžilane"
+    ],
+    "nameRu": "Фиджи"
+  },
+  {
+    "iso2": "FK",
+    "iso3": "FLK",
+    "nameEn": "Falkland Islands",
+    "nameEt": "Falklandi saared",
+    "lat": -51.75,
+    "lon": -59,
+    "capital": "Stanley",
+    "aliases": [
+      "Falkland Islands",
+      "Falklandi saared"
+    ],
+    "demonymsEn": [
+      "Falkland Islander"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Фолклендские о-ва"
+  },
+  {
+    "iso2": "FR",
+    "iso3": "FRA",
+    "nameEn": "France",
+    "nameEt": "Prantsusmaa",
+    "lat": 46,
+    "lon": 2,
+    "capital": "Paris",
+    "aliases": [
+      "France",
+      "French Republic",
+      "Prantsusmaa",
+      "Prantsuse Vabariik"
+    ],
+    "demonymsEn": [
+      "French"
+    ],
+    "demonymsEt": [
+      "prantslane",
+      "prantslased",
+      "prantsuse",
+      "Prantsuse"
+    ],
+    "nameRu": "Франция"
+  },
+  {
+    "iso2": "FO",
+    "iso3": "FRO",
+    "nameEn": "Faroe Islands",
+    "nameEt": "Fääri saared",
+    "lat": 62,
+    "lon": -7,
+    "capital": "Tórshavn",
+    "aliases": [
+      "Faroe Islands",
+      "Fääri saared"
+    ],
+    "demonymsEn": [
+      "Faroese"
+    ],
+    "demonymsEt": [
+      "fäärlane",
+      "Fääri"
+    ],
+    "nameRu": "Фарерские о-ва"
+  },
+  {
+    "iso2": "FM",
+    "iso3": "FSM",
+    "nameEn": "Micronesia",
+    "nameEt": "Mikroneesia",
+    "lat": 6.91666666,
+    "lon": 158.25,
+    "capital": "Palikir",
+    "aliases": [
+      "Micronesia",
+      "Federated States of Micronesia",
+      "Mikroneesia",
+      "Mikroneesia Liiduriigid"
+    ],
+    "demonymsEn": [
+      "Micronesian"
+    ],
+    "demonymsEt": [
+      "mikroneeslane"
+    ],
+    "nameRu": "Федеративные Штаты Микронезии"
+  },
+  {
+    "iso2": "GA",
+    "iso3": "GAB",
+    "nameEn": "Gabon",
+    "nameEt": "Gabon",
+    "lat": -1,
+    "lon": 11.75,
+    "capital": "Libreville",
+    "aliases": [
+      "Gabon",
+      "Gabonese Republic",
+      "Gaboni Vabariik"
+    ],
+    "demonymsEn": [
+      "Gabonese"
+    ],
+    "demonymsEt": [
+      "gabonlane"
+    ],
+    "nameRu": "Габон"
+  },
+  {
+    "iso2": "GB",
+    "iso3": "GBR",
+    "nameEn": "United Kingdom",
+    "nameEt": "Suurbritannia",
+    "lat": 54,
+    "lon": -2,
+    "capital": "London",
+    "aliases": [
+      "United Kingdom",
+      "United Kingdom of Great Britain and Northern Ireland",
+      "Suurbritannia",
+      "Suurbritannia ja Põhja-Iiri Ühendkuningriik",
+      "Britain",
+      "Great Britain",
+      "UK",
+      "U.K.",
+      "Ühendkuningriik",
+      "Inglismaa"
+    ],
+    "demonymsEn": [
+      "British"
+    ],
+    "demonymsEt": [
+      "britt",
+      "britid",
+      "briti",
+      "inglane",
+      "inglased",
+      "inglise",
+      "Briti",
+      "Inglise"
+    ],
+    "nameRu": "Великобритания"
+  },
+  {
+    "iso2": "GE",
+    "iso3": "GEO",
+    "nameEn": "Georgia",
+    "nameEt": "Gruusia",
+    "lat": 42,
+    "lon": 43.5,
+    "capital": "Tbilisi",
+    "aliases": [
+      "Georgia",
+      "Gruusia",
+      "Sakartvelo"
+    ],
+    "demonymsEn": [
+      "Georgian"
+    ],
+    "demonymsEt": [
+      "grusiin",
+      "grusiinid",
+      "gruusia",
+      "grusiinlane",
+      "georglane"
+    ],
+    "nameRu": "Грузия"
+  },
+  {
+    "iso2": "GG",
+    "iso3": "GGY",
+    "nameEn": "Guernsey",
+    "nameEt": "Guernsey",
+    "lat": 49.46666666,
+    "lon": -2.58333333,
+    "capital": "St. Peter Port",
+    "aliases": [
+      "Guernsey",
+      "Bailiwick of Guernsey",
+      "Guernsey foogtkond"
+    ],
+    "demonymsEn": [
+      "Channel Islander"
+    ],
+    "demonymsEt": [
+      "guernseylane"
+    ],
+    "nameRu": "Гернси"
+  },
+  {
+    "iso2": "GH",
+    "iso3": "GHA",
+    "nameEn": "Ghana",
+    "nameEt": "Ghana",
+    "lat": 8,
+    "lon": -2,
+    "capital": "Accra",
+    "aliases": [
+      "Ghana",
+      "Republic of Ghana",
+      "Ghana Vabariik"
+    ],
+    "demonymsEn": [
+      "Ghanaian"
+    ],
+    "demonymsEt": [
+      "ghanalane"
+    ],
+    "nameRu": "Гана"
+  },
+  {
+    "iso2": "GI",
+    "iso3": "GIB",
+    "nameEn": "Gibraltar",
+    "nameEt": "Gibraltar",
+    "lat": 36.13333333,
+    "lon": -5.35,
+    "capital": "Gibraltar",
+    "aliases": [
+      "Gibraltar"
+    ],
+    "demonymsEn": [
+      "Gibraltar"
+    ],
+    "demonymsEt": [
+      "gibraltarlane"
+    ],
+    "nameRu": "Гибралтар"
+  },
+  {
+    "iso2": "GN",
+    "iso3": "GIN",
+    "nameEn": "Guinea",
+    "nameEt": "Guinea",
+    "lat": 11,
+    "lon": -10,
+    "capital": "Conakry",
+    "aliases": [
+      "Guinea",
+      "Republic of Guinea",
+      "Guinea Vabariik"
+    ],
+    "demonymsEn": [
+      "Guinean"
+    ],
+    "demonymsEt": [
+      "guinealane"
+    ],
+    "nameRu": "Гвинея"
+  },
+  {
+    "iso2": "GP",
+    "iso3": "GLP",
+    "nameEn": "Guadeloupe",
+    "nameEt": "Guadeloupe",
+    "lat": 16.25,
+    "lon": -61.583333,
+    "capital": "Basse-Terre",
+    "aliases": [
+      "Guadeloupe",
+      "Guadeloupe’i ja sõltkondade departemang"
+    ],
+    "demonymsEn": [
+      "Guadeloupian"
+    ],
+    "demonymsEt": [
+      "guadeloupe’lane"
+    ],
+    "nameRu": "Гваделупа"
+  },
+  {
+    "iso2": "GM",
+    "iso3": "GMB",
+    "nameEn": "Gambia",
+    "nameEt": "Gambia",
+    "lat": 13.46666666,
+    "lon": -16.56666666,
+    "capital": "Banjul",
+    "aliases": [
+      "Gambia",
+      "Republic of the Gambia",
+      "Gambia Vabariik"
+    ],
+    "demonymsEn": [
+      "Gambian"
+    ],
+    "demonymsEt": [
+      "gambialane"
+    ],
+    "nameRu": "Гамбия"
+  },
+  {
+    "iso2": "GW",
+    "iso3": "GNB",
+    "nameEn": "Guinea-Bissau",
+    "nameEt": "Guinea-Bissau",
+    "lat": 12,
+    "lon": -15,
+    "capital": "Bissau",
+    "aliases": [
+      "Guinea-Bissau",
+      "Republic of Guinea-Bissau",
+      "Guinea-Bissau Vabariik"
+    ],
+    "demonymsEn": [
+      "Guinea-Bissauan"
+    ],
+    "demonymsEt": [
+      "guineabissaulane",
+      "guinea-bissaulane"
+    ],
+    "nameRu": "Гвинея-Бисау"
+  },
+  {
+    "iso2": "GQ",
+    "iso3": "GNQ",
+    "nameEn": "Equatorial Guinea",
+    "nameEt": "Ekvatoriaal-Guinea",
+    "lat": 2,
+    "lon": 10,
+    "capital": "Ciudad de la Paz",
+    "aliases": [
+      "Equatorial Guinea",
+      "Republic of Equatorial Guinea",
+      "Ekvatoriaal-Guinea",
+      "Ekvatoriaal-Guinea Vabariik"
+    ],
+    "demonymsEn": [
+      "Equatorial Guinean"
+    ],
+    "demonymsEt": [
+      "ekvatoriaalguinealane",
+      "ekvatoriaal-guinealane"
+    ],
+    "nameRu": "Экваториальная Гвинея"
+  },
+  {
+    "iso2": "GR",
+    "iso3": "GRC",
+    "nameEn": "Greece",
+    "nameEt": "Kreeka",
+    "lat": 39,
+    "lon": 22,
+    "capital": "Athens",
+    "aliases": [
+      "Greece",
+      "Hellenic Republic",
+      "Kreeka",
+      "Kreeka Vabariik"
+    ],
+    "demonymsEn": [
+      "Greek"
+    ],
+    "demonymsEt": [
+      "kreeklane",
+      "kreeklased",
+      "kreeka"
+    ],
+    "nameRu": "Греция"
+  },
+  {
+    "iso2": "GD",
+    "iso3": "GRD",
+    "nameEn": "Grenada",
+    "nameEt": "Grenada",
+    "lat": 12.11666666,
+    "lon": -61.66666666,
+    "capital": "St. George's",
+    "aliases": [
+      "Grenada"
+    ],
+    "demonymsEn": [
+      "Grenadian"
+    ],
+    "demonymsEt": [
+      "grenadalane"
+    ],
+    "nameRu": "Гренада"
+  },
+  {
+    "iso2": "GL",
+    "iso3": "GRL",
+    "nameEn": "Greenland",
+    "nameEt": "Gröönimaa",
+    "lat": 72,
+    "lon": -40,
+    "capital": "Nuuk",
+    "aliases": [
+      "Greenland",
+      "Gröönimaa"
+    ],
+    "demonymsEn": [
+      "Greenlandic"
+    ],
+    "demonymsEt": [
+      "gröönlane",
+      "Grööni"
+    ],
+    "nameRu": "Гренландия"
+  },
+  {
+    "iso2": "GT",
+    "iso3": "GTM",
+    "nameEn": "Guatemala",
+    "nameEt": "Guatemala",
+    "lat": 15.5,
+    "lon": -90.25,
+    "capital": "Guatemala City",
+    "aliases": [
+      "Guatemala",
+      "Republic of Guatemala",
+      "Guatemala Vabariik"
+    ],
+    "demonymsEn": [
+      "Guatemalan"
+    ],
+    "demonymsEt": [
+      "guatemalalane"
+    ],
+    "nameRu": "Гватемала"
+  },
+  {
+    "iso2": "GF",
+    "iso3": "GUF",
+    "nameEn": "French Guiana",
+    "nameEt": "Prantsuse Guajaana",
+    "lat": 4,
+    "lon": -53,
+    "capital": "Cayenne",
+    "aliases": [
+      "French Guiana",
+      "Guiana",
+      "Prantsuse Guajaana",
+      "Guajaana departemang"
+    ],
+    "demonymsEn": [
+      "Guianan"
+    ],
+    "demonymsEt": [
+      "Prantsuse guajaanlane"
+    ],
+    "nameRu": "Французская Гвиана"
+  },
+  {
+    "iso2": "GU",
+    "iso3": "GUM",
+    "nameEn": "Guam",
+    "nameEt": "Guam",
+    "lat": 13.46666666,
+    "lon": 144.78333333,
+    "capital": "Hagåtña",
+    "aliases": [
+      "Guam",
+      "Guami ala"
+    ],
+    "demonymsEn": [
+      "Guamanian"
+    ],
+    "demonymsEt": [
+      "guamlane"
+    ],
+    "nameRu": "Гуам"
+  },
+  {
+    "iso2": "GY",
+    "iso3": "GUY",
+    "nameEn": "Guyana",
+    "nameEt": "Guyana",
+    "lat": 5,
+    "lon": -59,
+    "capital": "Georgetown",
+    "aliases": [
+      "Guyana",
+      "Co-operative Republic of Guyana",
+      "Guyana Vabariik"
+    ],
+    "demonymsEn": [
+      "Guyanese"
+    ],
+    "demonymsEt": [
+      "guyanalane"
+    ],
+    "nameRu": "Гайана"
+  },
+  {
+    "iso2": "HK",
+    "iso3": "HKG",
+    "nameEn": "Hong Kong",
+    "nameEt": "Hongkong",
+    "lat": 22.267,
+    "lon": 114.188,
+    "capital": "City of Victoria",
+    "aliases": [
+      "Hong Kong",
+      "Hong Kong Special Administrative Region of the People's Republic of China",
+      "Hongkong",
+      "Hongkongi erihalduspiirkond"
+    ],
+    "demonymsEn": [
+      "Hong Konger"
+    ],
+    "demonymsEt": [
+      "hongkonglane"
+    ],
+    "nameRu": "Гонконг (САР)"
+  },
+  {
+    "iso2": "HM",
+    "iso3": "HMD",
+    "nameEn": "Heard Island and McDonald Islands",
+    "nameEt": "Heard ja McDonald",
+    "lat": -53.1,
+    "lon": 72.51666666,
+    "capital": null,
+    "aliases": [
+      "Heard Island and McDonald Islands",
+      "Heard ja McDonald",
+      "Heardi ja McDonaldi saarte ala"
+    ],
+    "demonymsEn": [
+      "Heard and McDonald Islander"
+    ],
+    "demonymsEt": [],
+    "nameRu": "о-ва Херд и Макдональд"
+  },
+  {
+    "iso2": "HN",
+    "iso3": "HND",
+    "nameEn": "Honduras",
+    "nameEt": "Honduras",
+    "lat": 15,
+    "lon": -86.5,
+    "capital": "Tegucigalpa",
+    "aliases": [
+      "Honduras",
+      "Republic of Honduras",
+      "Hondurase Vabariik"
+    ],
+    "demonymsEn": [
+      "Honduran"
+    ],
+    "demonymsEt": [
+      "honduraslane"
+    ],
+    "nameRu": "Гондурас"
+  },
+  {
+    "iso2": "HR",
+    "iso3": "HRV",
+    "nameEn": "Croatia",
+    "nameEt": "Horvaatia",
+    "lat": 45.16666666,
+    "lon": 15.5,
+    "capital": "Zagreb",
+    "aliases": [
+      "Croatia",
+      "Republic of Croatia",
+      "Horvaatia",
+      "Horvaatia Vabariik"
+    ],
+    "demonymsEn": [
+      "Croatian"
+    ],
+    "demonymsEt": [
+      "horvaat",
+      "horvaadid",
+      "horvaatia"
+    ],
+    "nameRu": "Хорватия"
+  },
+  {
+    "iso2": "HT",
+    "iso3": "HTI",
+    "nameEn": "Haiti",
+    "nameEt": "Haiti",
+    "lat": 19,
+    "lon": -72.41666666,
+    "capital": "Port-au-Prince",
+    "aliases": [
+      "Haiti",
+      "Republic of Haiti",
+      "Haiti Vabariik"
+    ],
+    "demonymsEn": [
+      "Haitian"
+    ],
+    "demonymsEt": [
+      "haitilane"
+    ],
+    "nameRu": "Гаити"
+  },
+  {
+    "iso2": "HU",
+    "iso3": "HUN",
+    "nameEn": "Hungary",
+    "nameEt": "Ungari",
+    "lat": 47,
+    "lon": 20,
+    "capital": "Budapest",
+    "aliases": [
+      "Hungary",
+      "Ungari"
+    ],
+    "demonymsEn": [
+      "Hungarian"
+    ],
+    "demonymsEt": [
+      "ungarlane",
+      "ungarlased",
+      "ungari"
+    ],
+    "nameRu": "Венгрия"
+  },
+  {
+    "iso2": "ID",
+    "iso3": "IDN",
+    "nameEn": "Indonesia",
+    "nameEt": "Indoneesia",
+    "lat": -5,
+    "lon": 120,
+    "capital": "Jakarta",
+    "aliases": [
+      "Indonesia",
+      "Republic of Indonesia",
+      "Indoneesia",
+      "Indoneesia Vabariik"
+    ],
+    "demonymsEn": [
+      "Indonesian"
+    ],
+    "demonymsEt": [
+      "indoneeslane",
+      "indoneeslased",
+      "indoneesia"
+    ],
+    "nameRu": "Индонезия"
+  },
+  {
+    "iso2": "IM",
+    "iso3": "IMN",
+    "nameEn": "Isle of Man",
+    "nameEt": "Mani saar",
+    "lat": 54.25,
+    "lon": -4.5,
+    "capital": "Douglas",
+    "aliases": [
+      "Isle of Man",
+      "Mani saar"
+    ],
+    "demonymsEn": [
+      "Manx"
+    ],
+    "demonymsEt": [
+      "manlane"
+    ],
+    "nameRu": "о-в Мэн"
+  },
+  {
+    "iso2": "IN",
+    "iso3": "IND",
+    "nameEn": "India",
+    "nameEt": "India",
+    "lat": 20,
+    "lon": 77,
+    "capital": "New Delhi",
+    "aliases": [
+      "India",
+      "Republic of India",
+      "India Vabariik"
+    ],
+    "demonymsEn": [
+      "Indian"
+    ],
+    "demonymsEt": [
+      "indialane",
+      "indialased",
+      "india"
+    ],
+    "nameRu": "Индия"
+  },
+  {
+    "iso2": "IO",
+    "iso3": "IOT",
+    "nameEn": "British Indian Ocean Territory",
+    "nameEt": "Briti India ookeani ala",
+    "lat": -6,
+    "lon": 71.5,
+    "capital": "Diego Garcia",
+    "aliases": [
+      "British Indian Ocean Territory",
+      "Briti India ookeani ala"
+    ],
+    "demonymsEn": [
+      "Indian"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Британская территория в Индийском океане"
+  },
+  {
+    "iso2": "IE",
+    "iso3": "IRL",
+    "nameEn": "Ireland",
+    "nameEt": "Iirimaa",
+    "lat": 53,
+    "lon": -8,
+    "capital": "Dublin",
+    "aliases": [
+      "Ireland",
+      "Republic of Ireland",
+      "Iirimaa",
+      "Iiri"
+    ],
+    "demonymsEn": [
+      "Irish"
+    ],
+    "demonymsEt": [
+      "iirlane",
+      "iirlased",
+      "iiri"
+    ],
+    "nameRu": "Ирландия"
+  },
+  {
+    "iso2": "IR",
+    "iso3": "IRN",
+    "nameEn": "Iran",
+    "nameEt": "Iraan",
+    "lat": 32,
+    "lon": 53,
+    "capital": "Tehran",
+    "aliases": [
+      "Iran",
+      "Islamic Republic of Iran",
+      "Iraan",
+      "Iraani Islamivabariik"
+    ],
+    "demonymsEn": [
+      "Iranian"
+    ],
+    "demonymsEt": [
+      "iraanlane",
+      "iraanlased",
+      "iraani"
+    ],
+    "nameRu": "Иран"
+  },
+  {
+    "iso2": "IQ",
+    "iso3": "IRQ",
+    "nameEn": "Iraq",
+    "nameEt": "Iraak",
+    "lat": 33,
+    "lon": 44,
+    "capital": "Baghdad",
+    "aliases": [
+      "Iraq",
+      "Republic of Iraq",
+      "Iraak",
+      "Iraagi Vabariik"
+    ],
+    "demonymsEn": [
+      "Iraqi"
+    ],
+    "demonymsEt": [
+      "iraaklane",
+      "iraaklased",
+      "iraagi"
+    ],
+    "nameRu": "Ирак"
+  },
+  {
+    "iso2": "IS",
+    "iso3": "ISL",
+    "nameEn": "Iceland",
+    "nameEt": "Island",
+    "lat": 65,
+    "lon": -18,
+    "capital": "Reykjavik",
+    "aliases": [
+      "Iceland",
+      "Island",
+      "Islandi Vabariik"
+    ],
+    "demonymsEn": [
+      "Icelander"
+    ],
+    "demonymsEt": [
+      "islandlane",
+      "islandlased",
+      "islandi"
+    ],
+    "nameRu": "Исландия"
+  },
+  {
+    "iso2": "IL",
+    "iso3": "ISR",
+    "nameEn": "Israel",
+    "nameEt": "Iisrael",
+    "lat": 31.47,
+    "lon": 35.13,
+    "capital": "Jerusalem",
+    "aliases": [
+      "Israel",
+      "State of Israel",
+      "Iisrael",
+      "Iisraeli Riik"
+    ],
+    "demonymsEn": [
+      "Israeli"
+    ],
+    "demonymsEt": [
+      "iisraellane",
+      "iisraellased",
+      "iisraeli"
+    ],
+    "nameRu": "Израиль"
+  },
+  {
+    "iso2": "IT",
+    "iso3": "ITA",
+    "nameEn": "Italy",
+    "nameEt": "Itaalia",
+    "lat": 42.83333333,
+    "lon": 12.83333333,
+    "capital": "Rome",
+    "aliases": [
+      "Italy",
+      "Italian Republic",
+      "Itaalia",
+      "Itaalia Vabariik"
+    ],
+    "demonymsEn": [
+      "Italian"
+    ],
+    "demonymsEt": [
+      "itaallane",
+      "itaallased",
+      "itaalia"
+    ],
+    "nameRu": "Италия"
+  },
+  {
+    "iso2": "JM",
+    "iso3": "JAM",
+    "nameEn": "Jamaica",
+    "nameEt": "Jamaica",
+    "lat": 18.25,
+    "lon": -77.5,
+    "capital": "Kingston",
+    "aliases": [
+      "Jamaica",
+      "Jamaika"
+    ],
+    "demonymsEn": [
+      "Jamaican"
+    ],
+    "demonymsEt": [
+      "jamaicalane",
+      "jamaikalane"
+    ],
+    "nameRu": "Ямайка"
+  },
+  {
+    "iso2": "JE",
+    "iso3": "JEY",
+    "nameEn": "Jersey",
+    "nameEt": "Jersey",
+    "lat": 49.25,
+    "lon": -2.16666666,
+    "capital": "Saint Helier",
+    "aliases": [
+      "Jersey",
+      "Bailiwick of Jersey",
+      "Jersey foogtkond"
+    ],
+    "demonymsEn": [
+      "Channel Islander"
+    ],
+    "demonymsEt": [
+      "jerseylane"
+    ],
+    "nameRu": "Джерси"
+  },
+  {
+    "iso2": "JO",
+    "iso3": "JOR",
+    "nameEn": "Jordan",
+    "nameEt": "Jordaania",
+    "lat": 31,
+    "lon": 36,
+    "capital": "Amman",
+    "aliases": [
+      "Jordan",
+      "Hashemite Kingdom of Jordan",
+      "Jordaania",
+      "Jordaania Hašimiidi Kuningriik"
+    ],
+    "demonymsEn": [
+      "Jordanian"
+    ],
+    "demonymsEt": [
+      "jordaanlane",
+      "jordaanlased",
+      "jordaania"
+    ],
+    "nameRu": "Иордания"
+  },
+  {
+    "iso2": "JP",
+    "iso3": "JPN",
+    "nameEn": "Japan",
+    "nameEt": "Jaapan",
+    "lat": 36,
+    "lon": 138,
+    "capital": "Tokyo",
+    "aliases": [
+      "Japan",
+      "Jaapan"
+    ],
+    "demonymsEn": [
+      "Japanese"
+    ],
+    "demonymsEt": [
+      "jaapanlane",
+      "jaapanlased",
+      "jaapani"
+    ],
+    "nameRu": "Япония"
+  },
+  {
+    "iso2": "KZ",
+    "iso3": "KAZ",
+    "nameEn": "Kazakhstan",
+    "nameEt": "Kasahstan",
+    "lat": 48,
+    "lon": 68,
+    "capital": "Astana",
+    "aliases": [
+      "Kazakhstan",
+      "Republic of Kazakhstan",
+      "Kasahstan",
+      "Kasahstani Vabariik"
+    ],
+    "demonymsEn": [
+      "Kazakhstani"
+    ],
+    "demonymsEt": [
+      "kasahh",
+      "kasahhid",
+      "kasahhi",
+      "kasahstanlane",
+      "Kasahhi"
+    ],
+    "nameRu": "Казахстан"
+  },
+  {
+    "iso2": "KE",
+    "iso3": "KEN",
+    "nameEn": "Kenya",
+    "nameEt": "Keenia",
+    "lat": 1,
+    "lon": 38,
+    "capital": "Nairobi",
+    "aliases": [
+      "Kenya",
+      "Republic of Kenya",
+      "Keenia",
+      "Keenia Vabariik"
+    ],
+    "demonymsEn": [
+      "Kenyan"
+    ],
+    "demonymsEt": [
+      "keenialane",
+      "keenialased",
+      "keenia",
+      "kenyalane"
+    ],
+    "nameRu": "Кения"
+  },
+  {
+    "iso2": "KG",
+    "iso3": "KGZ",
+    "nameEn": "Kyrgyzstan",
+    "nameEt": "Kõrgõzstan",
+    "lat": 41,
+    "lon": 75,
+    "capital": "Bishkek",
+    "aliases": [
+      "Kyrgyzstan",
+      "Kyrgyz Republic",
+      "Kõrgõzstan",
+      "Kirgiisi Vabariik",
+      "Kirgiisia"
+    ],
+    "demonymsEn": [
+      "Kirghiz"
+    ],
+    "demonymsEt": [
+      "kirgiis",
+      "kõrgõzstanlane",
+      "Kirgiisi"
+    ],
+    "nameRu": "Киргизия"
+  },
+  {
+    "iso2": "KH",
+    "iso3": "KHM",
+    "nameEn": "Cambodia",
+    "nameEt": "Kambodža",
+    "lat": 13,
+    "lon": 105,
+    "capital": "Phnom Penh",
+    "aliases": [
+      "Cambodia",
+      "Kingdom of Cambodia",
+      "Kambodža",
+      "Kambodža Kuningriik"
+    ],
+    "demonymsEn": [
+      "Cambodian"
+    ],
+    "demonymsEt": [
+      "kambodžalane"
+    ],
+    "nameRu": "Камбоджа"
+  },
+  {
+    "iso2": "KI",
+    "iso3": "KIR",
+    "nameEn": "Kiribati",
+    "nameEt": "Kiribati",
+    "lat": 1.41666666,
+    "lon": 173,
+    "capital": "South Tarawa",
+    "aliases": [
+      "Kiribati",
+      "Independent and Sovereign Republic of Kiribati",
+      "Kiribati Vabariik"
+    ],
+    "demonymsEn": [
+      "I-Kiribati"
+    ],
+    "demonymsEt": [
+      "kiribati"
+    ],
+    "nameRu": "Кирибати"
+  },
+  {
+    "iso2": "KN",
+    "iso3": "KNA",
+    "nameEn": "Saint Kitts and Nevis",
+    "nameEt": "Saint Kitts ja Nevis",
+    "lat": 17.33333333,
+    "lon": -62.75,
+    "capital": "Basseterre",
+    "aliases": [
+      "Saint Kitts and Nevis",
+      "Federation of Saint Christopher and Nevis",
+      "Saint Kitts ja Nevis",
+      "Saint Kittsi ja Nevise Föderatsioon"
+    ],
+    "demonymsEn": [
+      "Kittitian or Nevisian"
+    ],
+    "demonymsEt": [
+      "saintkittslane",
+      "saint-kittslane",
+      "nevislane"
+    ],
+    "nameRu": "Сент-Китс и Невис"
+  },
+  {
+    "iso2": "KR",
+    "iso3": "KOR",
+    "nameEn": "South Korea",
+    "nameEt": "Lõuna-Korea",
+    "lat": 37,
+    "lon": 127.5,
+    "capital": "Seoul",
+    "aliases": [
+      "South Korea",
+      "Republic of Korea",
+      "Lõuna-Korea",
+      "Korea Vabariik"
+    ],
+    "demonymsEn": [
+      "South Korean"
+    ],
+    "demonymsEt": [
+      "lõunakorealane",
+      "lõunakorealased",
+      "lõuna-korea",
+      "lõuna-korealane"
+    ],
+    "nameRu": "Республика Корея"
+  },
+  {
+    "iso2": "XK",
+    "iso3": "UNK",
+    "nameEn": "Kosovo",
+    "nameEt": "Kosovo",
+    "lat": 42.666667,
+    "lon": 21.166667,
+    "capital": "Pristina",
+    "aliases": [
+      "Kosovo",
+      "Republic of Kosovo",
+      "Kosovo Vabariik"
+    ],
+    "demonymsEn": [
+      "Kosovar"
+    ],
+    "demonymsEt": [
+      "kosovlane"
+    ],
+    "nameRu": "Косово"
+  },
+  {
+    "iso2": "KW",
+    "iso3": "KWT",
+    "nameEn": "Kuwait",
+    "nameEt": "Kuveit",
+    "lat": 29.5,
+    "lon": 45.75,
+    "capital": "Kuwait City",
+    "aliases": [
+      "Kuwait",
+      "State of Kuwait",
+      "Kuveit",
+      "Kuveidi Riik"
+    ],
+    "demonymsEn": [
+      "Kuwaiti"
+    ],
+    "demonymsEt": [
+      "kuveitlane"
+    ],
+    "nameRu": "Кувейт"
+  },
+  {
+    "iso2": "LA",
+    "iso3": "LAO",
+    "nameEn": "Laos",
+    "nameEt": "Laos",
+    "lat": 18,
+    "lon": 105,
+    "capital": "Vientiane",
+    "aliases": [
+      "Laos",
+      "Lao People's Democratic Republic",
+      "Laose Demokraatlik Rahvavabariik"
+    ],
+    "demonymsEn": [
+      "Laotian"
+    ],
+    "demonymsEt": [
+      "laoslane",
+      "lao"
+    ],
+    "nameRu": "Лаос"
+  },
+  {
+    "iso2": "LB",
+    "iso3": "LBN",
+    "nameEn": "Lebanon",
+    "nameEt": "Liibanon",
+    "lat": 33.83333333,
+    "lon": 35.83333333,
+    "capital": "Beirut",
+    "aliases": [
+      "Lebanon",
+      "Lebanese Republic",
+      "Liibanon",
+      "Liibanoni Vabariik"
+    ],
+    "demonymsEn": [
+      "Lebanese"
+    ],
+    "demonymsEt": [
+      "liibanonlane",
+      "liibanonlased",
+      "liibanoni"
+    ],
+    "nameRu": "Ливан"
+  },
+  {
+    "iso2": "LR",
+    "iso3": "LBR",
+    "nameEn": "Liberia",
+    "nameEt": "Libeeria",
+    "lat": 6.5,
+    "lon": -9.5,
+    "capital": "Monrovia",
+    "aliases": [
+      "Liberia",
+      "Republic of Liberia",
+      "Libeeria",
+      "Libeeria Vabariik"
+    ],
+    "demonymsEn": [
+      "Liberian"
+    ],
+    "demonymsEt": [
+      "libeerlane"
+    ],
+    "nameRu": "Либерия"
+  },
+  {
+    "iso2": "LY",
+    "iso3": "LBY",
+    "nameEn": "Libya",
+    "nameEt": "Liibüa",
+    "lat": 25,
+    "lon": 17,
+    "capital": "Tripoli",
+    "aliases": [
+      "Libya",
+      "State of Libya",
+      "Liibüa"
+    ],
+    "demonymsEn": [
+      "Libyan"
+    ],
+    "demonymsEt": [
+      "liibüalane",
+      "liibüalased",
+      "liibüa"
+    ],
+    "nameRu": "Ливия"
+  },
+  {
+    "iso2": "LC",
+    "iso3": "LCA",
+    "nameEn": "Saint Lucia",
+    "nameEt": "Saint Lucia",
+    "lat": 13.88333333,
+    "lon": -60.96666666,
+    "capital": "Castries",
+    "aliases": [
+      "Saint Lucia"
+    ],
+    "demonymsEn": [
+      "Saint Lucian"
+    ],
+    "demonymsEt": [
+      "saintlucialane",
+      "saint-lucialane"
+    ],
+    "nameRu": "Сент-Люсия"
+  },
+  {
+    "iso2": "LI",
+    "iso3": "LIE",
+    "nameEn": "Liechtenstein",
+    "nameEt": "Liechtenstein",
+    "lat": 47.26666666,
+    "lon": 9.53333333,
+    "capital": "Vaduz",
+    "aliases": [
+      "Liechtenstein",
+      "Principality of Liechtenstein",
+      "Liechtensteini Vürstiriik"
+    ],
+    "demonymsEn": [
+      "Liechtensteiner"
+    ],
+    "demonymsEt": [
+      "liechtensteinlane"
+    ],
+    "nameRu": "Лихтенштейн"
+  },
+  {
+    "iso2": "LK",
+    "iso3": "LKA",
+    "nameEn": "Sri Lanka",
+    "nameEt": "Sri Lanka",
+    "lat": 7,
+    "lon": 81,
+    "capital": "Colombo",
+    "aliases": [
+      "Sri Lanka",
+      "Democratic Socialist Republic of Sri Lanka",
+      "Sri Lanka Demokraatlik Sotsialistlik Vabariik"
+    ],
+    "demonymsEn": [
+      "Sri Lankan"
+    ],
+    "demonymsEt": [
+      "srilankalane",
+      "sri-lankalane"
+    ],
+    "nameRu": "Шри-Ланка"
+  },
+  {
+    "iso2": "LS",
+    "iso3": "LSO",
+    "nameEn": "Lesotho",
+    "nameEt": "Lesotho",
+    "lat": -29.5,
+    "lon": 28.5,
+    "capital": "Maseru",
+    "aliases": [
+      "Lesotho",
+      "Kingdom of Lesotho",
+      "Lesotho Kuningriik"
+    ],
+    "demonymsEn": [
+      "Mosotho"
+    ],
+    "demonymsEt": [
+      "lesotholane",
+      "sotho"
+    ],
+    "nameRu": "Лесото"
+  },
+  {
+    "iso2": "LT",
+    "iso3": "LTU",
+    "nameEn": "Lithuania",
+    "nameEt": "Leedu",
+    "lat": 56,
+    "lon": 24,
+    "capital": "Vilnius",
+    "aliases": [
+      "Lithuania",
+      "Republic of Lithuania",
+      "Leedu",
+      "Leedu Vabariik"
+    ],
+    "demonymsEn": [
+      "Lithuanian"
+    ],
+    "demonymsEt": [
+      "leedulane",
+      "leedulased",
+      "leedu"
+    ],
+    "nameRu": "Литва"
+  },
+  {
+    "iso2": "LU",
+    "iso3": "LUX",
+    "nameEn": "Luxembourg",
+    "nameEt": "Luksemburg",
+    "lat": 49.75,
+    "lon": 6.16666666,
+    "capital": "Luxembourg",
+    "aliases": [
+      "Luxembourg",
+      "Grand Duchy of Luxembourg",
+      "Luksemburg",
+      "Luksemburgi Suurhertsogiriik"
+    ],
+    "demonymsEn": [
+      "Luxembourger"
+    ],
+    "demonymsEt": [
+      "luksemburglane"
+    ],
+    "nameRu": "Люксембург"
+  },
+  {
+    "iso2": "LV",
+    "iso3": "LVA",
+    "nameEn": "Latvia",
+    "nameEt": "Läti",
+    "lat": 57,
+    "lon": 25,
+    "capital": "Riga",
+    "aliases": [
+      "Latvia",
+      "Republic of Latvia",
+      "Läti",
+      "Läti Vabariik"
+    ],
+    "demonymsEn": [
+      "Latvian"
+    ],
+    "demonymsEt": [
+      "lätlane",
+      "lätlased",
+      "läti"
+    ],
+    "nameRu": "Латвия"
+  },
+  {
+    "iso2": "MO",
+    "iso3": "MAC",
+    "nameEn": "Macau",
+    "nameEt": "Macau",
+    "lat": 22.16666666,
+    "lon": 113.55,
+    "capital": null,
+    "aliases": [
+      "Macau",
+      "Macao Special Administrative Region of the People's Republic of China",
+      "Macau erihalduspiirkond"
+    ],
+    "demonymsEn": [
+      "Macanese"
+    ],
+    "demonymsEt": [
+      "macaulane",
+      "aomenlane"
+    ],
+    "nameRu": "Макао (САР)"
+  },
+  {
+    "iso2": "MF",
+    "iso3": "MAF",
+    "nameEn": "Saint Martin",
+    "nameEt": "Saint-Martin",
+    "lat": 18.08333333,
+    "lon": -63.95,
+    "capital": "Marigot",
+    "aliases": [
+      "Saint Martin",
+      "Saint-Martin",
+      "Saint-Martini ühendus"
+    ],
+    "demonymsEn": [
+      "Saint Martin Islander"
+    ],
+    "demonymsEt": [
+      "saintmartinlane",
+      "saint-martinlane"
+    ],
+    "nameRu": "Сен-Мартен"
+  },
+  {
+    "iso2": "MA",
+    "iso3": "MAR",
+    "nameEn": "Morocco",
+    "nameEt": "Maroko",
+    "lat": 32,
+    "lon": -5,
+    "capital": "Rabat",
+    "aliases": [
+      "Morocco",
+      "Kingdom of Morocco",
+      "Maroko",
+      "Maroko Kuningriik"
+    ],
+    "demonymsEn": [
+      "Moroccan"
+    ],
+    "demonymsEt": [
+      "marokolane",
+      "marokolased",
+      "maroko"
+    ],
+    "nameRu": "Марокко"
+  },
+  {
+    "iso2": "MC",
+    "iso3": "MCO",
+    "nameEn": "Monaco",
+    "nameEt": "Monaco",
+    "lat": 43.73333333,
+    "lon": 7.4,
+    "capital": "Monaco",
+    "aliases": [
+      "Monaco",
+      "Principality of Monaco",
+      "Monaco Vürstiriik"
+    ],
+    "demonymsEn": [
+      "Monegasque"
+    ],
+    "demonymsEt": [
+      "monacolane"
+    ],
+    "nameRu": "Монако"
+  },
+  {
+    "iso2": "MD",
+    "iso3": "MDA",
+    "nameEn": "Moldova",
+    "nameEt": "Moldova",
+    "lat": 47,
+    "lon": 29,
+    "capital": "Chișinău",
+    "aliases": [
+      "Moldova",
+      "Republic of Moldova",
+      "Moldova Vabariik",
+      "Moldaavia"
+    ],
+    "demonymsEn": [
+      "Moldovan"
+    ],
+    "demonymsEt": [
+      "moldovlane",
+      "moldaavlane"
+    ],
+    "nameRu": "Молдова"
+  },
+  {
+    "iso2": "MG",
+    "iso3": "MDG",
+    "nameEn": "Madagascar",
+    "nameEt": "Madagaskar",
+    "lat": -20,
+    "lon": 47,
+    "capital": "Antananarivo",
+    "aliases": [
+      "Madagascar",
+      "Republic of Madagascar",
+      "Madagaskar",
+      "Madagaskari Vabariik"
+    ],
+    "demonymsEn": [
+      "Malagasy"
+    ],
+    "demonymsEt": [
+      "madagaskarlane"
+    ],
+    "nameRu": "Мадагаскар"
+  },
+  {
+    "iso2": "MV",
+    "iso3": "MDV",
+    "nameEn": "Maldives",
+    "nameEt": "Maldiivid",
+    "lat": 3.25,
+    "lon": 73,
+    "capital": "Malé",
+    "aliases": [
+      "Maldives",
+      "Republic of the Maldives",
+      "Maldiivid",
+      "Maldiivi Vabariik"
+    ],
+    "demonymsEn": [
+      "Maldivan"
+    ],
+    "demonymsEt": [
+      "maldiivlane",
+      "Maldiivi"
+    ],
+    "nameRu": "Мальдивы"
+  },
+  {
+    "iso2": "MX",
+    "iso3": "MEX",
+    "nameEn": "Mexico",
+    "nameEt": "Mehhiko",
+    "lat": 23,
+    "lon": -102,
+    "capital": "Mexico City",
+    "aliases": [
+      "Mexico",
+      "United Mexican States",
+      "Mehhiko",
+      "Mehhiko Ühendriigid"
+    ],
+    "demonymsEn": [
+      "Mexican"
+    ],
+    "demonymsEt": [
+      "mehhiklane",
+      "mehhiklased",
+      "mehhiko"
+    ],
+    "nameRu": "Мексика"
+  },
+  {
+    "iso2": "MH",
+    "iso3": "MHL",
+    "nameEn": "Marshall Islands",
+    "nameEt": "Marshalli Saared",
+    "lat": 9,
+    "lon": 168,
+    "capital": "Majuro",
+    "aliases": [
+      "Marshall Islands",
+      "Republic of the Marshall Islands",
+      "Marshalli Saared",
+      "Marshalli Saarte Vabariik"
+    ],
+    "demonymsEn": [
+      "Marshallese"
+    ],
+    "demonymsEt": [
+      "marshalllane"
+    ],
+    "nameRu": "Маршалловы о-ва"
+  },
+  {
+    "iso2": "MK",
+    "iso3": "MKD",
+    "nameEn": "North Macedonia",
+    "nameEt": "Põhja-Makedoonia",
+    "lat": 41.83333333,
+    "lon": 22,
+    "capital": "Skopje",
+    "aliases": [
+      "North Macedonia",
+      "Republic of North Macedonia",
+      "Põhja-Makedoonia",
+      "Põhja-Makedoonia Vabariik"
+    ],
+    "demonymsEn": [
+      "Macedonian"
+    ],
+    "demonymsEt": [
+      "põhjamakedoonlane",
+      "põhja-makedoonlane",
+      "makedoonlane"
+    ],
+    "nameRu": "Северная Македония"
+  },
+  {
+    "iso2": "ML",
+    "iso3": "MLI",
+    "nameEn": "Mali",
+    "nameEt": "Mali",
+    "lat": 17,
+    "lon": -4,
+    "capital": "Bamako",
+    "aliases": [
+      "Mali",
+      "Republic of Mali",
+      "Mali Vabariik"
+    ],
+    "demonymsEn": [
+      "Malian"
+    ],
+    "demonymsEt": [
+      "malilane"
+    ],
+    "nameRu": "Мали"
+  },
+  {
+    "iso2": "MT",
+    "iso3": "MLT",
+    "nameEn": "Malta",
+    "nameEt": "Malta",
+    "lat": 35.83333333,
+    "lon": 14.58333333,
+    "capital": "Valletta",
+    "aliases": [
+      "Malta",
+      "Republic of Malta",
+      "Malta Vabariik"
+    ],
+    "demonymsEn": [
+      "Maltese"
+    ],
+    "demonymsEt": [
+      "maltalane"
+    ],
+    "nameRu": "Мальта"
+  },
+  {
+    "iso2": "MM",
+    "iso3": "MMR",
+    "nameEn": "Myanmar",
+    "nameEt": "Myanmar",
+    "lat": 22,
+    "lon": 98,
+    "capital": "Naypyidaw",
+    "aliases": [
+      "Myanmar",
+      "Republic of the Union of Myanmar",
+      "Myanmari Liidu Vabariik",
+      "Burma",
+      "Birma"
+    ],
+    "demonymsEn": [
+      "Burmese"
+    ],
+    "demonymsEt": [
+      "myanmarlane",
+      "birmalane"
+    ],
+    "nameRu": "Мьянма (Бирма)"
+  },
+  {
+    "iso2": "ME",
+    "iso3": "MNE",
+    "nameEn": "Montenegro",
+    "nameEt": "Montenegro",
+    "lat": 42.5,
+    "lon": 19.3,
+    "capital": "Podgorica",
+    "aliases": [
+      "Montenegro"
+    ],
+    "demonymsEn": [
+      "Montenegrin"
+    ],
+    "demonymsEt": [
+      "montenegrolane"
+    ],
+    "nameRu": "Черногория"
+  },
+  {
+    "iso2": "MN",
+    "iso3": "MNG",
+    "nameEn": "Mongolia",
+    "nameEt": "Mongoolia",
+    "lat": 46,
+    "lon": 105,
+    "capital": "Ulan Bator",
+    "aliases": [
+      "Mongolia",
+      "Mongoolia"
+    ],
+    "demonymsEn": [
+      "Mongolian"
+    ],
+    "demonymsEt": [
+      "mongol",
+      "mongolid",
+      "mongoli",
+      "mongoollane"
+    ],
+    "nameRu": "Монголия"
+  },
+  {
+    "iso2": "MP",
+    "iso3": "MNP",
+    "nameEn": "Northern Mariana Islands",
+    "nameEt": "Põhja-Mariaanid",
+    "lat": 15.2,
+    "lon": 145.75,
+    "capital": "Saipan",
+    "aliases": [
+      "Northern Mariana Islands",
+      "Commonwealth of the Northern Mariana Islands",
+      "Põhja-Mariaanid",
+      "Põhja-Mariaani Ühendus"
+    ],
+    "demonymsEn": [
+      "American"
+    ],
+    "demonymsEt": [
+      "põhjamariaanlane",
+      "põhja-mariaanlane",
+      "Põhja-Mariaani"
+    ],
+    "nameRu": "Северные Марианские о-ва"
+  },
+  {
+    "iso2": "MZ",
+    "iso3": "MOZ",
+    "nameEn": "Mozambique",
+    "nameEt": "Mosambiik",
+    "lat": -18.25,
+    "lon": 35,
+    "capital": "Maputo",
+    "aliases": [
+      "Mozambique",
+      "Republic of Mozambique",
+      "Mosambiik",
+      "Mosambiigi Vabariik"
+    ],
+    "demonymsEn": [
+      "Mozambican"
+    ],
+    "demonymsEt": [
+      "mosambiiklane"
+    ],
+    "nameRu": "Мозамбик"
+  },
+  {
+    "iso2": "MR",
+    "iso3": "MRT",
+    "nameEn": "Mauritania",
+    "nameEt": "Mauritaania",
+    "lat": 20,
+    "lon": -12,
+    "capital": "Nouakchott",
+    "aliases": [
+      "Mauritania",
+      "Islamic Republic of Mauritania",
+      "Mauritaania",
+      "Mauritaania Islamivabariik"
+    ],
+    "demonymsEn": [
+      "Mauritanian"
+    ],
+    "demonymsEt": [
+      "mauritaanlane"
+    ],
+    "nameRu": "Мавритания"
+  },
+  {
+    "iso2": "MS",
+    "iso3": "MSR",
+    "nameEn": "Montserrat",
+    "nameEt": "Montserrat",
+    "lat": 16.75,
+    "lon": -62.2,
+    "capital": "Plymouth",
+    "aliases": [
+      "Montserrat"
+    ],
+    "demonymsEn": [
+      "Montserratian"
+    ],
+    "demonymsEt": [
+      "montserratlane"
+    ],
+    "nameRu": "Монтсеррат"
+  },
+  {
+    "iso2": "MQ",
+    "iso3": "MTQ",
+    "nameEn": "Martinique",
+    "nameEt": "Martinique",
+    "lat": 14.666667,
+    "lon": -61,
+    "capital": "Fort-de-France",
+    "aliases": [
+      "Martinique",
+      "Martinique’i departemang"
+    ],
+    "demonymsEn": [
+      "Martinican"
+    ],
+    "demonymsEt": [
+      "martinique’lane"
+    ],
+    "nameRu": "Мартиника"
+  },
+  {
+    "iso2": "MU",
+    "iso3": "MUS",
+    "nameEn": "Mauritius",
+    "nameEt": "Mauritius",
+    "lat": -20.28333333,
+    "lon": 57.55,
+    "capital": "Port Louis",
+    "aliases": [
+      "Mauritius",
+      "Republic of Mauritius",
+      "Mauritiuse Vabariik"
+    ],
+    "demonymsEn": [
+      "Mauritian"
+    ],
+    "demonymsEt": [
+      "mauritiuslane"
+    ],
+    "nameRu": "Маврикий"
+  },
+  {
+    "iso2": "MW",
+    "iso3": "MWI",
+    "nameEn": "Malawi",
+    "nameEt": "Malawi",
+    "lat": -13.5,
+    "lon": 34,
+    "capital": "Lilongwe",
+    "aliases": [
+      "Malawi",
+      "Republic of Malawi",
+      "Malawi Vabariik"
+    ],
+    "demonymsEn": [
+      "Malawian"
+    ],
+    "demonymsEt": [
+      "malawilane"
+    ],
+    "nameRu": "Малави"
+  },
+  {
+    "iso2": "MY",
+    "iso3": "MYS",
+    "nameEn": "Malaysia",
+    "nameEt": "Malaisia",
+    "lat": 2.5,
+    "lon": 112.5,
+    "capital": "Kuala Lumpur",
+    "aliases": [
+      "Malaysia",
+      "Malaisia"
+    ],
+    "demonymsEn": [
+      "Malaysian"
+    ],
+    "demonymsEt": [
+      "malaislane",
+      "malaislased",
+      "malaisia"
+    ],
+    "nameRu": "Малайзия"
+  },
+  {
+    "iso2": "YT",
+    "iso3": "MYT",
+    "nameEn": "Mayotte",
+    "nameEt": "Mayotte",
+    "lat": -12.83333333,
+    "lon": 45.16666666,
+    "capital": "Mamoudzou",
+    "aliases": [
+      "Mayotte",
+      "Department of Mayotte"
+    ],
+    "demonymsEn": [
+      "Mahoran"
+    ],
+    "demonymsEt": [
+      "mayotte’lane"
+    ],
+    "nameRu": "Майотта"
+  },
+  {
+    "iso2": "NA",
+    "iso3": "NAM",
+    "nameEn": "Namibia",
+    "nameEt": "Namiibia",
+    "lat": -22,
+    "lon": 17,
+    "capital": "Windhoek",
+    "aliases": [
+      "Namibia",
+      "Republic of Namibia",
+      "Namiibia",
+      "Namiibia Vabariik"
+    ],
+    "demonymsEn": [
+      "Namibian"
+    ],
+    "demonymsEt": [
+      "namiiblane"
+    ],
+    "nameRu": "Намибия"
+  },
+  {
+    "iso2": "NC",
+    "iso3": "NCL",
+    "nameEn": "New Caledonia",
+    "nameEt": "Uus-Kaledoonia",
+    "lat": -21.5,
+    "lon": 165.5,
+    "capital": "Nouméa",
+    "aliases": [
+      "New Caledonia",
+      "Uus-Kaledoonia"
+    ],
+    "demonymsEn": [
+      "New Caledonian"
+    ],
+    "demonymsEt": [
+      "uuskaledoonlane",
+      "uus-kaledoonlane"
+    ],
+    "nameRu": "Новая Каледония"
+  },
+  {
+    "iso2": "NE",
+    "iso3": "NER",
+    "nameEn": "Niger",
+    "nameEt": "Niger",
+    "lat": 16,
+    "lon": 8,
+    "capital": "Niamey",
+    "aliases": [
+      "Niger",
+      "Republic of Niger",
+      "Nigeri Vabariik"
+    ],
+    "demonymsEn": [
+      "Nigerien"
+    ],
+    "demonymsEt": [
+      "nigerlane",
+      "nigerlased",
+      "nigeri"
+    ],
+    "nameRu": "Нигер"
+  },
+  {
+    "iso2": "NF",
+    "iso3": "NFK",
+    "nameEn": "Norfolk Island",
+    "nameEt": "Norfolk",
+    "lat": -29.03333333,
+    "lon": 167.95,
+    "capital": "Kingston",
+    "aliases": [
+      "Norfolk Island",
+      "Territory of Norfolk Island",
+      "Norfolk",
+      "Norfolki saare ala"
+    ],
+    "demonymsEn": [
+      "Norfolk Islander"
+    ],
+    "demonymsEt": [
+      "norfolklane"
+    ],
+    "nameRu": "о-в Норфолк"
+  },
+  {
+    "iso2": "NG",
+    "iso3": "NGA",
+    "nameEn": "Nigeria",
+    "nameEt": "Nigeeria",
+    "lat": 10,
+    "lon": 8,
+    "capital": "Abuja",
+    "aliases": [
+      "Nigeria",
+      "Federal Republic of Nigeria",
+      "Nigeeria",
+      "Nigeeria Liitvabariik"
+    ],
+    "demonymsEn": [
+      "Nigerian"
+    ],
+    "demonymsEt": [
+      "nigeerlane",
+      "nigeerlased",
+      "nigeeria"
+    ],
+    "nameRu": "Нигерия"
+  },
+  {
+    "iso2": "NI",
+    "iso3": "NIC",
+    "nameEn": "Nicaragua",
+    "nameEt": "Nicaragua",
+    "lat": 13,
+    "lon": -85,
+    "capital": "Managua",
+    "aliases": [
+      "Nicaragua",
+      "Republic of Nicaragua",
+      "Nicaragua Vabariik"
+    ],
+    "demonymsEn": [
+      "Nicaraguan"
+    ],
+    "demonymsEt": [
+      "nicaragualane"
+    ],
+    "nameRu": "Никарагуа"
+  },
+  {
+    "iso2": "NU",
+    "iso3": "NIU",
+    "nameEn": "Niue",
+    "nameEt": "Niue",
+    "lat": -19.03333333,
+    "lon": -169.86666666,
+    "capital": "Alofi",
+    "aliases": [
+      "Niue"
+    ],
+    "demonymsEn": [
+      "Niuean"
+    ],
+    "demonymsEt": [
+      "niuelane"
+    ],
+    "nameRu": "Ниуэ"
+  },
+  {
+    "iso2": "NL",
+    "iso3": "NLD",
+    "nameEn": "Netherlands",
+    "nameEt": "Holland",
+    "lat": 52.5,
+    "lon": 5.75,
+    "capital": "Amsterdam",
+    "aliases": [
+      "Netherlands",
+      "Kingdom of the Netherlands",
+      "Holland",
+      "Madalmaade Kuningriik",
+      "Madalmaad"
+    ],
+    "demonymsEn": [
+      "Dutch"
+    ],
+    "demonymsEt": [
+      "hollandlane",
+      "hollandlased",
+      "hollandi",
+      "madalmaalane"
+    ],
+    "nameRu": "Нидерланды"
+  },
+  {
+    "iso2": "NO",
+    "iso3": "NOR",
+    "nameEn": "Norway",
+    "nameEt": "Norra",
+    "lat": 62,
+    "lon": 10,
+    "capital": "Oslo",
+    "aliases": [
+      "Norway",
+      "Kingdom of Norway",
+      "Norra",
+      "Norra Kuningriik"
+    ],
+    "demonymsEn": [
+      "Norwegian"
+    ],
+    "demonymsEt": [
+      "norralane",
+      "norralased",
+      "norra"
+    ],
+    "nameRu": "Норвегия"
+  },
+  {
+    "iso2": "NP",
+    "iso3": "NPL",
+    "nameEn": "Nepal",
+    "nameEt": "Nepal",
+    "lat": 28,
+    "lon": 84,
+    "capital": "Kathmandu",
+    "aliases": [
+      "Nepal",
+      "Federal Democratic Republic of Nepal",
+      "Nepali Demokraatlik Liitvabariik",
+      "Nepaal"
+    ],
+    "demonymsEn": [
+      "Nepalese"
+    ],
+    "demonymsEt": [
+      "nepallane",
+      "nepaallane"
+    ],
+    "nameRu": "Непал"
+  },
+  {
+    "iso2": "NR",
+    "iso3": "NRU",
+    "nameEn": "Nauru",
+    "nameEt": "Nauru",
+    "lat": -0.53333333,
+    "lon": 166.91666666,
+    "capital": "Yaren",
+    "aliases": [
+      "Nauru",
+      "Republic of Nauru",
+      "Nauru Vabariik",
+      "Naoero"
+    ],
+    "demonymsEn": [
+      "Nauruan"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Науру"
+  },
+  {
+    "iso2": "NZ",
+    "iso3": "NZL",
+    "nameEn": "New Zealand",
+    "nameEt": "Uus-Meremaa",
+    "lat": -41,
+    "lon": 174,
+    "capital": "Wellington",
+    "aliases": [
+      "New Zealand",
+      "Uus-Meremaa"
+    ],
+    "demonymsEn": [
+      "New Zealander"
+    ],
+    "demonymsEt": [
+      "uusmeremaalane",
+      "uusmeremaalased",
+      "uus-meremaalane"
+    ],
+    "nameRu": "Новая Зеландия"
+  },
+  {
+    "iso2": "OM",
+    "iso3": "OMN",
+    "nameEn": "Oman",
+    "nameEt": "Omaan",
+    "lat": 21,
+    "lon": 57,
+    "capital": "Muscat",
+    "aliases": [
+      "Oman",
+      "Sultanate of Oman",
+      "Omaan",
+      "Omaani Sultaniriik"
+    ],
+    "demonymsEn": [
+      "Omani"
+    ],
+    "demonymsEt": [
+      "omaanlane"
+    ],
+    "nameRu": "Оман"
+  },
+  {
+    "iso2": "PK",
+    "iso3": "PAK",
+    "nameEn": "Pakistan",
+    "nameEt": "Pakistan",
+    "lat": 30,
+    "lon": 70,
+    "capital": "Islamabad",
+    "aliases": [
+      "Pakistan",
+      "Islamic Republic of Pakistan",
+      "Pakistani Islamivabariik"
+    ],
+    "demonymsEn": [
+      "Pakistani"
+    ],
+    "demonymsEt": [
+      "pakistanlane",
+      "pakistanlased",
+      "pakistani"
+    ],
+    "nameRu": "Пакистан"
+  },
+  {
+    "iso2": "PA",
+    "iso3": "PAN",
+    "nameEn": "Panama",
+    "nameEt": "Panama",
+    "lat": 9,
+    "lon": -80,
+    "capital": "Panama City",
+    "aliases": [
+      "Panama",
+      "Republic of Panama",
+      "Panama Vabariik"
+    ],
+    "demonymsEn": [
+      "Panamanian"
+    ],
+    "demonymsEt": [
+      "panamalane"
+    ],
+    "nameRu": "Панама"
+  },
+  {
+    "iso2": "PN",
+    "iso3": "PCN",
+    "nameEn": "Pitcairn Islands",
+    "nameEt": "Pitcairn",
+    "lat": -25.06666666,
+    "lon": -130.1,
+    "capital": "Adamstown",
+    "aliases": [
+      "Pitcairn Islands",
+      "Pitcairn Group of Islands",
+      "Pitcairn",
+      "Pitcairni, Hendersoni, Ducie ja Oeno saar"
+    ],
+    "demonymsEn": [
+      "Pitcairn Islander"
+    ],
+    "demonymsEt": [
+      "pitcairnlane"
+    ],
+    "nameRu": "о-ва Питкэрн"
+  },
+  {
+    "iso2": "PE",
+    "iso3": "PER",
+    "nameEn": "Peru",
+    "nameEt": "Peruu",
+    "lat": -10,
+    "lon": -76,
+    "capital": "Lima",
+    "aliases": [
+      "Peru",
+      "Republic of Peru",
+      "Peruu",
+      "Peruu Vabariik"
+    ],
+    "demonymsEn": [
+      "Peruvian"
+    ],
+    "demonymsEt": [
+      "peruulane",
+      "peruulased",
+      "peruu"
+    ],
+    "nameRu": "Перу"
+  },
+  {
+    "iso2": "PH",
+    "iso3": "PHL",
+    "nameEn": "Philippines",
+    "nameEt": "Filipiinid",
+    "lat": 13,
+    "lon": 122,
+    "capital": "Manila",
+    "aliases": [
+      "Philippines",
+      "Republic of the Philippines",
+      "Filipiinid",
+      "Filipiini Vabariik"
+    ],
+    "demonymsEn": [
+      "Filipino"
+    ],
+    "demonymsEt": [
+      "filipiinlane",
+      "filipiinlased",
+      "filipiini",
+      "Filipiini"
+    ],
+    "nameRu": "Филиппины"
+  },
+  {
+    "iso2": "PW",
+    "iso3": "PLW",
+    "nameEn": "Palau",
+    "nameEt": "Belau",
+    "lat": 7.5,
+    "lon": 134.5,
+    "capital": "Ngerulmud",
+    "aliases": [
+      "Palau",
+      "Republic of Palau",
+      "Belau",
+      "Belau Vabariik"
+    ],
+    "demonymsEn": [
+      "Palauan"
+    ],
+    "demonymsEt": [
+      "belaulane",
+      "palaulane"
+    ],
+    "nameRu": "Палау"
+  },
+  {
+    "iso2": "PG",
+    "iso3": "PNG",
+    "nameEn": "Papua New Guinea",
+    "nameEt": "Paapua Uus-Guinea",
+    "lat": -6,
+    "lon": 147,
+    "capital": "Port Moresby",
+    "aliases": [
+      "Papua New Guinea",
+      "Independent State of Papua New Guinea",
+      "Paapua Uus-Guinea",
+      "Paapua Uus-Guinea Iseseisvusriik"
+    ],
+    "demonymsEn": [
+      "Papua New Guinean"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Папуа — Новая Гвинея"
+  },
+  {
+    "iso2": "PL",
+    "iso3": "POL",
+    "nameEn": "Poland",
+    "nameEt": "Poola",
+    "lat": 52,
+    "lon": 20,
+    "capital": "Warsaw",
+    "aliases": [
+      "Poland",
+      "Republic of Poland",
+      "Poola",
+      "Poola Vabariik"
+    ],
+    "demonymsEn": [
+      "Polish"
+    ],
+    "demonymsEt": [
+      "poolakas",
+      "poolakad",
+      "poola"
+    ],
+    "nameRu": "Польша"
+  },
+  {
+    "iso2": "PR",
+    "iso3": "PRI",
+    "nameEn": "Puerto Rico",
+    "nameEt": "Puerto Rico",
+    "lat": 18.25,
+    "lon": -66.5,
+    "capital": "San Juan",
+    "aliases": [
+      "Puerto Rico",
+      "Commonwealth of Puerto Rico",
+      "Puerto Rico Ühendus"
+    ],
+    "demonymsEn": [
+      "Puerto Rican"
+    ],
+    "demonymsEt": [
+      "puertoricolane",
+      "puerto-ricolane"
+    ],
+    "nameRu": "Пуэрто-Рико"
+  },
+  {
+    "iso2": "KP",
+    "iso3": "PRK",
+    "nameEn": "North Korea",
+    "nameEt": "Põhja-Korea",
+    "lat": 40,
+    "lon": 127,
+    "capital": "Pyongyang",
+    "aliases": [
+      "North Korea",
+      "Democratic People's Republic of Korea",
+      "Põhja-Korea",
+      "Korea Rahvademokraatlik Vabariik"
+    ],
+    "demonymsEn": [
+      "North Korean"
+    ],
+    "demonymsEt": [
+      "põhjakorealane",
+      "põhjakorealased",
+      "põhja-korea",
+      "põhja-korealane"
+    ],
+    "nameRu": "КНДР"
+  },
+  {
+    "iso2": "PT",
+    "iso3": "PRT",
+    "nameEn": "Portugal",
+    "nameEt": "Portugal",
+    "lat": 39.5,
+    "lon": -8,
+    "capital": "Lisbon",
+    "aliases": [
+      "Portugal",
+      "Portuguese Republic",
+      "Portugali Vabariik"
+    ],
+    "demonymsEn": [
+      "Portuguese"
+    ],
+    "demonymsEt": [
+      "portugallane",
+      "portugallased",
+      "portugali"
+    ],
+    "nameRu": "Португалия"
+  },
+  {
+    "iso2": "PY",
+    "iso3": "PRY",
+    "nameEn": "Paraguay",
+    "nameEt": "Paraguay",
+    "lat": -23,
+    "lon": -58,
+    "capital": "Asunción",
+    "aliases": [
+      "Paraguay",
+      "Republic of Paraguay",
+      "Paraguay Vabariik",
+      "Paraguai"
+    ],
+    "demonymsEn": [
+      "Paraguayan"
+    ],
+    "demonymsEt": [
+      "paraguaylane",
+      "paraguailane"
+    ],
+    "nameRu": "Парагвай"
+  },
+  {
+    "iso2": "PS",
+    "iso3": "PSE",
+    "nameEn": "Palestine",
+    "nameEt": "Palestiina",
+    "lat": 31.9,
+    "lon": 35.2,
+    "capital": "Ramallah",
+    "aliases": [
+      "Palestine",
+      "State of Palestine",
+      "Palestiina",
+      "Palestiina Riik",
+      "Gaza",
+      "Gaza Strip",
+      "West Bank"
+    ],
+    "demonymsEn": [
+      "Palestinian"
+    ],
+    "demonymsEt": [
+      "palestiinlane",
+      "palestiinlased",
+      "palestiina"
+    ],
+    "nameRu": "Палестинские территории"
+  },
+  {
+    "iso2": "PF",
+    "iso3": "PYF",
+    "nameEn": "French Polynesia",
+    "nameEt": "Prantsuse Polüneesia",
+    "lat": -15,
+    "lon": -140,
+    "capital": "Papeetē",
+    "aliases": [
+      "French Polynesia",
+      "Prantsuse Polüneesia"
+    ],
+    "demonymsEn": [
+      "French Polynesian"
+    ],
+    "demonymsEt": [
+      "Prantsuse polüneeslane"
+    ],
+    "nameRu": "Французская Полинезия"
+  },
+  {
+    "iso2": "QA",
+    "iso3": "QAT",
+    "nameEn": "Qatar",
+    "nameEt": "Katar",
+    "lat": 25.5,
+    "lon": 51.25,
+    "capital": "Doha",
+    "aliases": [
+      "Qatar",
+      "State of Qatar",
+      "Katar",
+      "Katari Riik"
+    ],
+    "demonymsEn": [
+      "Qatari"
+    ],
+    "demonymsEt": [
+      "katarlane"
+    ],
+    "nameRu": "Катар"
+  },
+  {
+    "iso2": "RE",
+    "iso3": "REU",
+    "nameEn": "Réunion",
+    "nameEt": "Réunion",
+    "lat": -21.15,
+    "lon": 55.5,
+    "capital": "Saint-Denis",
+    "aliases": [
+      "Réunion",
+      "Réunion Island",
+      "Réunioni departemang"
+    ],
+    "demonymsEn": [
+      "Réunionese"
+    ],
+    "demonymsEt": [
+      "réunionlane"
+    ],
+    "nameRu": "Реюньон"
+  },
+  {
+    "iso2": "RO",
+    "iso3": "ROU",
+    "nameEn": "Romania",
+    "nameEt": "Rumeenia",
+    "lat": 46,
+    "lon": 25,
+    "capital": "Bucharest",
+    "aliases": [
+      "Romania",
+      "Rumeenia"
+    ],
+    "demonymsEn": [
+      "Romanian"
+    ],
+    "demonymsEt": [
+      "rumeenlane",
+      "rumeenlased",
+      "rumeenia"
+    ],
+    "nameRu": "Румыния"
+  },
+  {
+    "iso2": "RU",
+    "iso3": "RUS",
+    "nameEn": "Russia",
+    "nameEt": "Venemaa",
+    "lat": 60,
+    "lon": 100,
+    "capital": "Moscow",
+    "aliases": [
+      "Russia",
+      "Russian Federation",
+      "Venemaa",
+      "Venemaa Föderatsioon",
+      "Vene"
+    ],
+    "demonymsEn": [
+      "Russian"
+    ],
+    "demonymsEt": [
+      "venelane",
+      "venelased",
+      "venelaste",
+      "venemaalane",
+      "vene",
+      "Vene"
+    ],
+    "nameRu": "Россия"
+  },
+  {
+    "iso2": "RW",
+    "iso3": "RWA",
+    "nameEn": "Rwanda",
+    "nameEt": "Rwanda",
+    "lat": -2,
+    "lon": 30,
+    "capital": "Kigali",
+    "aliases": [
+      "Rwanda",
+      "Republic of Rwanda",
+      "Rwanda Vabariik",
+      "Ruanda"
+    ],
+    "demonymsEn": [
+      "Rwandan"
+    ],
+    "demonymsEt": [
+      "rwandalane"
+    ],
+    "nameRu": "Руанда"
+  },
+  {
+    "iso2": "SA",
+    "iso3": "SAU",
+    "nameEn": "Saudi Arabia",
+    "nameEt": "Saudi Araabia",
+    "lat": 25,
+    "lon": 45,
+    "capital": "Riyadh",
+    "aliases": [
+      "Saudi Arabia",
+      "Kingdom of Saudi Arabia",
+      "Saudi Araabia",
+      "Saudi Araabia Kuningriik"
+    ],
+    "demonymsEn": [
+      "Saudi Arabian"
+    ],
+    "demonymsEt": [
+      "saudiaraablane",
+      "saudiaraablased",
+      "saudi",
+      "saudi-araablane"
+    ],
+    "nameRu": "Саудовская Аравия"
+  },
+  {
+    "iso2": "SD",
+    "iso3": "SDN",
+    "nameEn": "Sudan",
+    "nameEt": "Sudaan",
+    "lat": 15,
+    "lon": 30,
+    "capital": "Khartoum",
+    "aliases": [
+      "Sudan",
+      "Republic of the Sudan",
+      "Sudaan",
+      "Sudaani Vabariik"
+    ],
+    "demonymsEn": [
+      "Sudanese"
+    ],
+    "demonymsEt": [
+      "sudaanlane",
+      "sudaanlased",
+      "sudaani"
+    ],
+    "nameRu": "Судан"
+  },
+  {
+    "iso2": "SN",
+    "iso3": "SEN",
+    "nameEn": "Senegal",
+    "nameEt": "Senegal",
+    "lat": 14,
+    "lon": -14,
+    "capital": "Dakar",
+    "aliases": [
+      "Senegal",
+      "Republic of Senegal",
+      "Senegali Vabariik"
+    ],
+    "demonymsEn": [
+      "Senegalese"
+    ],
+    "demonymsEt": [
+      "senegallane"
+    ],
+    "nameRu": "Сенегал"
+  },
+  {
+    "iso2": "SG",
+    "iso3": "SGP",
+    "nameEn": "Singapore",
+    "nameEt": "Singapur",
+    "lat": 1.36666666,
+    "lon": 103.8,
+    "capital": "Singapore",
+    "aliases": [
+      "Singapore",
+      "Republic of Singapore",
+      "Singapur",
+      "Singapuri Vabariik"
+    ],
+    "demonymsEn": [
+      "Singaporean"
+    ],
+    "demonymsEt": [
+      "singapurlane",
+      "singapurlased",
+      "singapuri"
+    ],
+    "nameRu": "Сингапур"
+  },
+  {
+    "iso2": "GS",
+    "iso3": "SGS",
+    "nameEn": "South Georgia",
+    "nameEt": "Lõuna-Georgia ja Lõuna-Sandwichi saared",
+    "lat": -54.5,
+    "lon": -37,
+    "capital": "King Edward Point",
+    "aliases": [
+      "South Georgia",
+      "South Georgia and the South Sandwich Islands",
+      "Lõuna-Georgia ja Lõuna-Sandwichi saared"
+    ],
+    "demonymsEn": [
+      "South Georgian South Sandwich Islander"
+    ],
+    "demonymsEt": [
+      "lõunageorgialane",
+      "lõuna-georglane",
+      "lõunasandwichlane",
+      "lõuna-sandwichlane"
+    ],
+    "nameRu": "Южная Георгия и Южные Сандвичевы о-ва"
+  },
+  {
+    "iso2": "SJ",
+    "iso3": "SJM",
+    "nameEn": "Svalbard and Jan Mayen",
+    "nameEt": "Svalbard",
+    "lat": 78,
+    "lon": 20,
+    "capital": "Longyearbyen",
+    "aliases": [
+      "Svalbard and Jan Mayen",
+      "Svalbard og Jan Mayen",
+      "Svalbard",
+      "Teravmäed"
+    ],
+    "demonymsEn": [
+      "Norwegian"
+    ],
+    "demonymsEt": [
+      "svalbardlane",
+      "teravmäelane"
+    ],
+    "nameRu": "Шпицберген и Ян-Майен"
+  },
+  {
+    "iso2": "SB",
+    "iso3": "SLB",
+    "nameEn": "Solomon Islands",
+    "nameEt": "Saalomoni Saared",
+    "lat": -8,
+    "lon": 159,
+    "capital": "Honiara",
+    "aliases": [
+      "Solomon Islands",
+      "Saalomoni Saared"
+    ],
+    "demonymsEn": [
+      "Solomon Islander"
+    ],
+    "demonymsEt": [
+      "saalomonlane"
+    ],
+    "nameRu": "Соломоновы о-ва"
+  },
+  {
+    "iso2": "SL",
+    "iso3": "SLE",
+    "nameEn": "Sierra Leone",
+    "nameEt": "Sierra Leone",
+    "lat": 8.5,
+    "lon": -11.5,
+    "capital": "Freetown",
+    "aliases": [
+      "Sierra Leone",
+      "Republic of Sierra Leone",
+      "Sierra Leone Vabariik"
+    ],
+    "demonymsEn": [
+      "Sierra Leonean"
+    ],
+    "demonymsEt": [
+      "sierraleonelane",
+      "sierra-leonelane"
+    ],
+    "nameRu": "Сьерра-Леоне"
+  },
+  {
+    "iso2": "SV",
+    "iso3": "SLV",
+    "nameEn": "El Salvador",
+    "nameEt": "El Salvador",
+    "lat": 13.83333333,
+    "lon": -88.91666666,
+    "capital": "San Salvador",
+    "aliases": [
+      "El Salvador",
+      "Republic of El Salvador",
+      "El Salvadori Vabariik",
+      "Salvador"
+    ],
+    "demonymsEn": [
+      "Salvadoran"
+    ],
+    "demonymsEt": [
+      "salvadorlane"
+    ],
+    "nameRu": "Сальвадор"
+  },
+  {
+    "iso2": "SM",
+    "iso3": "SMR",
+    "nameEn": "San Marino",
+    "nameEt": "San Marino",
+    "lat": 43.76666666,
+    "lon": 12.41666666,
+    "capital": "City of San Marino",
+    "aliases": [
+      "San Marino",
+      "Most Serene Republic of San Marino",
+      "San Marino Vabariik"
+    ],
+    "demonymsEn": [
+      "Sammarinese"
+    ],
+    "demonymsEt": [
+      "sanmarinolane",
+      "san-marinolane"
+    ],
+    "nameRu": "Сан-Марино"
+  },
+  {
+    "iso2": "SO",
+    "iso3": "SOM",
+    "nameEn": "Somalia",
+    "nameEt": "Somaalia",
+    "lat": 10,
+    "lon": 49,
+    "capital": "Mogadishu",
+    "aliases": [
+      "Somalia",
+      "Federal Republic of Somalia",
+      "Somaalia",
+      "Somaalia Liitvabariik"
+    ],
+    "demonymsEn": [
+      "Somali"
+    ],
+    "demonymsEt": [
+      "somaallane",
+      "somaallased",
+      "somaalia",
+      "Somaali"
+    ],
+    "nameRu": "Сомали"
+  },
+  {
+    "iso2": "PM",
+    "iso3": "SPM",
+    "nameEn": "Saint Pierre and Miquelon",
+    "nameEt": "Saint-Pierre ja Miquelon",
+    "lat": 46.83333333,
+    "lon": -56.33333333,
+    "capital": "Saint-Pierre",
+    "aliases": [
+      "Saint Pierre and Miquelon",
+      "Saint-Pierre ja Miquelon",
+      "Saint-Pierre’i ja Miqueloni territoriaalühendus"
+    ],
+    "demonymsEn": [
+      "Saint-Pierrais, Miquelonnais"
+    ],
+    "demonymsEt": [
+      "saintpierre’lane",
+      "saint-pierre’lane",
+      "miquelonlane"
+    ],
+    "nameRu": "Сен-Пьер и Микелон"
+  },
+  {
+    "iso2": "RS",
+    "iso3": "SRB",
+    "nameEn": "Serbia",
+    "nameEt": "Serbia",
+    "lat": 44,
+    "lon": 21,
+    "capital": "Belgrade",
+    "aliases": [
+      "Serbia",
+      "Republic of Serbia",
+      "Serbia Vabariik"
+    ],
+    "demonymsEn": [
+      "Serbian"
+    ],
+    "demonymsEt": [
+      "serblane",
+      "serblased",
+      "serbia"
+    ],
+    "nameRu": "Сербия"
+  },
+  {
+    "iso2": "SS",
+    "iso3": "SSD",
+    "nameEn": "South Sudan",
+    "nameEt": "Lõuna-Sudaan",
+    "lat": 7,
+    "lon": 30,
+    "capital": "Juba",
+    "aliases": [
+      "South Sudan",
+      "Republic of South Sudan",
+      "Lõuna-Sudaan",
+      "Lõuna-Sudaani Vabariik"
+    ],
+    "demonymsEn": [
+      "South Sudanese"
+    ],
+    "demonymsEt": [
+      "lõunasudaanlane",
+      "lõunasudaanlased",
+      "lõuna-sudaanlane"
+    ],
+    "nameRu": "Южный Судан"
+  },
+  {
+    "iso2": "ST",
+    "iso3": "STP",
+    "nameEn": "São Tomé and Príncipe",
+    "nameEt": "São Tomé ja Príncipe",
+    "lat": 1,
+    "lon": 7,
+    "capital": "São Tomé",
+    "aliases": [
+      "São Tomé and Príncipe",
+      "Democratic Republic of São Tomé and Príncipe",
+      "São Tomé ja Príncipe",
+      "São Tomé ja Príncipe Demokraatlik Vabariik"
+    ],
+    "demonymsEn": [
+      "Sao Tomean"
+    ],
+    "demonymsEt": [
+      "sãotomélane",
+      "são-tomélane",
+      "príncipelane"
+    ],
+    "nameRu": "Сан-Томе и Принсипи"
+  },
+  {
+    "iso2": "SR",
+    "iso3": "SUR",
+    "nameEn": "Suriname",
+    "nameEt": "Suriname",
+    "lat": 4,
+    "lon": -56,
+    "capital": "Paramaribo",
+    "aliases": [
+      "Suriname",
+      "Republic of Suriname",
+      "Suriname Vabariik"
+    ],
+    "demonymsEn": [
+      "Surinamer"
+    ],
+    "demonymsEt": [
+      "surinamelane"
+    ],
+    "nameRu": "Суринам"
+  },
+  {
+    "iso2": "SK",
+    "iso3": "SVK",
+    "nameEn": "Slovakia",
+    "nameEt": "Slovakkia",
+    "lat": 48.66666666,
+    "lon": 19.5,
+    "capital": "Bratislava",
+    "aliases": [
+      "Slovakia",
+      "Slovak Republic",
+      "Slovakkia",
+      "Slovaki Vabariik"
+    ],
+    "demonymsEn": [
+      "Slovak"
+    ],
+    "demonymsEt": [
+      "slovakk",
+      "slovakid",
+      "slovaki",
+      "Slovaki"
+    ],
+    "nameRu": "Словакия"
+  },
+  {
+    "iso2": "SI",
+    "iso3": "SVN",
+    "nameEn": "Slovenia",
+    "nameEt": "Sloveenia",
+    "lat": 46.11666666,
+    "lon": 14.81666666,
+    "capital": "Ljubljana",
+    "aliases": [
+      "Slovenia",
+      "Republic of Slovenia",
+      "Sloveenia",
+      "Sloveenia Vabariik"
+    ],
+    "demonymsEn": [
+      "Slovene"
+    ],
+    "demonymsEt": [
+      "sloveen",
+      "sloveenid",
+      "sloveenia",
+      "Sloveeni"
+    ],
+    "nameRu": "Словения"
+  },
+  {
+    "iso2": "SE",
+    "iso3": "SWE",
+    "nameEn": "Sweden",
+    "nameEt": "Rootsi",
+    "lat": 62,
+    "lon": 15,
+    "capital": "Stockholm",
+    "aliases": [
+      "Sweden",
+      "Kingdom of Sweden",
+      "Rootsi",
+      "Rootsi Kuningriik"
+    ],
+    "demonymsEn": [
+      "Swedish"
+    ],
+    "demonymsEt": [
+      "rootslane",
+      "rootslased",
+      "rootsi"
+    ],
+    "nameRu": "Швеция"
+  },
+  {
+    "iso2": "SZ",
+    "iso3": "SWZ",
+    "nameEn": "Eswatini",
+    "nameEt": "eSwatini",
+    "lat": -26.5,
+    "lon": 31.5,
+    "capital": "Lobamba",
+    "aliases": [
+      "Eswatini",
+      "Kingdom of Eswatini",
+      "eSwatini",
+      "eSwatini Kuningriik",
+      "Svaasimaa"
+    ],
+    "demonymsEn": [
+      "Swazi"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Эсватини"
+  },
+  {
+    "iso2": "SX",
+    "iso3": "SXM",
+    "nameEn": "Sint Maarten",
+    "nameEt": "Sint Maarten",
+    "lat": 18.033333,
+    "lon": -63.05,
+    "capital": "Philipsburg",
+    "aliases": [
+      "Sint Maarten"
+    ],
+    "demonymsEn": [
+      "St. Maartener"
+    ],
+    "demonymsEt": [
+      "sintmaartenlane",
+      "sint-maartenlane"
+    ],
+    "nameRu": "Синт-Мартен"
+  },
+  {
+    "iso2": "SC",
+    "iso3": "SYC",
+    "nameEn": "Seychelles",
+    "nameEt": "Seišellid",
+    "lat": -4.58333333,
+    "lon": 55.66666666,
+    "capital": "Victoria",
+    "aliases": [
+      "Seychelles",
+      "Republic of Seychelles",
+      "Seišellid",
+      "Seišelli Vabariik"
+    ],
+    "demonymsEn": [
+      "Seychellois"
+    ],
+    "demonymsEt": [
+      "seišelllane",
+      "Seišelli"
+    ],
+    "nameRu": "Сейшельские о-ва"
+  },
+  {
+    "iso2": "SY",
+    "iso3": "SYR",
+    "nameEn": "Syria",
+    "nameEt": "Süüria",
+    "lat": 35,
+    "lon": 38,
+    "capital": "Damascus",
+    "aliases": [
+      "Syria",
+      "Syrian Arab Republic",
+      "Süüria",
+      "Süüria Araabia Vabariik"
+    ],
+    "demonymsEn": [
+      "Syrian"
+    ],
+    "demonymsEt": [
+      "süürlane",
+      "süürlased",
+      "süüria"
+    ],
+    "nameRu": "Сирия"
+  },
+  {
+    "iso2": "TC",
+    "iso3": "TCA",
+    "nameEn": "Turks and Caicos Islands",
+    "nameEt": "Turks ja Caicos",
+    "lat": 21.75,
+    "lon": -71.58333333,
+    "capital": "Cockburn Town",
+    "aliases": [
+      "Turks and Caicos Islands",
+      "Turks ja Caicos",
+      "Turksi ja Caicose saared"
+    ],
+    "demonymsEn": [
+      "Turks and Caicos Islander"
+    ],
+    "demonymsEt": [
+      "turkslane",
+      "caicoslane"
+    ],
+    "nameRu": "Тёркс и Кайкос"
+  },
+  {
+    "iso2": "TD",
+    "iso3": "TCD",
+    "nameEn": "Chad",
+    "nameEt": "Tšaad",
+    "lat": 15,
+    "lon": 19,
+    "capital": "N'Djamena",
+    "aliases": [
+      "Chad",
+      "Republic of Chad",
+      "Tšaad",
+      "Tšaadi Vabariik"
+    ],
+    "demonymsEn": [
+      "Chadian"
+    ],
+    "demonymsEt": [
+      "tšaadlane",
+      "tšaadlased",
+      "tšaadi"
+    ],
+    "nameRu": "Чад"
+  },
+  {
+    "iso2": "TG",
+    "iso3": "TGO",
+    "nameEn": "Togo",
+    "nameEt": "Togo",
+    "lat": 8,
+    "lon": 1.16666666,
+    "capital": "Lomé",
+    "aliases": [
+      "Togo",
+      "Togolese Republic",
+      "Togo Vabariik"
+    ],
+    "demonymsEn": [
+      "Togolese"
+    ],
+    "demonymsEt": [
+      "togolane"
+    ],
+    "nameRu": "Того"
+  },
+  {
+    "iso2": "TH",
+    "iso3": "THA",
+    "nameEn": "Thailand",
+    "nameEt": "Tai",
+    "lat": 15,
+    "lon": 100,
+    "capital": "Bangkok",
+    "aliases": [
+      "Thailand",
+      "Kingdom of Thailand",
+      "Tai",
+      "Tai Kuningriik",
+      "Taimaa"
+    ],
+    "demonymsEn": [
+      "Thai"
+    ],
+    "demonymsEt": [
+      "tailane",
+      "tailased",
+      "tai",
+      "taimaalane"
+    ],
+    "nameRu": "Таиланд"
+  },
+  {
+    "iso2": "TJ",
+    "iso3": "TJK",
+    "nameEn": "Tajikistan",
+    "nameEt": "Tadžikistan",
+    "lat": 39,
+    "lon": 71,
+    "capital": "Dushanbe",
+    "aliases": [
+      "Tajikistan",
+      "Republic of Tajikistan",
+      "Tadžikistan",
+      "Tadžikistani Vabariik"
+    ],
+    "demonymsEn": [
+      "Tadzhik"
+    ],
+    "demonymsEt": [
+      "tadžikk",
+      "tadžikistanlane",
+      "Tadžiki"
+    ],
+    "nameRu": "Таджикистан"
+  },
+  {
+    "iso2": "TK",
+    "iso3": "TKL",
+    "nameEn": "Tokelau",
+    "nameEt": "Tokelau",
+    "lat": -9,
+    "lon": -172,
+    "capital": "Fakaofo",
+    "aliases": [
+      "Tokelau",
+      "Tokelau saared"
+    ],
+    "demonymsEn": [
+      "Tokelauan"
+    ],
+    "demonymsEt": [
+      "tokelaulane"
+    ],
+    "nameRu": "Токелау"
+  },
+  {
+    "iso2": "TM",
+    "iso3": "TKM",
+    "nameEn": "Turkmenistan",
+    "nameEt": "Türkmenistan",
+    "lat": 40,
+    "lon": 60,
+    "capital": "Ashgabat",
+    "aliases": [
+      "Turkmenistan",
+      "Türkmenistan",
+      "Turkmeenia"
+    ],
+    "demonymsEn": [
+      "Turkmen"
+    ],
+    "demonymsEt": [
+      "türkmeen",
+      "türkmenistanlane",
+      "Türkmeeni"
+    ],
+    "nameRu": "Туркменистан"
+  },
+  {
+    "iso2": "TL",
+    "iso3": "TLS",
+    "nameEn": "Timor-Leste",
+    "nameEt": "Ida-Timor",
+    "lat": -8.83333333,
+    "lon": 125.91666666,
+    "capital": "Dili",
+    "aliases": [
+      "Timor-Leste",
+      "Democratic Republic of Timor-Leste",
+      "Ida-Timor",
+      "Timor-Leste Demokraatlik Vabariik"
+    ],
+    "demonymsEn": [
+      "East Timorese"
+    ],
+    "demonymsEt": [
+      "idatimorlane",
+      "ida-timorlane",
+      "timorlestelane",
+      "timor-lestelane"
+    ],
+    "nameRu": "Восточный Тимор"
+  },
+  {
+    "iso2": "TO",
+    "iso3": "TON",
+    "nameEn": "Tonga",
+    "nameEt": "Tonga",
+    "lat": -20,
+    "lon": -175,
+    "capital": "Nuku'alofa",
+    "aliases": [
+      "Tonga",
+      "Kingdom of Tonga",
+      "Tonga Kuningriik"
+    ],
+    "demonymsEn": [
+      "Tongan"
+    ],
+    "demonymsEt": [
+      "tongalane"
+    ],
+    "nameRu": "Тонга"
+  },
+  {
+    "iso2": "TT",
+    "iso3": "TTO",
+    "nameEn": "Trinidad and Tobago",
+    "nameEt": "Trinidad ja Tobago",
+    "lat": 11,
+    "lon": -61,
+    "capital": "Port of Spain",
+    "aliases": [
+      "Trinidad and Tobago",
+      "Republic of Trinidad and Tobago",
+      "Trinidad ja Tobago",
+      "Trinidadi ja Tobago Vabariik"
+    ],
+    "demonymsEn": [
+      "Trinidadian"
+    ],
+    "demonymsEt": [
+      "trinidadlane",
+      "tobagolane"
+    ],
+    "nameRu": "Тринидад и Тобаго"
+  },
+  {
+    "iso2": "TN",
+    "iso3": "TUN",
+    "nameEn": "Tunisia",
+    "nameEt": "Tuneesia",
+    "lat": 34,
+    "lon": 9,
+    "capital": "Tunis",
+    "aliases": [
+      "Tunisia",
+      "Tunisian Republic",
+      "Tuneesia",
+      "Tuneesia Vabariik"
+    ],
+    "demonymsEn": [
+      "Tunisian"
+    ],
+    "demonymsEt": [
+      "tuneeslane",
+      "tuneeslased",
+      "tuneesia"
+    ],
+    "nameRu": "Тунис"
+  },
+  {
+    "iso2": "TR",
+    "iso3": "TUR",
+    "nameEn": "Türkiye",
+    "nameEt": "Türgi",
+    "lat": 39,
+    "lon": 35,
+    "capital": "Ankara",
+    "aliases": [
+      "Türkiye",
+      "Republic of Türkiye",
+      "Türgi",
+      "Türgi Vabariik",
+      "Turkiye",
+      "Turkey"
+    ],
+    "demonymsEn": [
+      "Turkish"
+    ],
+    "demonymsEt": [
+      "türklane",
+      "türklased",
+      "türgi"
+    ],
+    "nameRu": "Турция"
+  },
+  {
+    "iso2": "TV",
+    "iso3": "TUV",
+    "nameEn": "Tuvalu",
+    "nameEt": "Tuvalu",
+    "lat": -8,
+    "lon": 178,
+    "capital": "Funafuti",
+    "aliases": [
+      "Tuvalu"
+    ],
+    "demonymsEn": [
+      "Tuvaluan"
+    ],
+    "demonymsEt": [
+      "tuvalu"
+    ],
+    "nameRu": "Тувалу"
+  },
+  {
+    "iso2": "TW",
+    "iso3": "TWN",
+    "nameEn": "Taiwan",
+    "nameEt": "Taiwan",
+    "lat": 23.5,
+    "lon": 121,
+    "capital": "Taipei",
+    "aliases": [
+      "Taiwan",
+      "Republic of China (Taiwan)",
+      "Taiwani"
+    ],
+    "demonymsEn": [
+      "Taiwanese"
+    ],
+    "demonymsEt": [
+      "taiwanlane",
+      "taiwanlased",
+      "taiwani"
+    ],
+    "nameRu": "Тайвань"
+  },
+  {
+    "iso2": "TZ",
+    "iso3": "TZA",
+    "nameEn": "Tanzania",
+    "nameEt": "Tansaania",
+    "lat": -6,
+    "lon": 35,
+    "capital": "Dodoma",
+    "aliases": [
+      "Tanzania",
+      "United Republic of Tanzania",
+      "Tansaania",
+      "Tansaania Ühendvabariik"
+    ],
+    "demonymsEn": [
+      "Tanzanian"
+    ],
+    "demonymsEt": [
+      "tansaanlane",
+      "tansaanlased",
+      "tansaania"
+    ],
+    "nameRu": "Танзания"
+  },
+  {
+    "iso2": "UG",
+    "iso3": "UGA",
+    "nameEn": "Uganda",
+    "nameEt": "Uganda",
+    "lat": 1,
+    "lon": 32,
+    "capital": "Kampala",
+    "aliases": [
+      "Uganda",
+      "Republic of Uganda",
+      "Uganda Vabariik"
+    ],
+    "demonymsEn": [
+      "Ugandan"
+    ],
+    "demonymsEt": [
+      "ugandalane",
+      "ugandalased",
+      "uganda"
+    ],
+    "nameRu": "Уганда"
+  },
+  {
+    "iso2": "UA",
+    "iso3": "UKR",
+    "nameEn": "Ukraine",
+    "nameEt": "Ukraina",
+    "lat": 49,
+    "lon": 32,
+    "capital": "Kyiv",
+    "aliases": [
+      "Ukraine",
+      "Ukraina"
+    ],
+    "demonymsEn": [
+      "Ukrainian"
+    ],
+    "demonymsEt": [
+      "ukrainlane",
+      "ukrainlased",
+      "ukrainlaste",
+      "ukrainlasi",
+      "ukrainlast",
+      "ukraina"
+    ],
+    "nameRu": "Украина"
+  },
+  {
+    "iso2": "UM",
+    "iso3": "UMI",
+    "nameEn": "United States Minor Outlying Islands",
+    "nameEt": "Ühendriikide hajasaared",
+    "lat": 19.3,
+    "lon": 166.633333,
+    "capital": null,
+    "aliases": [
+      "United States Minor Outlying Islands",
+      "Ühendriikide hajasaared",
+      "Ühendriikide väikesed hajasaared"
+    ],
+    "demonymsEn": [
+      "American Islander"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Внешние малые о-ва (США)"
+  },
+  {
+    "iso2": "UY",
+    "iso3": "URY",
+    "nameEn": "Uruguay",
+    "nameEt": "Uruguay",
+    "lat": -33,
+    "lon": -56,
+    "capital": "Montevideo",
+    "aliases": [
+      "Uruguay",
+      "Oriental Republic of Uruguay",
+      "Uruguay Idavabariik",
+      "Uruguai"
+    ],
+    "demonymsEn": [
+      "Uruguayan"
+    ],
+    "demonymsEt": [
+      "uruguaylane",
+      "uruguailane"
+    ],
+    "nameRu": "Уругвай"
+  },
+  {
+    "iso2": "US",
+    "iso3": "USA",
+    "nameEn": "United States",
+    "nameEt": "Ameerika Ühendriigid",
+    "lat": 38,
+    "lon": -97,
+    "capital": "Washington D.C.",
+    "aliases": [
+      "United States",
+      "United States of America",
+      "Ameerika Ühendriigid",
+      "USA",
+      "U.S.",
+      "Ühendriigid"
+    ],
+    "demonymsEn": [
+      "American"
+    ],
+    "demonymsEt": [
+      "ameeriklane",
+      "ameeriklased",
+      "ameeriklaste",
+      "ameerika",
+      "ühendriiklane"
+    ],
+    "nameRu": "Соединенные Штаты"
+  },
+  {
+    "iso2": "UZ",
+    "iso3": "UZB",
+    "nameEn": "Uzbekistan",
+    "nameEt": "Usbekistan",
+    "lat": 41,
+    "lon": 64,
+    "capital": "Tashkent",
+    "aliases": [
+      "Uzbekistan",
+      "Republic of Uzbekistan",
+      "Usbekistan",
+      "Usbekistani Vabariik"
+    ],
+    "demonymsEn": [
+      "Uzbekistani"
+    ],
+    "demonymsEt": [
+      "usbekk",
+      "usbekid",
+      "usbeki",
+      "usbekistanlane",
+      "Usbeki"
+    ],
+    "nameRu": "Узбекистан"
+  },
+  {
+    "iso2": "VA",
+    "iso3": "VAT",
+    "nameEn": "Vatican City",
+    "nameEt": "Vatikan",
+    "lat": 41.9,
+    "lon": 12.45,
+    "capital": "Vatican City",
+    "aliases": [
+      "Vatican City",
+      "Vatican City State",
+      "Vatikan",
+      "Vatikani Linnriik",
+      "Vatican"
+    ],
+    "demonymsEn": [
+      "Vatican"
+    ],
+    "demonymsEt": [
+      "vatikanlane"
+    ],
+    "nameRu": "Ватикан"
+  },
+  {
+    "iso2": "VC",
+    "iso3": "VCT",
+    "nameEn": "Saint Vincent and the Grenadines",
+    "nameEt": "Saint Vincent",
+    "lat": 13.25,
+    "lon": -61.2,
+    "capital": "Kingstown",
+    "aliases": [
+      "Saint Vincent and the Grenadines",
+      "Saint Vincent",
+      "Saint Vincent ja Grenadiinid"
+    ],
+    "demonymsEn": [
+      "Saint Vincentian"
+    ],
+    "demonymsEt": [
+      "saintvincentlane",
+      "saint-vincentlane"
+    ],
+    "nameRu": "Сент-Винсент и Гренадины"
+  },
+  {
+    "iso2": "VE",
+    "iso3": "VEN",
+    "nameEn": "Venezuela",
+    "nameEt": "Venezuela",
+    "lat": 8,
+    "lon": -66,
+    "capital": "Caracas",
+    "aliases": [
+      "Venezuela",
+      "Bolivarian Republic of Venezuela",
+      "Venezuela Bolívari Vabariik",
+      "Venetsueela"
+    ],
+    "demonymsEn": [
+      "Venezuelan"
+    ],
+    "demonymsEt": [
+      "venezuelalane",
+      "venezuelalased",
+      "venezuela",
+      "venetsueellane"
+    ],
+    "nameRu": "Венесуэла"
+  },
+  {
+    "iso2": "VG",
+    "iso3": "VGB",
+    "nameEn": "British Virgin Islands",
+    "nameEt": "Briti Neitsisaared",
+    "lat": 18.431383,
+    "lon": -64.62305,
+    "capital": "Road Town",
+    "aliases": [
+      "British Virgin Islands",
+      "Virgin Islands",
+      "Briti Neitsisaared",
+      "Neitsisaared"
+    ],
+    "demonymsEn": [
+      "Virgin Islander"
+    ],
+    "demonymsEt": [
+      "Briti neitsisaarlane"
+    ],
+    "nameRu": "Виргинские о-ва (Великобритания)"
+  },
+  {
+    "iso2": "VI",
+    "iso3": "VIR",
+    "nameEn": "United States Virgin Islands",
+    "nameEt": "Neitsisaared, USA",
+    "lat": 18.35,
+    "lon": -64.933333,
+    "capital": "Charlotte Amalie",
+    "aliases": [
+      "United States Virgin Islands",
+      "Virgin Islands of the United States",
+      "Neitsisaared, USA",
+      "Ühendriikide Neitsisaared"
+    ],
+    "demonymsEn": [
+      "Virgin Islander"
+    ],
+    "demonymsEt": [],
+    "nameRu": "Виргинские о-ва (США)"
+  },
+  {
+    "iso2": "VN",
+    "iso3": "VNM",
+    "nameEn": "Vietnam",
+    "nameEt": "Vietnam",
+    "lat": 16.16666666,
+    "lon": 107.83333333,
+    "capital": "Hanoi",
+    "aliases": [
+      "Vietnam",
+      "Socialist Republic of Vietnam",
+      "Vietnami Sotsialistlik Vabariik"
+    ],
+    "demonymsEn": [
+      "Vietnamese"
+    ],
+    "demonymsEt": [
+      "vietnamlane",
+      "vietnamlased",
+      "vietnami"
+    ],
+    "nameRu": "Вьетнам"
+  },
+  {
+    "iso2": "VU",
+    "iso3": "VUT",
+    "nameEn": "Vanuatu",
+    "nameEt": "Vanuatu",
+    "lat": -16,
+    "lon": 167,
+    "capital": "Port Vila",
+    "aliases": [
+      "Vanuatu",
+      "Republic of Vanuatu",
+      "Vanuatu Vabariik"
+    ],
+    "demonymsEn": [
+      "Ni-Vanuatu"
+    ],
+    "demonymsEt": [
+      "vanuatulane"
+    ],
+    "nameRu": "Вануату"
+  },
+  {
+    "iso2": "WF",
+    "iso3": "WLF",
+    "nameEn": "Wallis and Futuna",
+    "nameEt": "Wallis ja Futuna",
+    "lat": -13.3,
+    "lon": -176.2,
+    "capital": "Mata-Utu",
+    "aliases": [
+      "Wallis and Futuna",
+      "Territory of the Wallis and Futuna Islands",
+      "Wallis ja Futuna",
+      "Wallise ja Futuna ala"
+    ],
+    "demonymsEn": [
+      "Wallis and Futuna Islander"
+    ],
+    "demonymsEt": [
+      "wallislane",
+      "futunalane"
+    ],
+    "nameRu": "Уоллис и Футуна"
+  },
+  {
+    "iso2": "WS",
+    "iso3": "WSM",
+    "nameEn": "Samoa",
+    "nameEt": "Samoa",
+    "lat": -13.58333333,
+    "lon": -172.33333333,
+    "capital": "Apia",
+    "aliases": [
+      "Samoa",
+      "Independent State of Samoa",
+      "Samoa Iseseisvusriik"
+    ],
+    "demonymsEn": [
+      "Samoan"
+    ],
+    "demonymsEt": [
+      "samoalane"
+    ],
+    "nameRu": "Самоа"
+  },
+  {
+    "iso2": "YE",
+    "iso3": "YEM",
+    "nameEn": "Yemen",
+    "nameEt": "Jeemen",
+    "lat": 15,
+    "lon": 48,
+    "capital": "Sana'a",
+    "aliases": [
+      "Yemen",
+      "Republic of Yemen",
+      "Jeemen",
+      "Jeemeni Vabariik"
+    ],
+    "demonymsEn": [
+      "Yemeni"
+    ],
+    "demonymsEt": [
+      "jeemenlane"
+    ],
+    "nameRu": "Йемен"
+  },
+  {
+    "iso2": "ZA",
+    "iso3": "ZAF",
+    "nameEn": "South Africa",
+    "nameEt": "Lõuna-Aafrika Vabariik",
+    "lat": -29,
+    "lon": 24,
+    "capital": "Pretoria",
+    "aliases": [
+      "South Africa",
+      "Republic of South Africa",
+      "Lõuna-Aafrika Vabariik"
+    ],
+    "demonymsEn": [
+      "South African"
+    ],
+    "demonymsEt": [
+      "lõuna-aafriklane",
+      "lõuna-aafriklased",
+      "lõunaaafriklane",
+      "Lõuna-Aafrika"
+    ],
+    "nameRu": "Южно-Африканская Республика"
+  },
+  {
+    "iso2": "ZM",
+    "iso3": "ZMB",
+    "nameEn": "Zambia",
+    "nameEt": "Sambia",
+    "lat": -15,
+    "lon": 30,
+    "capital": "Lusaka",
+    "aliases": [
+      "Zambia",
+      "Republic of Zambia",
+      "Sambia",
+      "Sambia Vabariik"
+    ],
+    "demonymsEn": [
+      "Zambian"
+    ],
+    "demonymsEt": [
+      "sambialane"
+    ],
+    "nameRu": "Замбия"
+  },
+  {
+    "iso2": "ZW",
+    "iso3": "ZWE",
+    "nameEn": "Zimbabwe",
+    "nameEt": "Zimbabwe",
+    "lat": -20,
+    "lon": 30,
+    "capital": "Harare",
+    "aliases": [
+      "Zimbabwe",
+      "Republic of Zimbabwe",
+      "Zimbabwe Vabariik"
+    ],
+    "demonymsEn": [
+      "Zimbabwean"
+    ],
+    "demonymsEt": [
+      "zimbabwelane"
+    ],
+    "nameRu": "Зимбабве"
+  }
+]

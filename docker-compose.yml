@@ -1,0 +1,91 @@
+x-api: &api
+  image: ${HOMMIK_IMAGE:-hommik-api:local}
+  build: ./backend
+  env_file: ./ops/runtime.env
+  environment:
+    HOST: 0.0.0.0
+    PORT: 3001
+    NODE_ENV: production
+    DATABASE_URL: postgresql://hommik:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@postgres:5432/hommik
+    PUBLIC_APP_URL: https://${APP_DOMAIN:?Set APP_DOMAIN}
+    VITE_ORIGIN: https://${APP_DOMAIN:?Set APP_DOMAIN}
+    SESSION_SECRET: ${SESSION_SECRET:?Set a private SESSION_SECRET}
+    TRUST_PROXY_HOPS: 1
+    MEDIA_DIR: /app/var/media
+    FORECAST_SERVICE_URL: http://forecast:8010
+    FORECAST_DATA_DIR: /app/var/forecast
+    FORECAST_SERVICE_TOKEN: ${FORECAST_SERVICE_TOKEN:?Set a private FORECAST_SERVICE_TOKEN}
+  expose: ["3001"]
+  volumes: [media:/app/var/media, forecast_data:/app/var/forecast]
+  depends_on:
+    postgres:
+      condition: service_healthy
+  restart: unless-stopped
+  stop_grace_period: 70s
+  init: true
+services:
+  forecast:
+    build: ./forecast
+    environment:
+      FORECAST_SERVICE_TOKEN: ${FORECAST_SERVICE_TOKEN:?Set a private FORECAST_SERVICE_TOKEN}
+      FORECAST_DATA_DIR: /data
+    volumes: [forecast_data:/data]
+    expose: ["8010"]
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 70s
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: hommik
+      POSTGRES_USER: hommik
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in the environment}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hommik -d hommik"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+    shm_size: 256mb
+  api:
+    <<: *api
+  api_green:
+    <<: *api
+    profiles: [green]
+  proxy:
+    image: caddy:2-alpine
+    environment:
+      API_DOMAIN: ${API_DOMAIN:?Set API_DOMAIN}
+      ACME_EMAIL: ${ACME_EMAIL:?Set ACME_EMAIL}
+    volumes:
+      - ${HOMMIK_STATE_DIR:?Set an absolute persistent HOMMIK_STATE_DIR}/proxy:/etc/caddy/runtime:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    depends_on: [api]
+    command: [caddy, run, --config, /etc/caddy/runtime/Caddyfile]
+    restart: unless-stopped
+  backup:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.backup
+    environment:
+      DATABASE_URL: postgresql://hommik:${POSTGRES_PASSWORD}@postgres:5432/hommik
+      BACKUP_DIR: /backups
+    volumes: [backups:/backups]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  forecast_data:
+  postgres_data:
+  media:
+  backups:
+  caddy_data:
+  caddy_config:

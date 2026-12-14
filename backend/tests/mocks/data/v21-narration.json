@@ -1,0 +1,205 @@
+{
+  "event": {
+    "kind": "event",
+    "contextId": "fixture-narration-event",
+    "language": "et",
+    "text": "Tere hommikust. Meri on rahulik.",
+    "segments": [
+      {
+        "text": "Tere hommikust. Meri on rahulik.",
+        "articleIds": ["fixture-narration-article"]
+      }
+    ],
+    "audio": {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "/api/v1/narration/audio/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "contentType": "audio/wav",
+      "bytes": 350266,
+      "sha256": "4f3c18e645dab19fe0c2bceb3858f6d68fefba68ff29ea57367032663e60dcb3",
+      "durationSeconds": 3.971,
+      "expiresAt": "2026-12-17T08:00:00.000Z"
+    },
+    "available": true,
+    "reason": null,
+    "fallback": {
+      "available": true,
+      "language": "et-EE"
+    },
+    "notice": {
+      "et": "Sünteeskõne. Algtekst ja allikaviited on alles. Hommikukokkuvõtte heli sisaldab ainult avalikke uudispealkirju.",
+      "en": "Synthetic speech. Original text and source references are retained. Digest audio contains public news headlines only."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "digest": {
+    "kind": "digest",
+    "contextId": "2026-12-03",
+    "language": "et",
+    "text": "Tere hommikust. Meri on rahulik.",
+    "segments": [
+      {
+        "text": "Tere hommikust. Meri on rahulik.",
+        "articleIds": ["fixture-narration-article"]
+      }
+    ],
+    "audio": {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "/api/v1/narration/audio/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "contentType": "audio/wav",
+      "bytes": 350266,
+      "sha256": "4f3c18e645dab19fe0c2bceb3858f6d68fefba68ff29ea57367032663e60dcb3",
+      "durationSeconds": 3.971,
+      "expiresAt": "2026-12-17T08:00:00.000Z"
+    },
+    "available": true,
+    "reason": null,
+    "fallback": {
+      "available": true,
+      "language": "et-EE"
+    },
+    "notice": {
+      "et": "Sünteeskõne. Algtekst ja allikaviited on alles. Hommikukokkuvõtte heli sisaldab ainult avalikke uudispealkirju.",
+      "en": "Synthetic speech. Original text and source references are retained. Digest audio contains public news headlines only."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "device": {
+    "kind": "event",
+    "contextId": "fixture-narration-event",
+    "language": "et",
+    "text": "Tere hommikust. Meri on rahulik.",
+    "segments": [
+      {
+        "text": "Tere hommikust. Meri on rahulik.",
+        "articleIds": ["fixture-narration-article"]
+      }
+    ],
+    "audio": {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "/api/v1/narration/audio/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "contentType": "audio/wav",
+      "bytes": 350266,
+      "sha256": "4f3c18e645dab19fe0c2bceb3858f6d68fefba68ff29ea57367032663e60dcb3",
+      "durationSeconds": 3.971,
+      "expiresAt": "2026-12-17T08:00:00.000Z"
+    },
+    "available": true,
+    "reason": null,
+    "fallback": {
+      "available": true,
+      "language": "et-EE"
+    },
+    "notice": {
+      "et": "Sünteeskõne. Algtekst ja allikaviited on alles. Hommikukokkuvõtte heli sisaldab ainult avalikke uudispealkirju.",
+      "en": "Synthetic speech. Original text and source references are retained. Digest audio contains public news headlines only."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false,
+    "generation": 1
+  },
+  "input": {
+    "kind": "event",
+    "eventId": "fixture-narration-event"
+  },
+  "digestInput": {
+    "kind": "digest"
+  },
+  "unavailable": {
+    "kind": "event",
+    "contextId": "fixture-narration-event",
+    "language": "et",
+    "text": "Tere hommikust. Meri on rahulik.",
+    "segments": [
+      {
+        "text": "Tere hommikust. Meri on rahulik.",
+        "articleIds": ["fixture-narration-article"]
+      }
+    ],
+    "audio": null,
+    "available": false,
+    "reason": "LICENSE_REQUIRED",
+    "fallback": {
+      "available": true,
+      "language": "et-EE"
+    },
+    "notice": {
+      "et": "Sünteeskõne. Algtekst ja allikaviited on alles. Hommikukokkuvõtte heli sisaldab ainult avalikke uudispealkirju.",
+      "en": "Synthetic speech. Original text and source references are retained. Digest audio contains public news headlines only."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "pending": {
+    "kind": "event",
+    "contextId": "fixture-narration-event",
+    "language": "et",
+    "text": "Tere hommikust. Meri on rahulik.",
+    "segments": [
+      {
+        "text": "Tere hommikust. Meri on rahulik.",
+        "articleIds": ["fixture-narration-article"]
+      }
+    ],
+    "audio": null,
+    "available": false,
+    "reason": "AUDIO_PENDING",
+    "fallback": {
+      "available": true,
+      "language": "et-EE"
+    },
+    "notice": {
+      "et": "Sünteeskõne. Algtekst ja allikaviited on alles. Hommikukokkuvõtte heli sisaldab ainult avalikke uudispealkirju.",
+      "en": "Synthetic speech. Original text and source references are retained. Digest audio contains public news headlines only."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "stale": {
+    "kind": "event",
+    "contextId": "fixture-narration-event",
+    "language": "et",
+    "text": "Tere hommikust. Meri on rahulik.",
+    "segments": [
+      {
+        "text": "Tere hommikust. Meri on rahulik.",
+        "articleIds": ["fixture-narration-article"]
+      }
+    ],
+    "audio": {
+      "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "url": "/api/v1/narration/audio/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "contentType": "audio/wav",
+      "bytes": 350266,
+      "sha256": "4f3c18e645dab19fe0c2bceb3858f6d68fefba68ff29ea57367032663e60dcb3",
+      "durationSeconds": 3.971,
+      "expiresAt": "2026-12-17T08:00:00.000Z"
+    },
+    "available": true,
+    "reason": null,
+    "fallback": {
+      "available": true,
+      "language": "et-EE"
+    },
+    "notice": {
+      "et": "Sünteeskõne. Algtekst ja allikaviited on alles. Hommikukokkuvõtte heli sisaldab ainult avalikke uudispealkirju.",
+      "en": "Synthetic speech. Original text and source references are retained. Digest audio contains public news headlines only."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": true
+  },
+  "binary": {
+    "file": "audio/v21-example.wav",
+    "text": "Tere hommikust. Meri on rahulik.",
+    "format": {
+      "format": 3,
+      "channels": 1,
+      "sampleRate": 22050,
+      "byteRate": 88200,
+      "bits": 32
+    },
+    "attribution": "TartuNLP, University of Tartu — noncommercial self-authored test synthesis; no news or private input",
+    "licenseUrl": "https://api.tartunlp.ai/text-to-speech/openapi.json"
+  }
+}

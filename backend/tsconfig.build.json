@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.mjs",
+    "prisma/**/*.ts",
+    "scripts/grant-admin.ts",
+    "scripts/test-environment.mjs"
+  ],
+  "exclude": ["tests", "dist", "node_modules"]
+}

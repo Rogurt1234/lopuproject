@@ -1,0 +1,6 @@
+{
+  "measuredAt": "2026-12-08T19:00:00.000Z",
+  "files": { "worldPmtilesBytes": 298540, "estoniaPmtilesBytes": 176190194, "gtfsZipDiskBytes": 0, "gtfsSourceZipBytes": 49347080, "imageCacheBytes": 2035014 },
+  "postgres": { "totalBytes": 85199432, "tables": [{ "name": "TransitDeparture", "bytes": 15343616, "weeklyGrowthBytes": 245760 }] },
+  "weeklyGrowth": { "baselineAt": "2026-12-01T19:00:00.000Z", "postgresBytes": 402131, "filesBytes": 171705, "imageCacheBytes": 171705 }
+}

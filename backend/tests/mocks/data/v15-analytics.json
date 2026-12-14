@@ -1,0 +1,117 @@
+{
+  "notice": {
+    "et": "Soovi korral loendame ainult päevaseid kasutuskordi. Isiku- ja seadmeprofiile ei koostata.",
+    "en": "If you opt in, only daily usage totals are stored. No personal or device profiles are created."
+  },
+  "input": {
+    "batchId": "ed928ab5-0439-41b8-8ee8-e4ee9a763b60",
+    "consented": true,
+    "events": [
+      {
+        "kind": "scene.view",
+        "feature": "electricity",
+        "scene": "electricity",
+        "occurredAt": "2026-12-04T00:00:00.000Z",
+        "count": 1
+      }
+    ]
+  },
+  "settings": {
+    "enabled": false,
+    "available": false,
+    "reason": "CONSENT_REQUIRED",
+    "notice": {
+      "et": "Soovi korral loendame ainult päevaseid kasutuskordi. Isiku- ja seadmeprofiile ei koostata.",
+      "en": "If you opt in, only daily usage totals are stored. No personal or device profiles are created."
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "enabled": {
+    "enabled": true,
+    "available": true,
+    "reason": null,
+    "notice": {
+      "et": "Soovi korral loendame ainult päevaseid kasutuskordi. Isiku- ja seadmeprofiile ei koostata.",
+      "en": "If you opt in, only daily usage totals are stored. No personal or device profiles are created."
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "deviceSettings": {
+    "enabled": false,
+    "available": false,
+    "reason": "CONSENT_REQUIRED",
+    "notice": {
+      "et": "Soovi korral loendame ainult päevaseid kasutuskordi. Isiku- ja seadmeprofiile ei koostata.",
+      "en": "If you opt in, only daily usage totals are stored. No personal or device profiles are created."
+    },
+    "generation": 1,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "accepted": {
+    "accepted": 1,
+    "ignored": 0,
+    "duplicate": false,
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "ignored": {
+    "accepted": 0,
+    "ignored": 1,
+    "duplicate": false,
+    "available": false,
+    "reason": "CONSENT_REQUIRED",
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "trends": {
+    "from": "2026-12-04",
+    "to": "2026-12-04",
+    "timezone": "Europe/Tallinn",
+    "days": [
+      {
+        "date": "2026-12-04",
+        "sceneViews": 1,
+        "taps": 0,
+        "skips": 0,
+        "qrScans": 0,
+        "featureUses": 0
+      }
+    ],
+    "features": [
+      {
+        "feature": "electricity",
+        "sceneViews": 1,
+        "taps": 0,
+        "skips": 0,
+        "qrScans": 0,
+        "featureUses": 0
+      }
+    ],
+    "scenes": [
+      {
+        "scene": "electricity",
+        "sceneViews": 1,
+        "taps": 0,
+        "skips": 0,
+        "qrScans": 0,
+        "featureUses": 0
+      }
+    ],
+    "totals": {
+      "sceneViews": 1,
+      "taps": 0,
+      "skips": 0,
+      "qrScans": 0,
+      "featureUses": 0
+    },
+    "storage": "daily_aggregates",
+    "retentionMonths": 13,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  }
+}

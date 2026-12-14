@@ -1,0 +1,30 @@
+{
+  "engagement": {
+    "events": [
+      {
+        "id": "fixture-more-0001",
+        "type": "show-more",
+        "sceneId": "fixture-news-scene",
+        "articleId": "fixture-err-et-0",
+        "occurredAt": "2026-12-01T10:00:00Z"
+      },
+      {
+        "id": "fixture-qr-shown-0001",
+        "type": "qr.shown",
+        "sceneId": "fixture-news-scene",
+        "articleId": "fixture-err-et-0",
+        "durationMs": 8000,
+        "occurredAt": "2026-12-01T10:00:08Z"
+      }
+    ]
+  },
+  "engagementResponse": { "accepted": 2, "duplicates": 0 },
+  "stream": {
+    "device.feed.updated": {
+      "deviceId": "fixture-wall-display",
+      "generation": 1,
+      "reason": "news",
+      "updatedAt": "2026-12-01T10:01:00Z"
+    }
+  }
+}

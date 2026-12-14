@@ -1,0 +1,22 @@
+{
+  "importedAt": "2026-12-01T17:22:28.998Z",
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/ru/territories.json",
+      "license": "Unicode-3.0",
+      "sha256": "305ba1f9eecb1b0151ab081a111aaa8a5898d38c9d57bfbfa125734e508a2389"
+    },
+    {
+      "url": "https://download.geonames.org/export/dump/alternateNamesV2.zip",
+      "license": "CC-BY-4.0",
+      "attribution": "GeoNames",
+      "sha256": "9372e0a8fdf6678f65a12129b7bc87fd5350dae110a5315008b97126133ff477",
+      "bytes": 205213745,
+      "lines": 19263245
+    }
+  ],
+  "countryCount": 250,
+  "cityCount": 665,
+  "russianNames": 662,
+  "additionalEstonianNames": 188
+}

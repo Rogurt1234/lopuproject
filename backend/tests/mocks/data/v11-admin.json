@@ -1,0 +1,778 @@
+{
+  "user": {
+    "id": "fixture-admin",
+    "email": "maps@hommik.example",
+    "displayName": "Hommik demo",
+    "role": "admin",
+    "emailVerified": true,
+    "disabledAt": null,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "deviceCount": 1
+  },
+  "device": {
+    "id": "fixture-wall-display",
+    "name": "Köögi Hommik",
+    "room": "Köök",
+    "serialSuffix": "DEMO",
+    "paired": true,
+    "createdAt": "2026-11-29T10:00:00Z",
+    "lastSeenAt": "2026-11-30T10:00:00Z",
+    "offline": false,
+    "health": {
+      "appVersion": "7.2.0",
+      "osVersion": "Raspberry Pi OS Trixie",
+      "uptimeSec": 3600,
+      "cpuTempC": 48.5,
+      "freeDiskBytes": 8000000000,
+      "wifiSignalDbm": -52,
+      "currentScene": null,
+      "lastError": null,
+      "agentVersion": "7.2.0"
+    },
+    "displaySettings": {
+      "orientation": "portrait",
+      "rotationDegrees": 0,
+      "screenSize": {
+        "widthPx": 720,
+        "heightPx": 1280,
+        "diagonalInch": 7
+      },
+      "scenes": [
+        {
+          "type": "news",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "weather",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "electricity",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "markets",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "world-event",
+          "enabled": true,
+          "durationSec": 40
+        },
+        {
+          "type": "baltic",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "transport",
+          "enabled": true,
+          "durationSec": 20
+        },
+        {
+          "type": "calendar",
+          "enabled": true,
+          "durationSec": 15
+        },
+        {
+          "type": "digest",
+          "enabled": true,
+          "durationSec": 40
+        },
+        {
+          "type": "signals",
+          "enabled": true,
+          "durationSec": 30
+        }
+      ],
+      "sceneOrder": "smart",
+      "fixedZones": {
+        "top": "clock-weather-electricity",
+        "bottom": "ticker"
+      },
+      "idleReturnSec": 30,
+      "nightMode": {
+        "enabled": true,
+        "from": "23:00",
+        "to": "06:30",
+        "behaviour": "dim",
+        "brightness": 10
+      },
+      "dayBrightness": 80,
+      "performance": "auto",
+      "burnInProtection": true,
+      "revision": 1,
+      "updatedAt": "2026-11-30T10:00:00Z"
+    }
+  },
+  "flag": {
+    "id": "fixture-platform-flag",
+    "key": "integration.forecast",
+    "environment": "*",
+    "scopeType": "global",
+    "scopeId": null,
+    "enabled": true,
+    "rolloutPercent": 100,
+    "revision": 1,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "updatedAt": "2026-12-04T00:00:00.000Z"
+  },
+  "broadcast": {
+    "id": "fixture-broadcast",
+    "text": {
+      "et": "Hooldus algab kell 22.00.",
+      "en": "Maintenance starts at 22:00."
+    },
+    "targetKind": "selected",
+    "recipientCount": 1,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "expiresAt": "2026-12-04T00:15:00.000Z",
+    "cancelledAt": null
+  },
+  "curation": {
+    "storyId": "fixture-platform-story",
+    "mode": "pin",
+    "priority": 80,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "expiresAt": "2026-12-04T00:15:00.000Z"
+  },
+  "feedback": {
+    "id": "fixture-feedback",
+    "reporterKind": "user",
+    "itemType": "article",
+    "itemId": "fixture-err-et-0",
+    "issue": "category",
+    "comment": "Kontrollige selle uudise kategooriat.",
+    "context": {
+      "title": "Eesti taastuvenergia tootmine kasvas",
+      "sourceId": "err-et",
+      "expectedCategory": "economy",
+      "expectedCountry": "EE",
+      "expectedPriceCentsKwh": null
+    },
+    "status": "open",
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "updatedAt": "2026-12-04T00:00:00.000Z"
+  },
+  "consent": {
+    "id": "fixture-log-consent",
+    "deviceId": "fixture-wall-display",
+    "generation": 1,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "expiresAt": "2026-12-04T00:15:00.000Z",
+    "usedAt": "2026-12-04T00:00:00.000Z",
+    "revokedAt": null
+  },
+  "request": {
+    "id": "fixture-log-request",
+    "deviceId": "fixture-wall-display",
+    "generation": 1,
+    "consentId": "fixture-log-consent",
+    "status": "completed",
+    "reason": null,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "expiresAt": "2026-12-04T00:10:00.000Z",
+    "completedAt": "2026-12-04T00:00:00.000Z"
+  },
+  "record": {
+    "at": "2026-12-04T00:00:00.000Z",
+    "level": "info",
+    "component": "agent",
+    "event": "diagnostics.snapshot",
+    "code": "AGENT_STARTED"
+  },
+  "job": {
+    "id": "fixture-admin-job",
+    "name": "currency",
+    "status": "queued",
+    "jobRunId": null,
+    "errorCode": null,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "startedAt": null,
+    "finishedAt": null
+  },
+  "audit": {
+    "id": "fixture-admin-audit",
+    "actorId": "fixture-admin",
+    "method": "GET",
+    "action": "GET /admin/users",
+    "targetType": "users",
+    "targetId": null,
+    "requestId": "fixture-request",
+    "status": 200,
+    "errorCode": null,
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "finishedAt": "2026-12-04T00:00:00.000Z"
+  },
+  "responses": {
+    "GET /admin/devices/:id": {
+      "device": {
+        "id": "fixture-wall-display",
+        "name": "Köögi Hommik",
+        "room": "Köök",
+        "serialSuffix": "DEMO",
+        "paired": true,
+        "createdAt": "2026-11-29T10:00:00Z",
+        "lastSeenAt": "2026-11-30T10:00:00Z",
+        "offline": false,
+        "health": {
+          "appVersion": "7.2.0",
+          "osVersion": "Raspberry Pi OS Trixie",
+          "uptimeSec": 3600,
+          "cpuTempC": 48.5,
+          "freeDiskBytes": 8000000000,
+          "wifiSignalDbm": -52,
+          "currentScene": null,
+          "lastError": null,
+          "agentVersion": "7.2.0"
+        },
+        "displaySettings": {
+          "orientation": "portrait",
+          "rotationDegrees": 0,
+          "screenSize": {
+            "widthPx": 720,
+            "heightPx": 1280,
+            "diagonalInch": 7
+          },
+          "scenes": [
+            {
+              "type": "news",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "weather",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "electricity",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "markets",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "world-event",
+              "enabled": true,
+              "durationSec": 40
+            },
+            {
+              "type": "baltic",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "transport",
+              "enabled": true,
+              "durationSec": 20
+            },
+            {
+              "type": "calendar",
+              "enabled": true,
+              "durationSec": 15
+            },
+            {
+              "type": "digest",
+              "enabled": true,
+              "durationSec": 40
+            },
+            {
+              "type": "signals",
+              "enabled": true,
+              "durationSec": 30
+            }
+          ],
+          "sceneOrder": "smart",
+          "fixedZones": {
+            "top": "clock-weather-electricity",
+            "bottom": "ticker"
+          },
+          "idleReturnSec": 30,
+          "nightMode": {
+            "enabled": true,
+            "from": "23:00",
+            "to": "06:30",
+            "behaviour": "dim",
+            "brightness": 10
+          },
+          "dayBrightness": 80,
+          "performance": "auto",
+          "burnInProtection": true,
+          "revision": 1,
+          "updatedAt": "2026-11-30T10:00:00Z"
+        }
+      },
+      "owner": {
+        "id": "fixture-admin",
+        "email": "maps@hommik.example",
+        "displayName": "Hommik demo",
+        "disabledAt": null
+      },
+      "generation": 1,
+      "diagnostics": {
+        "available": true,
+        "reason": null,
+        "latestConsentExpiresAt": "2026-12-04T00:15:00.000Z"
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/users": {
+      "users": [
+        {
+          "id": "fixture-admin",
+          "email": "maps@hommik.example",
+          "displayName": "Hommik demo",
+          "role": "admin",
+          "emailVerified": true,
+          "disabledAt": null,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "deviceCount": 1
+        }
+      ],
+      "nextCursor": null,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "PATCH /admin/users/:id": {
+      "user": {
+        "id": "fixture-member",
+        "email": "member@hommik.example",
+        "displayName": "Hommik demo",
+        "role": "user",
+        "emailVerified": true,
+        "disabledAt": "2026-12-04T00:00:00.000Z",
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "deviceCount": 0
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/data-sources": {
+      "sources": [
+        {
+          "id": "rss:err-et",
+          "name": "ERR Uudised",
+          "kind": "rss",
+          "configured": true,
+          "available": true,
+          "lastAttemptAt": "2026-12-04T00:00:00.000Z",
+          "lastSuccessAt": "2026-12-04T00:00:00.000Z",
+          "lastError": null,
+          "errorRate24h": 0,
+          "errorSamples24h": 12,
+          "storedItems": 80,
+          "items24h": 20,
+          "itemUnit": "articles",
+          "metricsReason": null
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/job-catalog": {
+      "jobs": [
+        {
+          "name": "currency",
+          "title": {
+            "et": "Valuutakursid",
+            "en": "Currency rates"
+          },
+          "schedule": "0 */6 * * *",
+          "timeZone": "Europe/Tallinn",
+          "manualAllowed": true,
+          "lastRun": {
+            "id": "fixture-job-run",
+            "name": "currency",
+            "status": "success",
+            "trigger": "cron",
+            "startedAt": "2026-12-04T00:00:00.000Z",
+            "finishedAt": "2026-12-04T00:00:00.000Z",
+            "error": null
+          }
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "POST /admin/jobs/:name/runs": {
+      "request": {
+        "id": "fixture-admin-job",
+        "name": "currency",
+        "status": "queued",
+        "jobRunId": null,
+        "errorCode": null,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "startedAt": null,
+        "finishedAt": null
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/job-requests": {
+      "requests": [
+        {
+          "id": "fixture-admin-job",
+          "name": "currency",
+          "status": "queued",
+          "jobRunId": null,
+          "errorCode": null,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "startedAt": null,
+          "finishedAt": null
+        }
+      ],
+      "nextCursor": null,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/audit-log": {
+      "items": [
+        {
+          "id": "fixture-admin-audit",
+          "actorId": "fixture-admin",
+          "method": "GET",
+          "action": "GET /admin/users",
+          "targetType": "users",
+          "targetId": null,
+          "requestId": "fixture-request",
+          "status": 200,
+          "errorCode": null,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "finishedAt": "2026-12-04T00:00:00.000Z"
+        }
+      ],
+      "nextCursor": null,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/feature-flags/catalog": {
+      "keys": [
+        {
+          "key": "integration.forecast",
+          "name_et": "Elektrihinna prognoos",
+          "name_en": "Electricity forecast",
+          "prerequisites": ["FORECAST_ENABLED", "FORECAST_SERVICE_URL"]
+        }
+      ],
+      "environment": "development",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/feature-flags": {
+      "flags": [
+        {
+          "id": "fixture-platform-flag",
+          "key": "integration.forecast",
+          "environment": "*",
+          "scopeType": "global",
+          "scopeId": null,
+          "enabled": true,
+          "rolloutPercent": 100,
+          "revision": 1,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "updatedAt": "2026-12-04T00:00:00.000Z"
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "POST /admin/feature-flags": {
+      "flag": {
+        "id": "fixture-platform-flag",
+        "key": "integration.forecast",
+        "environment": "*",
+        "scopeType": "global",
+        "scopeId": null,
+        "enabled": true,
+        "rolloutPercent": 100,
+        "revision": 1,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "updatedAt": "2026-12-04T00:00:00.000Z"
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "PUT /admin/feature-flags/:id": {
+      "flag": {
+        "id": "fixture-platform-flag",
+        "key": "integration.forecast",
+        "environment": "*",
+        "scopeType": "global",
+        "scopeId": null,
+        "enabled": true,
+        "rolloutPercent": 100,
+        "revision": 2,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "updatedAt": "2026-12-04T00:00:00.000Z"
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "DELETE /admin/feature-flags/:id": null,
+    "POST /admin/broadcasts": {
+      "broadcast": {
+        "id": "fixture-broadcast",
+        "text": {
+          "et": "Hooldus algab kell 22.00.",
+          "en": "Maintenance starts at 22:00."
+        },
+        "targetKind": "selected",
+        "recipientCount": 1,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "expiresAt": "2026-12-04T00:15:00.000Z",
+        "cancelledAt": null
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/broadcasts": {
+      "broadcasts": [
+        {
+          "id": "fixture-broadcast",
+          "text": {
+            "et": "Hooldus algab kell 22.00.",
+            "en": "Maintenance starts at 22:00."
+          },
+          "targetKind": "selected",
+          "recipientCount": 1,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "expiresAt": "2026-12-04T00:15:00.000Z",
+          "cancelledAt": null
+        }
+      ],
+      "nextCursor": null,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "DELETE /admin/broadcasts/:id": null,
+    "GET /devices/:id/broadcasts": {
+      "broadcasts": [
+        {
+          "id": "fixture-broadcast",
+          "text": {
+            "et": "Hooldus algab kell 22.00.",
+            "en": "Maintenance starts at 22:00."
+          },
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "expiresAt": "2026-12-04T00:15:00.000Z"
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/curated-stories": {
+      "items": [
+        {
+          "storyId": "fixture-platform-story",
+          "mode": "pin",
+          "priority": 80,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "updatedAt": "2026-12-04T00:00:00.000Z",
+          "expiresAt": "2026-12-04T00:15:00.000Z"
+        }
+      ],
+      "nextCursor": null,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "PUT /admin/curated-stories/:storyId": {
+      "curation": {
+        "storyId": "fixture-platform-story",
+        "mode": "pin",
+        "priority": 80,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "updatedAt": "2026-12-04T00:00:00.000Z",
+        "expiresAt": "2026-12-04T00:15:00.000Z"
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "DELETE /admin/curated-stories/:storyId": null,
+    "GET /admin/feedback": {
+      "items": [
+        {
+          "id": "fixture-feedback",
+          "reporterKind": "user",
+          "itemType": "article",
+          "itemId": "fixture-err-et-0",
+          "issue": "category",
+          "comment": "Kontrollige selle uudise kategooriat.",
+          "context": {
+            "title": "Eesti taastuvenergia tootmine kasvas",
+            "sourceId": "err-et",
+            "expectedCategory": "economy",
+            "expectedCountry": "EE",
+            "expectedPriceCentsKwh": null
+          },
+          "status": "open",
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "updatedAt": "2026-12-04T00:00:00.000Z"
+        }
+      ],
+      "nextCursor": null,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "PATCH /admin/feedback/:id": {
+      "feedback": {
+        "id": "fixture-feedback",
+        "reporterKind": "user",
+        "itemType": "article",
+        "itemId": "fixture-err-et-0",
+        "issue": "category",
+        "comment": "Kontrollige selle uudise kategooriat.",
+        "context": {
+          "title": "Eesti taastuvenergia tootmine kasvas",
+          "sourceId": "err-et",
+          "expectedCategory": "economy",
+          "expectedCountry": "EE",
+          "expectedPriceCentsKwh": null
+        },
+        "status": "reviewed",
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "updatedAt": "2026-12-04T00:00:00.000Z"
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /me/devices/:id/log-consents": {
+      "consents": [
+        {
+          "id": "fixture-log-consent",
+          "deviceId": "fixture-wall-display",
+          "generation": 1,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "expiresAt": "2026-12-04T00:15:00.000Z",
+          "usedAt": "2026-12-04T00:00:00.000Z",
+          "revokedAt": null
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "POST /me/devices/:id/log-consents": {
+      "consent": {
+        "id": "fixture-log-consent",
+        "deviceId": "fixture-wall-display",
+        "generation": 1,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "expiresAt": "2026-12-04T00:15:00.000Z",
+        "usedAt": null,
+        "revokedAt": null
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "DELETE /me/devices/:id/log-consents/:consentId": null,
+    "POST /admin/devices/:id/log-requests": {
+      "request": {
+        "id": "fixture-log-request",
+        "deviceId": "fixture-wall-display",
+        "generation": 1,
+        "consentId": "fixture-log-consent",
+        "status": "pending",
+        "reason": null,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "expiresAt": "2026-12-04T00:10:00.000Z",
+        "completedAt": null
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/devices/:id/log-requests": {
+      "requests": [
+        {
+          "id": "fixture-log-request",
+          "deviceId": "fixture-wall-display",
+          "generation": 1,
+          "consentId": "fixture-log-consent",
+          "status": "completed",
+          "reason": null,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "expiresAt": "2026-12-04T00:10:00.000Z",
+          "completedAt": "2026-12-04T00:00:00.000Z"
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /admin/devices/:id/log-requests/:requestId": {
+      "request": {
+        "id": "fixture-log-request",
+        "deviceId": "fixture-wall-display",
+        "generation": 1,
+        "consentId": "fixture-log-consent",
+        "status": "completed",
+        "reason": null,
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "expiresAt": "2026-12-04T00:10:00.000Z",
+        "completedAt": "2026-12-04T00:00:00.000Z"
+      },
+      "records": [
+        {
+          "at": "2026-12-04T00:00:00.000Z",
+          "level": "info",
+          "component": "agent",
+          "event": "diagnostics.snapshot",
+          "code": "AGENT_STARTED"
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /devices/:id/log-requests": {
+      "requests": [
+        {
+          "id": "fixture-log-request",
+          "deviceId": "fixture-wall-display",
+          "generation": 1,
+          "consentId": "fixture-log-consent",
+          "status": "pending",
+          "reason": null,
+          "createdAt": "2026-12-04T00:00:00.000Z",
+          "expiresAt": "2026-12-04T00:10:00.000Z",
+          "completedAt": null
+        }
+      ],
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "POST /devices/:id/log-requests/:requestId/result": {
+      "accepted": true,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    },
+    "GET /me/admin-access": {
+      "admin": true,
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "stale": false
+    }
+  },
+  "stream": {
+    "type": "device.broadcast",
+    "data": {
+      "deviceId": "fixture-wall-display",
+      "generation": 1,
+      "broadcast": {
+        "id": "fixture-broadcast",
+        "text": {
+          "et": "Hooldus algab kell 22.00.",
+          "en": "Maintenance starts at 22:00."
+        },
+        "createdAt": "2026-12-04T00:00:00.000Z",
+        "expiresAt": "2026-12-04T00:15:00.000Z"
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    }
+  }
+}

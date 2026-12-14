@@ -1,0 +1,2433 @@
+{
+  "version": 37,
+  "operations": {
+    "GET /public/intro": {
+      "status": 200,
+      "request": {
+        "query": {
+          "lang": "et"
+        }
+      },
+      "response": {
+        "productName": "Hommik",
+        "language": "et",
+        "features": [
+          "Päeva tähtsamad uudised.",
+          "Ilm ja lõplik elektrihind.",
+          "Sinu turud ja peatused ühel ekraanil."
+        ]
+      },
+      "canonicalResponse": {
+        "data": {
+          "productName": "Hommik",
+          "language": "et",
+          "features": [
+            "Päeva tähtsamad uudised.",
+            "Ilm ja lõplik elektrihind.",
+            "Sinu turud ja peatused ühel ekraanil."
+          ]
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:public",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /me/admin-mode": {
+      "status": 200,
+      "request": {},
+      "response": {
+        "adminModeEnabled": true,
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "adminModeEnabled": true,
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:me",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "PUT /me/admin-mode": {
+      "status": 200,
+      "request": {
+        "body": {
+          "adminModeEnabled": false
+        }
+      },
+      "response": {
+        "adminModeEnabled": false,
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "adminModeEnabled": false,
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:me",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /onboarding/questions": {
+      "status": 200,
+      "request": {},
+      "response": {
+        "revision": 0,
+        "status": "pending",
+        "currentQuestionId": "name",
+        "questions": [
+          {
+            "id": "name",
+            "title": {
+              "et": "Kuidas sind kutsuda?",
+              "en": "What should we call you?"
+            },
+            "help": null,
+            "kind": "text",
+            "options": [],
+            "defaultAnswer": "Mari",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "city",
+            "title": {
+              "et": "Millises linnas elad?",
+              "en": "Which city do you live in?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "tallinn",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "nearby-stops",
+            "title": {
+              "et": "Millised peatused on lähedal?",
+              "en": "Which stops are nearby?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "interests",
+            "title": {
+              "et": "Mis sind huvitab?",
+              "en": "What interests you?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "news-balance",
+            "title": {
+              "et": "Eesti või maailma uudised?",
+              "en": "Estonian or world news?"
+            },
+            "help": null,
+            "kind": "number",
+            "options": [],
+            "defaultAnswer": 50,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "electricity",
+            "title": {
+              "et": "Kas maksad elektri eest?",
+              "en": "Do you pay for electricity?"
+            },
+            "help": null,
+            "kind": "boolean",
+            "options": [],
+            "defaultAnswer": true,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "network-operator",
+            "title": {
+              "et": "Kes on sinu võrguettevõtja?",
+              "en": "Who operates your electricity network?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "elektrilevi",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "network-package",
+            "title": {
+              "et": "Milline võrgupakett sul on?",
+              "en": "Which network package do you use?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "vork-2",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "energy-contract",
+            "title": {
+              "et": "Börsi- või fikseeritud leping?",
+              "en": "Spot or fixed electricity contract?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "spot",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "fixed-price",
+            "title": {
+              "et": "Fikseeritud energiahind ilma käibemaksuta",
+              "en": "Fixed energy price excluding VAT"
+            },
+            "help": null,
+            "kind": "number",
+            "options": [],
+            "defaultAnswer": null,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "consumption",
+            "title": {
+              "et": "Kui palju elektrit kuus kulub?",
+              "en": "How much electricity do you use monthly?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": 150,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "stocks",
+            "title": {
+              "et": "Kas jälgid aktsiaid?",
+              "en": "Do you follow stocks?"
+            },
+            "help": null,
+            "kind": "boolean",
+            "options": [],
+            "defaultAnswer": false,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "markets",
+            "title": {
+              "et": "Milliseid turge jälgid?",
+              "en": "Which markets do you follow?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "watchlist",
+            "title": {
+              "et": "Lisa oma aktsiad",
+              "en": "Add your stocks"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "loan",
+            "title": {
+              "et": "Kas sul on Euriboriga kodulaen?",
+              "en": "Do you have a Euribor home loan?"
+            },
+            "help": null,
+            "kind": "loan",
+            "options": [],
+            "defaultAnswer": {
+              "enabled": false,
+              "tenorMonths": 6,
+              "marginPct": 1.5,
+              "balanceEur": 0,
+              "remainingMonths": 240,
+              "previousRatePct": null,
+              "nextResetDate": null
+            },
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "transport",
+            "title": {
+              "et": "Kuidas ringi liigud?",
+              "en": "How do you get around?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "favourite-stops",
+            "title": {
+              "et": "Vali lemmikpeatused",
+              "en": "Choose favourite stops"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "screen",
+            "title": {
+              "et": "Millist ekraani kasutad?",
+              "en": "Which screen will you use?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "computer",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "orientation",
+            "title": {
+              "et": "Püsti või laiuti?",
+              "en": "Portrait or landscape?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "landscape",
+            "optional": true,
+            "visible": true
+          }
+        ],
+        "answers": {},
+        "startedAt": null,
+        "completedAt": null,
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "revision": 0,
+          "status": "pending",
+          "currentQuestionId": "name",
+          "questions": [
+            {
+              "id": "name",
+              "title": {
+                "et": "Kuidas sind kutsuda?",
+                "en": "What should we call you?"
+              },
+              "help": null,
+              "kind": "text",
+              "options": [],
+              "defaultAnswer": "Mari",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "city",
+              "title": {
+                "et": "Millises linnas elad?",
+                "en": "Which city do you live in?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "tallinn",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "nearby-stops",
+              "title": {
+                "et": "Millised peatused on lähedal?",
+                "en": "Which stops are nearby?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "interests",
+              "title": {
+                "et": "Mis sind huvitab?",
+                "en": "What interests you?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "news-balance",
+              "title": {
+                "et": "Eesti või maailma uudised?",
+                "en": "Estonian or world news?"
+              },
+              "help": null,
+              "kind": "number",
+              "options": [],
+              "defaultAnswer": 50,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "electricity",
+              "title": {
+                "et": "Kas maksad elektri eest?",
+                "en": "Do you pay for electricity?"
+              },
+              "help": null,
+              "kind": "boolean",
+              "options": [],
+              "defaultAnswer": true,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "network-operator",
+              "title": {
+                "et": "Kes on sinu võrguettevõtja?",
+                "en": "Who operates your electricity network?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "elektrilevi",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "network-package",
+              "title": {
+                "et": "Milline võrgupakett sul on?",
+                "en": "Which network package do you use?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "vork-2",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "energy-contract",
+              "title": {
+                "et": "Börsi- või fikseeritud leping?",
+                "en": "Spot or fixed electricity contract?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "spot",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "fixed-price",
+              "title": {
+                "et": "Fikseeritud energiahind ilma käibemaksuta",
+                "en": "Fixed energy price excluding VAT"
+              },
+              "help": null,
+              "kind": "number",
+              "options": [],
+              "defaultAnswer": null,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "consumption",
+              "title": {
+                "et": "Kui palju elektrit kuus kulub?",
+                "en": "How much electricity do you use monthly?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": 150,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "stocks",
+              "title": {
+                "et": "Kas jälgid aktsiaid?",
+                "en": "Do you follow stocks?"
+              },
+              "help": null,
+              "kind": "boolean",
+              "options": [],
+              "defaultAnswer": false,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "markets",
+              "title": {
+                "et": "Milliseid turge jälgid?",
+                "en": "Which markets do you follow?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "watchlist",
+              "title": {
+                "et": "Lisa oma aktsiad",
+                "en": "Add your stocks"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "loan",
+              "title": {
+                "et": "Kas sul on Euriboriga kodulaen?",
+                "en": "Do you have a Euribor home loan?"
+              },
+              "help": null,
+              "kind": "loan",
+              "options": [],
+              "defaultAnswer": {
+                "enabled": false,
+                "tenorMonths": 6,
+                "marginPct": 1.5,
+                "balanceEur": 0,
+                "remainingMonths": 240,
+                "previousRatePct": null,
+                "nextResetDate": null
+              },
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "transport",
+              "title": {
+                "et": "Kuidas ringi liigud?",
+                "en": "How do you get around?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "favourite-stops",
+              "title": {
+                "et": "Vali lemmikpeatused",
+                "en": "Choose favourite stops"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "screen",
+              "title": {
+                "et": "Millist ekraani kasutad?",
+                "en": "Which screen will you use?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "computer",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "orientation",
+              "title": {
+                "et": "Püsti või laiuti?",
+                "en": "Portrait or landscape?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "landscape",
+              "optional": true,
+              "visible": true
+            }
+          ],
+          "answers": {},
+          "startedAt": null,
+          "completedAt": null,
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:onboarding",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "PUT /onboarding/answers/:questionId": {
+      "status": 200,
+      "request": {
+        "params": {
+          "questionId": "name"
+        },
+        "body": {
+          "answer": "Mari",
+          "skipped": false,
+          "revision": 0
+        }
+      },
+      "response": {
+        "revision": 1,
+        "status": "in_progress",
+        "currentQuestionId": "city",
+        "questions": [
+          {
+            "id": "name",
+            "title": {
+              "et": "Kuidas sind kutsuda?",
+              "en": "What should we call you?"
+            },
+            "help": null,
+            "kind": "text",
+            "options": [],
+            "defaultAnswer": "Mari",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "city",
+            "title": {
+              "et": "Millises linnas elad?",
+              "en": "Which city do you live in?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "tallinn",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "nearby-stops",
+            "title": {
+              "et": "Millised peatused on lähedal?",
+              "en": "Which stops are nearby?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "interests",
+            "title": {
+              "et": "Mis sind huvitab?",
+              "en": "What interests you?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "news-balance",
+            "title": {
+              "et": "Eesti või maailma uudised?",
+              "en": "Estonian or world news?"
+            },
+            "help": null,
+            "kind": "number",
+            "options": [],
+            "defaultAnswer": 50,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "electricity",
+            "title": {
+              "et": "Kas maksad elektri eest?",
+              "en": "Do you pay for electricity?"
+            },
+            "help": null,
+            "kind": "boolean",
+            "options": [],
+            "defaultAnswer": true,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "network-operator",
+            "title": {
+              "et": "Kes on sinu võrguettevõtja?",
+              "en": "Who operates your electricity network?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "elektrilevi",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "network-package",
+            "title": {
+              "et": "Milline võrgupakett sul on?",
+              "en": "Which network package do you use?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "vork-2",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "energy-contract",
+            "title": {
+              "et": "Börsi- või fikseeritud leping?",
+              "en": "Spot or fixed electricity contract?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "spot",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "fixed-price",
+            "title": {
+              "et": "Fikseeritud energiahind ilma käibemaksuta",
+              "en": "Fixed energy price excluding VAT"
+            },
+            "help": null,
+            "kind": "number",
+            "options": [],
+            "defaultAnswer": null,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "consumption",
+            "title": {
+              "et": "Kui palju elektrit kuus kulub?",
+              "en": "How much electricity do you use monthly?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": 150,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "stocks",
+            "title": {
+              "et": "Kas jälgid aktsiaid?",
+              "en": "Do you follow stocks?"
+            },
+            "help": null,
+            "kind": "boolean",
+            "options": [],
+            "defaultAnswer": false,
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "markets",
+            "title": {
+              "et": "Milliseid turge jälgid?",
+              "en": "Which markets do you follow?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "watchlist",
+            "title": {
+              "et": "Lisa oma aktsiad",
+              "en": "Add your stocks"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "loan",
+            "title": {
+              "et": "Kas sul on Euriboriga kodulaen?",
+              "en": "Do you have a Euribor home loan?"
+            },
+            "help": null,
+            "kind": "loan",
+            "options": [],
+            "defaultAnswer": {
+              "enabled": false,
+              "tenorMonths": 6,
+              "marginPct": 1.5,
+              "balanceEur": 0,
+              "remainingMonths": 240,
+              "previousRatePct": null,
+              "nextResetDate": null
+            },
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "transport",
+            "title": {
+              "et": "Kuidas ringi liigud?",
+              "en": "How do you get around?"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "favourite-stops",
+            "title": {
+              "et": "Vali lemmikpeatused",
+              "en": "Choose favourite stops"
+            },
+            "help": null,
+            "kind": "multi",
+            "options": [],
+            "defaultAnswer": [],
+            "optional": true,
+            "visible": false
+          },
+          {
+            "id": "screen",
+            "title": {
+              "et": "Millist ekraani kasutad?",
+              "en": "Which screen will you use?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "computer",
+            "optional": true,
+            "visible": true
+          },
+          {
+            "id": "orientation",
+            "title": {
+              "et": "Püsti või laiuti?",
+              "en": "Portrait or landscape?"
+            },
+            "help": null,
+            "kind": "choice",
+            "options": [],
+            "defaultAnswer": "landscape",
+            "optional": true,
+            "visible": true
+          }
+        ],
+        "answers": {
+          "name": {
+            "answer": "Mari",
+            "skipped": false,
+            "answeredAt": "2026-12-05T05:00:00.000Z"
+          }
+        },
+        "startedAt": "2026-12-05T05:00:00.000Z",
+        "completedAt": null,
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "revision": 1,
+          "status": "in_progress",
+          "currentQuestionId": "city",
+          "questions": [
+            {
+              "id": "name",
+              "title": {
+                "et": "Kuidas sind kutsuda?",
+                "en": "What should we call you?"
+              },
+              "help": null,
+              "kind": "text",
+              "options": [],
+              "defaultAnswer": "Mari",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "city",
+              "title": {
+                "et": "Millises linnas elad?",
+                "en": "Which city do you live in?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "tallinn",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "nearby-stops",
+              "title": {
+                "et": "Millised peatused on lähedal?",
+                "en": "Which stops are nearby?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "interests",
+              "title": {
+                "et": "Mis sind huvitab?",
+                "en": "What interests you?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "news-balance",
+              "title": {
+                "et": "Eesti või maailma uudised?",
+                "en": "Estonian or world news?"
+              },
+              "help": null,
+              "kind": "number",
+              "options": [],
+              "defaultAnswer": 50,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "electricity",
+              "title": {
+                "et": "Kas maksad elektri eest?",
+                "en": "Do you pay for electricity?"
+              },
+              "help": null,
+              "kind": "boolean",
+              "options": [],
+              "defaultAnswer": true,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "network-operator",
+              "title": {
+                "et": "Kes on sinu võrguettevõtja?",
+                "en": "Who operates your electricity network?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "elektrilevi",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "network-package",
+              "title": {
+                "et": "Milline võrgupakett sul on?",
+                "en": "Which network package do you use?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "vork-2",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "energy-contract",
+              "title": {
+                "et": "Börsi- või fikseeritud leping?",
+                "en": "Spot or fixed electricity contract?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "spot",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "fixed-price",
+              "title": {
+                "et": "Fikseeritud energiahind ilma käibemaksuta",
+                "en": "Fixed energy price excluding VAT"
+              },
+              "help": null,
+              "kind": "number",
+              "options": [],
+              "defaultAnswer": null,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "consumption",
+              "title": {
+                "et": "Kui palju elektrit kuus kulub?",
+                "en": "How much electricity do you use monthly?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": 150,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "stocks",
+              "title": {
+                "et": "Kas jälgid aktsiaid?",
+                "en": "Do you follow stocks?"
+              },
+              "help": null,
+              "kind": "boolean",
+              "options": [],
+              "defaultAnswer": false,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "markets",
+              "title": {
+                "et": "Milliseid turge jälgid?",
+                "en": "Which markets do you follow?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "watchlist",
+              "title": {
+                "et": "Lisa oma aktsiad",
+                "en": "Add your stocks"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "loan",
+              "title": {
+                "et": "Kas sul on Euriboriga kodulaen?",
+                "en": "Do you have a Euribor home loan?"
+              },
+              "help": null,
+              "kind": "loan",
+              "options": [],
+              "defaultAnswer": {
+                "enabled": false,
+                "tenorMonths": 6,
+                "marginPct": 1.5,
+                "balanceEur": 0,
+                "remainingMonths": 240,
+                "previousRatePct": null,
+                "nextResetDate": null
+              },
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "transport",
+              "title": {
+                "et": "Kuidas ringi liigud?",
+                "en": "How do you get around?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "favourite-stops",
+              "title": {
+                "et": "Vali lemmikpeatused",
+                "en": "Choose favourite stops"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "screen",
+              "title": {
+                "et": "Millist ekraani kasutad?",
+                "en": "Which screen will you use?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "computer",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "orientation",
+              "title": {
+                "et": "Püsti või laiuti?",
+                "en": "Portrait or landscape?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "landscape",
+              "optional": true,
+              "visible": true
+            }
+          ],
+          "answers": {
+            "name": {
+              "answer": "Mari",
+              "skipped": false,
+              "answeredAt": "2026-12-05T05:00:00.000Z"
+            }
+          },
+          "startedAt": "2026-12-05T05:00:00.000Z",
+          "completedAt": null,
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:onboarding",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /me/loan": {
+      "status": 200,
+      "request": {},
+      "response": {
+        "loan": {
+          "enabled": false,
+          "tenorMonths": 6,
+          "marginPct": 1.5,
+          "balanceEur": 0,
+          "remainingMonths": 240,
+          "previousRatePct": null,
+          "nextResetDate": null
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "loan": {
+            "enabled": false,
+            "tenorMonths": 6,
+            "marginPct": 1.5,
+            "balanceEur": 0,
+            "remainingMonths": 240,
+            "previousRatePct": null,
+            "nextResetDate": null
+          },
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:me",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "PUT /me/loan": {
+      "status": 200,
+      "request": {
+        "body": {
+          "enabled": true,
+          "balanceEur": 150000
+        }
+      },
+      "response": {
+        "loan": {
+          "enabled": true,
+          "tenorMonths": 6,
+          "marginPct": 1.5,
+          "balanceEur": 150000,
+          "remainingMonths": 240,
+          "previousRatePct": null,
+          "nextResetDate": null
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "loan": {
+            "enabled": true,
+            "tenorMonths": 6,
+            "marginPct": 1.5,
+            "balanceEur": 150000,
+            "remainingMonths": 240,
+            "previousRatePct": null,
+            "nextResetDate": null
+          },
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:me",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "POST /me/usage": {
+      "status": 202,
+      "request": {
+        "body": {
+          "kind": "expand",
+          "module": "electricity",
+          "count": 1
+        }
+      },
+      "response": {
+        "accepted": true
+      },
+      "canonicalResponse": {
+        "data": {
+          "accepted": true
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:me",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /admin/stats/users": {
+      "status": 200,
+      "request": {
+        "query": {}
+      },
+      "response": {
+        "total": 42,
+        "verified": 38,
+        "unverified": 4,
+        "registrations": [
+          {
+            "date": "2026-12-05",
+            "count": 3
+          }
+        ],
+        "active": {
+          "dau": 15,
+          "wau": 29,
+          "mau": 35,
+          "method": "hyperloglog",
+          "relativeError": 0.0325
+        },
+        "retention": [
+          {
+            "signupWeek": "2026-11-30",
+            "registered": 8,
+            "weeks": [
+              {
+                "week": 0,
+                "active": 6,
+                "rate": 0.75
+              }
+            ]
+          }
+        ],
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "total": 42,
+          "verified": 38,
+          "unverified": 4,
+          "registrations": [
+            {
+              "date": "2026-12-05",
+              "count": 3
+            }
+          ],
+          "active": {
+            "dau": 15,
+            "wau": 29,
+            "mau": 35,
+            "method": "hyperloglog",
+            "relativeError": 0.0325
+          },
+          "retention": [
+            {
+              "signupWeek": "2026-11-30",
+              "registered": 8,
+              "weeks": [
+                {
+                  "week": 0,
+                  "active": 6,
+                  "rate": 0.75
+                }
+              ]
+            }
+          ],
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:admin",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /admin/stats/onboarding": {
+      "status": 200,
+      "request": {
+        "query": {}
+      },
+      "response": {
+        "started": 40,
+        "completed": 32,
+        "skipped": 5,
+        "averageCompletionSeconds": 185,
+        "questions": [
+          {
+            "id": "name",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 3
+          },
+          {
+            "id": "city",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "nearby-stops",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "interests",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "news-balance",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "electricity",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "network-operator",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "network-package",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "energy-contract",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "fixed-price",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "consumption",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "stocks",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "markets",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "watchlist",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "loan",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "transport",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "favourite-stops",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "screen",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          },
+          {
+            "id": "orientation",
+            "answered": 32,
+            "skipped": 2,
+            "dropoffs": 0
+          }
+        ],
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "started": 40,
+          "completed": 32,
+          "skipped": 5,
+          "averageCompletionSeconds": 185,
+          "questions": [
+            {
+              "id": "name",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 3
+            },
+            {
+              "id": "city",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "nearby-stops",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "interests",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "news-balance",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "electricity",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "network-operator",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "network-package",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "energy-contract",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "fixed-price",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "consumption",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "stocks",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "markets",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "watchlist",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "loan",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "transport",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "favourite-stops",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "screen",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            },
+            {
+              "id": "orientation",
+              "answered": 32,
+              "skipped": 2,
+              "dropoffs": 0
+            }
+          ],
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:admin",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /admin/stats/usage": {
+      "status": 200,
+      "request": {
+        "query": {}
+      },
+      "response": {
+        "items": [
+          {
+            "day": "2026-12-05",
+            "kind": "open",
+            "module": "electricity",
+            "count": 120
+          }
+        ],
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "items": [
+            {
+              "day": "2026-12-05",
+              "kind": "open",
+              "module": "electricity",
+              "count": 120
+            }
+          ],
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:admin",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /admin/stats/devices": {
+      "status": 200,
+      "request": {
+        "query": {}
+      },
+      "response": {
+        "total": 3,
+        "online": 2,
+        "offline": 1,
+        "versions": [
+          {
+            "appVersion": "37.0.0",
+            "agentVersion": "7.2.12",
+            "count": 2
+          }
+        ],
+        "errors": 0,
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "total": 3,
+          "online": 2,
+          "offline": 1,
+          "versions": [
+            {
+              "appVersion": "37.0.0",
+              "agentVersion": "7.2.12",
+              "count": 2
+            }
+          ],
+          "errors": 0,
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:admin",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "GET /admin/stats/system": {
+      "status": 200,
+      "request": {
+        "query": {}
+      },
+      "response": {
+        "endpoints": [
+          {
+            "endpoint": "GET /weather",
+            "method": "GET",
+            "requests": 200,
+            "errors": 1,
+            "errorRate": 0.005,
+            "p50Ms": 20,
+            "p95Ms": 80
+          }
+        ],
+        "sources": [
+          {
+            "id": "open-meteo",
+            "available": true,
+            "lastSuccessAt": "2026-12-05T05:00:00.000Z",
+            "lastError": null
+          }
+        ],
+        "jobFailures": [],
+        "window": "since-process-start",
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "endpoints": [
+            {
+              "endpoint": "GET /weather",
+              "method": "GET",
+              "requests": 200,
+              "errors": 1,
+              "errorRate": 0.005,
+              "p50Ms": 20,
+              "p95Ms": 80
+            }
+          ],
+          "sources": [
+            {
+              "id": "open-meteo",
+              "available": true,
+              "lastSuccessAt": "2026-12-05T05:00:00.000Z",
+              "lastError": null
+            }
+          ],
+          "jobFailures": [],
+          "window": "since-process-start",
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:admin",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    },
+    "POST /onboarding/address": {
+      "status": 200,
+      "request": {
+        "body": {
+          "address": "Vesilennuki 12",
+          "storeAddress": false,
+          "revision": 0
+        }
+      },
+      "response": {
+        "stops": [
+          {
+            "id": "1627",
+            "name": "Estonia",
+            "lat": 59.4332,
+            "lon": 24.7542,
+            "distanceMeters": 210,
+            "walkingMinutes": 3
+          }
+        ],
+        "storedAddress": null,
+        "addressStorageConsent": false,
+        "questionnaire": {
+          "revision": 1,
+          "status": "in_progress",
+          "currentQuestionId": "name",
+          "questions": [
+            {
+              "id": "name",
+              "title": {
+                "et": "Kuidas sind kutsuda?",
+                "en": "What should we call you?"
+              },
+              "help": null,
+              "kind": "text",
+              "options": [],
+              "defaultAnswer": "Mari",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "city",
+              "title": {
+                "et": "Millises linnas elad?",
+                "en": "Which city do you live in?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "tallinn",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "nearby-stops",
+              "title": {
+                "et": "Millised peatused on lähedal?",
+                "en": "Which stops are nearby?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "interests",
+              "title": {
+                "et": "Mis sind huvitab?",
+                "en": "What interests you?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "news-balance",
+              "title": {
+                "et": "Eesti või maailma uudised?",
+                "en": "Estonian or world news?"
+              },
+              "help": null,
+              "kind": "number",
+              "options": [],
+              "defaultAnswer": 50,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "electricity",
+              "title": {
+                "et": "Kas maksad elektri eest?",
+                "en": "Do you pay for electricity?"
+              },
+              "help": null,
+              "kind": "boolean",
+              "options": [],
+              "defaultAnswer": true,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "network-operator",
+              "title": {
+                "et": "Kes on sinu võrguettevõtja?",
+                "en": "Who operates your electricity network?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "elektrilevi",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "network-package",
+              "title": {
+                "et": "Milline võrgupakett sul on?",
+                "en": "Which network package do you use?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "vork-2",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "energy-contract",
+              "title": {
+                "et": "Börsi- või fikseeritud leping?",
+                "en": "Spot or fixed electricity contract?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "spot",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "fixed-price",
+              "title": {
+                "et": "Fikseeritud energiahind ilma käibemaksuta",
+                "en": "Fixed energy price excluding VAT"
+              },
+              "help": null,
+              "kind": "number",
+              "options": [],
+              "defaultAnswer": null,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "consumption",
+              "title": {
+                "et": "Kui palju elektrit kuus kulub?",
+                "en": "How much electricity do you use monthly?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": 150,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "stocks",
+              "title": {
+                "et": "Kas jälgid aktsiaid?",
+                "en": "Do you follow stocks?"
+              },
+              "help": null,
+              "kind": "boolean",
+              "options": [],
+              "defaultAnswer": false,
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "markets",
+              "title": {
+                "et": "Milliseid turge jälgid?",
+                "en": "Which markets do you follow?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "watchlist",
+              "title": {
+                "et": "Lisa oma aktsiad",
+                "en": "Add your stocks"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "loan",
+              "title": {
+                "et": "Kas sul on Euriboriga kodulaen?",
+                "en": "Do you have a Euribor home loan?"
+              },
+              "help": null,
+              "kind": "loan",
+              "options": [],
+              "defaultAnswer": {
+                "enabled": false,
+                "tenorMonths": 6,
+                "marginPct": 1.5,
+                "balanceEur": 0,
+                "remainingMonths": 240,
+                "previousRatePct": null,
+                "nextResetDate": null
+              },
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "transport",
+              "title": {
+                "et": "Kuidas ringi liigud?",
+                "en": "How do you get around?"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "favourite-stops",
+              "title": {
+                "et": "Vali lemmikpeatused",
+                "en": "Choose favourite stops"
+              },
+              "help": null,
+              "kind": "multi",
+              "options": [],
+              "defaultAnswer": [],
+              "optional": true,
+              "visible": false
+            },
+            {
+              "id": "screen",
+              "title": {
+                "et": "Millist ekraani kasutad?",
+                "en": "Which screen will you use?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "computer",
+              "optional": true,
+              "visible": true
+            },
+            {
+              "id": "orientation",
+              "title": {
+                "et": "Püsti või laiuti?",
+                "en": "Portrait or landscape?"
+              },
+              "help": null,
+              "kind": "choice",
+              "options": [],
+              "defaultAnswer": "landscape",
+              "optional": true,
+              "visible": true
+            }
+          ],
+          "answers": {
+            "nearby-stops": {
+              "answer": ["1627"],
+              "skipped": false,
+              "answeredAt": "2026-12-05T05:00:00.000Z"
+            }
+          },
+          "startedAt": "2026-12-05T05:00:00.000Z",
+          "completedAt": null,
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "attribution": "Maa- ja Ruumiamet, In-AKS",
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false
+      },
+      "canonicalResponse": {
+        "data": {
+          "stops": [
+            {
+              "id": "1627",
+              "name": "Estonia",
+              "lat": 59.4332,
+              "lon": 24.7542,
+              "distanceMeters": 210,
+              "walkingMinutes": 3
+            }
+          ],
+          "storedAddress": null,
+          "addressStorageConsent": false,
+          "questionnaire": {
+            "revision": 1,
+            "status": "in_progress",
+            "currentQuestionId": "name",
+            "questions": [
+              {
+                "id": "name",
+                "title": {
+                  "et": "Kuidas sind kutsuda?",
+                  "en": "What should we call you?"
+                },
+                "help": null,
+                "kind": "text",
+                "options": [],
+                "defaultAnswer": "Mari",
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "city",
+                "title": {
+                  "et": "Millises linnas elad?",
+                  "en": "Which city do you live in?"
+                },
+                "help": null,
+                "kind": "choice",
+                "options": [],
+                "defaultAnswer": "tallinn",
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "nearby-stops",
+                "title": {
+                  "et": "Millised peatused on lähedal?",
+                  "en": "Which stops are nearby?"
+                },
+                "help": null,
+                "kind": "multi",
+                "options": [],
+                "defaultAnswer": [],
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "interests",
+                "title": {
+                  "et": "Mis sind huvitab?",
+                  "en": "What interests you?"
+                },
+                "help": null,
+                "kind": "multi",
+                "options": [],
+                "defaultAnswer": [],
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "news-balance",
+                "title": {
+                  "et": "Eesti või maailma uudised?",
+                  "en": "Estonian or world news?"
+                },
+                "help": null,
+                "kind": "number",
+                "options": [],
+                "defaultAnswer": 50,
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "electricity",
+                "title": {
+                  "et": "Kas maksad elektri eest?",
+                  "en": "Do you pay for electricity?"
+                },
+                "help": null,
+                "kind": "boolean",
+                "options": [],
+                "defaultAnswer": true,
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "network-operator",
+                "title": {
+                  "et": "Kes on sinu võrguettevõtja?",
+                  "en": "Who operates your electricity network?"
+                },
+                "help": null,
+                "kind": "choice",
+                "options": [],
+                "defaultAnswer": "elektrilevi",
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "network-package",
+                "title": {
+                  "et": "Milline võrgupakett sul on?",
+                  "en": "Which network package do you use?"
+                },
+                "help": null,
+                "kind": "choice",
+                "options": [],
+                "defaultAnswer": "vork-2",
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "energy-contract",
+                "title": {
+                  "et": "Börsi- või fikseeritud leping?",
+                  "en": "Spot or fixed electricity contract?"
+                },
+                "help": null,
+                "kind": "choice",
+                "options": [],
+                "defaultAnswer": "spot",
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "fixed-price",
+                "title": {
+                  "et": "Fikseeritud energiahind ilma käibemaksuta",
+                  "en": "Fixed energy price excluding VAT"
+                },
+                "help": null,
+                "kind": "number",
+                "options": [],
+                "defaultAnswer": null,
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "consumption",
+                "title": {
+                  "et": "Kui palju elektrit kuus kulub?",
+                  "en": "How much electricity do you use monthly?"
+                },
+                "help": null,
+                "kind": "choice",
+                "options": [],
+                "defaultAnswer": 150,
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "stocks",
+                "title": {
+                  "et": "Kas jälgid aktsiaid?",
+                  "en": "Do you follow stocks?"
+                },
+                "help": null,
+                "kind": "boolean",
+                "options": [],
+                "defaultAnswer": false,
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "markets",
+                "title": {
+                  "et": "Milliseid turge jälgid?",
+                  "en": "Which markets do you follow?"
+                },
+                "help": null,
+                "kind": "multi",
+                "options": [],
+                "defaultAnswer": [],
+                "optional": true,
+                "visible": false
+              },
+              {
+                "id": "watchlist",
+                "title": {
+                  "et": "Lisa oma aktsiad",
+                  "en": "Add your stocks"
+                },
+                "help": null,
+                "kind": "multi",
+                "options": [],
+                "defaultAnswer": [],
+                "optional": true,
+                "visible": false
+              },
+              {
+                "id": "loan",
+                "title": {
+                  "et": "Kas sul on Euriboriga kodulaen?",
+                  "en": "Do you have a Euribor home loan?"
+                },
+                "help": null,
+                "kind": "loan",
+                "options": [],
+                "defaultAnswer": {
+                  "enabled": false,
+                  "tenorMonths": 6,
+                  "marginPct": 1.5,
+                  "balanceEur": 0,
+                  "remainingMonths": 240,
+                  "previousRatePct": null,
+                  "nextResetDate": null
+                },
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "transport",
+                "title": {
+                  "et": "Kuidas ringi liigud?",
+                  "en": "How do you get around?"
+                },
+                "help": null,
+                "kind": "multi",
+                "options": [],
+                "defaultAnswer": [],
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "favourite-stops",
+                "title": {
+                  "et": "Vali lemmikpeatused",
+                  "en": "Choose favourite stops"
+                },
+                "help": null,
+                "kind": "multi",
+                "options": [],
+                "defaultAnswer": [],
+                "optional": true,
+                "visible": false
+              },
+              {
+                "id": "screen",
+                "title": {
+                  "et": "Millist ekraani kasutad?",
+                  "en": "Which screen will you use?"
+                },
+                "help": null,
+                "kind": "choice",
+                "options": [],
+                "defaultAnswer": "computer",
+                "optional": true,
+                "visible": true
+              },
+              {
+                "id": "orientation",
+                "title": {
+                  "et": "Püsti või laiuti?",
+                  "en": "Portrait or landscape?"
+                },
+                "help": null,
+                "kind": "choice",
+                "options": [],
+                "defaultAnswer": "landscape",
+                "optional": true,
+                "visible": true
+              }
+            ],
+            "answers": {
+              "nearby-stops": {
+                "answer": ["1627"],
+                "skipped": false,
+                "answeredAt": "2026-12-05T05:00:00.000Z"
+              }
+            },
+            "startedAt": "2026-12-05T05:00:00.000Z",
+            "completedAt": null,
+            "updatedAt": "2026-12-05T05:00:00.000Z",
+            "stale": false
+          },
+          "attribution": "Maa- ja Ruumiamet, In-AKS",
+          "updatedAt": "2026-12-05T05:00:00.000Z",
+          "stale": false
+        },
+        "updatedAt": "2026-12-05T05:00:00.000Z",
+        "stale": false,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:onboarding",
+          "type": "derived",
+          "observedAt": null
+        }
+      }
+    }
+  }
+}

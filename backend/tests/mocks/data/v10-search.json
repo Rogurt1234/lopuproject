@@ -1,0 +1,11 @@
+{
+  "countryTypo": { "q": "Estnia", "iso2": "EE" },
+  "stockTypo": { "q": "Applle", "symbol": "AAPL" },
+  "article": {
+    "title": "Põlva elektrihind langeb pärast võrguremonti",
+    "summary": "Võrgu uuendus muudab elektri tarbimist."
+  },
+  "articleTypo": "elektrihnd",
+  "stopTypo": { "q": "Kaubmaja", "name": "Kaubamaja" },
+  "groups": ["articles", "stocks", "countries", "stops"]
+}

@@ -1,0 +1,1444 @@
+{
+  "coverage": {
+    "storyId": "fixture-coverage-story",
+    "title": "Coastal warning issued",
+    "outletCount": 3,
+    "articleCount": 4,
+    "firstReportedAt": "2026-12-03T07:58:00.000Z",
+    "latestReportedAt": "2026-12-03T08:06:00.000Z",
+    "outlets": [
+      {
+        "id": "bbc",
+        "name": "BBC World",
+        "sourceIds": ["bbc"],
+        "sourceNames": ["BBC World"],
+        "countryIso2": "GB",
+        "region": "europe",
+        "firstReportedAt": "2026-12-03T07:58:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:02:00.000Z",
+        "articleCount": 1,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-bbc",
+            "title": "Storm warning issued for the coast",
+            "url": "https://example.invalid/fixture-coverage-bbc",
+            "sourceId": "bbc",
+            "sourceName": "BBC World",
+            "language": "en",
+            "publishedAt": "2026-12-03T07:58:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:02:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      },
+      {
+        "id": "err",
+        "name": "ERR Uudised",
+        "sourceIds": ["err-en", "err-et"],
+        "sourceNames": ["ERR News", "ERR Uudised"],
+        "countryIso2": "EE",
+        "region": "estonia",
+        "firstReportedAt": "2026-12-03T08:00:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:01:00.000Z",
+        "articleCount": 2,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-err-et",
+            "title": "Torm jõuab rannikule",
+            "url": "https://example.invalid/fixture-coverage-err-et",
+            "sourceId": "err-et",
+            "sourceName": "ERR Uudised",
+            "language": "et",
+            "publishedAt": "2026-12-03T08:00:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:01:00.000Z"
+          },
+          {
+            "articleId": "fixture-coverage-err-en",
+            "title": "Storm reaches the coast",
+            "url": "https://example.invalid/fixture-coverage-err-en",
+            "sourceId": "err-en",
+            "sourceName": "ERR News",
+            "language": "en",
+            "publishedAt": "2026-12-03T08:05:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:06:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      },
+      {
+        "id": "cna",
+        "name": "CNA Asia",
+        "sourceIds": ["cna"],
+        "sourceNames": ["CNA Asia"],
+        "countryIso2": "SG",
+        "region": "asia",
+        "firstReportedAt": "2026-12-03T08:06:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:10:00.000Z",
+        "articleCount": 1,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-cna",
+            "title": "Coastal warning issued",
+            "url": "https://example.invalid/fixture-coverage-cna",
+            "sourceId": "cna",
+            "sourceName": "CNA Asia",
+            "language": "en",
+            "publishedAt": "2026-12-03T08:06:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:10:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      }
+    ],
+    "regions": [
+      {
+        "id": "estonia",
+        "name": {
+          "et": "Eesti",
+          "en": "Estonia"
+        },
+        "outletCount": 1,
+        "outletIds": ["err"]
+      },
+      {
+        "id": "europe",
+        "name": {
+          "et": "Euroopa",
+          "en": "Europe"
+        },
+        "outletCount": 1,
+        "outletIds": ["bbc"]
+      },
+      {
+        "id": "asia",
+        "name": {
+          "et": "Aasia",
+          "en": "Asia"
+        },
+        "outletCount": 1,
+        "outletIds": ["cna"]
+      }
+    ],
+    "notice": {
+      "et": "Ajad pärinevad RSS-ist ja esimesest salvestatud vaatlusest, mitte tõendatud esmakajastusest. Piirkond kirjeldab väljaande teadaolevat asukohariiki; hinnanguid ei anta.",
+      "en": "Times come from RSS and the first stored observation, not verified first-ever reporting. Regions describe the outlet’s recorded home country; no ratings are assigned."
+    },
+    "attribution": {
+      "name": "mledoze/countries",
+      "url": "https://github.com/mledoze/countries",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "dataUrl": "/api/v1/reference/coverage-regions"
+    },
+    "updatedAt": "2026-12-03T08:10:00.000Z",
+    "stale": false
+  },
+  "device": {
+    "storyId": "fixture-coverage-story",
+    "title": "Coastal warning issued",
+    "outletCount": 3,
+    "articleCount": 4,
+    "firstReportedAt": "2026-12-03T07:58:00.000Z",
+    "latestReportedAt": "2026-12-03T08:06:00.000Z",
+    "outlets": [
+      {
+        "id": "bbc",
+        "name": "BBC World",
+        "sourceIds": ["bbc"],
+        "sourceNames": ["BBC World"],
+        "countryIso2": "GB",
+        "region": "europe",
+        "firstReportedAt": "2026-12-03T07:58:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:02:00.000Z",
+        "articleCount": 1,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-bbc",
+            "title": "Storm warning issued for the coast",
+            "url": "https://example.invalid/fixture-coverage-bbc",
+            "sourceId": "bbc",
+            "sourceName": "BBC World",
+            "language": "en",
+            "publishedAt": "2026-12-03T07:58:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:02:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      },
+      {
+        "id": "err",
+        "name": "ERR Uudised",
+        "sourceIds": ["err-en", "err-et"],
+        "sourceNames": ["ERR News", "ERR Uudised"],
+        "countryIso2": "EE",
+        "region": "estonia",
+        "firstReportedAt": "2026-12-03T08:00:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:01:00.000Z",
+        "articleCount": 2,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-err-et",
+            "title": "Torm jõuab rannikule",
+            "url": "https://example.invalid/fixture-coverage-err-et",
+            "sourceId": "err-et",
+            "sourceName": "ERR Uudised",
+            "language": "et",
+            "publishedAt": "2026-12-03T08:00:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:01:00.000Z"
+          },
+          {
+            "articleId": "fixture-coverage-err-en",
+            "title": "Storm reaches the coast",
+            "url": "https://example.invalid/fixture-coverage-err-en",
+            "sourceId": "err-en",
+            "sourceName": "ERR News",
+            "language": "en",
+            "publishedAt": "2026-12-03T08:05:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:06:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      },
+      {
+        "id": "cna",
+        "name": "CNA Asia",
+        "sourceIds": ["cna"],
+        "sourceNames": ["CNA Asia"],
+        "countryIso2": "SG",
+        "region": "asia",
+        "firstReportedAt": "2026-12-03T08:06:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:10:00.000Z",
+        "articleCount": 1,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-cna",
+            "title": "Coastal warning issued",
+            "url": "https://example.invalid/fixture-coverage-cna",
+            "sourceId": "cna",
+            "sourceName": "CNA Asia",
+            "language": "en",
+            "publishedAt": "2026-12-03T08:06:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:10:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      }
+    ],
+    "regions": [
+      {
+        "id": "estonia",
+        "name": {
+          "et": "Eesti",
+          "en": "Estonia"
+        },
+        "outletCount": 1,
+        "outletIds": ["err"]
+      },
+      {
+        "id": "europe",
+        "name": {
+          "et": "Euroopa",
+          "en": "Europe"
+        },
+        "outletCount": 1,
+        "outletIds": ["bbc"]
+      },
+      {
+        "id": "asia",
+        "name": {
+          "et": "Aasia",
+          "en": "Asia"
+        },
+        "outletCount": 1,
+        "outletIds": ["cna"]
+      }
+    ],
+    "notice": {
+      "et": "Ajad pärinevad RSS-ist ja esimesest salvestatud vaatlusest, mitte tõendatud esmakajastusest. Piirkond kirjeldab väljaande teadaolevat asukohariiki; hinnanguid ei anta.",
+      "en": "Times come from RSS and the first stored observation, not verified first-ever reporting. Regions describe the outlet’s recorded home country; no ratings are assigned."
+    },
+    "attribution": {
+      "name": "mledoze/countries",
+      "url": "https://github.com/mledoze/countries",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "dataUrl": "/api/v1/reference/coverage-regions"
+    },
+    "updatedAt": "2026-12-03T08:10:00.000Z",
+    "stale": false,
+    "generation": 1
+  },
+  "input": {
+    "storyId": "fixture-coverage-story"
+  },
+  "stale": {
+    "storyId": "fixture-coverage-story",
+    "title": "Coastal warning issued",
+    "outletCount": 3,
+    "articleCount": 4,
+    "firstReportedAt": "2026-12-03T07:58:00.000Z",
+    "latestReportedAt": "2026-12-03T08:06:00.000Z",
+    "outlets": [
+      {
+        "id": "bbc",
+        "name": "BBC World",
+        "sourceIds": ["bbc"],
+        "sourceNames": ["BBC World"],
+        "countryIso2": "GB",
+        "region": "europe",
+        "firstReportedAt": "2026-12-03T07:58:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:02:00.000Z",
+        "articleCount": 1,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-bbc",
+            "title": "Storm warning issued for the coast",
+            "url": "https://example.invalid/fixture-coverage-bbc",
+            "sourceId": "bbc",
+            "sourceName": "BBC World",
+            "language": "en",
+            "publishedAt": "2026-12-03T07:58:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:02:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      },
+      {
+        "id": "err",
+        "name": "ERR Uudised",
+        "sourceIds": ["err-en", "err-et"],
+        "sourceNames": ["ERR News", "ERR Uudised"],
+        "countryIso2": "EE",
+        "region": "estonia",
+        "firstReportedAt": "2026-12-03T08:00:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:01:00.000Z",
+        "articleCount": 2,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-err-et",
+            "title": "Torm jõuab rannikule",
+            "url": "https://example.invalid/fixture-coverage-err-et",
+            "sourceId": "err-et",
+            "sourceName": "ERR Uudised",
+            "language": "et",
+            "publishedAt": "2026-12-03T08:00:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:01:00.000Z"
+          },
+          {
+            "articleId": "fixture-coverage-err-en",
+            "title": "Storm reaches the coast",
+            "url": "https://example.invalid/fixture-coverage-err-en",
+            "sourceId": "err-en",
+            "sourceName": "ERR News",
+            "language": "en",
+            "publishedAt": "2026-12-03T08:05:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:06:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      },
+      {
+        "id": "cna",
+        "name": "CNA Asia",
+        "sourceIds": ["cna"],
+        "sourceNames": ["CNA Asia"],
+        "countryIso2": "SG",
+        "region": "asia",
+        "firstReportedAt": "2026-12-03T08:06:00.000Z",
+        "firstReportedEstimated": false,
+        "firstObservedAt": "2026-12-03T08:10:00.000Z",
+        "articleCount": 1,
+        "headlines": [
+          {
+            "articleId": "fixture-coverage-cna",
+            "title": "Coastal warning issued",
+            "url": "https://example.invalid/fixture-coverage-cna",
+            "sourceId": "cna",
+            "sourceName": "CNA Asia",
+            "language": "en",
+            "publishedAt": "2026-12-03T08:06:00.000Z",
+            "publishedAtEstimated": false,
+            "firstSeenAt": "2026-12-03T08:10:00.000Z"
+          }
+        ],
+        "headlinesTruncated": false
+      }
+    ],
+    "regions": [
+      {
+        "id": "estonia",
+        "name": {
+          "et": "Eesti",
+          "en": "Estonia"
+        },
+        "outletCount": 1,
+        "outletIds": ["err"]
+      },
+      {
+        "id": "europe",
+        "name": {
+          "et": "Euroopa",
+          "en": "Europe"
+        },
+        "outletCount": 1,
+        "outletIds": ["bbc"]
+      },
+      {
+        "id": "asia",
+        "name": {
+          "et": "Aasia",
+          "en": "Asia"
+        },
+        "outletCount": 1,
+        "outletIds": ["cna"]
+      }
+    ],
+    "notice": {
+      "et": "Ajad pärinevad RSS-ist ja esimesest salvestatud vaatlusest, mitte tõendatud esmakajastusest. Piirkond kirjeldab väljaande teadaolevat asukohariiki; hinnanguid ei anta.",
+      "en": "Times come from RSS and the first stored observation, not verified first-ever reporting. Regions describe the outlet’s recorded home country; no ratings are assigned."
+    },
+    "attribution": {
+      "name": "mledoze/countries",
+      "url": "https://github.com/mledoze/countries",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "dataUrl": "/api/v1/reference/coverage-regions"
+    },
+    "updatedAt": "2026-12-03T08:10:00.000Z",
+    "stale": true
+  },
+  "reference": {
+    "version": 1,
+    "mappings": [
+      {
+        "iso2": "AD",
+        "region": "Europe"
+      },
+      {
+        "iso2": "AE",
+        "region": "Asia"
+      },
+      {
+        "iso2": "AF",
+        "region": "Asia"
+      },
+      {
+        "iso2": "AG",
+        "region": "Americas"
+      },
+      {
+        "iso2": "AI",
+        "region": "Americas"
+      },
+      {
+        "iso2": "AL",
+        "region": "Europe"
+      },
+      {
+        "iso2": "AM",
+        "region": "Asia"
+      },
+      {
+        "iso2": "AO",
+        "region": "Africa"
+      },
+      {
+        "iso2": "AQ",
+        "region": "Antarctic"
+      },
+      {
+        "iso2": "AR",
+        "region": "Americas"
+      },
+      {
+        "iso2": "AS",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "AT",
+        "region": "Europe"
+      },
+      {
+        "iso2": "AU",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "AW",
+        "region": "Americas"
+      },
+      {
+        "iso2": "AX",
+        "region": "Europe"
+      },
+      {
+        "iso2": "AZ",
+        "region": "Asia"
+      },
+      {
+        "iso2": "BA",
+        "region": "Europe"
+      },
+      {
+        "iso2": "BB",
+        "region": "Americas"
+      },
+      {
+        "iso2": "BD",
+        "region": "Asia"
+      },
+      {
+        "iso2": "BE",
+        "region": "Europe"
+      },
+      {
+        "iso2": "BF",
+        "region": "Africa"
+      },
+      {
+        "iso2": "BG",
+        "region": "Europe"
+      },
+      {
+        "iso2": "BH",
+        "region": "Asia"
+      },
+      {
+        "iso2": "BI",
+        "region": "Africa"
+      },
+      {
+        "iso2": "BJ",
+        "region": "Africa"
+      },
+      {
+        "iso2": "BL",
+        "region": "Americas"
+      },
+      {
+        "iso2": "BM",
+        "region": "Americas"
+      },
+      {
+        "iso2": "BN",
+        "region": "Asia"
+      },
+      {
+        "iso2": "BO",
+        "region": "Americas"
+      },
+      {
+        "iso2": "BQ",
+        "region": "Americas"
+      },
+      {
+        "iso2": "BR",
+        "region": "Americas"
+      },
+      {
+        "iso2": "BS",
+        "region": "Americas"
+      },
+      {
+        "iso2": "BT",
+        "region": "Asia"
+      },
+      {
+        "iso2": "BV",
+        "region": "Antarctic"
+      },
+      {
+        "iso2": "BW",
+        "region": "Africa"
+      },
+      {
+        "iso2": "BY",
+        "region": "Europe"
+      },
+      {
+        "iso2": "BZ",
+        "region": "Americas"
+      },
+      {
+        "iso2": "CA",
+        "region": "Americas"
+      },
+      {
+        "iso2": "CC",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "CD",
+        "region": "Africa"
+      },
+      {
+        "iso2": "CF",
+        "region": "Africa"
+      },
+      {
+        "iso2": "CG",
+        "region": "Africa"
+      },
+      {
+        "iso2": "CH",
+        "region": "Europe"
+      },
+      {
+        "iso2": "CI",
+        "region": "Africa"
+      },
+      {
+        "iso2": "CK",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "CL",
+        "region": "Americas"
+      },
+      {
+        "iso2": "CM",
+        "region": "Africa"
+      },
+      {
+        "iso2": "CN",
+        "region": "Asia"
+      },
+      {
+        "iso2": "CO",
+        "region": "Americas"
+      },
+      {
+        "iso2": "CR",
+        "region": "Americas"
+      },
+      {
+        "iso2": "CU",
+        "region": "Americas"
+      },
+      {
+        "iso2": "CV",
+        "region": "Africa"
+      },
+      {
+        "iso2": "CW",
+        "region": "Americas"
+      },
+      {
+        "iso2": "CX",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "CY",
+        "region": "Europe"
+      },
+      {
+        "iso2": "CZ",
+        "region": "Europe"
+      },
+      {
+        "iso2": "DE",
+        "region": "Europe"
+      },
+      {
+        "iso2": "DJ",
+        "region": "Africa"
+      },
+      {
+        "iso2": "DK",
+        "region": "Europe"
+      },
+      {
+        "iso2": "DM",
+        "region": "Americas"
+      },
+      {
+        "iso2": "DO",
+        "region": "Americas"
+      },
+      {
+        "iso2": "DZ",
+        "region": "Africa"
+      },
+      {
+        "iso2": "EC",
+        "region": "Americas"
+      },
+      {
+        "iso2": "EE",
+        "region": "Europe"
+      },
+      {
+        "iso2": "EG",
+        "region": "Africa"
+      },
+      {
+        "iso2": "EH",
+        "region": "Africa"
+      },
+      {
+        "iso2": "ER",
+        "region": "Africa"
+      },
+      {
+        "iso2": "ES",
+        "region": "Europe"
+      },
+      {
+        "iso2": "ET",
+        "region": "Africa"
+      },
+      {
+        "iso2": "FI",
+        "region": "Europe"
+      },
+      {
+        "iso2": "FJ",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "FK",
+        "region": "Americas"
+      },
+      {
+        "iso2": "FM",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "FO",
+        "region": "Europe"
+      },
+      {
+        "iso2": "FR",
+        "region": "Europe"
+      },
+      {
+        "iso2": "GA",
+        "region": "Africa"
+      },
+      {
+        "iso2": "GB",
+        "region": "Europe"
+      },
+      {
+        "iso2": "GD",
+        "region": "Americas"
+      },
+      {
+        "iso2": "GE",
+        "region": "Asia"
+      },
+      {
+        "iso2": "GF",
+        "region": "Americas"
+      },
+      {
+        "iso2": "GG",
+        "region": "Europe"
+      },
+      {
+        "iso2": "GH",
+        "region": "Africa"
+      },
+      {
+        "iso2": "GI",
+        "region": "Europe"
+      },
+      {
+        "iso2": "GL",
+        "region": "Americas"
+      },
+      {
+        "iso2": "GM",
+        "region": "Africa"
+      },
+      {
+        "iso2": "GN",
+        "region": "Africa"
+      },
+      {
+        "iso2": "GP",
+        "region": "Americas"
+      },
+      {
+        "iso2": "GQ",
+        "region": "Africa"
+      },
+      {
+        "iso2": "GR",
+        "region": "Europe"
+      },
+      {
+        "iso2": "GS",
+        "region": "Antarctic"
+      },
+      {
+        "iso2": "GT",
+        "region": "Americas"
+      },
+      {
+        "iso2": "GU",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "GW",
+        "region": "Africa"
+      },
+      {
+        "iso2": "GY",
+        "region": "Americas"
+      },
+      {
+        "iso2": "HK",
+        "region": "Asia"
+      },
+      {
+        "iso2": "HM",
+        "region": "Antarctic"
+      },
+      {
+        "iso2": "HN",
+        "region": "Americas"
+      },
+      {
+        "iso2": "HR",
+        "region": "Europe"
+      },
+      {
+        "iso2": "HT",
+        "region": "Americas"
+      },
+      {
+        "iso2": "HU",
+        "region": "Europe"
+      },
+      {
+        "iso2": "ID",
+        "region": "Asia"
+      },
+      {
+        "iso2": "IE",
+        "region": "Europe"
+      },
+      {
+        "iso2": "IL",
+        "region": "Asia"
+      },
+      {
+        "iso2": "IM",
+        "region": "Europe"
+      },
+      {
+        "iso2": "IN",
+        "region": "Asia"
+      },
+      {
+        "iso2": "IO",
+        "region": "Africa"
+      },
+      {
+        "iso2": "IQ",
+        "region": "Asia"
+      },
+      {
+        "iso2": "IR",
+        "region": "Asia"
+      },
+      {
+        "iso2": "IS",
+        "region": "Europe"
+      },
+      {
+        "iso2": "IT",
+        "region": "Europe"
+      },
+      {
+        "iso2": "JE",
+        "region": "Europe"
+      },
+      {
+        "iso2": "JM",
+        "region": "Americas"
+      },
+      {
+        "iso2": "JO",
+        "region": "Asia"
+      },
+      {
+        "iso2": "JP",
+        "region": "Asia"
+      },
+      {
+        "iso2": "KE",
+        "region": "Africa"
+      },
+      {
+        "iso2": "KG",
+        "region": "Asia"
+      },
+      {
+        "iso2": "KH",
+        "region": "Asia"
+      },
+      {
+        "iso2": "KI",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "KM",
+        "region": "Africa"
+      },
+      {
+        "iso2": "KN",
+        "region": "Americas"
+      },
+      {
+        "iso2": "KP",
+        "region": "Asia"
+      },
+      {
+        "iso2": "KR",
+        "region": "Asia"
+      },
+      {
+        "iso2": "KW",
+        "region": "Asia"
+      },
+      {
+        "iso2": "KY",
+        "region": "Americas"
+      },
+      {
+        "iso2": "KZ",
+        "region": "Asia"
+      },
+      {
+        "iso2": "LA",
+        "region": "Asia"
+      },
+      {
+        "iso2": "LB",
+        "region": "Asia"
+      },
+      {
+        "iso2": "LC",
+        "region": "Americas"
+      },
+      {
+        "iso2": "LI",
+        "region": "Europe"
+      },
+      {
+        "iso2": "LK",
+        "region": "Asia"
+      },
+      {
+        "iso2": "LR",
+        "region": "Africa"
+      },
+      {
+        "iso2": "LS",
+        "region": "Africa"
+      },
+      {
+        "iso2": "LT",
+        "region": "Europe"
+      },
+      {
+        "iso2": "LU",
+        "region": "Europe"
+      },
+      {
+        "iso2": "LV",
+        "region": "Europe"
+      },
+      {
+        "iso2": "LY",
+        "region": "Africa"
+      },
+      {
+        "iso2": "MA",
+        "region": "Africa"
+      },
+      {
+        "iso2": "MC",
+        "region": "Europe"
+      },
+      {
+        "iso2": "MD",
+        "region": "Europe"
+      },
+      {
+        "iso2": "ME",
+        "region": "Europe"
+      },
+      {
+        "iso2": "MF",
+        "region": "Americas"
+      },
+      {
+        "iso2": "MG",
+        "region": "Africa"
+      },
+      {
+        "iso2": "MH",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "MK",
+        "region": "Europe"
+      },
+      {
+        "iso2": "ML",
+        "region": "Africa"
+      },
+      {
+        "iso2": "MM",
+        "region": "Asia"
+      },
+      {
+        "iso2": "MN",
+        "region": "Asia"
+      },
+      {
+        "iso2": "MO",
+        "region": "Asia"
+      },
+      {
+        "iso2": "MP",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "MQ",
+        "region": "Americas"
+      },
+      {
+        "iso2": "MR",
+        "region": "Africa"
+      },
+      {
+        "iso2": "MS",
+        "region": "Americas"
+      },
+      {
+        "iso2": "MT",
+        "region": "Europe"
+      },
+      {
+        "iso2": "MU",
+        "region": "Africa"
+      },
+      {
+        "iso2": "MV",
+        "region": "Asia"
+      },
+      {
+        "iso2": "MW",
+        "region": "Africa"
+      },
+      {
+        "iso2": "MX",
+        "region": "Americas"
+      },
+      {
+        "iso2": "MY",
+        "region": "Asia"
+      },
+      {
+        "iso2": "MZ",
+        "region": "Africa"
+      },
+      {
+        "iso2": "NA",
+        "region": "Africa"
+      },
+      {
+        "iso2": "NC",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "NE",
+        "region": "Africa"
+      },
+      {
+        "iso2": "NF",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "NG",
+        "region": "Africa"
+      },
+      {
+        "iso2": "NI",
+        "region": "Americas"
+      },
+      {
+        "iso2": "NL",
+        "region": "Europe"
+      },
+      {
+        "iso2": "NO",
+        "region": "Europe"
+      },
+      {
+        "iso2": "NP",
+        "region": "Asia"
+      },
+      {
+        "iso2": "NR",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "NU",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "NZ",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "OM",
+        "region": "Asia"
+      },
+      {
+        "iso2": "PA",
+        "region": "Americas"
+      },
+      {
+        "iso2": "PE",
+        "region": "Americas"
+      },
+      {
+        "iso2": "PF",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "PG",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "PH",
+        "region": "Asia"
+      },
+      {
+        "iso2": "PK",
+        "region": "Asia"
+      },
+      {
+        "iso2": "PL",
+        "region": "Europe"
+      },
+      {
+        "iso2": "PM",
+        "region": "Americas"
+      },
+      {
+        "iso2": "PN",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "PR",
+        "region": "Americas"
+      },
+      {
+        "iso2": "PS",
+        "region": "Asia"
+      },
+      {
+        "iso2": "PT",
+        "region": "Europe"
+      },
+      {
+        "iso2": "PW",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "PY",
+        "region": "Americas"
+      },
+      {
+        "iso2": "QA",
+        "region": "Asia"
+      },
+      {
+        "iso2": "RE",
+        "region": "Africa"
+      },
+      {
+        "iso2": "RO",
+        "region": "Europe"
+      },
+      {
+        "iso2": "RS",
+        "region": "Europe"
+      },
+      {
+        "iso2": "RU",
+        "region": "Europe"
+      },
+      {
+        "iso2": "RW",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SA",
+        "region": "Asia"
+      },
+      {
+        "iso2": "SB",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "SC",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SD",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SE",
+        "region": "Europe"
+      },
+      {
+        "iso2": "SG",
+        "region": "Asia"
+      },
+      {
+        "iso2": "SH",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SI",
+        "region": "Europe"
+      },
+      {
+        "iso2": "SJ",
+        "region": "Europe"
+      },
+      {
+        "iso2": "SK",
+        "region": "Europe"
+      },
+      {
+        "iso2": "SL",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SM",
+        "region": "Europe"
+      },
+      {
+        "iso2": "SN",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SO",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SR",
+        "region": "Americas"
+      },
+      {
+        "iso2": "SS",
+        "region": "Africa"
+      },
+      {
+        "iso2": "ST",
+        "region": "Africa"
+      },
+      {
+        "iso2": "SV",
+        "region": "Americas"
+      },
+      {
+        "iso2": "SX",
+        "region": "Americas"
+      },
+      {
+        "iso2": "SY",
+        "region": "Asia"
+      },
+      {
+        "iso2": "SZ",
+        "region": "Africa"
+      },
+      {
+        "iso2": "TC",
+        "region": "Americas"
+      },
+      {
+        "iso2": "TD",
+        "region": "Africa"
+      },
+      {
+        "iso2": "TF",
+        "region": "Antarctic"
+      },
+      {
+        "iso2": "TG",
+        "region": "Africa"
+      },
+      {
+        "iso2": "TH",
+        "region": "Asia"
+      },
+      {
+        "iso2": "TJ",
+        "region": "Asia"
+      },
+      {
+        "iso2": "TK",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "TL",
+        "region": "Asia"
+      },
+      {
+        "iso2": "TM",
+        "region": "Asia"
+      },
+      {
+        "iso2": "TN",
+        "region": "Africa"
+      },
+      {
+        "iso2": "TO",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "TR",
+        "region": "Asia"
+      },
+      {
+        "iso2": "TT",
+        "region": "Americas"
+      },
+      {
+        "iso2": "TV",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "TW",
+        "region": "Asia"
+      },
+      {
+        "iso2": "TZ",
+        "region": "Africa"
+      },
+      {
+        "iso2": "UA",
+        "region": "Europe"
+      },
+      {
+        "iso2": "UG",
+        "region": "Africa"
+      },
+      {
+        "iso2": "UM",
+        "region": "Americas"
+      },
+      {
+        "iso2": "US",
+        "region": "Americas"
+      },
+      {
+        "iso2": "UY",
+        "region": "Americas"
+      },
+      {
+        "iso2": "UZ",
+        "region": "Asia"
+      },
+      {
+        "iso2": "VA",
+        "region": "Europe"
+      },
+      {
+        "iso2": "VC",
+        "region": "Americas"
+      },
+      {
+        "iso2": "VE",
+        "region": "Americas"
+      },
+      {
+        "iso2": "VG",
+        "region": "Americas"
+      },
+      {
+        "iso2": "VI",
+        "region": "Americas"
+      },
+      {
+        "iso2": "VN",
+        "region": "Asia"
+      },
+      {
+        "iso2": "VU",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "WF",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "WS",
+        "region": "Oceania"
+      },
+      {
+        "iso2": "XK",
+        "region": "Europe"
+      },
+      {
+        "iso2": "YE",
+        "region": "Asia"
+      },
+      {
+        "iso2": "YT",
+        "region": "Africa"
+      },
+      {
+        "iso2": "ZA",
+        "region": "Africa"
+      },
+      {
+        "iso2": "ZM",
+        "region": "Africa"
+      },
+      {
+        "iso2": "ZW",
+        "region": "Africa"
+      }
+    ],
+    "attribution": {
+      "name": "mledoze/countries",
+      "url": "https://github.com/mledoze/countries",
+      "license": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "dataUrl": "/api/v1/reference/coverage-regions"
+    },
+    "sourceSha256": "c48c0d479fc71799c8f5b1b1a6eee4a4a6a86f626c29b9db62b542bf1b8d8741",
+    "updatedAt": "2026-12-04T04:48:27.108Z",
+    "stale": false
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "settings": {
+    "categories": {
+      "electricity": false,
+      "world": false,
+      "transport": false,
+      "calendar": false,
+      "household": false,
+      "automation": false,
+      "forecast": false,
+      "digest": false,
+      "system": false
+    },
+    "quietHours": {
+      "from": "23:00",
+      "to": "07:00"
+    },
+    "timezone": "Europe/Tallinn",
+    "vapidPublicKey": null,
+    "available": false,
+    "reason": "NOT_CONFIGURED",
+    "notice": {
+      "et": "Luba valitud tõuketeated. Need võivad olla nähtavad lukustuskuval. Vaiksel ajal ootavad teated järjekorras.",
+      "en": "Opt in to selected push notifications. They may appear on the lock screen. Quiet hours defer delivery."
+    },
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "settingsInput": {
+    "categories": {
+      "electricity": true
+    }
+  },
+  "subscriptions": {
+    "subscriptions": [
+      {
+        "id": "mock-push-subscription",
+        "service": "google",
+        "createdAt": "2026-12-03T08:00:00.000Z",
+        "expiresAt": null,
+        "lastSuccessAt": null,
+        "lastErrorCode": null,
+        "active": true
+      }
+    ],
+    "updatedAt": "2026-12-03T08:00:00.000Z",
+    "stale": false
+  },
+  "subscriptionInput": {
+    "endpoint": "https://fcm.googleapis.com/fcm/send/mock-subscription-only",
+    "keys": {
+      "p256dh": "BGPzUdZb888uL1pVvkKdHSIZRYzukPUdBDl8p9XxDUi0LrVoyPliwcYYmGdAo9c3FjF2S9Oed68e1-IBQ8DuyUY",
+      "auth": "D6AvYb3N8VdlU1asigw00Q"
+    },
+    "expirationTime": null
+  },
+  "registered": {
+    "id": "mock-push-subscription"
+  },
+  "deleted": {
+    "status": 204
+  },
+  "publicKey": {
+    "enabled": false,
+    "publicKey": null
+  },
+  "payload": {
+    "id": "mock-notification",
+    "category": "electricity",
+    "title": "Elektrihinna teade",
+    "body": "Valitud hinnapiir on saavutatud.",
+    "url": "/notifications?notification=mock-notification",
+    "createdAt": "2026-12-03T08:00:00.000Z"
+  }
+}

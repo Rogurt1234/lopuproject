@@ -1,0 +1,884 @@
+{
+  "version": 27,
+  "views": {
+    "GET /me/feature-flags": {
+      "fields": {
+        "flags": {
+          "identity": ["key"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/feature-flags": {
+      "fields": {
+        "flags": {
+          "identity": ["key"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/data-quality": {
+      "fields": {
+        "sources": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/push-subscriptions": {
+      "fields": {
+        "subscriptions": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/experiments": {
+      "fields": {
+        "assignments": {
+          "identity": ["key"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/experiments": {
+      "fields": {
+        "assignments": {
+          "identity": ["key"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/releases": {
+      "fields": {
+        "releases": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /news/stories/:id/coverage": {
+      "fields": {
+        "outlets": {
+          "identity": ["id"]
+        },
+        "regions": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/classifiers/status": {
+      "fields": {
+        "models": {
+          "identity": ["kind", "version"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/data-sources": {
+      "fields": {
+        "sources": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/feature-flags": {
+      "fields": {
+        "flags": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/broadcasts": {
+      "fields": {
+        "broadcasts": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/devices/:id/log-consents": {
+      "fields": {
+        "consents": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/devices/:id/log-requests": {
+      "fields": {
+        "requests": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/devices/:id/log-requests/:requestId": {
+      "fields": {
+        "records": {
+          "identity": ["at", "level", "component", "event", "code"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/log-requests": {
+      "fields": {
+        "requests": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /transport/airport": {
+      "fields": {
+        "flights": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /calendar/holidays": {
+      "fields": {
+        "holidays": {
+          "identity": ["date"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/forecast": {
+      "fields": {
+        "sources": {
+          "identity": ["id"]
+        },
+        "datasets": {
+          "identity": ["kind", "area"]
+        },
+        "models": {
+          "identity": ["version"]
+        },
+        "runs": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/integrations": {
+      "fields": {
+        "integrations": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/integrations/homeassistant/entities": {
+      "fields": {
+        "items": {
+          "identity": ["integrationId", "id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/integrations/indoor": {
+      "fields": {
+        "sensors": {
+          "identity": ["integrationId", "entityId", "kind"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/integrations/shelly": {
+      "fields": {
+        "integrations": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/integrations/shelly/:id": {
+      "fields": {
+        "items": {
+          "identity": ["integrationId", "id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/automations": {
+      "fields": {
+        "rules": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/automations/savings": {
+      "fields": {
+        "rules": {
+          "identity": ["ruleId"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/home": {
+      "fields": {
+        "integrations": {
+          "identity": ["id"]
+        },
+        "entities": {
+          "identity": ["integrationId", "id"]
+        },
+        "automations": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/calendars/connections": {
+      "fields": {
+        "connections": {
+          "identity": ["id"]
+        },
+        "providers": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/agenda": {
+      "fields": {
+        "calendars": {
+          "identity": ["id"]
+        },
+        "items": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/households": {
+      "fields": {
+        "households": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /households/:id": {
+      "fields": {
+        "members": {
+          "identity": ["userId"]
+        },
+        "devices": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /households/:id/invites": {
+      "fields": {
+        "invites": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /households/:id/space": {
+      "fields": {
+        "lists": {
+          "identity": ["id"]
+        },
+        "notes": {
+          "identity": ["id"]
+        },
+        "reminders": {
+          "identity": ["id"]
+        },
+        "notices": {
+          "identity": ["id"]
+        },
+        "parcels": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/parcels": {
+      "fields": {
+        "items": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/household": {
+      "fields": {
+        "lists": {
+          "identity": ["id"]
+        },
+        "notes": {
+          "identity": ["id"]
+        },
+        "reminders": {
+          "identity": ["id"]
+        },
+        "notices": {
+          "identity": ["id"]
+        },
+        "parcels": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/agenda": {
+      "fields": {
+        "calendars": {
+          "identity": ["id"]
+        },
+        "items": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/devices": {
+      "fields": {
+        "devices": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /devices/:id/actions": {
+      "fields": {
+        "actions": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/device-releases": {
+      "fields": {
+        "releases": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /catalog/features": {
+      "fields": {
+        "features": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /catalog/news": {
+      "fields": {
+        "categories": {
+          "identity": ["id"]
+        },
+        "sources": {
+          "identity": ["id"]
+        },
+        "suggestedMutedTopics": {
+          "identity": ["keyword"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /catalog/energy": {
+      "fields": {
+        "operators": {
+          "identity": ["id"]
+        },
+        "components": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /catalog/map": {
+      "fields": {
+        "layers": {
+          "identity": ["id"]
+        },
+        "presets": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /chokepoints": {
+      "fields": {
+        "chokepoints": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /electricity/tariffs": {
+      "fields": {
+        "components": {
+          "identity": ["id"]
+        },
+        "networks": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /baltic/interconnectors": {
+      "fields": {
+        "interconnectors": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /baltic/incidents": {
+      "fields": {
+        "incidents": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /countries/:iso2": {
+      "fields": {
+        "events": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /countries/:iso2/timeline": {
+      "fields": {
+        "events": {
+          "identity": ["id"]
+        },
+        "news": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /signals/central-banks": {
+      "fields": {
+        "banks": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /signals/commodities": {
+      "fields": {
+        "items": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/alert-rules": {
+      "fields": {
+        "rules": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /events": {
+      "fields": {
+        "events": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /markets/movers": {
+      "fields": {
+        "gainers": {
+          "identity": ["symbol"]
+        },
+        "losers": {
+          "identity": ["symbol"]
+        },
+        "mostActive": {
+          "identity": ["symbol"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /markets/:symbol/news": {
+      "fields": {
+        "items": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /admin/feeds": {
+      "fields": {
+        "feeds": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/news-filters": {
+      "fields": {
+        "filters": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /news/stories": {
+      "fields": {
+        "stories": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /news/trending": {
+      "fields": {
+        "topics": {
+          "identity": ["keyword"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /search": {
+      "fields": {
+        "items": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /markets": {
+      "fields": {
+        "quotes": {
+          "identity": ["symbol"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /markets/search": {
+      "fields": {
+        "instruments": {
+          "identity": ["symbol"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /currency": {
+      "fields": {
+        "rates": {
+          "identity": ["code"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /calendar/today": {
+      "fields": {
+        "holidays": {
+          "identity": ["date"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /transport/stops": {
+      "fields": {
+        "stops": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/alerts": {
+      "fields": {
+        "alerts": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/portfolio": {
+      "fields": {
+        "holdings": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/stops": {
+      "fields": {
+        "stops": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    },
+    "GET /me/recommendations": {
+      "fields": {
+        "items": {
+          "identity": ["id"]
+        }
+      },
+      "selection": "current-view"
+    }
+  },
+  "excluded": {
+    "GET /screen": { "fields": ["rotation"], "reason": "Rotation refers to bounded screen scenes." },
+    "GET /onboarding/drafts/:id/preview": { "fields": ["agenda", "news"], "reason": "A preview contains five entries per scene." },
+    "GET /onboarding/drafts/:id/geo/search": { "fields": ["addresses", "places", "stops"], "reason": "Each lookup group is limited to ten matches." },
+    "GET /onboarding/drafts/:id/transport/favourites": { "fields": ["favourites"], "reason": "The ordered list contains at most 25 favourites." },
+    "GET /admin/onboarding/funnel": { "fields": ["steps"], "reason": "Each registration step has one aggregate row." },
+    "GET /map/estonia": { "fields": ["bounds"], "reason": "The fixed four-number bounding box is part of the archive metadata." },
+    "GET /geo/search": { "fields": ["addresses", "places", "stops"], "reason": "Each group is limited to ten matches." },
+    "GET /remote/:deviceId/geo/search": { "fields": ["addresses", "places", "stops"], "reason": "Each group is limited to ten matches." },
+    "GET /transport/stops/viewport": { "fields": ["bbox", "features"], "reason": "The GeoJSON result is a single spatial selection." },
+    "GET /transport/stops/:id": { "fields": ["lines"], "reason": "Lines belong to the requested stop." },
+    "GET /me/transport/favourites": { "fields": ["favourites"], "reason": "The response carries the complete ordered list of at most 25 favourites." },
+    "GET /me/clock-settings": {
+      "fields": ["secondaryTimezones"],
+      "reason": "The clock has at most two secondary timezones."
+    },
+    "GET /remote/:deviceId": {
+      "fields": ["nowShowing", "attention"],
+      "reason": "The remote snapshot contains at most five recent scenes and ten attention items."
+    },
+    "GET /admin/analytics": {
+      "fields": ["days", "features", "scenes"],
+      "reason": "Daily/feature/scene metrics form bounded analytical vectors."
+    },
+    "GET /admin/experiments/:id/results": {
+      "fields": ["variants", "days"],
+      "reason": "Variant confidence metrics and daily results form bounded analytical vectors."
+    },
+    "GET /events/:id/briefing/audio": {
+      "fields": ["segments"],
+      "reason": "Ordered, traced audio segments form one narration protocol."
+    },
+    "GET /me/digest/today/audio": {
+      "fields": ["segments"],
+      "reason": "Ordered, traced audio segments form one narration protocol."
+    },
+    "GET /news/stories/:id/summary": {
+      "fields": ["sentences"],
+      "reason": "Ordered, traced sentences form one extractive summary."
+    },
+    "GET /map/basemap": {
+      "fields": ["bounds"],
+      "reason": "Map bounds are a coordinate vector."
+    },
+    "GET /map/style.json": {
+      "fields": ["layers"],
+      "reason": "MapLibre style protocol requires its complete ordered layer definitions."
+    },
+    "GET /weather/radar": {
+      "fields": ["frames", "bounds"],
+      "reason": "Radar playback frames and bounds are one ordered animation vector."
+    },
+    "GET /weather/nowcast": {
+      "fields": ["slots"],
+      "reason": "Forecast samples form one ordered time series."
+    },
+    "GET /electricity/forecast": {
+      "fields": ["slots", "missingDates", "warnings"],
+      "reason": "Delivery quantiles form one bounded seven-day time series."
+    },
+    "GET /electricity/forecast/accuracy": {
+      "fields": ["metrics", "warnings"],
+      "reason": "Seven forecast-horizon metrics form one ordered evaluation vector."
+    },
+    "GET /electricity/forecast/summary": {
+      "fields": ["days", "warnings"],
+      "reason": "Seven daily outlooks form one ordered forecast vector."
+    },
+    "GET /electricity/forecast/best-days": {
+      "fields": ["windows", "warnings"],
+      "reason": "Task windows are one bounded ranked planning result."
+    },
+    "GET /me/automations/:id/schedule": {
+      "fields": ["intervals"],
+      "reason": "Consecutive intervals form one complete automation plan."
+    },
+    "GET /me/agenda": {
+      "fields": ["unavailableConnectionIds"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /devices/:id/agenda": {
+      "fields": ["unavailableConnectionIds"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /admin/status": {
+      "fields": ["locks", "circuits", "jobs"],
+      "reason": "Operational diagnostic snapshot; job history is separately paginated."
+    },
+    "GET /devices/:id/display-settings": {
+      "fields": ["scenes"],
+      "reason": "Scene order is configuration, not a collection to browse."
+    },
+    "GET /devices/:id/feed": {
+      "fields": ["scenes"],
+      "reason": "Ordered scenes form the device playback protocol."
+    },
+    "GET /onboarding": {
+      "fields": ["completedSteps", "skippedSteps"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /me/export": {
+      "fields": [
+        "savedArticles",
+        "history",
+        "holdings",
+        "alerts",
+        "notifications",
+        "engagement",
+        "devices"
+      ],
+      "reason": "Portable account export is a versioned download, not a browsing page."
+    },
+    "GET /electricity/monthly-estimate": {
+      "fields": ["assumptions"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /layers/:id": {
+      "fields": ["features", "bbox", "unavailableReasons"],
+      "reason": "GeoJSON viewport protocol has its documented feature cap and aggregation."
+    },
+    "GET /baltic/grid": {
+      "fields": ["mix"],
+      "reason": "Production-mix values form one metric vector."
+    },
+    "GET /baltic/ships": {
+      "fields": ["byType"],
+      "reason": "Vessel-type counts form one metric vector."
+    },
+    "GET /signals/macro": {
+      "fields": ["indicators"],
+      "reason": "The fixed indicator values form one macroeconomic metric vector."
+    },
+    "GET /timeline/summary": {
+      "fields": ["buckets"],
+      "reason": "Histogram buckets form an ordered time series."
+    },
+    "GET /events/:id/briefing": {
+      "fields": ["steps"],
+      "reason": "Ordered, traced narration steps form one script."
+    },
+    "GET /markets/heatmap": {
+      "fields": ["sectors", "attribution"],
+      "reason": "Sector/symbol values form a complete treemap snapshot."
+    },
+    "GET /markets/:symbol/candles": {
+      "fields": ["candles"],
+      "reason": "OHLC samples form an ordered chart time series."
+    },
+    "GET /dashboard": {
+      "fields": ["layout", "sources", "watchlist"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /health": {
+      "fields": ["jobs", "integrations", "dataSources", "upstreams"],
+      "reason": "Operational health diagnostics retain their protocol."
+    },
+    "GET /weather": {
+      "fields": ["hourly", "daily"],
+      "reason": "Hourly/daily forecast samples form ordered time series."
+    },
+    "GET /weather/compare": {
+      "fields": ["cities"],
+      "reason": "Explicitly requested city comparisons form one bounded comparison vector."
+    },
+    "GET /electricity": {
+      "fields": ["prices", "hourlyAverage"],
+      "reason": "Delivery slots and hourly averages form ordered time series."
+    },
+    "GET /markets/:symbol": {
+      "fields": ["history"],
+      "reason": "Price history samples form an ordered chart time series."
+    },
+    "GET /currency/history": {
+      "fields": ["history"],
+      "reason": "Exchange-rate samples form an ordered chart time series."
+    },
+    "GET /nameday": {
+      "fields": ["names"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /calendar/today": {
+      "fields": ["names"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /me/preferences": {
+      "fields": ["sources", "topics", "watchlist", "layout"],
+      "reason": "Scalar values, coordinate tuples, enum selections or opaque protocol values retain their value semantics."
+    },
+    "GET /public/intro": {
+      "fields": ["features"],
+      "reason": "Fixed questionnaire sequence, static feature lines, enum selection or bounded aggregate histogram/time series; never individual activity records."
+    },
+    "GET /onboarding/questions": {
+      "fields": ["questions"],
+      "reason": "Fixed questionnaire sequence, static feature lines, enum selection or bounded aggregate histogram/time series; never individual activity records."
+    },
+    "GET /admin/stats/users": {
+      "fields": ["registrations", "retention"],
+      "reason": "Fixed questionnaire sequence, static feature lines, enum selection or bounded aggregate histogram/time series; never individual activity records."
+    },
+    "GET /admin/stats/onboarding": {
+      "fields": ["questions"],
+      "reason": "Fixed questionnaire sequence, static feature lines, enum selection or bounded aggregate histogram/time series; never individual activity records."
+    },
+    "GET /admin/stats/usage": {
+      "fields": ["items"],
+      "reason": "Fixed questionnaire sequence, static feature lines, enum selection or bounded aggregate histogram/time series; never individual activity records."
+    },
+    "GET /admin/stats/devices": {
+      "fields": ["versions"],
+      "reason": "Fixed questionnaire sequence, static feature lines, enum selection or bounded aggregate histogram/time series; never individual activity records."
+    },
+    "GET /admin/stats/system": {
+      "fields": ["endpoints", "sources", "jobFailures"],
+      "reason": "Fixed questionnaire sequence, static feature lines, enum selection or bounded aggregate histogram/time series; never individual activity records."
+    },
+    "GET /transport/stops/nearby": {
+      "fields": ["stops"],
+      "reason": "Nearest stops are bounded by the explicit radius and limit, at most20."
+    },
+    "GET /transport/vehicles": {
+      "fields": ["vehicles"],
+      "reason": "Current source fleet snapshot, bounded at5000 positions; live state is not a historical cursor."
+    },
+    "GET /transport/lines/:id/shape": {
+      "fields": ["features"],
+      "reason": "The complete current set of static route geometry variants is returned together."
+    },
+    "GET /electricity/now-summary": {
+      "fields": ["warnings"],
+      "reason": "A scalar current-price verdict with bounded diagnostic codes."
+    },
+    "GET /electricity/month": {
+      "fields": ["warnings"],
+      "reason": "A single month-to-date estimate with bounded diagnostic codes."
+    },
+    "GET /electricity/plan": {
+      "fields": ["windows", "missingDates", "warnings"],
+      "reason": "One ranked contiguous window per selected local day, at most seven."
+    },
+    "GET /signals/euribor": {
+      "fields": ["rates"],
+      "reason": "Exactly three tenors form a complete delayed-rate board."
+    },
+    "GET /transport/departures": {
+      "fields": ["stops", "departures"],
+      "reason": "A bounded board of up to ten stops or the legacy single-stop board forms one departure snapshot."
+    }
+  }
+}

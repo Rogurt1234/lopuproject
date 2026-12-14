@@ -1,0 +1,137 @@
+{
+  "clock": "2026-12-24T07:30:00+02:00",
+  "normalizedClock": "2026-12-24T05:30:00.000Z",
+  "cases": [
+    {
+      "operation": "GET /nameday",
+      "request": {
+        "headers": {
+          "X-Hommik-Now": "2026-12-24T07:30:00+02:00"
+        }
+      },
+      "status": 200,
+      "response": {
+        "date": "2026-12-24",
+        "names": [
+          "Aadam",
+          "Eeva",
+          "Eevi",
+          "Eva",
+          "Eve",
+          "Eveli",
+          "Evelin",
+          "Evi",
+          "Iivi",
+          "Ivi",
+          "Ivika",
+          "Tammo",
+          "Tamur"
+        ]
+      }
+    },
+    {
+      "operation": "GET /calendar/today",
+      "request": {
+        "headers": {
+          "X-Hommik-Now": "2026-12-24T07:30:00+02:00"
+        }
+      },
+      "status": 200,
+      "response": {
+        "date": "2026-12-24",
+        "names": [
+          "Aadam",
+          "Eeva",
+          "Eevi",
+          "Eva",
+          "Eve",
+          "Eveli",
+          "Evelin",
+          "Evi",
+          "Iivi",
+          "Ivi",
+          "Ivika",
+          "Tammo",
+          "Tamur"
+        ],
+        "holidays": [
+          {
+            "date": "2026-12-24",
+            "name": "Jõululaupäev",
+            "nameEn": "Christmas Eve"
+          }
+        ],
+        "nextHoliday": {
+          "date": "2026-12-24",
+          "name": "Jõululaupäev",
+          "nameEn": "Christmas Eve"
+        },
+        "daysUntilNextHoliday": 0,
+        "updatedAt": "2026-12-04T20:00:00.000Z",
+        "stale": false
+      }
+    },
+    {
+      "operation": "GET /electricity",
+      "request": {
+        "query": {
+          "day": "tomorrow"
+        },
+        "headers": {
+          "X-Hommik-Now": "2026-12-24T07:30:00+02:00"
+        }
+      },
+      "status": 200,
+      "response": {
+        "area": "ee",
+        "unit": "EUR/MWh",
+        "resolutionMinutes": 15,
+        "vatRate": 0,
+        "current": null,
+        "prices": [],
+        "hourlyAverage": [],
+        "cheapestWindow": null,
+        "energySettings": {
+          "operator": "example",
+          "package": "example",
+          "fuseAmps": 0,
+          "phaseCount": 1,
+          "contract": "spot",
+          "sellerMarginCentsKwh": 0,
+          "fixedPriceCentsKwh": null,
+          "monthlyConsumptionKwh": null,
+          "showVat": true
+        },
+        "monthlyFixedCosts": {
+          "networkExVatEur": 0,
+          "vatEur": 0,
+          "totalEur": 0
+        },
+        "available": false,
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": false
+      }
+    }
+  ],
+  "dst": [
+    {
+      "now": "2026-03-29T05:30:00+03:00",
+      "start": "2026-03-28T22:00:00.000Z",
+      "end": "2026-03-29T21:00:00.000Z",
+      "hours": 23
+    },
+    {
+      "now": "2026-10-25T05:30:00+02:00",
+      "start": "2026-10-24T21:00:00.000Z",
+      "end": "2026-10-25T22:00:00.000Z",
+      "hours": 25
+    }
+  ],
+  "invalid": ["not-a-date", "2026-12-24T07:30:00", "1999-12-24T07:30:00Z", "2101-01-01T00:00:00Z"],
+  "error": {
+    "error": {
+      "code": "VALIDATION_ERROR",
+      "message": "Check the request parameters."
+    }
+  }
+}

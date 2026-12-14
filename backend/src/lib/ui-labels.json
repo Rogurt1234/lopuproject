@@ -1,0 +1,598 @@
+{
+  "A briefing to start your day": {
+    "et": "Päeva alguse ülevaade",
+    "en": "A briefing to start your day"
+  },
+  "Accidents": {
+    "et": "Õnnetus",
+    "en": "Accidents"
+  },
+  "Active fires": {
+    "et": "Tulekahjud",
+    "en": "Active fires"
+  },
+  "Aggregate usage counters": {
+    "et": "Koondkasutuse loendus",
+    "en": "Aggregate usage counters"
+  },
+  "Alpha Vantage": {
+    "et": "Alpha Vantage",
+    "en": "Alpha Vantage"
+  },
+  "Americas": {
+    "et": "Ameerika",
+    "en": "Americas"
+  },
+  "An API key has not been configured for this source.": {
+    "et": "Selle andmeallika API võti on seadistamata.",
+    "en": "An API key has not been configured for this source."
+  },
+  "Bab-el-Mandeb": {
+    "et": "Bab el Mandeb",
+    "en": "Bab-el-Mandeb"
+  },
+  "Balancing capacity fee": {
+    "et": "Tasakaalustamisvõimsuse tasu",
+    "en": "Balancing capacity fee"
+  },
+  "Baltic exchanges": {
+    "et": "Baltikumi börsid",
+    "en": "Baltic exchanges"
+  },
+  "Baltic Sea": {
+    "et": "Läänemeri",
+    "en": "Baltic Sea"
+  },
+  "Bosporus": {
+    "et": "Bosporus",
+    "en": "Bosporus"
+  },
+  "Boxing Day": {
+    "et": "Teine jõulupüha",
+    "en": "Boxing Day"
+  },
+  "Brent crude futures": {
+    "et": "Brenti toornafta futuur",
+    "en": "Brent crude futures"
+  },
+  "Browser speech fallback": {
+    "et": "Brauseri kõnesüntees",
+    "en": "Browser speech fallback"
+  },
+  "Cables and pipelines": {
+    "et": "Kaablid ja torud",
+    "en": "Cables and pipelines"
+  },
+  "Cargo": {
+    "et": "Kaubalaev",
+    "en": "Cargo"
+  },
+  "Christmas Day": {
+    "et": "Esimene jõulupüha",
+    "en": "Christmas Day"
+  },
+  "Christmas Eve": {
+    "et": "Jõululaupäev",
+    "en": "Christmas Eve"
+  },
+  "Climate": {
+    "et": "Kliima",
+    "en": "Climate"
+  },
+  "Commodities": {
+    "et": "Toorained",
+    "en": "Commodities"
+  },
+  "Conflict": {
+    "et": "Konflikt",
+    "en": "Conflict"
+  },
+  "Conflict coverage": {
+    "et": "Konfliktide kajastus",
+    "en": "Conflict coverage"
+  },
+  "Consented experiments": {
+    "et": "Nõusolekuga katsed",
+    "en": "Consented experiments"
+  },
+  "Country data": {
+    "et": "Riikide andmed",
+    "en": "Country data"
+  },
+  "CPI inflation": {
+    "et": "Tarbijahindade inflatsioon",
+    "en": "CPI inflation"
+  },
+  "Crime": {
+    "et": "Krimi",
+    "en": "Crime"
+  },
+  "Crypto": {
+    "et": "Krüptovara",
+    "en": "Crypto"
+  },
+  "Culture": {
+    "et": "Kultuur",
+    "en": "Culture"
+  },
+  "Currency": {
+    "et": "Valuutad",
+    "en": "Currency"
+  },
+  "Currency rates": {
+    "et": "Valuutakursid",
+    "en": "Currency rates"
+  },
+  "Danish straits": {
+    "et": "Taani väinad",
+    "en": "Danish straits"
+  },
+  "Day of Restoration of Independence": {
+    "et": "Taasiseseisvumispäev",
+    "en": "Day of Restoration of Independence"
+  },
+  "Device diagnostics": {
+    "et": "Seadme diagnostika",
+    "en": "Device diagnostics"
+  },
+  "Device release notes": {
+    "et": "Muudatusteated seadmes",
+    "en": "Device release notes"
+  },
+  "Disaster alerts": {
+    "et": "Katastroofihoiatused",
+    "en": "Disaster alerts"
+  },
+  "Disasters": {
+    "et": "Katastroofid",
+    "en": "Disasters"
+  },
+  "Display broadcasts": {
+    "et": "Teated ekraanile",
+    "en": "Display broadcasts"
+  },
+  "Dutch TTF natural gas futures": {
+    "et": "TTF maagaasi futuur",
+    "en": "Dutch TTF natural gas futures"
+  },
+  "Earthquakes": {
+    "et": "Maavärinad",
+    "en": "Earthquakes"
+  },
+  "East Asia": {
+    "et": "Ida-Aasia",
+    "en": "East Asia"
+  },
+  "Easter Sunday": {
+    "et": "Ülestõusmispühade 1. püha",
+    "en": "Easter Sunday"
+  },
+  "Economic indicators": {
+    "et": "Majandusnäitajad",
+    "en": "Economic indicators"
+  },
+  "Economy": {
+    "et": "Majandus",
+    "en": "Economy"
+  },
+  "Elections": {
+    "et": "Valimised",
+    "en": "Elections"
+  },
+  "Electricity": {
+    "et": "Elekter",
+    "en": "Electricity"
+  },
+  "Electricity excise": {
+    "et": "Elektriaktsiis",
+    "en": "Electricity excise"
+  },
+  "Electricity forecast": {
+    "et": "Elektrihinna prognoos",
+    "en": "Electricity forecast"
+  },
+  "Electricity prices": {
+    "et": "Elektrihinnad",
+    "en": "Electricity prices"
+  },
+  "Email": {
+    "et": "E-post",
+    "en": "Email"
+  },
+  "Energy and connections": {
+    "et": "Energia ja ühendused",
+    "en": "Energy and connections"
+  },
+  "Energy infrastructure": {
+    "et": "Energiataristu",
+    "en": "Energy infrastructure"
+  },
+  "ENTSO-E": {
+    "et": "ENTSO-E",
+    "en": "ENTSO-E"
+  },
+  "Euro reference rates": {
+    "et": "Euro võrdluskursid",
+    "en": "Euro reference rates"
+  },
+  "Europe": {
+    "et": "Euroopa",
+    "en": "Europe"
+  },
+  "European large caps": {
+    "et": "Euroopa suurettevõtted",
+    "en": "European large caps"
+  },
+  "Feature settings are temporarily unavailable.": {
+    "et": "Funktsioonide seaded pole ajutiselt saadaval.",
+    "en": "Feature settings are temporarily unavailable."
+  },
+  "Final prices and cheapest windows": {
+    "et": "Elektrihind ja soodsaim aeg",
+    "en": "Final prices and cheapest windows"
+  },
+  "Find the operator and package on your network invoice.": {
+    "et": "Leia võrguettevõtja ja pakett oma võrguarvelt.",
+    "en": "Find the operator and package on your network invoice."
+  },
+  "Fingrid": {
+    "et": "Fingrid",
+    "en": "Fingrid"
+  },
+  "Finnhub": {
+    "et": "Finnhub",
+    "en": "Finnhub"
+  },
+  "Fishing": {
+    "et": "Kalalaev",
+    "en": "Fishing"
+  },
+  "Flight traffic": {
+    "et": "Lennuliiklus",
+    "en": "Flight traffic"
+  },
+  "Flights": {
+    "et": "Lennud",
+    "en": "Flights"
+  },
+  "Fresh source data is unavailable; previously collected real data may still be shown.": {
+    "et": "Värskeid andmeid ei saadud; võimalusel kuvatakse varasemad pärisandmed.",
+    "en": "Fresh source data is unavailable; previously collected real data may still be shown."
+  },
+  "GDP": {
+    "et": "SKP",
+    "en": "GDP"
+  },
+  "GDP growth": {
+    "et": "SKP kasv",
+    "en": "GDP growth"
+  },
+  "Gold futures": {
+    "et": "Kulla futuur",
+    "en": "Gold futures"
+  },
+  "Good Friday": {
+    "et": "Suur reede",
+    "en": "Good Friday"
+  },
+  "Google Calendar": {
+    "et": "Google'i kalender",
+    "en": "Google Calendar"
+  },
+  "Gulf of Finland": {
+    "et": "Soome laht",
+    "en": "Gulf of Finland"
+  },
+  "Headlines from selected sources": {
+    "et": "Valitud allikate pealkirjad",
+    "en": "Headlines from selected sources"
+  },
+  "Health": {
+    "et": "Tervis",
+    "en": "Health"
+  },
+  "iCal calendar": {
+    "et": "iCali kalender",
+    "en": "iCal calendar"
+  },
+  "Imatra Elekter on your network invoice. A minimum invoice may apply at low consumption.": {
+    "et": "Arve päises: Imatra Elekter. Väikese tarbimise korral võib kehtida miinimumarve.",
+    "en": "Imatra Elekter on your network invoice. A minimum invoice may apply at low consumption."
+  },
+  "Important stories from your selected outlets": {
+    "et": "Olulised lood sinu valitud allikatest",
+    "en": "Important stories from your selected outlets"
+  },
+  "Independence Day": {
+    "et": "Iseseisvuspäev",
+    "en": "Independence Day"
+  },
+  "Indices": {
+    "et": "Indeksid",
+    "en": "Indices"
+  },
+  "Inflation": {
+    "et": "Inflatsioon",
+    "en": "Inflation"
+  },
+  "Local Argos translation": {
+    "et": "Kohalik Argose tõlge",
+    "en": "Local Argos translation"
+  },
+  "Local conditions and forecast": {
+    "et": "Kohalik ilm ja prognoos",
+    "en": "Local conditions and forecast"
+  },
+  "Mapped events": {
+    "et": "Sündmused kaardil",
+    "en": "Mapped events"
+  },
+  "Markets": {
+    "et": "Turud",
+    "en": "Markets"
+  },
+  "Middle East": {
+    "et": "Lähis-Ida",
+    "en": "Middle East"
+  },
+  "Midsummer Day": {
+    "et": "Jaanipäev",
+    "en": "Midsummer Day"
+  },
+  "Morning digest": {
+    "et": "Hommikukokkuvõte",
+    "en": "Morning digest"
+  },
+  "Multi-source sentence selection": {
+    "et": "Mitme allika lausevalik",
+    "en": "Multi-source sentence selection"
+  },
+  "NASA FIRMS": {
+    "et": "NASA FIRMS",
+    "en": "NASA FIRMS"
+  },
+  "Natural events": {
+    "et": "Loodussündmused",
+    "en": "Natural events"
+  },
+  "New Year’s Day": {
+    "et": "Uusaasta",
+    "en": "New Year’s Day"
+  },
+  "News": {
+    "et": "Uudised",
+    "en": "News"
+  },
+  "News classifier learning": {
+    "et": "Uudiste liigitusreeglite õppimine",
+    "en": "News classifier learning"
+  },
+  "News events": {
+    "et": "Uudissündmused",
+    "en": "News events"
+  },
+  "News machine translation": {
+    "et": "Uudiste masintõlge",
+    "en": "News machine translation"
+  },
+  "News narration": {
+    "et": "Uudiste ettelugemine",
+    "en": "News narration"
+  },
+  "Non-renewable and other generation": {
+    "et": "Mittetaastuv ja muu tootmine",
+    "en": "Non-renewable and other generation"
+  },
+  "Official publisher feeds": {
+    "et": "Ametiasutuste uudistevood",
+    "en": "Official publisher feeds"
+  },
+  "Operational use permission has not been confirmed.": {
+    "et": "Andmeallika kasutamiseks vajalik luba on kinnitamata.",
+    "en": "Operational use permission has not been confirmed."
+  },
+  "Other": {
+    "et": "Muu",
+    "en": "Other"
+  },
+  "Other renewables": {
+    "et": "Muu taastuvenergia",
+    "en": "Other renewables"
+  },
+  "Outlook Calendar": {
+    "et": "Outlooki kalender",
+    "en": "Outlook Calendar"
+  },
+  "Panama Canal": {
+    "et": "Panama kanal",
+    "en": "Panama Canal"
+  },
+  "Passenger": {
+    "et": "Reisilaev",
+    "en": "Passenger"
+  },
+  "Pentecost": {
+    "et": "Nelipühade 1. püha",
+    "en": "Pentecost"
+  },
+  "Politics": {
+    "et": "Poliitika",
+    "en": "Politics"
+  },
+  "Real GDP growth": {
+    "et": "SKP reaalkasv",
+    "en": "Real GDP growth"
+  },
+  "Renewable energy fee": {
+    "et": "Taastuvenergia tasu",
+    "en": "Renewable energy fee"
+  },
+  "Sailing/pleasure": {
+    "et": "Väikelaev",
+    "en": "Sailing/pleasure"
+  },
+  "Science": {
+    "et": "Teadus",
+    "en": "Science"
+  },
+  "Security of supply fee": {
+    "et": "Varustuskindluse tasu",
+    "en": "Security of supply fee"
+  },
+  "Selected stop departures": {
+    "et": "Valitud peatuste väljumised",
+    "en": "Selected stop departures"
+  },
+  "Ship traffic": {
+    "et": "Laevaliiklus",
+    "en": "Ship traffic"
+  },
+  "Ships": {
+    "et": "Laevad",
+    "en": "Ships"
+  },
+  "Signals": {
+    "et": "Signaalid",
+    "en": "Signals"
+  },
+  "Smart home": {
+    "et": "Tark kodu",
+    "en": "Smart home"
+  },
+  "Solar": {
+    "et": "Päike",
+    "en": "Solar"
+  },
+  "Sport": {
+    "et": "Sport",
+    "en": "Sport"
+  },
+  "Spring Day": {
+    "et": "Kevadpüha",
+    "en": "Spring Day"
+  },
+  "Stop departures": {
+    "et": "Peatuste väljumised",
+    "en": "Stop departures"
+  },
+  "Story coverage": {
+    "et": "Uudise kajastus",
+    "en": "Story coverage"
+  },
+  "Strait of Hormuz": {
+    "et": "Hormuzi väin",
+    "en": "Strait of Hormuz"
+  },
+  "Strait of Malacca": {
+    "et": "Malaka väin",
+    "en": "Strait of Malacca"
+  },
+  "Subsea cables and pipelines": {
+    "et": "Merekaablid ja torud",
+    "en": "Subsea cables and pipelines"
+  },
+  "Suez Canal": {
+    "et": "Suessi kanal",
+    "en": "Suez Canal"
+  },
+  "Tallinn exchange": {
+    "et": "Tallinna börs",
+    "en": "Tallinn exchange"
+  },
+  "Tanker": {
+    "et": "Tanker",
+    "en": "Tanker"
+  },
+  "TartuNLP synthetic speech": {
+    "et": "TartuNLP sünteeskõne",
+    "en": "TartuNLP synthetic speech"
+  },
+  "TartuNLP translation": {
+    "et": "TartuNLP tõlge",
+    "en": "TartuNLP translation"
+  },
+  "Technology": {
+    "et": "Tehnoloogia",
+    "en": "Technology"
+  },
+  "This feature is disabled.": {
+    "et": "See funktsioon on välja lülitatud.",
+    "en": "This feature is disabled."
+  },
+  "This source has not been fetched yet.": {
+    "et": "Selle allika andmeid pole veel laaditud.",
+    "en": "This source has not been fetched yet."
+  },
+  "This source is not selected.": {
+    "et": "See andmeallikas pole valitud.",
+    "en": "This source is not selected."
+  },
+  "Transport": {
+    "et": "Transport",
+    "en": "Transport"
+  },
+  "Tug": {
+    "et": "Puksiir",
+    "en": "Tug"
+  },
+  "Twelve Data": {
+    "et": "Twelve Data",
+    "en": "Twelve Data"
+  },
+  "Unemployment": {
+    "et": "Töötus",
+    "en": "Unemployment"
+  },
+  "Unknown": {
+    "et": "Teadmata",
+    "en": "Unknown"
+  },
+  "US technology": {
+    "et": "USA tehnoloogia",
+    "en": "US technology"
+  },
+  "VAT": {
+    "et": "Käibemaks",
+    "en": "VAT"
+  },
+  "Victory Day": {
+    "et": "Võidupüha",
+    "en": "Victory Day"
+  },
+  "Watched instruments": {
+    "et": "Jälgitavad väärtpaberid",
+    "en": "Watched instruments"
+  },
+  "Weather": {
+    "et": "Ilm",
+    "en": "Weather"
+  },
+  "Weather warnings": {
+    "et": "Ilmahoiatused",
+    "en": "Weather warnings"
+  },
+  "Web Push": {
+    "et": "Tõuketeated",
+    "en": "Web Push"
+  },
+  "Wheat futures": {
+    "et": "Nisu futuur",
+    "en": "Wheat futures"
+  },
+  "Wildfires": {
+    "et": "Metsatulekahjud",
+    "en": "Wildfires"
+  },
+  "World": {
+    "et": "Maailm",
+    "en": "World"
+  },
+  "World map": {
+    "et": "Maailmakaart",
+    "en": "World map"
+  },
+  "Your watched instruments": {
+    "et": "Sinu jälgitavad väärtpaberid",
+    "en": "Your watched instruments"
+  }
+}

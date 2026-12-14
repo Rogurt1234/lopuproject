@@ -1,0 +1,44 @@
+{
+  "name": "hommik",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "setup": "node ops/setup.mjs",
+    "doctor": "npm --prefix backend run doctor --",
+    "device:simulate": "npm --prefix backend run device:simulate --",
+    "test": "npm --prefix backend test --",
+    "test:full": "npm --prefix backend run test:full --",
+    "test:slow": "npm --prefix backend run test:slow --",
+    "test:ops": "node --test ops/*.test.mjs",
+    "client:generate": "npm --prefix backend run docs:generate && npm run generate --workspace @hommik/api-client",
+    "client:check": "npm run generate:check --workspace @hommik/api-client && npm run typecheck --workspace @hommik/api-client",
+    "client:build": "npm run build --workspace @hommik/api-client",
+    "client:test": "npm test --workspace @hommik/api-client",
+    "dev:all": "node ops/dev-all.mjs",
+    "dev:services": "concurrently --names api,ui,forecast --prefix-colors blue,magenta,green --kill-others-on-fail \"node ops/dev-service.mjs backend\" \"node ops/dev-service.mjs frontend\" \"node ops/dev-service.mjs forecast\""
+  },
+  "devDependencies": {
+    "concurrently": "9.2.5"
+  },
+  "dependencies": {
+    "embedded-postgres": "17.12.0-beta.19",
+    "pg": "8.23.1"
+  },
+  "allowScripts": {
+    "@embedded-postgres/darwin-arm64": true,
+    "@embedded-postgres/darwin-x64": true,
+    "@embedded-postgres/linux-arm": true,
+    "@embedded-postgres/linux-arm64": true,
+    "@embedded-postgres/linux-ia32": true,
+    "@embedded-postgres/linux-ppc64": true,
+    "@embedded-postgres/linux-x64": true,
+    "@embedded-postgres/windows-x64": true,
+    "fsevents": true
+  }
+}

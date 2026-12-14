@@ -1,0 +1,13 @@
+{
+  "version": 27,
+  "operation": "GET /devices/:id/feed",
+  "collection": "scenes",
+  "discriminator": "type",
+  "bindings": [
+    {
+      "type": "digest",
+      "operation": "GET /me/digest/today",
+      "sectionPointer": "/properties/scenes/items/oneOf/9/properties/data/properties/sections"
+    }
+  ]
+}

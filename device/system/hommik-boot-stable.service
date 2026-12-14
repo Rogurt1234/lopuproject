@@ -1,0 +1,8 @@
+[Unit]
+Description=Clear the Hommik rapid power-cycle counter
+After=hommik-boot-track.service
+RequiresMountsFor=/var/lib/hommik
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/node /usr/local/libexec/hommik-boot-tracker.mjs stable

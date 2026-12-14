@@ -1,0 +1,225 @@
+{
+  "single": {
+    "articleId": "fixture-translation-en",
+    "original": {
+      "title": "The train arrives in Tallinn.",
+      "summary": "The sea is calm.",
+      "language": "en"
+    },
+    "targetLanguage": "et",
+    "translation": {
+      "title": "Rong saabub Tallinnasse.",
+      "summary": "Meri on rahulik.",
+      "language": "et",
+      "machineTranslated": true,
+      "provider": "tartunlp",
+      "attribution": {
+        "name": "TartuNLP, University of Tartu",
+        "url": "https://tartunlp.ai/"
+      }
+    },
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": false,
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    }
+  },
+  "batch": {
+    "items": [
+      {
+        "articleId": "fixture-translation-en",
+        "original": {
+          "title": "The train arrives in Tallinn.",
+          "summary": "The sea is calm.",
+          "language": "en"
+        },
+        "targetLanguage": "et",
+        "translation": {
+          "title": "Rong saabub Tallinnasse.",
+          "summary": "Meri on rahulik.",
+          "language": "et",
+          "machineTranslated": true,
+          "provider": "tartunlp",
+          "attribution": {
+            "name": "TartuNLP, University of Tartu",
+            "url": "https://tartunlp.ai/"
+          }
+        },
+        "available": true,
+        "reason": null,
+        "updatedAt": "2026-12-04T03:00:00.000Z",
+        "stale": false
+      }
+    ],
+    "notFound": ["missing-article"],
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    },
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": false
+  },
+  "input": {
+    "articleIds": ["fixture-translation-en", "missing-article"],
+    "language": "et"
+  },
+  "unavailable": {
+    "articleId": "fixture-translation-en",
+    "original": {
+      "title": "The train arrives in Tallinn.",
+      "summary": "The sea is calm.",
+      "language": "en"
+    },
+    "targetLanguage": "et",
+    "translation": null,
+    "available": false,
+    "reason": "NOT_CONFIGURED",
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": false,
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    }
+  },
+  "sameLanguage": {
+    "articleId": "fixture-translation-en",
+    "original": {
+      "title": "Meri on rahulik.",
+      "summary": "",
+      "language": "et"
+    },
+    "targetLanguage": "et",
+    "translation": null,
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": false,
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    }
+  },
+  "stale": {
+    "articleId": "fixture-translation-en",
+    "original": {
+      "title": "The train arrives in Tallinn.",
+      "summary": "The sea is calm.",
+      "language": "en"
+    },
+    "targetLanguage": "et",
+    "translation": {
+      "title": "Rong saabub Tallinnasse.",
+      "summary": "Meri on rahulik.",
+      "language": "et",
+      "machineTranslated": true,
+      "provider": "tartunlp",
+      "attribution": {
+        "name": "TartuNLP, University of Tartu",
+        "url": "https://tartunlp.ai/"
+      }
+    },
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": true,
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    }
+  },
+  "argos": {
+    "articleId": "fixture-translation-en",
+    "original": {
+      "title": "The train arrives in Tallinn.",
+      "summary": "The sea is calm.",
+      "language": "en"
+    },
+    "targetLanguage": "et",
+    "translation": {
+      "title": "Rong saabub Tallinnasse.",
+      "summary": "Meri on rahulik.",
+      "language": "et",
+      "machineTranslated": true,
+      "provider": "argos",
+      "attribution": {
+        "name": "Argos Translate",
+        "url": "https://www.argosopentech.com/argos-translate/"
+      }
+    },
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": false,
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    }
+  },
+  "deviceBatch": {
+    "items": [
+      {
+        "articleId": "fixture-translation-en",
+        "original": {
+          "title": "The train arrives in Tallinn.",
+          "summary": "The sea is calm.",
+          "language": "en"
+        },
+        "targetLanguage": "et",
+        "translation": {
+          "title": "Rong saabub Tallinnasse.",
+          "summary": "Meri on rahulik.",
+          "language": "et",
+          "machineTranslated": true,
+          "provider": "tartunlp",
+          "attribution": {
+            "name": "TartuNLP, University of Tartu",
+            "url": "https://tartunlp.ai/"
+          }
+        },
+        "available": true,
+        "reason": null,
+        "updatedAt": "2026-12-04T03:00:00.000Z",
+        "stale": false
+      }
+    ],
+    "notFound": ["missing-article"],
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    },
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": false,
+    "generation": 1
+  },
+  "english": {
+    "articleId": "fixture-translation-et",
+    "original": {
+      "title": "Rong saabub Tallinnasse.",
+      "summary": "Meri on rahulik.",
+      "language": "et"
+    },
+    "targetLanguage": "en",
+    "translation": {
+      "title": "The train arrives in Tallinn.",
+      "summary": "The sea is calm.",
+      "language": "en",
+      "machineTranslated": true,
+      "provider": "tartunlp",
+      "attribution": {
+        "name": "TartuNLP, University of Tartu",
+        "url": "https://tartunlp.ai/"
+      }
+    },
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T03:00:00.000Z",
+    "stale": false,
+    "notice": {
+      "et": "Masintõlge võib eksida. Algtekst on alati alles.",
+      "en": "Machine translation can contain mistakes. The original text is always retained."
+    }
+  }
+}

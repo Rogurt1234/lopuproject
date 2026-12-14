@@ -1,0 +1,111 @@
+{
+  "version": 27,
+  "unavailableCodes": [
+    "NOT_CONFIGURED",
+    "FEATURE_DISABLED",
+    "MARKET_KEY_REQUIRED",
+    "MARKET_DISPLAY_LICENSE_REQUIRED",
+    "MARKET_SYMBOL_NOT_LICENSED",
+    "MARKET_PROVIDER_DISABLED"
+  ],
+  "operations": {
+    "GET /dashboard": {
+      "news": {
+        "operation": "GET /news"
+      },
+      "weather": {
+        "operation": "GET /weather"
+      },
+      "electricity": {
+        "operation": "GET /electricity"
+      },
+      "markets": {
+        "operation": "GET /markets"
+      },
+      "currency": {
+        "operation": "GET /currency"
+      },
+      "nameday": {
+        "operation": "GET /nameday"
+      }
+    },
+    "GET /me/digest/today": {
+      "stories": {
+        "path": "/content/stories"
+      },
+      "weather": {
+        "path": "/content/weather"
+      },
+      "electricity": {
+        "path": "/content/electricity"
+      },
+      "portfolio": {
+        "path": "/content/portfolioChange"
+      },
+      "forecast": {
+        "path": "/content/forecast"
+      },
+      "agenda": {
+        "path": "/content/agenda"
+      }
+    },
+    "GET /countries/:iso2": {
+      "profile": {
+        "path": "/profile"
+      },
+      "indicators": {
+        "path": "/indicators"
+      },
+      "exchangeRate": {
+        "path": "/exchangeRate"
+      },
+      "weather": {
+        "path": "/weather"
+      },
+      "events": {
+        "rootPage": true
+      },
+      "layers": {
+        "path": "/layers"
+      },
+      "trade": {
+        "path": "/estonia/trade"
+      },
+      "travelAdvisory": {
+        "path": "/estonia/travelAdvisory"
+      }
+    },
+    "GET /screen": {
+      "header": {
+        "inline": true
+      },
+      "news": {
+        "inline": true
+      },
+      "weather": {
+        "inline": true
+      },
+      "electricity": {
+        "inline": true
+      },
+      "heatmaps": {
+        "inline": true
+      },
+      "watchlist": {
+        "inline": true
+      },
+      "signals": {
+        "inline": true
+      },
+      "departures": {
+        "inline": true
+      },
+      "map": {
+        "inline": true
+      },
+      "notifications": {
+        "inline": true
+      }
+    }
+  }
+}

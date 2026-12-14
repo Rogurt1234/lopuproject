@@ -1,0 +1,358 @@
+{
+  "version": 32,
+  "operation": "GET /me/activity",
+  "request": {
+    "limit": 20
+  },
+  "response": {
+    "items": [
+      {
+        "id": "automation:demo-0",
+        "type": "automation",
+        "event": "automation.finished",
+        "occurredAt": "2026-12-04T07:00:00.000Z",
+        "title": {
+          "et": "Automaatika käivitus lõppes",
+          "en": "Automation run finished"
+        },
+        "summary": "Pesumasin",
+        "outcome": "succeeded",
+        "target": {
+          "resource": "automations",
+          "id": "demo-rule"
+        }
+      },
+      {
+        "id": "notification:demo-1",
+        "type": "notification",
+        "event": "notification.created",
+        "occurredAt": "2026-12-04T06:00:00.000Z",
+        "title": {
+          "et": "Uus teavitus",
+          "en": "New notification"
+        },
+        "summary": "Elektrihinna teavitus",
+        "outcome": null,
+        "target": {
+          "resource": "notifications",
+          "id": "demo-notice"
+        }
+      },
+      {
+        "id": "parcel:demo-2",
+        "type": "parcel",
+        "event": "parcel.saved",
+        "occurredAt": "2026-12-04T05:00:00.000Z",
+        "title": {
+          "et": "Paki järjehoidja salvestatud",
+          "en": "Parcel bookmark saved"
+        },
+        "summary": "Talvepakk",
+        "outcome": null,
+        "target": {
+          "resource": "parcels",
+          "id": "demo-parcel"
+        }
+      },
+      {
+        "id": "invitation:demo-3",
+        "type": "invitation",
+        "event": "invitation.accepted",
+        "occurredAt": "2026-12-04T04:00:00.000Z",
+        "title": {
+          "et": "Kutse vastu võetud",
+          "en": "Invitation accepted"
+        },
+        "summary": "Meie kodu",
+        "outcome": "succeeded",
+        "target": {
+          "resource": "households",
+          "id": "demo-family"
+        }
+      },
+      {
+        "id": "device:demo-4",
+        "type": "device",
+        "event": "device.action",
+        "occurredAt": "2026-12-04T03:00:00.000Z",
+        "title": {
+          "et": "Seadme käsk registreeritud",
+          "en": "Device command recorded"
+        },
+        "summary": null,
+        "outcome": "pending",
+        "target": {
+          "resource": "devices",
+          "id": "demo-kitchen"
+        }
+      },
+      {
+        "id": "home:demo-5",
+        "type": "home",
+        "event": "home.finished",
+        "occurredAt": "2026-12-04T02:00:00.000Z",
+        "title": {
+          "et": "Koduseadme käsk lõppes",
+          "en": "Home command finished"
+        },
+        "summary": null,
+        "outcome": "succeeded",
+        "target": {
+          "resource": "integrations",
+          "id": "demo-home"
+        }
+      },
+      {
+        "id": "calendar:demo-6",
+        "type": "calendar",
+        "event": "calendar.created",
+        "occurredAt": "2026-12-04T01:00:00.000Z",
+        "title": {
+          "et": "Kalendrisündmuse loomine salvestatud",
+          "en": "Calendar event creation recorded"
+        },
+        "summary": null,
+        "outcome": "succeeded",
+        "target": {
+          "resource": "calendars",
+          "id": "demo-calendar"
+        }
+      }
+    ],
+    "nextCursor": null,
+    "snapshotAt": "2026-12-04T08:00:00.000Z",
+    "coverage": {
+      "payments": {
+        "available": false,
+        "reason": "NOT_IMPLEMENTED",
+        "message": {
+          "et": "Maksete ajalugu pole saadaval.",
+          "en": "Payment history is unavailable."
+        }
+      },
+      "parcelMovements": {
+        "available": false,
+        "reason": "NO_VERIFIED_FREE_API",
+        "message": {
+          "et": "Pakkide automaatset liikumisajalugu pole saadaval.",
+          "en": "Automatic parcel movement history is unavailable."
+        }
+      },
+      "deviceUpdates": {
+        "available": false,
+        "reason": "NO_VERIFIED_HISTORY",
+        "message": {
+          "et": "Kinnitatud paigaldusajalugu pole saadaval.",
+          "en": "Verified installation history is unavailable."
+        }
+      }
+    },
+    "updatedAt": "2026-12-04T08:00:00.000Z",
+    "stale": false,
+    "source": {
+      "id": "hommik:activity",
+      "type": "derived",
+      "observedAt": "2026-12-04T08:00:00.000Z"
+    }
+  },
+  "canonicalResponse": {
+    "data": {
+      "items": [
+        {
+          "id": "automation:demo-0",
+          "type": "automation",
+          "event": "automation.finished",
+          "occurredAt": "2026-12-04T07:00:00.000Z",
+          "title": {
+            "et": "Automaatika käivitus lõppes",
+            "en": "Automation run finished"
+          },
+          "summary": "Pesumasin",
+          "outcome": "succeeded",
+          "target": {
+            "resource": "automations",
+            "id": "demo-rule"
+          }
+        },
+        {
+          "id": "notification:demo-1",
+          "type": "notification",
+          "event": "notification.created",
+          "occurredAt": "2026-12-04T06:00:00.000Z",
+          "title": {
+            "et": "Uus teavitus",
+            "en": "New notification"
+          },
+          "summary": "Elektrihinna teavitus",
+          "outcome": null,
+          "target": {
+            "resource": "notifications",
+            "id": "demo-notice"
+          }
+        },
+        {
+          "id": "parcel:demo-2",
+          "type": "parcel",
+          "event": "parcel.saved",
+          "occurredAt": "2026-12-04T05:00:00.000Z",
+          "title": {
+            "et": "Paki järjehoidja salvestatud",
+            "en": "Parcel bookmark saved"
+          },
+          "summary": "Talvepakk",
+          "outcome": null,
+          "target": {
+            "resource": "parcels",
+            "id": "demo-parcel"
+          }
+        },
+        {
+          "id": "invitation:demo-3",
+          "type": "invitation",
+          "event": "invitation.accepted",
+          "occurredAt": "2026-12-04T04:00:00.000Z",
+          "title": {
+            "et": "Kutse vastu võetud",
+            "en": "Invitation accepted"
+          },
+          "summary": "Meie kodu",
+          "outcome": "succeeded",
+          "target": {
+            "resource": "households",
+            "id": "demo-family"
+          }
+        },
+        {
+          "id": "device:demo-4",
+          "type": "device",
+          "event": "device.action",
+          "occurredAt": "2026-12-04T03:00:00.000Z",
+          "title": {
+            "et": "Seadme käsk registreeritud",
+            "en": "Device command recorded"
+          },
+          "summary": null,
+          "outcome": "pending",
+          "target": {
+            "resource": "devices",
+            "id": "demo-kitchen"
+          }
+        },
+        {
+          "id": "home:demo-5",
+          "type": "home",
+          "event": "home.finished",
+          "occurredAt": "2026-12-04T02:00:00.000Z",
+          "title": {
+            "et": "Koduseadme käsk lõppes",
+            "en": "Home command finished"
+          },
+          "summary": null,
+          "outcome": "succeeded",
+          "target": {
+            "resource": "integrations",
+            "id": "demo-home"
+          }
+        },
+        {
+          "id": "calendar:demo-6",
+          "type": "calendar",
+          "event": "calendar.created",
+          "occurredAt": "2026-12-04T01:00:00.000Z",
+          "title": {
+            "et": "Kalendrisündmuse loomine salvestatud",
+            "en": "Calendar event creation recorded"
+          },
+          "summary": null,
+          "outcome": "succeeded",
+          "target": {
+            "resource": "calendars",
+            "id": "demo-calendar"
+          }
+        }
+      ],
+      "nextCursor": null,
+      "snapshotAt": "2026-12-04T08:00:00.000Z",
+      "coverage": {
+        "payments": {
+          "available": false,
+          "reason": "NOT_IMPLEMENTED",
+          "message": {
+            "et": "Maksete ajalugu pole saadaval.",
+            "en": "Payment history is unavailable."
+          }
+        },
+        "parcelMovements": {
+          "available": false,
+          "reason": "NO_VERIFIED_FREE_API",
+          "message": {
+            "et": "Pakkide automaatset liikumisajalugu pole saadaval.",
+            "en": "Automatic parcel movement history is unavailable."
+          }
+        },
+        "deviceUpdates": {
+          "available": false,
+          "reason": "NO_VERIFIED_HISTORY",
+          "message": {
+            "et": "Kinnitatud paigaldusajalugu pole saadaval.",
+            "en": "Verified installation history is unavailable."
+          }
+        }
+      },
+      "updatedAt": "2026-12-04T08:00:00.000Z",
+      "stale": false,
+      "source": {
+        "id": "hommik:activity",
+        "type": "derived",
+        "observedAt": "2026-12-04T08:00:00.000Z"
+      }
+    },
+    "updatedAt": "2026-12-04T08:00:00.000Z",
+    "stale": false,
+    "locale": "et",
+    "timezone": "Europe/Tallinn",
+    "source": {
+      "id": "hommik:me",
+      "type": "derived",
+      "observedAt": null
+    }
+  },
+  "emptyResponse": {
+    "items": [],
+    "nextCursor": null,
+    "snapshotAt": "2026-12-04T08:00:00.000Z",
+    "coverage": {
+      "payments": {
+        "available": false,
+        "reason": "NOT_IMPLEMENTED",
+        "message": {
+          "et": "Maksete ajalugu pole saadaval.",
+          "en": "Payment history is unavailable."
+        }
+      },
+      "parcelMovements": {
+        "available": false,
+        "reason": "NO_VERIFIED_FREE_API",
+        "message": {
+          "et": "Pakkide automaatset liikumisajalugu pole saadaval.",
+          "en": "Automatic parcel movement history is unavailable."
+        }
+      },
+      "deviceUpdates": {
+        "available": false,
+        "reason": "NO_VERIFIED_HISTORY",
+        "message": {
+          "et": "Kinnitatud paigaldusajalugu pole saadaval.",
+          "en": "Verified installation history is unavailable."
+        }
+      }
+    },
+    "updatedAt": "2026-12-04T08:00:00.000Z",
+    "stale": false,
+    "source": {
+      "id": "hommik:activity",
+      "type": "derived",
+      "observedAt": "2026-12-04T08:00:00.000Z"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 27,
+  "catalogues": {
+    "GET /cities": {
+      "field": "cities",
+      "identity": ["id"]
+    },
+    "GET /news/sources": {
+      "field": "sources",
+      "identity": ["id"]
+    },
+    "GET /layers": {
+      "field": "layers",
+      "identity": ["id"]
+    },
+    "GET /presets": {
+      "field": "presets",
+      "identity": ["id"]
+    },
+    "GET /catalog/markets/presets": {
+      "field": "presets",
+      "identity": ["id"]
+    },
+    "GET /parcels/carriers": {
+      "field": "carriers",
+      "identity": ["id"]
+    },
+    "GET /electricity/appliances": {
+      "field": "appliances",
+      "identity": ["id"]
+    },
+    "GET /reference/official-sources": {
+      "field": "sources",
+      "identity": ["id"]
+    },
+    "GET /reference/coverage-regions": {
+      "field": "mappings",
+      "identity": ["iso2"]
+    },
+    "GET /admin/feature-flags/catalog": {
+      "field": "keys",
+      "identity": ["key"]
+    },
+    "GET /admin/job-catalog": {
+      "field": "jobs",
+      "identity": ["name"]
+    }
+  }
+}

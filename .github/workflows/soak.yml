@@ -1,0 +1,35 @@
+name: Device 24h soak
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  soak:
+    runs-on: [self-hosted, linux, hommik-soak]
+    timeout-minutes: 1560
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: hommik
+          POSTGRES_PASSWORD: hommik-local
+        ports: [5432:5432]
+        options: --health-cmd "pg_isready -U hommik" --health-interval 5s --health-timeout 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      SESSION_SECRET: isolated-soak-launcher-secret-over-32-characters
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run db:generate
+      - run: npx playwright install --with-deps chromium
+      - run: npm run soak
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: soak-v8
+          path: backend/verification/soak-v8.json

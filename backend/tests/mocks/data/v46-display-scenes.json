@@ -1,0 +1,24 @@
+{
+  "feedVersion": "3574d381-997f-4594-b3bc-adec81ba71d9",
+  "newsScene": {
+    "id": "example-news-scene", "type": "news", "durationSec": 13,
+    "createdAt": "2026-12-08T17:00:00.000Z", "expiresAt": "2026-12-08T17:30:00.000Z",
+    "majorUpdate": false, "articleIds": ["example-article"],
+    "data": {
+      "articleId": "example-article", "storyId": null, "headline": "Tartu linn avas talvise uisuväljaku",
+      "summary": "Raekoja platsil saab uisutada igal õhtul.",
+      "summarySentences": [{ "text": "Raekoja platsil saab uisutada igal õhtul.", "articleId": "example-article" }],
+      "source": "err-et", "sourceName": "ERR", "time": "2026-12-08T16:30:00.000Z", "imageUrl": null, "importance": 42
+    },
+    "dwellMs": 12750,
+    "images": [],
+    "imageQuality": "none",
+    "textLength": "medium",
+    "transitionGroup": "news",
+    "phoneUrl": "https://hommik.example/news/example"
+  },
+  "rotation": [],
+  "mapId": "example-event",
+  "key": "2ca41fe2d08f3c7d816b73c4fa6b0eca6f8cb23a94e717bc3f308bbccb5e5efa",
+  "variant": "720x1280.webp"
+}

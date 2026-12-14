@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-08T17:00:00.000Z",
+  "geoAttribution": {
+    "name": "Maa- ja Ruumiamet, In-ADS",
+    "licenseUrl": "https://geoportaal.maaruum.ee/docs/aadress/In-ADS_terms_of_use.pdf"
+  },
+  "address": {
+    "id": "ME01086750", "label": "Viru väljak 4, Tallinn", "lat": 59.436198, "lon": 24.75525, "municipality": "Tallinn"
+  },
+  "stop": { "id": "1627", "name": "Estonia", "code": "1627", "lat": 59.434, "lon": 24.749 },
+  "bounds": [21.65, 57.47, 28.27, 60.08],
+  "archive": {
+    "id": "estonia-osm", "format": "pmtiles", "url": "/api/v1/map/estonia.pmtiles",
+    "bounds": [21.65, 57.47, 28.27, 60.08], "minZoom": 0, "maxZoom": 14,
+    "bytes": null, "sha256": null, "available": false, "attribution": "© OpenStreetMap contributors",
+    "licenseUrl": "https://www.openstreetmap.org/copyright",
+    "updatedAt": "2026-12-07T00:00:00.000Z", "stale": false
+  },
+  "feature": {
+    "type": "Feature", "id": "1627",
+    "geometry": { "type": "Point", "coordinates": [24.749, 59.434] },
+    "properties": { "kind": "stop", "stopId": "1627", "name": "Estonia", "code": "1627" }
+  },
+  "line": {
+    "id": "tallinn-gtfs:bus-3", "label": "3", "mode": "bus", "destinations": ["Randla"],
+    "directions": [{ "id": "0", "label": "suunaga Randla", "bearingDegrees": 270 }],
+    "departures": []
+  },
+  "favourites": { "favourites": [{ "stopId": "1627", "lineId": "tallinn-gtfs:bus-3", "direction": 0 }] }
+}

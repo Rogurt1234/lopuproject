@@ -1,0 +1,5114 @@
+[
+  {
+    "iso2": "AW",
+    "iso3": "ABW",
+    "fips": "AA",
+    "capital": "Oranjestad",
+    "currencies": [
+      "AWG"
+    ],
+    "currencyNames": {
+      "AWG": "Aruban florin"
+    },
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/aw.svg",
+    "languageCodes": [
+      "nld",
+      "pap"
+    ]
+  },
+  {
+    "iso2": "AF",
+    "iso3": "AFG",
+    "fips": "AF",
+    "capital": "Kabul",
+    "currencies": [
+      "AFN"
+    ],
+    "currencyNames": {
+      "AFN": "Afghan afghani"
+    },
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/af.svg",
+    "languageCodes": [
+      "prs",
+      "pus",
+      "tuk"
+    ]
+  },
+  {
+    "iso2": "AO",
+    "iso3": "AGO",
+    "fips": "AO",
+    "capital": "Luanda",
+    "currencies": [
+      "AOA"
+    ],
+    "currencyNames": {
+      "AOA": "Angolan kwanza"
+    },
+    "languages": [
+      "Portuguese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ao.svg",
+    "languageCodes": [
+      "por"
+    ]
+  },
+  {
+    "iso2": "AI",
+    "iso3": "AIA",
+    "fips": "AV",
+    "capital": "The Valley",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ai.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "AX",
+    "iso3": "ALA",
+    "fips": "",
+    "capital": "Mariehamn",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Swedish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ax.svg",
+    "languageCodes": [
+      "swe"
+    ]
+  },
+  {
+    "iso2": "AL",
+    "iso3": "ALB",
+    "fips": "AL",
+    "capital": "Tirana",
+    "currencies": [
+      "ALL"
+    ],
+    "currencyNames": {
+      "ALL": "Albanian lek"
+    },
+    "languages": [
+      "Albanian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/al.svg",
+    "languageCodes": [
+      "sqi"
+    ]
+  },
+  {
+    "iso2": "AD",
+    "iso3": "AND",
+    "fips": "AN",
+    "capital": "Andorra la Vella",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Catalan"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ad.svg",
+    "languageCodes": [
+      "cat"
+    ]
+  },
+  {
+    "iso2": "AE",
+    "iso3": "ARE",
+    "fips": "AE",
+    "capital": "Abu Dhabi",
+    "currencies": [
+      "AED"
+    ],
+    "currencyNames": {
+      "AED": "United Arab Emirates dirham"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ae.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "AR",
+    "iso3": "ARG",
+    "fips": "AR",
+    "capital": "Buenos Aires",
+    "currencies": [
+      "ARS"
+    ],
+    "currencyNames": {
+      "ARS": "Argentine peso"
+    },
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ar.svg",
+    "languageCodes": [
+      "grn",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "AM",
+    "iso3": "ARM",
+    "fips": "AM",
+    "capital": "Yerevan",
+    "currencies": [
+      "AMD"
+    ],
+    "currencyNames": {
+      "AMD": "Armenian dram"
+    },
+    "languages": [
+      "Armenian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/am.svg",
+    "languageCodes": [
+      "hye"
+    ]
+  },
+  {
+    "iso2": "AS",
+    "iso3": "ASM",
+    "fips": "AQ",
+    "capital": "Pago Pago",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/as.svg",
+    "languageCodes": [
+      "eng",
+      "smo"
+    ]
+  },
+  {
+    "iso2": "AQ",
+    "iso3": "ATA",
+    "fips": "AY",
+    "capital": null,
+    "currencies": [],
+    "currencyNames": {},
+    "languages": [],
+    "flagSvgUrl": "https://flagcdn.com/aq.svg",
+    "languageCodes": []
+  },
+  {
+    "iso2": "TF",
+    "iso3": "ATF",
+    "fips": "FS",
+    "capital": "Port-aux-Français",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tf.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "AG",
+    "iso3": "ATG",
+    "fips": "AC",
+    "capital": "Saint John's",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ag.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "AU",
+    "iso3": "AUS",
+    "fips": "AS",
+    "capital": "Canberra",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyNames": {
+      "AUD": "Australian dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/au.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "AT",
+    "iso3": "AUT",
+    "fips": "AU",
+    "capital": "Vienna",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/at.svg",
+    "languageCodes": [
+      "bar"
+    ]
+  },
+  {
+    "iso2": "AZ",
+    "iso3": "AZE",
+    "fips": "AJ",
+    "capital": "Baku",
+    "currencies": [
+      "AZN"
+    ],
+    "currencyNames": {
+      "AZN": "Azerbaijani manat"
+    },
+    "languages": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/az.svg",
+    "languageCodes": [
+      "aze",
+      "rus"
+    ]
+  },
+  {
+    "iso2": "BI",
+    "iso3": "BDI",
+    "fips": "BY",
+    "capital": "Gitega",
+    "currencies": [
+      "BIF"
+    ],
+    "currencyNames": {
+      "BIF": "Burundian franc"
+    },
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bi.svg",
+    "languageCodes": [
+      "fra",
+      "run"
+    ]
+  },
+  {
+    "iso2": "BE",
+    "iso3": "BEL",
+    "fips": "BE",
+    "capital": "Brussels",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "German",
+      "French",
+      "Dutch"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/be.svg",
+    "languageCodes": [
+      "deu",
+      "fra",
+      "nld"
+    ]
+  },
+  {
+    "iso2": "BJ",
+    "iso3": "BEN",
+    "fips": "BN",
+    "capital": "Porto-Novo",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bj.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "BF",
+    "iso3": "BFA",
+    "fips": "UV",
+    "capital": "Ouagadougou",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bf.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "BD",
+    "iso3": "BGD",
+    "fips": "BG",
+    "capital": "Dhaka",
+    "currencies": [
+      "BDT"
+    ],
+    "currencyNames": {
+      "BDT": "Bangladeshi taka"
+    },
+    "languages": [
+      "Bengali"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bd.svg",
+    "languageCodes": [
+      "ben"
+    ]
+  },
+  {
+    "iso2": "BG",
+    "iso3": "BGR",
+    "fips": "BU",
+    "capital": "Sofia",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Bulgarian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bg.svg",
+    "languageCodes": [
+      "bul"
+    ]
+  },
+  {
+    "iso2": "BH",
+    "iso3": "BHR",
+    "fips": "BA",
+    "capital": "Manama",
+    "currencies": [
+      "BHD"
+    ],
+    "currencyNames": {
+      "BHD": "Bahraini dinar"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bh.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "BS",
+    "iso3": "BHS",
+    "fips": "BF",
+    "capital": "Nassau",
+    "currencies": [
+      "BSD",
+      "USD"
+    ],
+    "currencyNames": {
+      "BSD": "Bahamian dollar",
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bs.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "BA",
+    "iso3": "BIH",
+    "fips": "BK",
+    "capital": "Sarajevo",
+    "currencies": [
+      "BAM"
+    ],
+    "currencyNames": {
+      "BAM": "Bosnia and Herzegovina convertible mark"
+    },
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ba.svg",
+    "languageCodes": [
+      "bos",
+      "hrv",
+      "srp"
+    ]
+  },
+  {
+    "iso2": "BL",
+    "iso3": "BLM",
+    "fips": "TB",
+    "capital": "Gustavia",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bl.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "SH",
+    "iso3": "SHN",
+    "fips": "SH",
+    "capital": "Jamestown",
+    "currencies": [
+      "GBP",
+      "SHP"
+    ],
+    "currencyNames": {
+      "GBP": "Pound sterling",
+      "SHP": "Saint Helena pound"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sh.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "BY",
+    "iso3": "BLR",
+    "fips": "BO",
+    "capital": "Minsk",
+    "currencies": [
+      "BYN"
+    ],
+    "currencyNames": {
+      "BYN": "Belarusian ruble"
+    },
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/by.svg",
+    "languageCodes": [
+      "bel",
+      "rus"
+    ]
+  },
+  {
+    "iso2": "BZ",
+    "iso3": "BLZ",
+    "fips": "BH",
+    "capital": "Belmopan",
+    "currencies": [
+      "BZD"
+    ],
+    "currencyNames": {
+      "BZD": "Belize dollar"
+    },
+    "languages": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bz.svg",
+    "languageCodes": [
+      "bjz",
+      "eng",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "BM",
+    "iso3": "BMU",
+    "fips": "BD",
+    "capital": "Hamilton",
+    "currencies": [
+      "BMD"
+    ],
+    "currencyNames": {
+      "BMD": "Bermudian dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bm.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "BO",
+    "iso3": "BOL",
+    "fips": "BL",
+    "capital": "Sucre",
+    "currencies": [
+      "BOB"
+    ],
+    "currencyNames": {
+      "BOB": "Bolivian boliviano"
+    },
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bo.svg",
+    "languageCodes": [
+      "aym",
+      "grn",
+      "que",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "BQ",
+    "iso3": "BES",
+    "fips": "",
+    "capital": "Kralendijk",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English",
+      "Dutch",
+      "Papiamento"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bq.svg",
+    "languageCodes": [
+      "eng",
+      "nld",
+      "pap"
+    ]
+  },
+  {
+    "iso2": "BR",
+    "iso3": "BRA",
+    "fips": "BR",
+    "capital": "Brasília",
+    "currencies": [
+      "BRL"
+    ],
+    "currencyNames": {
+      "BRL": "Brazilian real"
+    },
+    "languages": [
+      "Portuguese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/br.svg",
+    "languageCodes": [
+      "por"
+    ]
+  },
+  {
+    "iso2": "BB",
+    "iso3": "BRB",
+    "fips": "BB",
+    "capital": "Bridgetown",
+    "currencies": [
+      "BBD"
+    ],
+    "currencyNames": {
+      "BBD": "Barbadian dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bb.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "BN",
+    "iso3": "BRN",
+    "fips": "BX",
+    "capital": "Bandar Seri Begawan",
+    "currencies": [
+      "BND",
+      "SGD"
+    ],
+    "currencyNames": {
+      "BND": "Brunei dollar",
+      "SGD": "Singapore dollar"
+    },
+    "languages": [
+      "Malay"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bn.svg",
+    "languageCodes": [
+      "msa"
+    ]
+  },
+  {
+    "iso2": "BT",
+    "iso3": "BTN",
+    "fips": "BT",
+    "capital": "Thimphu",
+    "currencies": [
+      "BTN",
+      "INR"
+    ],
+    "currencyNames": {
+      "BTN": "Bhutanese ngultrum",
+      "INR": "Indian rupee"
+    },
+    "languages": [
+      "Dzongkha"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bt.svg",
+    "languageCodes": [
+      "dzo"
+    ]
+  },
+  {
+    "iso2": "BV",
+    "iso3": "BVT",
+    "fips": "BV",
+    "capital": null,
+    "currencies": [],
+    "currencyNames": {},
+    "languages": [
+      "Norwegian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bv.svg",
+    "languageCodes": [
+      "nor"
+    ]
+  },
+  {
+    "iso2": "BW",
+    "iso3": "BWA",
+    "fips": "BC",
+    "capital": "Gaborone",
+    "currencies": [
+      "BWP"
+    ],
+    "currencyNames": {
+      "BWP": "Botswana pula"
+    },
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/bw.svg",
+    "languageCodes": [
+      "eng",
+      "tsn"
+    ]
+  },
+  {
+    "iso2": "CF",
+    "iso3": "CAF",
+    "fips": "CT",
+    "capital": "Bangui",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyNames": {
+      "XAF": "Central African CFA franc"
+    },
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cf.svg",
+    "languageCodes": [
+      "fra",
+      "sag"
+    ]
+  },
+  {
+    "iso2": "CA",
+    "iso3": "CAN",
+    "fips": "CA",
+    "capital": "Ottawa",
+    "currencies": [
+      "CAD"
+    ],
+    "currencyNames": {
+      "CAD": "Canadian dollar"
+    },
+    "languages": [
+      "English",
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ca.svg",
+    "languageCodes": [
+      "eng",
+      "fra"
+    ]
+  },
+  {
+    "iso2": "CC",
+    "iso3": "CCK",
+    "fips": "CK",
+    "capital": "West Island",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyNames": {
+      "AUD": "Australian dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cc.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "CH",
+    "iso3": "CHE",
+    "fips": "SZ",
+    "capital": "Bern",
+    "currencies": [
+      "CHF"
+    ],
+    "currencyNames": {
+      "CHF": "Swiss franc"
+    },
+    "languages": [
+      "French",
+      "Swiss German",
+      "Italian",
+      "Romansh"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ch.svg",
+    "languageCodes": [
+      "fra",
+      "gsw",
+      "ita",
+      "roh"
+    ]
+  },
+  {
+    "iso2": "CL",
+    "iso3": "CHL",
+    "fips": "CI",
+    "capital": "Santiago",
+    "currencies": [
+      "CLP"
+    ],
+    "currencyNames": {
+      "CLP": "Chilean peso"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cl.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "CN",
+    "iso3": "CHN",
+    "fips": "CH",
+    "capital": "Beijing",
+    "currencies": [
+      "CNY"
+    ],
+    "currencyNames": {
+      "CNY": "Chinese yuan"
+    },
+    "languages": [
+      "Chinese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cn.svg",
+    "languageCodes": [
+      "zho"
+    ]
+  },
+  {
+    "iso2": "CI",
+    "iso3": "CIV",
+    "fips": "IV",
+    "capital": "Yamoussoukro",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ci.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "CM",
+    "iso3": "CMR",
+    "fips": "CM",
+    "capital": "Yaoundé",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyNames": {
+      "XAF": "Central African CFA franc"
+    },
+    "languages": [
+      "English",
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cm.svg",
+    "languageCodes": [
+      "eng",
+      "fra"
+    ]
+  },
+  {
+    "iso2": "CD",
+    "iso3": "COD",
+    "fips": "CG",
+    "capital": "Kinshasa",
+    "currencies": [
+      "CDF"
+    ],
+    "currencyNames": {
+      "CDF": "Congolese franc"
+    },
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba",
+      "Swahili"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cd.svg",
+    "languageCodes": [
+      "fra",
+      "kon",
+      "lin",
+      "lua",
+      "swa"
+    ]
+  },
+  {
+    "iso2": "CG",
+    "iso3": "COG",
+    "fips": "CF",
+    "capital": "Brazzaville",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyNames": {
+      "XAF": "Central African CFA franc"
+    },
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cg.svg",
+    "languageCodes": [
+      "fra",
+      "kon",
+      "lin"
+    ]
+  },
+  {
+    "iso2": "CK",
+    "iso3": "COK",
+    "fips": "CW",
+    "capital": "Avarua",
+    "currencies": [
+      "CKD",
+      "NZD"
+    ],
+    "currencyNames": {
+      "CKD": "Cook Islands dollar",
+      "NZD": "New Zealand dollar"
+    },
+    "languages": [
+      "English",
+      "Cook Islands Māori"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ck.svg",
+    "languageCodes": [
+      "eng",
+      "rar"
+    ]
+  },
+  {
+    "iso2": "CO",
+    "iso3": "COL",
+    "fips": "CO",
+    "capital": "Bogotá",
+    "currencies": [
+      "COP"
+    ],
+    "currencyNames": {
+      "COP": "Colombian peso"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/co.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "KM",
+    "iso3": "COM",
+    "fips": "CN",
+    "capital": "Moroni",
+    "currencies": [
+      "KMF"
+    ],
+    "currencyNames": {
+      "KMF": "Comorian franc"
+    },
+    "languages": [
+      "Arabic",
+      "French",
+      "Comorian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/km.svg",
+    "languageCodes": [
+      "ara",
+      "fra",
+      "zdj"
+    ]
+  },
+  {
+    "iso2": "CV",
+    "iso3": "CPV",
+    "fips": "CV",
+    "capital": "Praia",
+    "currencies": [
+      "CVE"
+    ],
+    "currencyNames": {
+      "CVE": "Cape Verdean escudo"
+    },
+    "languages": [
+      "Portuguese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cv.svg",
+    "languageCodes": [
+      "por"
+    ]
+  },
+  {
+    "iso2": "CR",
+    "iso3": "CRI",
+    "fips": "CS",
+    "capital": "San José",
+    "currencies": [
+      "CRC"
+    ],
+    "currencyNames": {
+      "CRC": "Costa Rican colón"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cr.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "CU",
+    "iso3": "CUB",
+    "fips": "CU",
+    "capital": "Havana",
+    "currencies": [
+      "CUP"
+    ],
+    "currencyNames": {
+      "CUP": "Cuban peso"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cu.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "CW",
+    "iso3": "CUW",
+    "fips": "UC",
+    "capital": "Willemstad",
+    "currencies": [
+      "XCG"
+    ],
+    "currencyNames": {
+      "XCG": "Caribbean guilder"
+    },
+    "languages": [
+      "English",
+      "Dutch",
+      "Papiamento"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cw.svg",
+    "languageCodes": [
+      "eng",
+      "nld",
+      "pap"
+    ]
+  },
+  {
+    "iso2": "CX",
+    "iso3": "CXR",
+    "fips": "KT",
+    "capital": "Flying Fish Cove",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyNames": {
+      "AUD": "Australian dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cx.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "KY",
+    "iso3": "CYM",
+    "fips": "CJ",
+    "capital": "George Town",
+    "currencies": [
+      "KYD"
+    ],
+    "currencyNames": {
+      "KYD": "Cayman Islands dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ky.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "CY",
+    "iso3": "CYP",
+    "fips": "CY",
+    "capital": "Nicosia",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cy.svg",
+    "languageCodes": [
+      "ell",
+      "tur"
+    ]
+  },
+  {
+    "iso2": "CZ",
+    "iso3": "CZE",
+    "fips": "EZ",
+    "capital": "Prague",
+    "currencies": [
+      "CZK"
+    ],
+    "currencyNames": {
+      "CZK": "Czech koruna"
+    },
+    "languages": [
+      "Czech",
+      "Slovak"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/cz.svg",
+    "languageCodes": [
+      "ces",
+      "slk"
+    ]
+  },
+  {
+    "iso2": "DE",
+    "iso3": "DEU",
+    "fips": "GM",
+    "capital": "Berlin",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "German"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/de.svg",
+    "languageCodes": [
+      "deu"
+    ]
+  },
+  {
+    "iso2": "DJ",
+    "iso3": "DJI",
+    "fips": "DJ",
+    "capital": "Djibouti",
+    "currencies": [
+      "DJF"
+    ],
+    "currencyNames": {
+      "DJF": "Djiboutian franc"
+    },
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/dj.svg",
+    "languageCodes": [
+      "ara",
+      "fra"
+    ]
+  },
+  {
+    "iso2": "DM",
+    "iso3": "DMA",
+    "fips": "DO",
+    "capital": "Roseau",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/dm.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "DK",
+    "iso3": "DNK",
+    "fips": "DA",
+    "capital": "Copenhagen",
+    "currencies": [
+      "DKK"
+    ],
+    "currencyNames": {
+      "DKK": "Danish krone"
+    },
+    "languages": [
+      "Danish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/dk.svg",
+    "languageCodes": [
+      "dan"
+    ]
+  },
+  {
+    "iso2": "DO",
+    "iso3": "DOM",
+    "fips": "DR",
+    "capital": "Santo Domingo",
+    "currencies": [
+      "DOP"
+    ],
+    "currencyNames": {
+      "DOP": "Dominican peso"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/do.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "DZ",
+    "iso3": "DZA",
+    "fips": "AG",
+    "capital": "Algiers",
+    "currencies": [
+      "DZD"
+    ],
+    "currencyNames": {
+      "DZD": "Algerian dinar"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/dz.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "EC",
+    "iso3": "ECU",
+    "fips": "EC",
+    "capital": "Quito",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ec.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "EG",
+    "iso3": "EGY",
+    "fips": "EG",
+    "capital": "Cairo",
+    "currencies": [
+      "EGP"
+    ],
+    "currencyNames": {
+      "EGP": "Egyptian pound"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/eg.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "ER",
+    "iso3": "ERI",
+    "fips": "ER",
+    "capital": "Asmara",
+    "currencies": [
+      "ERN"
+    ],
+    "currencyNames": {
+      "ERN": "Eritrean nakfa"
+    },
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/er.svg",
+    "languageCodes": [
+      "ara",
+      "eng",
+      "tir"
+    ]
+  },
+  {
+    "iso2": "EH",
+    "iso3": "ESH",
+    "fips": "WI",
+    "capital": "El Aaiún",
+    "currencies": [
+      "DZD",
+      "MAD",
+      "MRU"
+    ],
+    "currencyNames": {
+      "DZD": "Algerian dinar",
+      "MAD": "Moroccan dirham",
+      "MRU": "Mauritanian ouguiya"
+    },
+    "languages": [
+      "Berber",
+      "Hassaniya",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/eh.svg",
+    "languageCodes": [
+      "ber",
+      "mey",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "ES",
+    "iso3": "ESP",
+    "fips": "SP",
+    "capital": "Madrid",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/es.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "EE",
+    "iso3": "EST",
+    "fips": "EN",
+    "capital": "Tallinn",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Estonian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ee.svg",
+    "languageCodes": [
+      "est"
+    ]
+  },
+  {
+    "iso2": "ET",
+    "iso3": "ETH",
+    "fips": "ET",
+    "capital": "Addis Ababa",
+    "currencies": [
+      "ETB"
+    ],
+    "currencyNames": {
+      "ETB": "Ethiopian birr"
+    },
+    "languages": [
+      "Amharic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/et.svg",
+    "languageCodes": [
+      "amh"
+    ]
+  },
+  {
+    "iso2": "FI",
+    "iso3": "FIN",
+    "fips": "FI",
+    "capital": "Helsinki",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/fi.svg",
+    "languageCodes": [
+      "fin",
+      "swe"
+    ]
+  },
+  {
+    "iso2": "FJ",
+    "iso3": "FJI",
+    "fips": "FJ",
+    "capital": "Suva",
+    "currencies": [
+      "FJD"
+    ],
+    "currencyNames": {
+      "FJD": "Fijian dollar"
+    },
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/fj.svg",
+    "languageCodes": [
+      "eng",
+      "fij",
+      "hif"
+    ]
+  },
+  {
+    "iso2": "FK",
+    "iso3": "FLK",
+    "fips": "FK",
+    "capital": "Stanley",
+    "currencies": [
+      "FKP"
+    ],
+    "currencyNames": {
+      "FKP": "Falkland Islands pound"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/fk.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "FR",
+    "iso3": "FRA",
+    "fips": "FR",
+    "capital": "Paris",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/fr.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "FO",
+    "iso3": "FRO",
+    "fips": "FO",
+    "capital": "Tórshavn",
+    "currencies": [
+      "DKK",
+      "FOK"
+    ],
+    "currencyNames": {
+      "DKK": "Danish krone",
+      "FOK": "Faroese króna"
+    },
+    "languages": [
+      "Danish",
+      "Faroese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/fo.svg",
+    "languageCodes": [
+      "dan",
+      "fao"
+    ]
+  },
+  {
+    "iso2": "FM",
+    "iso3": "FSM",
+    "fips": "FM",
+    "capital": "Palikir",
+    "currencies": [],
+    "currencyNames": {},
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/fm.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "GA",
+    "iso3": "GAB",
+    "fips": "GB",
+    "capital": "Libreville",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyNames": {
+      "XAF": "Central African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ga.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "GB",
+    "iso3": "GBR",
+    "fips": "UK",
+    "capital": "London",
+    "currencies": [
+      "GBP"
+    ],
+    "currencyNames": {
+      "GBP": "British pound"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gb.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "GE",
+    "iso3": "GEO",
+    "fips": "GG",
+    "capital": "Tbilisi",
+    "currencies": [
+      "GEL"
+    ],
+    "currencyNames": {
+      "GEL": "lari"
+    },
+    "languages": [
+      "Georgian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ge.svg",
+    "languageCodes": [
+      "kat"
+    ]
+  },
+  {
+    "iso2": "GG",
+    "iso3": "GGY",
+    "fips": "GK",
+    "capital": "St. Peter Port",
+    "currencies": [
+      "GBP",
+      "GGP"
+    ],
+    "currencyNames": {
+      "GBP": "British pound",
+      "GGP": "Guernsey pound"
+    },
+    "languages": [
+      "English",
+      "French",
+      "Guernésiais"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gg.svg",
+    "languageCodes": [
+      "eng",
+      "fra",
+      "nfr"
+    ]
+  },
+  {
+    "iso2": "GH",
+    "iso3": "GHA",
+    "fips": "GH",
+    "capital": "Accra",
+    "currencies": [
+      "GHS"
+    ],
+    "currencyNames": {
+      "GHS": "Ghanaian cedi"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gh.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "GI",
+    "iso3": "GIB",
+    "fips": "GI",
+    "capital": "Gibraltar",
+    "currencies": [
+      "GIP"
+    ],
+    "currencyNames": {
+      "GIP": "Gibraltar pound"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gi.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "GN",
+    "iso3": "GIN",
+    "fips": "GV",
+    "capital": "Conakry",
+    "currencies": [
+      "GNF"
+    ],
+    "currencyNames": {
+      "GNF": "Guinean franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gn.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "GP",
+    "iso3": "GLP",
+    "fips": "GP",
+    "capital": "Basse-Terre",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gp.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "GM",
+    "iso3": "GMB",
+    "fips": "GA",
+    "capital": "Banjul",
+    "currencies": [
+      "GMD"
+    ],
+    "currencyNames": {
+      "GMD": "dalasi"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gm.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "GW",
+    "iso3": "GNB",
+    "fips": "PU",
+    "capital": "Bissau",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gw.svg",
+    "languageCodes": [
+      "por",
+      "pov"
+    ]
+  },
+  {
+    "iso2": "GQ",
+    "iso3": "GNQ",
+    "fips": "EK",
+    "capital": "Ciudad de la Paz",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyNames": {
+      "XAF": "Central African CFA franc"
+    },
+    "languages": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gq.svg",
+    "languageCodes": [
+      "fra",
+      "por",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "GR",
+    "iso3": "GRC",
+    "fips": "GR",
+    "capital": "Athens",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Greek"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gr.svg",
+    "languageCodes": [
+      "ell"
+    ]
+  },
+  {
+    "iso2": "GD",
+    "iso3": "GRD",
+    "fips": "GJ",
+    "capital": "St. George's",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gd.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "GL",
+    "iso3": "GRL",
+    "fips": "GL",
+    "capital": "Nuuk",
+    "currencies": [
+      "DKK"
+    ],
+    "currencyNames": {
+      "DKK": "krone"
+    },
+    "languages": [
+      "Greenlandic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gl.svg",
+    "languageCodes": [
+      "kal"
+    ]
+  },
+  {
+    "iso2": "GT",
+    "iso3": "GTM",
+    "fips": "GT",
+    "capital": "Guatemala City",
+    "currencies": [
+      "GTQ"
+    ],
+    "currencyNames": {
+      "GTQ": "Guatemalan quetzal"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gt.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "GF",
+    "iso3": "GUF",
+    "fips": "FG",
+    "capital": "Cayenne",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gf.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "GU",
+    "iso3": "GUM",
+    "fips": "GQ",
+    "capital": "Hagåtña",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "Chamorro",
+      "English",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gu.svg",
+    "languageCodes": [
+      "cha",
+      "eng",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "GY",
+    "iso3": "GUY",
+    "fips": "GY",
+    "capital": "Georgetown",
+    "currencies": [
+      "GYD"
+    ],
+    "currencyNames": {
+      "GYD": "Guyanese dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gy.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "HK",
+    "iso3": "HKG",
+    "fips": "HK",
+    "capital": "City of Victoria",
+    "currencies": [
+      "HKD"
+    ],
+    "currencyNames": {
+      "HKD": "Hong Kong dollar"
+    },
+    "languages": [
+      "English",
+      "Chinese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/hk.svg",
+    "languageCodes": [
+      "eng",
+      "zho"
+    ]
+  },
+  {
+    "iso2": "HM",
+    "iso3": "HMD",
+    "fips": "HM",
+    "capital": null,
+    "currencies": [],
+    "currencyNames": {},
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/hm.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "HN",
+    "iso3": "HND",
+    "fips": "HO",
+    "capital": "Tegucigalpa",
+    "currencies": [
+      "HNL"
+    ],
+    "currencyNames": {
+      "HNL": "Honduran lempira"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/hn.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "HR",
+    "iso3": "HRV",
+    "fips": "HR",
+    "capital": "Zagreb",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Croatian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/hr.svg",
+    "languageCodes": [
+      "hrv"
+    ]
+  },
+  {
+    "iso2": "HT",
+    "iso3": "HTI",
+    "fips": "HA",
+    "capital": "Port-au-Prince",
+    "currencies": [
+      "HTG"
+    ],
+    "currencyNames": {
+      "HTG": "Haitian gourde"
+    },
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ht.svg",
+    "languageCodes": [
+      "fra",
+      "hat"
+    ]
+  },
+  {
+    "iso2": "HU",
+    "iso3": "HUN",
+    "fips": "HU",
+    "capital": "Budapest",
+    "currencies": [
+      "HUF"
+    ],
+    "currencyNames": {
+      "HUF": "Hungarian forint"
+    },
+    "languages": [
+      "Hungarian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/hu.svg",
+    "languageCodes": [
+      "hun"
+    ]
+  },
+  {
+    "iso2": "ID",
+    "iso3": "IDN",
+    "fips": "ID",
+    "capital": "Jakarta",
+    "currencies": [
+      "IDR"
+    ],
+    "currencyNames": {
+      "IDR": "Indonesian rupiah"
+    },
+    "languages": [
+      "Indonesian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/id.svg",
+    "languageCodes": [
+      "ind"
+    ]
+  },
+  {
+    "iso2": "IM",
+    "iso3": "IMN",
+    "fips": "IM",
+    "capital": "Douglas",
+    "currencies": [
+      "GBP",
+      "IMP"
+    ],
+    "currencyNames": {
+      "GBP": "British pound",
+      "IMP": "Manx pound"
+    },
+    "languages": [
+      "English",
+      "Manx"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/im.svg",
+    "languageCodes": [
+      "eng",
+      "glv"
+    ]
+  },
+  {
+    "iso2": "IN",
+    "iso3": "IND",
+    "fips": "IN",
+    "capital": "New Delhi",
+    "currencies": [
+      "INR"
+    ],
+    "currencyNames": {
+      "INR": "Indian rupee"
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/in.svg",
+    "languageCodes": [
+      "eng",
+      "hin",
+      "tam"
+    ]
+  },
+  {
+    "iso2": "IO",
+    "iso3": "IOT",
+    "fips": "IO",
+    "capital": "Diego Garcia",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/io.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "IE",
+    "iso3": "IRL",
+    "fips": "EI",
+    "capital": "Dublin",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ie.svg",
+    "languageCodes": [
+      "eng",
+      "gle"
+    ]
+  },
+  {
+    "iso2": "IR",
+    "iso3": "IRN",
+    "fips": "IR",
+    "capital": "Tehran",
+    "currencies": [
+      "IRR"
+    ],
+    "currencyNames": {
+      "IRR": "Iranian rial"
+    },
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ir.svg",
+    "languageCodes": [
+      "fas"
+    ]
+  },
+  {
+    "iso2": "IQ",
+    "iso3": "IRQ",
+    "fips": "IZ",
+    "capital": "Baghdad",
+    "currencies": [
+      "IQD"
+    ],
+    "currencyNames": {
+      "IQD": "Iraqi dinar"
+    },
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/iq.svg",
+    "languageCodes": [
+      "ara",
+      "arc",
+      "ckb"
+    ]
+  },
+  {
+    "iso2": "IS",
+    "iso3": "ISL",
+    "fips": "IC",
+    "capital": "Reykjavik",
+    "currencies": [
+      "ISK"
+    ],
+    "currencyNames": {
+      "ISK": "Icelandic króna"
+    },
+    "languages": [
+      "Icelandic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/is.svg",
+    "languageCodes": [
+      "isl"
+    ]
+  },
+  {
+    "iso2": "IL",
+    "iso3": "ISR",
+    "fips": "IS",
+    "capital": "Jerusalem",
+    "currencies": [
+      "ILS"
+    ],
+    "currencyNames": {
+      "ILS": "Israeli new shekel"
+    },
+    "languages": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/il.svg",
+    "languageCodes": [
+      "ara",
+      "heb"
+    ]
+  },
+  {
+    "iso2": "IT",
+    "iso3": "ITA",
+    "fips": "IT",
+    "capital": "Rome",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Italian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/it.svg",
+    "languageCodes": [
+      "ita"
+    ]
+  },
+  {
+    "iso2": "JM",
+    "iso3": "JAM",
+    "fips": "JM",
+    "capital": "Kingston",
+    "currencies": [
+      "JMD"
+    ],
+    "currencyNames": {
+      "JMD": "Jamaican dollar"
+    },
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/jm.svg",
+    "languageCodes": [
+      "eng",
+      "jam"
+    ]
+  },
+  {
+    "iso2": "JE",
+    "iso3": "JEY",
+    "fips": "JE",
+    "capital": "Saint Helier",
+    "currencies": [
+      "GBP",
+      "JEP"
+    ],
+    "currencyNames": {
+      "GBP": "British pound",
+      "JEP": "Jersey pound"
+    },
+    "languages": [
+      "English",
+      "French",
+      "Jèrriais"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/je.svg",
+    "languageCodes": [
+      "eng",
+      "fra",
+      "nrf"
+    ]
+  },
+  {
+    "iso2": "JO",
+    "iso3": "JOR",
+    "fips": "JO",
+    "capital": "Amman",
+    "currencies": [
+      "JOD"
+    ],
+    "currencyNames": {
+      "JOD": "Jordanian dinar"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/jo.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "JP",
+    "iso3": "JPN",
+    "fips": "JA",
+    "capital": "Tokyo",
+    "currencies": [
+      "JPY"
+    ],
+    "currencyNames": {
+      "JPY": "Japanese yen"
+    },
+    "languages": [
+      "Japanese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/jp.svg",
+    "languageCodes": [
+      "jpn"
+    ]
+  },
+  {
+    "iso2": "KZ",
+    "iso3": "KAZ",
+    "fips": "KZ",
+    "capital": "Astana",
+    "currencies": [
+      "KZT"
+    ],
+    "currencyNames": {
+      "KZT": "Kazakhstani tenge"
+    },
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/kz.svg",
+    "languageCodes": [
+      "kaz",
+      "rus"
+    ]
+  },
+  {
+    "iso2": "KE",
+    "iso3": "KEN",
+    "fips": "KE",
+    "capital": "Nairobi",
+    "currencies": [
+      "KES"
+    ],
+    "currencyNames": {
+      "KES": "Kenyan shilling"
+    },
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ke.svg",
+    "languageCodes": [
+      "eng",
+      "swa"
+    ]
+  },
+  {
+    "iso2": "KG",
+    "iso3": "KGZ",
+    "fips": "KG",
+    "capital": "Bishkek",
+    "currencies": [
+      "KGS"
+    ],
+    "currencyNames": {
+      "KGS": "Kyrgyzstani som"
+    },
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/kg.svg",
+    "languageCodes": [
+      "kir",
+      "rus"
+    ]
+  },
+  {
+    "iso2": "KH",
+    "iso3": "KHM",
+    "fips": "CB",
+    "capital": "Phnom Penh",
+    "currencies": [
+      "KHR",
+      "USD"
+    ],
+    "currencyNames": {
+      "KHR": "Cambodian riel",
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "Khmer"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/kh.svg",
+    "languageCodes": [
+      "khm"
+    ]
+  },
+  {
+    "iso2": "KI",
+    "iso3": "KIR",
+    "fips": "KR",
+    "capital": "South Tarawa",
+    "currencies": [
+      "AUD",
+      "KID"
+    ],
+    "currencyNames": {
+      "AUD": "Australian dollar",
+      "KID": "Kiribati dollar"
+    },
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ki.svg",
+    "languageCodes": [
+      "eng",
+      "gil"
+    ]
+  },
+  {
+    "iso2": "KN",
+    "iso3": "KNA",
+    "fips": "SC",
+    "capital": "Basseterre",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/kn.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "KR",
+    "iso3": "KOR",
+    "fips": "KS",
+    "capital": "Seoul",
+    "currencies": [
+      "KRW"
+    ],
+    "currencyNames": {
+      "KRW": "South Korean won"
+    },
+    "languages": [
+      "Korean"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/kr.svg",
+    "languageCodes": [
+      "kor"
+    ]
+  },
+  {
+    "iso2": "XK",
+    "iso3": "UNK",
+    "fips": "KV",
+    "capital": "Pristina",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/xk.svg",
+    "languageCodes": [
+      "sqi",
+      "srp"
+    ]
+  },
+  {
+    "iso2": "KW",
+    "iso3": "KWT",
+    "fips": "KU",
+    "capital": "Kuwait City",
+    "currencies": [
+      "KWD"
+    ],
+    "currencyNames": {
+      "KWD": "Kuwaiti dinar"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/kw.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "LA",
+    "iso3": "LAO",
+    "fips": "LA",
+    "capital": "Vientiane",
+    "currencies": [
+      "LAK"
+    ],
+    "currencyNames": {
+      "LAK": "Lao kip"
+    },
+    "languages": [
+      "Lao"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/la.svg",
+    "languageCodes": [
+      "lao"
+    ]
+  },
+  {
+    "iso2": "LB",
+    "iso3": "LBN",
+    "fips": "LE",
+    "capital": "Beirut",
+    "currencies": [
+      "LBP"
+    ],
+    "currencyNames": {
+      "LBP": "Lebanese pound"
+    },
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/lb.svg",
+    "languageCodes": [
+      "ara",
+      "fra"
+    ]
+  },
+  {
+    "iso2": "LR",
+    "iso3": "LBR",
+    "fips": "LI",
+    "capital": "Monrovia",
+    "currencies": [
+      "LRD"
+    ],
+    "currencyNames": {
+      "LRD": "Liberian dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/lr.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "LY",
+    "iso3": "LBY",
+    "fips": "LY",
+    "capital": "Tripoli",
+    "currencies": [
+      "LYD"
+    ],
+    "currencyNames": {
+      "LYD": "Libyan dinar"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ly.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "LC",
+    "iso3": "LCA",
+    "fips": "ST",
+    "capital": "Castries",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/lc.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "LI",
+    "iso3": "LIE",
+    "fips": "LS",
+    "capital": "Vaduz",
+    "currencies": [
+      "CHF"
+    ],
+    "currencyNames": {
+      "CHF": "Swiss franc"
+    },
+    "languages": [
+      "German"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/li.svg",
+    "languageCodes": [
+      "deu"
+    ]
+  },
+  {
+    "iso2": "LK",
+    "iso3": "LKA",
+    "fips": "CE",
+    "capital": "Colombo",
+    "currencies": [
+      "LKR"
+    ],
+    "currencyNames": {
+      "LKR": "Sri Lankan rupee"
+    },
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/lk.svg",
+    "languageCodes": [
+      "sin",
+      "tam"
+    ]
+  },
+  {
+    "iso2": "LS",
+    "iso3": "LSO",
+    "fips": "LT",
+    "capital": "Maseru",
+    "currencies": [
+      "LSL",
+      "ZAR"
+    ],
+    "currencyNames": {
+      "LSL": "Lesotho loti",
+      "ZAR": "South African rand"
+    },
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ls.svg",
+    "languageCodes": [
+      "eng",
+      "sot"
+    ]
+  },
+  {
+    "iso2": "LT",
+    "iso3": "LTU",
+    "fips": "LH",
+    "capital": "Vilnius",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Lithuanian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/lt.svg",
+    "languageCodes": [
+      "lit"
+    ]
+  },
+  {
+    "iso2": "LU",
+    "iso3": "LUX",
+    "fips": "LU",
+    "capital": "Luxembourg",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/lu.svg",
+    "languageCodes": [
+      "deu",
+      "fra",
+      "ltz"
+    ]
+  },
+  {
+    "iso2": "LV",
+    "iso3": "LVA",
+    "fips": "LG",
+    "capital": "Riga",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Latvian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/lv.svg",
+    "languageCodes": [
+      "lav"
+    ]
+  },
+  {
+    "iso2": "MO",
+    "iso3": "MAC",
+    "fips": "MC",
+    "capital": null,
+    "currencies": [
+      "MOP"
+    ],
+    "currencyNames": {
+      "MOP": "Macanese pataca"
+    },
+    "languages": [
+      "Portuguese",
+      "Chinese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mo.svg",
+    "languageCodes": [
+      "por",
+      "zho"
+    ]
+  },
+  {
+    "iso2": "MF",
+    "iso3": "MAF",
+    "fips": "RN",
+    "capital": "Marigot",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mf.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "MA",
+    "iso3": "MAR",
+    "fips": "MO",
+    "capital": "Rabat",
+    "currencies": [
+      "MAD"
+    ],
+    "currencyNames": {
+      "MAD": "Moroccan dirham"
+    },
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ma.svg",
+    "languageCodes": [
+      "ara",
+      "ber"
+    ]
+  },
+  {
+    "iso2": "MC",
+    "iso3": "MCO",
+    "fips": "MN",
+    "capital": "Monaco",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mc.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "MD",
+    "iso3": "MDA",
+    "fips": "MD",
+    "capital": "Chișinău",
+    "currencies": [
+      "MDL"
+    ],
+    "currencyNames": {
+      "MDL": "Moldovan leu"
+    },
+    "languages": [
+      "Moldavian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/md.svg",
+    "languageCodes": [
+      "ron"
+    ]
+  },
+  {
+    "iso2": "MG",
+    "iso3": "MDG",
+    "fips": "MA",
+    "capital": "Antananarivo",
+    "currencies": [
+      "MGA"
+    ],
+    "currencyNames": {
+      "MGA": "Malagasy ariary"
+    },
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mg.svg",
+    "languageCodes": [
+      "fra",
+      "mlg"
+    ]
+  },
+  {
+    "iso2": "MV",
+    "iso3": "MDV",
+    "fips": "MV",
+    "capital": "Malé",
+    "currencies": [
+      "MVR"
+    ],
+    "currencyNames": {
+      "MVR": "Maldivian rufiyaa"
+    },
+    "languages": [
+      "Maldivian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mv.svg",
+    "languageCodes": [
+      "div"
+    ]
+  },
+  {
+    "iso2": "MX",
+    "iso3": "MEX",
+    "fips": "MX",
+    "capital": "Mexico City",
+    "currencies": [
+      "MXN"
+    ],
+    "currencyNames": {
+      "MXN": "Mexican peso"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mx.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "MH",
+    "iso3": "MHL",
+    "fips": "RM",
+    "capital": "Majuro",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English",
+      "Marshallese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mh.svg",
+    "languageCodes": [
+      "eng",
+      "mah"
+    ]
+  },
+  {
+    "iso2": "MK",
+    "iso3": "MKD",
+    "fips": "MK",
+    "capital": "Skopje",
+    "currencies": [
+      "MKD"
+    ],
+    "currencyNames": {
+      "MKD": "denar"
+    },
+    "languages": [
+      "Macedonian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mk.svg",
+    "languageCodes": [
+      "mkd"
+    ]
+  },
+  {
+    "iso2": "ML",
+    "iso3": "MLI",
+    "fips": "ML",
+    "capital": "Bamako",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ml.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "MT",
+    "iso3": "MLT",
+    "fips": "MT",
+    "capital": "Valletta",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mt.svg",
+    "languageCodes": [
+      "eng",
+      "mlt"
+    ]
+  },
+  {
+    "iso2": "MM",
+    "iso3": "MMR",
+    "fips": "BM",
+    "capital": "Naypyidaw",
+    "currencies": [
+      "MMK"
+    ],
+    "currencyNames": {
+      "MMK": "Burmese kyat"
+    },
+    "languages": [
+      "Burmese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mm.svg",
+    "languageCodes": [
+      "mya"
+    ]
+  },
+  {
+    "iso2": "ME",
+    "iso3": "MNE",
+    "fips": "MJ",
+    "capital": "Podgorica",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Montenegrin"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/me.svg",
+    "languageCodes": [
+      "cnr"
+    ]
+  },
+  {
+    "iso2": "MN",
+    "iso3": "MNG",
+    "fips": "MG",
+    "capital": "Ulan Bator",
+    "currencies": [
+      "MNT"
+    ],
+    "currencyNames": {
+      "MNT": "Mongolian tögrög"
+    },
+    "languages": [
+      "Mongolian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mn.svg",
+    "languageCodes": [
+      "mon"
+    ]
+  },
+  {
+    "iso2": "MP",
+    "iso3": "MNP",
+    "fips": "CQ",
+    "capital": "Saipan",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "Carolinian",
+      "Chamorro",
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mp.svg",
+    "languageCodes": [
+      "cal",
+      "cha",
+      "eng"
+    ]
+  },
+  {
+    "iso2": "MZ",
+    "iso3": "MOZ",
+    "fips": "MZ",
+    "capital": "Maputo",
+    "currencies": [
+      "MZN"
+    ],
+    "currencyNames": {
+      "MZN": "Mozambican metical"
+    },
+    "languages": [
+      "Portuguese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mz.svg",
+    "languageCodes": [
+      "por"
+    ]
+  },
+  {
+    "iso2": "MR",
+    "iso3": "MRT",
+    "fips": "MR",
+    "capital": "Nouakchott",
+    "currencies": [
+      "MRU"
+    ],
+    "currencyNames": {
+      "MRU": "Mauritanian ouguiya"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mr.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "MS",
+    "iso3": "MSR",
+    "fips": "MH",
+    "capital": "Plymouth",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ms.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "MQ",
+    "iso3": "MTQ",
+    "fips": "MB",
+    "capital": "Fort-de-France",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mq.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "MU",
+    "iso3": "MUS",
+    "fips": "MP",
+    "capital": "Port Louis",
+    "currencies": [
+      "MUR"
+    ],
+    "currencyNames": {
+      "MUR": "Mauritian rupee"
+    },
+    "languages": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mu.svg",
+    "languageCodes": [
+      "eng",
+      "fra",
+      "mfe"
+    ]
+  },
+  {
+    "iso2": "MW",
+    "iso3": "MWI",
+    "fips": "MI",
+    "capital": "Lilongwe",
+    "currencies": [
+      "MWK"
+    ],
+    "currencyNames": {
+      "MWK": "Malawian kwacha"
+    },
+    "languages": [
+      "English",
+      "Chewa"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/mw.svg",
+    "languageCodes": [
+      "eng",
+      "nya"
+    ]
+  },
+  {
+    "iso2": "MY",
+    "iso3": "MYS",
+    "fips": "MY",
+    "capital": "Kuala Lumpur",
+    "currencies": [
+      "MYR"
+    ],
+    "currencyNames": {
+      "MYR": "Malaysian ringgit"
+    },
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/my.svg",
+    "languageCodes": [
+      "eng",
+      "msa"
+    ]
+  },
+  {
+    "iso2": "YT",
+    "iso3": "MYT",
+    "fips": "MF",
+    "capital": "Mamoudzou",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/yt.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "NA",
+    "iso3": "NAM",
+    "fips": "WA",
+    "capital": "Windhoek",
+    "currencies": [
+      "NAD",
+      "ZAR"
+    ],
+    "currencyNames": {
+      "NAD": "Namibian dollar",
+      "ZAR": "South African rand"
+    },
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/na.svg",
+    "languageCodes": [
+      "afr",
+      "deu",
+      "eng",
+      "her",
+      "hgm",
+      "kwn",
+      "loz",
+      "ndo",
+      "tsn"
+    ]
+  },
+  {
+    "iso2": "NC",
+    "iso3": "NCL",
+    "fips": "NC",
+    "capital": "Nouméa",
+    "currencies": [
+      "XPF"
+    ],
+    "currencyNames": {
+      "XPF": "CFP franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/nc.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "NE",
+    "iso3": "NER",
+    "fips": "NG",
+    "capital": "Niamey",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ne.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "NF",
+    "iso3": "NFK",
+    "fips": "NF",
+    "capital": "Kingston",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyNames": {
+      "AUD": "Australian dollar"
+    },
+    "languages": [
+      "English",
+      "Norfuk"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/nf.svg",
+    "languageCodes": [
+      "eng",
+      "pih"
+    ]
+  },
+  {
+    "iso2": "NG",
+    "iso3": "NGA",
+    "fips": "NI",
+    "capital": "Abuja",
+    "currencies": [
+      "NGN"
+    ],
+    "currencyNames": {
+      "NGN": "Nigerian naira"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ng.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "NI",
+    "iso3": "NIC",
+    "fips": "NU",
+    "capital": "Managua",
+    "currencies": [
+      "NIO"
+    ],
+    "currencyNames": {
+      "NIO": "Nicaraguan córdoba"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ni.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "NU",
+    "iso3": "NIU",
+    "fips": "NE",
+    "capital": "Alofi",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyNames": {
+      "NZD": "New Zealand dollar"
+    },
+    "languages": [
+      "English",
+      "Niuean"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/nu.svg",
+    "languageCodes": [
+      "eng",
+      "niu"
+    ]
+  },
+  {
+    "iso2": "NL",
+    "iso3": "NLD",
+    "fips": "NL",
+    "capital": "Amsterdam",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Dutch"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/nl.svg",
+    "languageCodes": [
+      "nld"
+    ]
+  },
+  {
+    "iso2": "NO",
+    "iso3": "NOR",
+    "fips": "NO",
+    "capital": "Oslo",
+    "currencies": [
+      "NOK"
+    ],
+    "currencyNames": {
+      "NOK": "Norwegian krone"
+    },
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/no.svg",
+    "languageCodes": [
+      "nno",
+      "nob",
+      "smi"
+    ]
+  },
+  {
+    "iso2": "NP",
+    "iso3": "NPL",
+    "fips": "NP",
+    "capital": "Kathmandu",
+    "currencies": [
+      "NPR"
+    ],
+    "currencyNames": {
+      "NPR": "Nepalese rupee"
+    },
+    "languages": [
+      "Nepali"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/np.svg",
+    "languageCodes": [
+      "nep"
+    ]
+  },
+  {
+    "iso2": "NR",
+    "iso3": "NRU",
+    "fips": "NR",
+    "capital": "Yaren",
+    "currencies": [
+      "AUD"
+    ],
+    "currencyNames": {
+      "AUD": "Australian dollar"
+    },
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/nr.svg",
+    "languageCodes": [
+      "eng",
+      "nau"
+    ]
+  },
+  {
+    "iso2": "NZ",
+    "iso3": "NZL",
+    "fips": "NZ",
+    "capital": "Wellington",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyNames": {
+      "NZD": "New Zealand dollar"
+    },
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/nz.svg",
+    "languageCodes": [
+      "eng",
+      "mri",
+      "nzs"
+    ]
+  },
+  {
+    "iso2": "OM",
+    "iso3": "OMN",
+    "fips": "MU",
+    "capital": "Muscat",
+    "currencies": [
+      "OMR"
+    ],
+    "currencyNames": {
+      "OMR": "Omani rial"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/om.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "PK",
+    "iso3": "PAK",
+    "fips": "PK",
+    "capital": "Islamabad",
+    "currencies": [
+      "PKR"
+    ],
+    "currencyNames": {
+      "PKR": "Pakistani rupee"
+    },
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pk.svg",
+    "languageCodes": [
+      "eng",
+      "urd"
+    ]
+  },
+  {
+    "iso2": "PA",
+    "iso3": "PAN",
+    "fips": "PM",
+    "capital": "Panama City",
+    "currencies": [
+      "PAB",
+      "USD"
+    ],
+    "currencyNames": {
+      "PAB": "Panamanian balboa",
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pa.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "PN",
+    "iso3": "PCN",
+    "fips": "PC",
+    "capital": "Adamstown",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyNames": {
+      "NZD": "New Zealand dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pn.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "PE",
+    "iso3": "PER",
+    "fips": "PE",
+    "capital": "Lima",
+    "currencies": [
+      "PEN"
+    ],
+    "currencyNames": {
+      "PEN": "Peruvian sol"
+    },
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pe.svg",
+    "languageCodes": [
+      "aym",
+      "que",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "PH",
+    "iso3": "PHL",
+    "fips": "RP",
+    "capital": "Manila",
+    "currencies": [
+      "PHP"
+    ],
+    "currencyNames": {
+      "PHP": "Philippine peso"
+    },
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ph.svg",
+    "languageCodes": [
+      "eng",
+      "fil"
+    ]
+  },
+  {
+    "iso2": "PW",
+    "iso3": "PLW",
+    "fips": "PS",
+    "capital": "Ngerulmud",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pw.svg",
+    "languageCodes": [
+      "eng",
+      "pau"
+    ]
+  },
+  {
+    "iso2": "PG",
+    "iso3": "PNG",
+    "fips": "PP",
+    "capital": "Port Moresby",
+    "currencies": [
+      "PGK"
+    ],
+    "currencyNames": {
+      "PGK": "Papua New Guinean kina"
+    },
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pg.svg",
+    "languageCodes": [
+      "eng",
+      "hmo",
+      "tpi"
+    ]
+  },
+  {
+    "iso2": "PL",
+    "iso3": "POL",
+    "fips": "PL",
+    "capital": "Warsaw",
+    "currencies": [
+      "PLN"
+    ],
+    "currencyNames": {
+      "PLN": "Polish złoty"
+    },
+    "languages": [
+      "Polish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pl.svg",
+    "languageCodes": [
+      "pol"
+    ]
+  },
+  {
+    "iso2": "PR",
+    "iso3": "PRI",
+    "fips": "RQ",
+    "capital": "San Juan",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pr.svg",
+    "languageCodes": [
+      "eng",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "KP",
+    "iso3": "PRK",
+    "fips": "KN",
+    "capital": "Pyongyang",
+    "currencies": [
+      "KPW"
+    ],
+    "currencyNames": {
+      "KPW": "North Korean won"
+    },
+    "languages": [
+      "Korean"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/kp.svg",
+    "languageCodes": [
+      "kor"
+    ]
+  },
+  {
+    "iso2": "PT",
+    "iso3": "PRT",
+    "fips": "PO",
+    "capital": "Lisbon",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Portuguese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pt.svg",
+    "languageCodes": [
+      "por"
+    ]
+  },
+  {
+    "iso2": "PY",
+    "iso3": "PRY",
+    "fips": "PA",
+    "capital": "Asunción",
+    "currencies": [
+      "PYG"
+    ],
+    "currencyNames": {
+      "PYG": "Paraguayan guaraní"
+    },
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/py.svg",
+    "languageCodes": [
+      "grn",
+      "spa"
+    ]
+  },
+  {
+    "iso2": "PS",
+    "iso3": "PSE",
+    "fips": "WE",
+    "capital": "Ramallah",
+    "currencies": [
+      "EGP",
+      "ILS",
+      "JOD"
+    ],
+    "currencyNames": {
+      "EGP": "Egyptian pound",
+      "ILS": "Israeli new shekel",
+      "JOD": "Jordanian dinar"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ps.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "PF",
+    "iso3": "PYF",
+    "fips": "FP",
+    "capital": "Papeetē",
+    "currencies": [
+      "XPF"
+    ],
+    "currencyNames": {
+      "XPF": "CFP franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pf.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "QA",
+    "iso3": "QAT",
+    "fips": "QA",
+    "capital": "Doha",
+    "currencies": [
+      "QAR"
+    ],
+    "currencyNames": {
+      "QAR": "Qatari riyal"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/qa.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "RE",
+    "iso3": "REU",
+    "fips": "RE",
+    "capital": "Saint-Denis",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/re.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "RO",
+    "iso3": "ROU",
+    "fips": "RO",
+    "capital": "Bucharest",
+    "currencies": [
+      "RON"
+    ],
+    "currencyNames": {
+      "RON": "Romanian leu"
+    },
+    "languages": [
+      "Romanian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ro.svg",
+    "languageCodes": [
+      "ron"
+    ]
+  },
+  {
+    "iso2": "RU",
+    "iso3": "RUS",
+    "fips": "RS",
+    "capital": "Moscow",
+    "currencies": [
+      "RUB"
+    ],
+    "currencyNames": {
+      "RUB": "Russian ruble"
+    },
+    "languages": [
+      "Russian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ru.svg",
+    "languageCodes": [
+      "rus"
+    ]
+  },
+  {
+    "iso2": "RW",
+    "iso3": "RWA",
+    "fips": "RW",
+    "capital": "Kigali",
+    "currencies": [
+      "RWF"
+    ],
+    "currencyNames": {
+      "RWF": "Rwandan franc"
+    },
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/rw.svg",
+    "languageCodes": [
+      "eng",
+      "fra",
+      "kin"
+    ]
+  },
+  {
+    "iso2": "SA",
+    "iso3": "SAU",
+    "fips": "SA",
+    "capital": "Riyadh",
+    "currencies": [
+      "SAR"
+    ],
+    "currencyNames": {
+      "SAR": "Saudi riyal"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sa.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "SD",
+    "iso3": "SDN",
+    "fips": "SU",
+    "capital": "Khartoum",
+    "currencies": [
+      "SDG"
+    ],
+    "currencyNames": {
+      "SDG": "Sudanese pound"
+    },
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sd.svg",
+    "languageCodes": [
+      "ara",
+      "eng"
+    ]
+  },
+  {
+    "iso2": "SN",
+    "iso3": "SEN",
+    "fips": "SG",
+    "capital": "Dakar",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sn.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "SG",
+    "iso3": "SGP",
+    "fips": "SN",
+    "capital": "Singapore",
+    "currencies": [
+      "SGD"
+    ],
+    "currencyNames": {
+      "SGD": "Singapore dollar"
+    },
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sg.svg",
+    "languageCodes": [
+      "eng",
+      "msa",
+      "tam",
+      "zho"
+    ]
+  },
+  {
+    "iso2": "GS",
+    "iso3": "SGS",
+    "fips": "SX",
+    "capital": "King Edward Point",
+    "currencies": [
+      "SHP"
+    ],
+    "currencyNames": {
+      "SHP": "Saint Helena pound"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/gs.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "SJ",
+    "iso3": "SJM",
+    "fips": "SV",
+    "capital": "Longyearbyen",
+    "currencies": [
+      "NOK"
+    ],
+    "currencyNames": {
+      "NOK": "krone"
+    },
+    "languages": [
+      "Norwegian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sj.svg",
+    "languageCodes": [
+      "nor"
+    ]
+  },
+  {
+    "iso2": "SB",
+    "iso3": "SLB",
+    "fips": "BP",
+    "capital": "Honiara",
+    "currencies": [
+      "SBD"
+    ],
+    "currencyNames": {
+      "SBD": "Solomon Islands dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sb.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "SL",
+    "iso3": "SLE",
+    "fips": "SL",
+    "capital": "Freetown",
+    "currencies": [
+      "SLE"
+    ],
+    "currencyNames": {
+      "SLE": "Sierra Leonean leone"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sl.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "SV",
+    "iso3": "SLV",
+    "fips": "ES",
+    "capital": "San Salvador",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sv.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "SM",
+    "iso3": "SMR",
+    "fips": "SM",
+    "capital": "City of San Marino",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Italian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sm.svg",
+    "languageCodes": [
+      "ita"
+    ]
+  },
+  {
+    "iso2": "SO",
+    "iso3": "SOM",
+    "fips": "SO",
+    "capital": "Mogadishu",
+    "currencies": [
+      "SOS"
+    ],
+    "currencyNames": {
+      "SOS": "Somali shilling"
+    },
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/so.svg",
+    "languageCodes": [
+      "ara",
+      "som"
+    ]
+  },
+  {
+    "iso2": "PM",
+    "iso3": "SPM",
+    "fips": "SB",
+    "capital": "Saint-Pierre",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/pm.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "RS",
+    "iso3": "SRB",
+    "fips": "RI",
+    "capital": "Belgrade",
+    "currencies": [
+      "RSD"
+    ],
+    "currencyNames": {
+      "RSD": "Serbian dinar"
+    },
+    "languages": [
+      "Serbian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/rs.svg",
+    "languageCodes": [
+      "srp"
+    ]
+  },
+  {
+    "iso2": "SS",
+    "iso3": "SSD",
+    "fips": "OD",
+    "capital": "Juba",
+    "currencies": [
+      "SSP"
+    ],
+    "currencyNames": {
+      "SSP": "South Sudanese pound"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ss.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "ST",
+    "iso3": "STP",
+    "fips": "TP",
+    "capital": "São Tomé",
+    "currencies": [
+      "STN"
+    ],
+    "currencyNames": {
+      "STN": "São Tomé and Príncipe dobra"
+    },
+    "languages": [
+      "Portuguese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/st.svg",
+    "languageCodes": [
+      "por"
+    ]
+  },
+  {
+    "iso2": "SR",
+    "iso3": "SUR",
+    "fips": "NS",
+    "capital": "Paramaribo",
+    "currencies": [
+      "SRD"
+    ],
+    "currencyNames": {
+      "SRD": "Surinamese dollar"
+    },
+    "languages": [
+      "Dutch"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sr.svg",
+    "languageCodes": [
+      "nld"
+    ]
+  },
+  {
+    "iso2": "SK",
+    "iso3": "SVK",
+    "fips": "LO",
+    "capital": "Bratislava",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Slovak"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sk.svg",
+    "languageCodes": [
+      "slk"
+    ]
+  },
+  {
+    "iso2": "SI",
+    "iso3": "SVN",
+    "fips": "SI",
+    "capital": "Ljubljana",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Slovene"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/si.svg",
+    "languageCodes": [
+      "slv"
+    ]
+  },
+  {
+    "iso2": "SE",
+    "iso3": "SWE",
+    "fips": "SW",
+    "capital": "Stockholm",
+    "currencies": [
+      "SEK"
+    ],
+    "currencyNames": {
+      "SEK": "Swedish krona"
+    },
+    "languages": [
+      "Swedish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/se.svg",
+    "languageCodes": [
+      "swe"
+    ]
+  },
+  {
+    "iso2": "SZ",
+    "iso3": "SWZ",
+    "fips": "WZ",
+    "capital": "Lobamba",
+    "currencies": [
+      "SZL",
+      "ZAR"
+    ],
+    "currencyNames": {
+      "SZL": "Swazi lilangeni",
+      "ZAR": "South African rand"
+    },
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sz.svg",
+    "languageCodes": [
+      "eng",
+      "ssw"
+    ]
+  },
+  {
+    "iso2": "SX",
+    "iso3": "SXM",
+    "fips": "NN",
+    "capital": "Philipsburg",
+    "currencies": [
+      "XCG"
+    ],
+    "currencyNames": {
+      "XCG": "Caribbean guilder"
+    },
+    "languages": [
+      "English",
+      "French",
+      "Dutch"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sx.svg",
+    "languageCodes": [
+      "eng",
+      "fra",
+      "nld"
+    ]
+  },
+  {
+    "iso2": "SC",
+    "iso3": "SYC",
+    "fips": "SE",
+    "capital": "Victoria",
+    "currencies": [
+      "SCR"
+    ],
+    "currencyNames": {
+      "SCR": "Seychellois rupee"
+    },
+    "languages": [
+      "Seychellois Creole",
+      "English",
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sc.svg",
+    "languageCodes": [
+      "crs",
+      "eng",
+      "fra"
+    ]
+  },
+  {
+    "iso2": "SY",
+    "iso3": "SYR",
+    "fips": "SY",
+    "capital": "Damascus",
+    "currencies": [
+      "SYP"
+    ],
+    "currencyNames": {
+      "SYP": "Syrian pound"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/sy.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "TC",
+    "iso3": "TCA",
+    "fips": "TK",
+    "capital": "Cockburn Town",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tc.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "TD",
+    "iso3": "TCD",
+    "fips": "CD",
+    "capital": "N'Djamena",
+    "currencies": [
+      "XAF"
+    ],
+    "currencyNames": {
+      "XAF": "Central African CFA franc"
+    },
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/td.svg",
+    "languageCodes": [
+      "ara",
+      "fra"
+    ]
+  },
+  {
+    "iso2": "TG",
+    "iso3": "TGO",
+    "fips": "TO",
+    "capital": "Lomé",
+    "currencies": [
+      "XOF"
+    ],
+    "currencyNames": {
+      "XOF": "West African CFA franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tg.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "TH",
+    "iso3": "THA",
+    "fips": "TH",
+    "capital": "Bangkok",
+    "currencies": [
+      "THB"
+    ],
+    "currencyNames": {
+      "THB": "Thai baht"
+    },
+    "languages": [
+      "Thai"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/th.svg",
+    "languageCodes": [
+      "tha"
+    ]
+  },
+  {
+    "iso2": "TJ",
+    "iso3": "TJK",
+    "fips": "TI",
+    "capital": "Dushanbe",
+    "currencies": [
+      "TJS"
+    ],
+    "currencyNames": {
+      "TJS": "Tajikistani somoni"
+    },
+    "languages": [
+      "Russian",
+      "Tajik"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tj.svg",
+    "languageCodes": [
+      "rus",
+      "tgk"
+    ]
+  },
+  {
+    "iso2": "TK",
+    "iso3": "TKL",
+    "fips": "TL",
+    "capital": "Fakaofo",
+    "currencies": [
+      "NZD"
+    ],
+    "currencyNames": {
+      "NZD": "New Zealand dollar"
+    },
+    "languages": [
+      "English",
+      "Samoan",
+      "Tokelauan"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tk.svg",
+    "languageCodes": [
+      "eng",
+      "smo",
+      "tkl"
+    ]
+  },
+  {
+    "iso2": "TM",
+    "iso3": "TKM",
+    "fips": "TX",
+    "capital": "Ashgabat",
+    "currencies": [
+      "TMT"
+    ],
+    "currencyNames": {
+      "TMT": "Turkmenistan manat"
+    },
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tm.svg",
+    "languageCodes": [
+      "rus",
+      "tuk"
+    ]
+  },
+  {
+    "iso2": "TL",
+    "iso3": "TLS",
+    "fips": "TT",
+    "capital": "Dili",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tl.svg",
+    "languageCodes": [
+      "por",
+      "tet"
+    ]
+  },
+  {
+    "iso2": "TO",
+    "iso3": "TON",
+    "fips": "TN",
+    "capital": "Nuku'alofa",
+    "currencies": [
+      "TOP"
+    ],
+    "currencyNames": {
+      "TOP": "Tongan paʻanga"
+    },
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/to.svg",
+    "languageCodes": [
+      "eng",
+      "ton"
+    ]
+  },
+  {
+    "iso2": "TT",
+    "iso3": "TTO",
+    "fips": "TD",
+    "capital": "Port of Spain",
+    "currencies": [
+      "TTD"
+    ],
+    "currencyNames": {
+      "TTD": "Trinidad and Tobago dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tt.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "TN",
+    "iso3": "TUN",
+    "fips": "TS",
+    "capital": "Tunis",
+    "currencies": [
+      "TND"
+    ],
+    "currencyNames": {
+      "TND": "Tunisian dinar"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tn.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "TR",
+    "iso3": "TUR",
+    "fips": "TU",
+    "capital": "Ankara",
+    "currencies": [
+      "TRY"
+    ],
+    "currencyNames": {
+      "TRY": "Turkish lira"
+    },
+    "languages": [
+      "Turkish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tr.svg",
+    "languageCodes": [
+      "tur"
+    ]
+  },
+  {
+    "iso2": "TV",
+    "iso3": "TUV",
+    "fips": "TV",
+    "capital": "Funafuti",
+    "currencies": [
+      "AUD",
+      "TVD"
+    ],
+    "currencyNames": {
+      "AUD": "Australian dollar",
+      "TVD": "Tuvaluan dollar"
+    },
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tv.svg",
+    "languageCodes": [
+      "eng",
+      "tvl"
+    ]
+  },
+  {
+    "iso2": "TW",
+    "iso3": "TWN",
+    "fips": "TW",
+    "capital": "Taipei",
+    "currencies": [
+      "TWD"
+    ],
+    "currencyNames": {
+      "TWD": "New Taiwan dollar"
+    },
+    "languages": [
+      "Chinese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tw.svg",
+    "languageCodes": [
+      "zho"
+    ]
+  },
+  {
+    "iso2": "TZ",
+    "iso3": "TZA",
+    "fips": "TZ",
+    "capital": "Dodoma",
+    "currencies": [
+      "TZS"
+    ],
+    "currencyNames": {
+      "TZS": "Tanzanian shilling"
+    },
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/tz.svg",
+    "languageCodes": [
+      "eng",
+      "swa"
+    ]
+  },
+  {
+    "iso2": "UG",
+    "iso3": "UGA",
+    "fips": "UG",
+    "capital": "Kampala",
+    "currencies": [
+      "UGX"
+    ],
+    "currencyNames": {
+      "UGX": "Ugandan shilling"
+    },
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ug.svg",
+    "languageCodes": [
+      "eng",
+      "swa"
+    ]
+  },
+  {
+    "iso2": "UA",
+    "iso3": "UKR",
+    "fips": "UP",
+    "capital": "Kyiv",
+    "currencies": [
+      "UAH"
+    ],
+    "currencyNames": {
+      "UAH": "Ukrainian hryvnia"
+    },
+    "languages": [
+      "Ukrainian"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ua.svg",
+    "languageCodes": [
+      "ukr"
+    ]
+  },
+  {
+    "iso2": "UM",
+    "iso3": "UMI",
+    "fips": "",
+    "capital": null,
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/um.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "UY",
+    "iso3": "URY",
+    "fips": "UY",
+    "capital": "Montevideo",
+    "currencies": [
+      "UYU"
+    ],
+    "currencyNames": {
+      "UYU": "Uruguayan peso"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/uy.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "US",
+    "iso3": "USA",
+    "fips": "US",
+    "capital": "Washington D.C.",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/us.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "UZ",
+    "iso3": "UZB",
+    "fips": "UZ",
+    "capital": "Tashkent",
+    "currencies": [
+      "UZS"
+    ],
+    "currencyNames": {
+      "UZS": "Uzbekistani soʻm"
+    },
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/uz.svg",
+    "languageCodes": [
+      "rus",
+      "uzb"
+    ]
+  },
+  {
+    "iso2": "VA",
+    "iso3": "VAT",
+    "fips": "VT",
+    "capital": "Vatican City",
+    "currencies": [
+      "EUR"
+    ],
+    "currencyNames": {
+      "EUR": "Euro"
+    },
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/va.svg",
+    "languageCodes": [
+      "ita",
+      "lat"
+    ]
+  },
+  {
+    "iso2": "VC",
+    "iso3": "VCT",
+    "fips": "VC",
+    "capital": "Kingstown",
+    "currencies": [
+      "XCD"
+    ],
+    "currencyNames": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/vc.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "VE",
+    "iso3": "VEN",
+    "fips": "VE",
+    "capital": "Caracas",
+    "currencies": [
+      "VES"
+    ],
+    "currencyNames": {
+      "VES": "Venezuelan bolívar soberano"
+    },
+    "languages": [
+      "Spanish"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ve.svg",
+    "languageCodes": [
+      "spa"
+    ]
+  },
+  {
+    "iso2": "VG",
+    "iso3": "VGB",
+    "fips": "VI",
+    "capital": "Road Town",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/vg.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "VI",
+    "iso3": "VIR",
+    "fips": "VQ",
+    "capital": "Charlotte Amalie",
+    "currencies": [
+      "USD"
+    ],
+    "currencyNames": {
+      "USD": "United States dollar"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/vi.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "VN",
+    "iso3": "VNM",
+    "fips": "VM",
+    "capital": "Hanoi",
+    "currencies": [
+      "VND"
+    ],
+    "currencyNames": {
+      "VND": "Vietnamese đồng"
+    },
+    "languages": [
+      "Vietnamese"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/vn.svg",
+    "languageCodes": [
+      "vie"
+    ]
+  },
+  {
+    "iso2": "VU",
+    "iso3": "VUT",
+    "fips": "NH",
+    "capital": "Port Vila",
+    "currencies": [
+      "VUV"
+    ],
+    "currencyNames": {
+      "VUV": "Vanuatu vatu"
+    },
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/vu.svg",
+    "languageCodes": [
+      "bis",
+      "eng",
+      "fra"
+    ]
+  },
+  {
+    "iso2": "WF",
+    "iso3": "WLF",
+    "fips": "WF",
+    "capital": "Mata-Utu",
+    "currencies": [
+      "XPF"
+    ],
+    "currencyNames": {
+      "XPF": "CFP franc"
+    },
+    "languages": [
+      "French"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/wf.svg",
+    "languageCodes": [
+      "fra"
+    ]
+  },
+  {
+    "iso2": "WS",
+    "iso3": "WSM",
+    "fips": "WS",
+    "capital": "Apia",
+    "currencies": [
+      "WST"
+    ],
+    "currencyNames": {
+      "WST": "Samoan tālā"
+    },
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ws.svg",
+    "languageCodes": [
+      "eng",
+      "smo"
+    ]
+  },
+  {
+    "iso2": "YE",
+    "iso3": "YEM",
+    "fips": "YM",
+    "capital": "Sana'a",
+    "currencies": [
+      "YER"
+    ],
+    "currencyNames": {
+      "YER": "Yemeni rial"
+    },
+    "languages": [
+      "Arabic"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/ye.svg",
+    "languageCodes": [
+      "ara"
+    ]
+  },
+  {
+    "iso2": "ZA",
+    "iso3": "ZAF",
+    "fips": "SF",
+    "capital": "Pretoria",
+    "currencies": [
+      "ZAR"
+    ],
+    "currencyNames": {
+      "ZAR": "South African rand"
+    },
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Southern Ndebele",
+      "Northern Sotho",
+      "Southern Sotho",
+      "Swazi",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/za.svg",
+    "languageCodes": [
+      "afr",
+      "eng",
+      "nbl",
+      "nso",
+      "sot",
+      "ssw",
+      "tsn",
+      "tso",
+      "ven",
+      "xho",
+      "zul"
+    ]
+  },
+  {
+    "iso2": "ZM",
+    "iso3": "ZMB",
+    "fips": "ZA",
+    "capital": "Lusaka",
+    "currencies": [
+      "ZMW"
+    ],
+    "currencyNames": {
+      "ZMW": "Zambian kwacha"
+    },
+    "languages": [
+      "English"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/zm.svg",
+    "languageCodes": [
+      "eng"
+    ]
+  },
+  {
+    "iso2": "ZW",
+    "iso3": "ZWE",
+    "fips": "ZI",
+    "capital": "Harare",
+    "currencies": [
+      "BWP",
+      "CNY",
+      "EUR",
+      "GBP",
+      "INR",
+      "JPY",
+      "USD",
+      "ZAR",
+      "ZWG"
+    ],
+    "currencyNames": {
+      "BWP": "Botswana pula",
+      "CNY": "Chinese yuan",
+      "EUR": "Euro",
+      "GBP": "British pound",
+      "INR": "Indian rupee",
+      "JPY": "Japanese yen",
+      "USD": "United States dollar",
+      "ZAR": "South African rand",
+      "ZWG": "Zimbabwe Gold"
+    },
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "flagSvgUrl": "https://flagcdn.com/zw.svg",
+    "languageCodes": [
+      "bwg",
+      "eng",
+      "kck",
+      "khi",
+      "ndc",
+      "nde",
+      "nya",
+      "sna",
+      "sot",
+      "toi",
+      "tsn",
+      "tso",
+      "ven",
+      "xho",
+      "zib"
+    ]
+  }
+]

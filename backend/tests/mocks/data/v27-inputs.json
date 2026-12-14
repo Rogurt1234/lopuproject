@@ -1,0 +1,686 @@
+{
+  "mediaType": "application/vnd.hommik.v2+json",
+  "direct": [
+    {
+      "operation": "PUT /me/forecast-settings",
+      "native": {
+        "minChangeCentsKwh": 2
+      },
+      "canonical": {
+        "minimumChange": {
+          "amount": 2,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": true
+        }
+      }
+    },
+    {
+      "operation": "POST /me/automations",
+      "native": {
+        "integrationId": "DEMO_INTEGRATION",
+        "entityId": "switch.demo_laundry",
+        "name": "Demo laundry",
+        "kind": "price_limit",
+        "enabled": false,
+        "params": {
+          "planning": "daily",
+          "deadline": null,
+          "allowForecast": false,
+          "powerEntityId": null,
+          "energyEntityId": null,
+          "hours": null,
+          "targetKwh": null,
+          "powerKw": null,
+          "windowFrom": "00:00",
+          "windowTo": "00:00",
+          "priceLimitCentsKwh": 10,
+          "minOnMinutesPerDay": 0,
+          "maxRuntimeMinutes": 180
+        }
+      },
+      "canonical": {
+        "integrationId": "DEMO_INTEGRATION",
+        "entityId": "switch.demo_laundry",
+        "name": "Demo laundry",
+        "kind": "price_limit",
+        "enabled": false,
+        "params": {
+          "planning": "daily",
+          "deadline": null,
+          "allowForecast": false,
+          "powerEntityId": null,
+          "energyEntityId": null,
+          "hours": null,
+          "targetKwh": null,
+          "powerKw": null,
+          "windowFrom": "00:00",
+          "windowTo": "00:00",
+          "minOnMinutesPerDay": 0,
+          "maxRuntimeMinutes": 180,
+          "priceLimit": {
+            "amount": 10,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": true
+          }
+        }
+      }
+    },
+    {
+      "operation": "PATCH /me/automations/:id",
+      "native": {
+        "params": {
+          "priceLimitCentsKwh": 8.5
+        }
+      },
+      "canonical": {
+        "params": {
+          "priceLimit": {
+            "amount": 8.5,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": true
+          }
+        }
+      }
+    },
+    {
+      "operation": "PUT /me/energy-settings",
+      "native": {
+        "sellerMarginCentsKwh": 0.2,
+        "fixedPriceCentsKwh": null
+      },
+      "canonical": {
+        "sellerMargin": {
+          "amount": 0.2,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": false
+        },
+        "fixedPrice": null
+      }
+    },
+    {
+      "operation": "POST /admin/tariffs/components",
+      "native": {
+        "code": "renewable",
+        "name_et": "Taastuvenergia tasu",
+        "name_en": "Renewable energy fee",
+        "unit": "c/kWh",
+        "valueExVat": 0.84,
+        "validFrom": "2026-12-04T05:30:00.000Z",
+        "validTo": null,
+        "sourceUrl": "https://example.com/hommik",
+        "supersedePrevious": false
+      },
+      "canonical": {
+        "code": "renewable",
+        "name_et": "Taastuvenergia tasu",
+        "name_en": "Renewable energy fee",
+        "unit": "c/kWh",
+        "validFrom": "2026-12-04T05:30:00.000Z",
+        "validTo": null,
+        "sourceUrl": "https://example.com/hommik",
+        "supersedePrevious": false,
+        "value": {
+          "amount": 0.84,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": false
+        }
+      }
+    },
+    {
+      "operation": "POST /admin/tariffs/network",
+      "native": {
+        "operator": "example",
+        "operatorName": "example",
+        "package": "example",
+        "packageName": "example",
+        "dayRate": 5,
+        "nightRate": 3,
+        "peakRate": null,
+        "weekendPeakRate": null,
+        "monthlyFee": [
+          {
+            "phaseCount": 3,
+            "fromAmps": 16,
+            "toAmps": 63,
+            "fixedEur": 5,
+            "perAmpEur": 0.03
+          }
+        ],
+        "rules": {
+          "timezone": "Europe/Tallinn",
+          "day": [],
+          "peak": [],
+          "weekendPeak": []
+        },
+        "validFrom": "2026-12-04T05:30:00.000Z",
+        "validTo": null,
+        "sourceUrl": "https://example.com/hommik",
+        "approvedSourceUrl": "https://example.com/hommik",
+        "supersedePrevious": false
+      },
+      "canonical": {
+        "operator": "example",
+        "operatorName": "example",
+        "package": "example",
+        "packageName": "example",
+        "dayRate": {
+          "amount": 5,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": false
+        },
+        "nightRate": {
+          "amount": 3,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": false
+        },
+        "peakRate": null,
+        "weekendPeakRate": null,
+        "monthlyFee": [
+          {
+            "phaseCount": 3,
+            "fromAmps": 16,
+            "toAmps": 63,
+            "fixed": {
+              "amount": 5,
+              "currency": "EUR",
+              "unit": "month",
+              "incVat": false
+            },
+            "perAmp": {
+              "amount": 0.03,
+              "currency": "EUR",
+              "unit": "A·month",
+              "incVat": false
+            }
+          }
+        ],
+        "rules": {
+          "timezone": "Europe/Tallinn",
+          "day": [],
+          "peak": [],
+          "weekendPeak": []
+        },
+        "validFrom": "2026-12-04T05:30:00.000Z",
+        "validTo": null,
+        "sourceUrl": "https://example.com/hommik",
+        "approvedSourceUrl": "https://example.com/hommik",
+        "supersedePrevious": false
+      }
+    },
+    {
+      "operation": "POST /me/alerts",
+      "native": {
+        "thresholdCentsKwhWithVat": 0
+      },
+      "canonical": {
+        "threshold": {
+          "amount": 0,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": true
+        }
+      }
+    },
+    {
+      "operation": "POST /me/portfolio",
+      "native": {
+        "symbol": "example",
+        "quantity": 1,
+        "buyPrice": 0,
+        "currency": "EUR",
+        "boughtAt": "2026-12-04"
+      },
+      "canonical": {
+        "symbol": "example",
+        "quantity": 1,
+        "buyPrice": {
+          "amount": 0,
+          "currency": "EUR",
+          "unit": "quote",
+          "incVat": null
+        },
+        "currency": "EUR",
+        "boughtAt": "2026-12-04"
+      }
+    },
+    {
+      "operation": "PUT /me/portfolio/:id",
+      "native": {},
+      "canonical": {}
+    },
+    {
+      "operation": "POST /me/feedback",
+      "native": {
+        "itemType": "electricity",
+        "itemId": "2026-12-04T05:30:00Z",
+        "issue": "price",
+        "comment": "example",
+        "context": {
+          "title": null,
+          "sourceId": null,
+          "expectedCategory": null,
+          "expectedCountry": null,
+          "expectedPriceCentsKwh": 9.1
+        },
+        "requestId": "11111111-2222-4333-8444-555555555555"
+      },
+      "canonical": {
+        "itemType": "electricity",
+        "itemId": "2026-12-04T05:30:00Z",
+        "issue": "price",
+        "comment": "example",
+        "context": {
+          "title": null,
+          "sourceId": null,
+          "expectedCategory": null,
+          "expectedCountry": null,
+          "expectedPrice": {
+            "amount": 9.1,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": null
+          }
+        },
+        "requestId": "11111111-2222-4333-8444-555555555555"
+      }
+    },
+    {
+      "operation": "POST /devices/:id/feedback",
+      "native": {
+        "itemType": "electricity",
+        "itemId": "2026-12-04T05:30:00Z",
+        "issue": "price",
+        "comment": "example",
+        "context": {
+          "title": null,
+          "sourceId": null,
+          "expectedCategory": null,
+          "expectedCountry": null,
+          "expectedPriceCentsKwh": 9.1
+        },
+        "requestId": "11111111-2222-4333-8444-555555555555"
+      },
+      "canonical": {
+        "itemType": "electricity",
+        "itemId": "2026-12-04T05:30:00Z",
+        "issue": "price",
+        "comment": "example",
+        "context": {
+          "title": null,
+          "sourceId": null,
+          "expectedCategory": null,
+          "expectedCountry": null,
+          "expectedPrice": {
+            "amount": 9.1,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": null
+          }
+        },
+        "requestId": "11111111-2222-4333-8444-555555555555"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "operation": "PUT /me/preferences",
+      "native": {
+        "energy": {
+          "sellerMarginCentsKwh": 0.2,
+          "fixedPriceCentsKwh": null
+        },
+        "notifications": {
+          "electricityBelowCents": 10,
+          "electricityAboveCents": null
+        },
+        "display": {
+          "theme": "dark"
+        },
+        "readingHistoryEnabled": false
+      },
+      "canonical": {
+        "energy": {
+          "sellerMargin": {
+            "amount": 0.2,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "fixedPrice": null
+        },
+        "notifications": {
+          "electricityBelow": {
+            "amount": 10,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": true
+          },
+          "electricityAbove": null
+        },
+        "display": {
+          "theme": "dark"
+        },
+        "readingHistoryEnabled": false
+      }
+    },
+    {
+      "operation": "POST /onboarding/preview",
+      "native": {
+        "preferences": {
+          "energy": {
+            "sellerMarginCentsKwh": 0.2,
+            "fixedPriceCentsKwh": null
+          },
+          "notifications": {
+            "electricityBelowCents": 10,
+            "electricityAboveCents": null
+          },
+          "display": {
+            "theme": "dark"
+          },
+          "readingHistoryEnabled": false
+        }
+      },
+      "canonical": {
+        "preferences": {
+          "energy": {
+            "sellerMargin": {
+              "amount": 0.2,
+              "currency": "EUR",
+              "unit": "c/kWh",
+              "incVat": false
+            },
+            "fixedPrice": null
+          },
+          "notifications": {
+            "electricityBelow": {
+              "amount": 10,
+              "currency": "EUR",
+              "unit": "c/kWh",
+              "incVat": true
+            },
+            "electricityAbove": null
+          },
+          "display": {
+            "theme": "dark"
+          },
+          "readingHistoryEnabled": false
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": "location",
+      "path": "/onboarding/steps/location",
+      "native": {
+        "data": {
+          "cityId": "tallinn"
+        }
+      },
+      "canonical": {
+        "data": {
+          "cityId": "tallinn"
+        }
+      }
+    },
+    {
+      "step": "features",
+      "path": "/onboarding/steps/features",
+      "native": {
+        "data": {
+          "enabled": ["news", "weather", "electricity"]
+        }
+      },
+      "canonical": {
+        "data": {
+          "enabled": ["news", "weather", "electricity"]
+        }
+      }
+    },
+    {
+      "step": "news",
+      "path": "/onboarding/steps/news",
+      "native": {
+        "data": {
+          "languages": ["et", "en"]
+        }
+      },
+      "canonical": {
+        "data": {
+          "languages": ["et", "en"]
+        }
+      }
+    },
+    {
+      "step": "energy",
+      "path": "/onboarding/steps/energy",
+      "native": {
+        "data": {
+          "sellerMarginCentsKwh": 0.2,
+          "fixedPriceCentsKwh": null
+        }
+      },
+      "canonical": {
+        "data": {
+          "sellerMargin": {
+            "amount": 0.2,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "fixedPrice": null
+        }
+      }
+    },
+    {
+      "step": "markets",
+      "path": "/onboarding/steps/markets",
+      "native": {
+        "data": {
+          "watchlist": ["AAPL"]
+        }
+      },
+      "canonical": {
+        "data": {
+          "watchlist": ["AAPL"]
+        }
+      }
+    },
+    {
+      "step": "map",
+      "path": "/onboarding/steps/map",
+      "native": {
+        "data": {
+          "layers": ["news-events"]
+        }
+      },
+      "canonical": {
+        "data": {
+          "layers": ["news-events"]
+        }
+      }
+    },
+    {
+      "step": "transport",
+      "path": "/onboarding/steps/transport",
+      "native": {
+        "data": {
+          "favouriteStops": []
+        }
+      },
+      "canonical": {
+        "data": {
+          "favouriteStops": []
+        }
+      }
+    },
+    {
+      "step": "notifications",
+      "path": "/onboarding/steps/notifications",
+      "native": {
+        "data": {
+          "electricityBelowCents": 10,
+          "electricityAboveCents": null
+        }
+      },
+      "canonical": {
+        "data": {
+          "electricityBelow": {
+            "amount": 10,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": true
+          },
+          "electricityAbove": null
+        }
+      }
+    },
+    {
+      "step": "display",
+      "path": "/onboarding/steps/display",
+      "native": {
+        "data": {
+          "theme": "dark"
+        }
+      },
+      "canonical": {
+        "data": {
+          "theme": "dark"
+        }
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "locale": "et",
+      "status": 415,
+      "body": {
+        "error": {
+          "code": "UNSUPPORTED_MEDIA_TYPE",
+          "message": "Selle päringu sisutüüp pole toetatud."
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "status": 415,
+      "body": {
+        "error": {
+          "code": "UNSUPPORTED_MEDIA_TYPE",
+          "message": "The request body media type is not supported."
+        }
+      }
+    },
+    {
+      "locale": "ru",
+      "status": 415,
+      "body": {
+        "error": {
+          "code": "UNSUPPORTED_MEDIA_TYPE",
+          "message": "Этот тип содержимого запроса не поддерживается."
+        }
+      }
+    },
+    {
+      "locale": "lv",
+      "status": 415,
+      "body": {
+        "error": {
+          "code": "UNSUPPORTED_MEDIA_TYPE",
+          "message": "Šis pieprasījuma satura tips nav atbalstīts."
+        }
+      }
+    },
+    {
+      "locale": "lt",
+      "status": 415,
+      "body": {
+        "error": {
+          "code": "UNSUPPORTED_MEDIA_TYPE",
+          "message": "Šis užklausos turinio tipas nepalaikomas."
+        }
+      }
+    },
+    {
+      "locale": "fi",
+      "status": 415,
+      "body": {
+        "error": {
+          "code": "UNSUPPORTED_MEDIA_TYPE",
+          "message": "Tämän pyynnön sisältötyyppiä ei tueta."
+        }
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "reason": "wrong unit",
+      "operation": "PUT /me/energy-settings",
+      "body": {
+        "sellerMargin": {
+          "amount": 1,
+          "currency": "EUR",
+          "unit": "EUR/MWh",
+          "incVat": false
+        }
+      }
+    },
+    {
+      "reason": "wrong VAT",
+      "operation": "PUT /me/energy-settings",
+      "body": {
+        "sellerMargin": {
+          "amount": 1,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": true
+        }
+      }
+    },
+    {
+      "reason": "mixed aliases",
+      "operation": "PUT /me/energy-settings",
+      "body": {
+        "sellerMargin": {
+          "amount": 1,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": false
+        },
+        "sellerMarginCentsKwh": 1
+      }
+    },
+    {
+      "reason": "currency conflict",
+      "operation": "POST /me/portfolio",
+      "body": {
+        "symbol": "example",
+        "quantity": 1,
+        "buyPrice": {
+          "amount": 1,
+          "currency": "USD",
+          "unit": "quote",
+          "incVat": null
+        },
+        "currency": "EUR",
+        "boughtAt": "2026-12-04"
+      }
+    },
+    {
+      "reason": "unsupported canonical body",
+      "operation": "POST /auth/login",
+      "body": {
+        "email": "demo@hommik.test",
+        "password": "Example password"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 27,
+  "operation": "POST /onboarding/preview",
+  "weather": {
+    "operation": "GET /weather",
+    "fields": ["current", "hourly", "daily"],
+    "omitCurrent": ["description"]
+  },
+  "quote": { "operation": "GET /markets", "pointer": "/properties/quotes/items" },
+  "sections": {
+    "news": { "path": "/news", "enabledFeature": "news", "availablePath": "/news/available" },
+    "weather": { "path": "/weather", "enabledFeature": "weather" },
+    "electricity": { "path": "/electricity", "enabledFeature": "electricity" },
+    "markets": { "path": "/markets", "enabledFeature": "markets" },
+    "currency": { "path": "/currency", "enabledFeature": "currency" }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 27,
+  "rules": [
+    {
+      "operation": "GET /countries/:iso2",
+      "section": "trade",
+      "kind": "self-trade",
+      "code": "NOT_FOUND",
+      "message": "Trade with Estonia is not applicable to Estonia."
+    },
+    {
+      "operation": "GET /countries/:iso2",
+      "section": "weather",
+      "kind": "no-capital",
+      "code": "NOT_FOUND",
+      "message": "This country has no capital-weather location."
+    },
+    {
+      "operation": "GET /catalog/features",
+      "section": "digest",
+      "kind": "user-required",
+      "code": "AUTH_REQUIRED",
+      "message": "Sign in to see your morning digest."
+    }
+  ]
+}

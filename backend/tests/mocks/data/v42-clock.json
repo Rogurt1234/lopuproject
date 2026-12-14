@@ -1,0 +1,39 @@
+{
+  "time": {
+    "serverTime": "2026-12-08T17:00:00.000Z",
+    "unixMs": 1796749200000,
+    "timezone": "Europe/Tallinn",
+    "utcOffsetMinutes": 120,
+    "isDst": false,
+    "nextDstChange": "2027-03-28T01:00:00.000Z"
+  },
+  "settings": {
+    "style": "splitflap",
+    "showSeconds": false,
+    "showWeekNumber": true,
+    "showDate": true,
+    "hourFormat": "24h",
+    "secondaryTimezones": ["Europe/London"],
+    "nightClockOnly": true
+  },
+  "context": {
+    "timezone": "Europe/Tallinn",
+    "date": "2026-12-08",
+    "dateEt": "teisipäev, 8. detsember 2026",
+    "namedays": [],
+    "isoWeek": 50,
+    "isoWeekYear": 2026,
+    "sunrise": "2026-12-08T07:02:00.000Z",
+    "sunset": "2026-12-08T13:22:00.000Z",
+    "holiday": null,
+    "nextCalendarEvent": {
+      "title": "Kohtumine",
+      "from": "2026-12-08T17:15:00.000Z",
+      "to": "2026-12-08T17:45:00.000Z",
+      "status": "upcoming",
+      "minutes": 15
+    }
+  },
+  "unsyncedHealth": { "timeSynced": false, "clockOffsetMs": 42000 },
+  "clockCorrectionMs": -42000
+}

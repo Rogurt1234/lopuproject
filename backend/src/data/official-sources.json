@@ -1,0 +1,104 @@
+{
+  "label": {
+    "et": "Ametlik allikas",
+    "en": "Official source"
+  },
+  "notice": {
+    "et": "Märgis tähistab teabe avaldanud ametiasutust. See ei ole tõe-, usaldus- ega ohuhinnang; uudistevoog ei ole hädaolukorra teavitusteenus.",
+    "en": "The label identifies the publishing public authority. It is not a truth, trust or severity rating; a news feed is not an emergency alert service."
+  },
+  "sources": [
+    {
+      "id": "ppa",
+      "sourceId": null,
+      "name": {
+        "et": "Politsei- ja Piirivalveamet",
+        "en": "Police and Border Guard"
+      },
+      "websiteUrl": "https://www.politsei.ee/et/uudised",
+      "feedUrl": null,
+      "official": true,
+      "attribution": "Politsei- ja Piirivalveamet — https://www.politsei.ee/et/uudised",
+      "license": {
+        "name": null,
+        "url": null,
+        "commercialUse": "unclear"
+      },
+      "verification": {
+        "checkedAt": "2026-12-04T08:41:30.779Z",
+        "items": null,
+        "newestItemAt": null,
+        "rssSha256": null
+      }
+    },
+    {
+      "id": "rescue",
+      "sourceId": null,
+      "name": {
+        "et": "Päästeamet",
+        "en": "Rescue Board"
+      },
+      "websiteUrl": "https://www.rescue.ee/et/uudised",
+      "feedUrl": null,
+      "official": true,
+      "attribution": "Päästeamet — https://www.rescue.ee/et/uudised",
+      "license": {
+        "name": null,
+        "url": null,
+        "commercialUse": "unclear"
+      },
+      "verification": {
+        "checkedAt": "2026-12-04T08:41:30.779Z",
+        "items": null,
+        "newestItemAt": null,
+        "rssSha256": null
+      }
+    },
+    {
+      "id": "government",
+      "sourceId": "official-government",
+      "name": {
+        "et": "Eesti Vabariigi Valitsus",
+        "en": "Government of Estonia"
+      },
+      "websiteUrl": "https://www.valitsus.ee/",
+      "feedUrl": "https://www.valitsus.ee/rss-feeds/rss.xml",
+      "official": true,
+      "attribution": "Eesti Vabariigi Valitsus — https://www.valitsus.ee/",
+      "license": {
+        "name": null,
+        "url": null,
+        "commercialUse": "unclear"
+      },
+      "verification": {
+        "checkedAt": "2026-12-04T08:41:30.779Z",
+        "items": 100,
+        "newestItemAt": "2026-12-03T09:03:36.000Z",
+        "rssSha256": "b12019dad984589e39f6e1212b68c80f1c04b7fcd2669cd972cd3b2e1706f39a"
+      }
+    },
+    {
+      "id": "health",
+      "sourceId": "official-health",
+      "name": {
+        "et": "Terviseamet",
+        "en": "Health Board"
+      },
+      "websiteUrl": "https://www.terviseamet.ee/",
+      "feedUrl": "https://www.terviseamet.ee/rss-feeds/rss.xml",
+      "official": true,
+      "attribution": "Terviseamet — https://www.terviseamet.ee/",
+      "license": {
+        "name": null,
+        "url": null,
+        "commercialUse": "unclear"
+      },
+      "verification": {
+        "checkedAt": "2026-12-04T08:41:30.779Z",
+        "items": 100,
+        "newestItemAt": "2026-11-19T09:45:57.000Z",
+        "rssSha256": "5ce097f2c366a3153fe718e380d256ba62fa877be1fc0f53f94b3f34aa42701b"
+      }
+    }
+  ]
+}

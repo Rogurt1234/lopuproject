@@ -1,0 +1,2162 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model JobLease {
+  name String @id
+  owner String
+  expiresAt DateTime
+  @@index([expiresAt])
+}
+
+model Release {
+  id String @id @default(cuid())
+  origin String @default("real")
+  version String
+  channel String
+  title Json
+  notes Json
+  publishedAt DateTime
+  createdAt DateTime @default(now())
+  acknowledgements ReleaseAcknowledgement[]
+  @@unique([origin,version,channel])
+  @@index([origin,channel,publishedAt,id])
+}
+
+model ReleaseAcknowledgement {
+  releaseId String
+  release Release @relation(fields:[releaseId],references:[id],onDelete:Cascade)
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  seenAt DateTime @default(now())
+  @@id([releaseId,deviceId,generation])
+  @@index([deviceId,generation])
+  @@index([seenAt])
+}
+
+model Experiment {
+  id String @id @default(cuid())
+  origin String @default("real")
+  key String
+  title Json
+  unit String
+  kind String
+  conversion String
+  startsAt DateTime
+  endsAt DateTime
+  variants Json
+  salt String
+  status String @default("draft")
+  revision Int @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  counters ExperimentCounter[]
+  ledgers ExperimentLedger[]
+  @@unique([origin,key])
+  @@index([origin,status,startsAt,endsAt])
+  @@index([origin,createdAt,id])
+}
+
+model ExperimentCounter {
+  origin String
+  experimentId String
+  experiment Experiment @relation(fields:[experimentId],references:[id],onDelete:Cascade)
+  day String
+  variantId String
+  exposures BigInt @default(0)
+  conversions BigInt @default(0)
+  @@id([origin,experimentId,day,variantId])
+  @@index([day])
+}
+
+model ExperimentLedger {
+  origin String
+  key String
+  experimentId String
+  experiment Experiment @relation(fields:[experimentId],references:[id],onDelete:Cascade)
+  variantId String
+  converted Boolean @default(false)
+  expiresAt DateTime
+  @@id([origin,key])
+  @@index([expiresAt])
+}
+
+model FetchFailure {
+  id String @id @default(cuid())
+  fingerprint String @unique
+  provider String
+  operation String
+  code String
+  attempts Int @default(1)
+  firstFailedAt DateTime @default(now())
+  lastFailedAt DateTime @default(now())
+  @@index([lastFailedAt,id])
+}
+
+model User {
+  deviceClaims DeviceClaimAudit[]
+  deviceCommands DeviceAction[]
+  clockSetting UserClockSetting?
+  questionnaire Questionnaire?
+  loan LoanSettings?
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  displayName  String
+  createdAt    DateTime @default(now())
+  role String @default("user")
+  emailVerified Boolean @default(false)
+  disabledAt DateTime?
+  adminAudits AdminAudit[]
+  authoredFlags FeatureFlag[]
+  broadcasts AdminBroadcast[]
+  storyCurations StoryCuration[]
+  feedbackReports FeedbackReport[]
+  analyticsConsent AnalyticsConsent?
+  emailPreference EmailPreference?
+  emailDeliveries EmailDelivery[]
+  emailSuppressions EmailSuppression[]
+  logConsents DeviceLogConsent[]
+  requestedLogs DeviceLogRequest[]
+  adminJobRequests AdminJobRequest[]
+  organizationMemberships OrganizationMember[]
+  onboardingStatus String @default("pending")
+  onboardingCompletedAt DateTime?
+  onboardingSkippedAt DateTime?
+  onboardingProgress Json?
+  pendingSetupClaim PendingSetupClaim?
+  tokens AccountToken[]
+  imageAssets ImageAsset[]
+  clientErrors ClientError[]
+  devices Device[]
+  interests InterestWeight[]
+  sessions     Session[]
+  preferences  Preferences?
+  saved        SavedArticle[]
+  alerts PriceAlert[]
+  notifications Notification[]
+  alertRules AlertRule[]
+  privateStreams StreamMessage[]
+  holdings Holding[]
+  pushSubscriptions PushSubscription[]
+  pushPreference PushPreference?
+  favoriteStops FavoriteStop[]
+  digests Digest[]
+  readingHistory ReadingHistory[]
+  newsFilters NewsFilter[]
+  homeIntegrations HomeIntegration[]
+  homeActions HomeAction[]
+  automationRules AutomationRule[]
+  householdsOwned Household[] @relation("HouseholdOwner")
+  householdMemberships HouseholdMember[]
+  householdDevices HouseholdDevice[]
+  householdInvites HouseholdInvite[]
+  sharedLists SharedList[]
+  sharedItems SharedItem[]
+  householdNotes HouseholdNote[]
+  householdReminders HouseholdReminder[]
+  calendarConnections CalendarConnection[]
+  calendarStates CalendarOAuthState[]
+  parcelBookmarks ParcelBookmark[]
+  forecastSettings ForecastSettings?
+  forecastNotices ForecastNoticeState[]
+}
+
+model EmailPreference {
+  userId String @id
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  digest Boolean @default(false)
+  alerts Boolean @default(false)
+  invites Boolean @default(true)
+  weeklyRecap Boolean @default(false)
+  updatedAt DateTime @updatedAt
+}
+model EmailDelivery {
+  id String @id @default(uuid())
+  key String @unique
+  origin String @default("real")
+  userId String?
+  user User? @relation(fields:[userId],references:[id],onDelete:Cascade)
+  recipientHash String
+  template String
+  language String
+  status String
+  attempts Int @default(0)
+  leaseUntil DateTime?
+  acceptedAt DateTime?
+  lastError String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  expiresAt DateTime
+  receipts EmailBounceReceipt[]
+  @@index([origin,createdAt,id])
+  @@index([userId])
+  @@index([expiresAt])
+}
+model EmailSuppression {
+  id String @id @default(uuid())
+  origin String @default("real")
+  recipientHash String
+  userId String?
+  user User? @relation(fields:[userId],references:[id],onDelete:Cascade)
+  category String
+  reason String
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  @@unique([origin,recipientHash,category])
+  @@index([origin,createdAt,id])
+  @@index([userId])
+  @@index([expiresAt])
+}
+model EmailBounceReceipt {
+  id String @id
+  hash String
+  deliveryId String
+  delivery EmailDelivery @relation(fields:[deliveryId],references:[id],onDelete:Cascade)
+  expiresAt DateTime
+  @@index([expiresAt])
+}
+
+model ForecastObservation {
+  id String @id
+  provider String
+  kind String
+  area String
+  pointId String @default("")
+  validAt DateTime
+  to DateTime
+  issuedAt DateTime?
+  availableAt DateTime
+  provenance String
+  values Json
+  ingestedAt DateTime @default(now())
+  origin String @default("real")
+  @@index([kind,area,validAt])
+  @@index([provider,pointId,validAt])
+  @@index([availableAt])
+}
+model ForecastSource {
+  id String @id
+  name String
+  configured Boolean @default(true)
+  available Boolean @default(false)
+  lastAttemptAt DateTime?
+  lastSuccessAt DateTime?
+  lastError String?
+  attribution String
+  licenseUrl String
+  gaps Json
+}
+model ForecastCheckpoint {
+  id String @id
+  kind String
+  from DateTime
+  to DateTime
+  completedAt DateTime @default(now())
+  rows Int
+  @@index([kind,from])
+}
+model ForecastRun {
+  id String @id @default(cuid())
+  kind String
+  status String @default("running")
+  startedAt DateTime @default(now())
+  finishedAt DateTime?
+  error String?
+  details Json?
+  @@index([startedAt])
+}
+model ForecastModel {
+  version String @id
+  status String @default("candidate")
+  createdAt DateTime @default(now())
+  trainedThrough DateTime?
+  reason String?
+  artifactHash String
+  report Json
+  horizons Json
+  @@index([status,createdAt])
+}
+model ForecastSnapshot {
+  id String @id @default(cuid())
+  modelVersion String
+  generatedAt DateTime
+  expiresAt DateTime
+  payload Json
+  origin String @default("real")
+  @@index([generatedAt])
+  @@index([expiresAt])
+}
+model ForecastSettings {
+  userId String @id
+  notifyChanges Boolean @default(false)
+  minChangeCentsKwh Float @default(2)
+  minChangePercent Float @default(25)
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+}
+model ForecastNoticeState {
+  userId String
+  date String
+  snapshotId String
+  avgFinalCentsKwh Float
+  tariffFingerprint String
+  notifiedKey String?
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@id([userId,date])
+}
+
+model Household {
+  id String @id @default(cuid())
+  name String
+  ownerId String
+  origin String @default("real")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  owner User @relation("HouseholdOwner",fields:[ownerId],references:[id],onDelete:Cascade)
+  members HouseholdMember[]
+  devices HouseholdDevice[]
+  invites HouseholdInvite[]
+  lists SharedList[]
+  notes HouseholdNote[]
+  reminders HouseholdReminder[]
+  notices HouseholdNotice[]
+  calendars CalendarConnection[]
+  parcels ParcelBookmark[]
+  @@index([ownerId])
+}
+model HouseholdMember {
+  householdId String
+  userId String
+  joinedAt DateTime @default(now())
+  household Household @relation(fields:[householdId],references:[id],onDelete:Cascade)
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@id([householdId,userId])
+  @@index([userId])
+}
+model HouseholdDevice {
+  deviceId String @id
+  householdId String
+  userId String
+  createdAt DateTime @default(now())
+  household Household @relation(fields:[householdId],references:[id],onDelete:Cascade)
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@index([householdId])
+}
+model HouseholdInvite {
+  id String @id @default(cuid())
+  householdId String
+  inviterId String
+  email String
+  tokenHash String @unique
+  deliverySecret String
+  attempts Int @default(0)
+  nextAttemptAt DateTime @default(now())
+  sentAt DateTime?
+  lastError String?
+  acceptedAt DateTime?
+  revokedAt DateTime?
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  household Household @relation(fields:[householdId],references:[id],onDelete:Cascade)
+  inviter User @relation(fields:[inviterId],references:[id],onDelete:Cascade)
+  @@index([householdId,createdAt])
+  @@index([sentAt,nextAttemptAt])
+}
+model SharedList {
+  id String @id @default(cuid())
+  householdId String
+  authorId String?
+  name String
+  kind String
+  version Int @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  household Household @relation(fields:[householdId],references:[id],onDelete:Cascade)
+  author User? @relation(fields:[authorId],references:[id],onDelete:SetNull)
+  items SharedItem[]
+  @@index([householdId,createdAt])
+}
+model SharedItem {
+  id String @id @default(cuid())
+  listId String
+  authorId String
+  text String
+  quantity String?
+  done Boolean @default(false)
+  version Int @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  list SharedList @relation(fields:[listId],references:[id],onDelete:Cascade)
+  author User @relation(fields:[authorId],references:[id],onDelete:Cascade)
+  @@index([listId,createdAt])
+}
+model HouseholdNote {
+  id String @id @default(cuid())
+  householdId String
+  authorId String
+  text String
+  pinned Boolean @default(false)
+  version Int @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  household Household @relation(fields:[householdId],references:[id],onDelete:Cascade)
+  author User @relation(fields:[authorId],references:[id],onDelete:Cascade)
+  @@index([householdId,updatedAt])
+}
+model HouseholdReminder {
+  id String @id @default(cuid())
+  householdId String
+  authorId String
+  title String
+  schedule Json
+  enabled Boolean @default(true)
+  nextAt DateTime?
+  lastTriggeredAt DateTime?
+  lastError String?
+  version Int @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  household Household @relation(fields:[householdId],references:[id],onDelete:Cascade)
+  author User @relation(fields:[authorId],references:[id],onDelete:Cascade)
+  notices HouseholdNotice[]
+  @@index([householdId])
+  @@index([enabled,nextAt])
+}
+model HouseholdNotice {
+  id String @id @default(cuid())
+  householdId String
+  reminderId String
+  title String
+  scheduledFor DateTime
+  createdAt DateTime @default(now())
+  readAt DateTime?
+  late Boolean
+  household Household @relation(fields:[householdId],references:[id],onDelete:Cascade)
+  reminder HouseholdReminder @relation(fields:[reminderId],references:[id],onDelete:Cascade)
+  notifications Notification[]
+  @@unique([reminderId,scheduledFor])
+  @@index([householdId,createdAt])
+}
+model CalendarConnection {
+  id String @id @default(cuid())
+  userId String
+  kind String
+  name String
+  color String
+  sourceHost String
+  householdId String?
+  displayOnDevices Boolean @default(false)
+  wallPrivacy String @default("title_only")
+  enabled Boolean @default(true)
+  needsReconnect Boolean @default(false)
+  syncState String?
+  failureSince DateTime?
+  retryAt DateTime?
+  failureCount Int @default(0)
+  secret String
+  connected Boolean @default(false)
+  canCreate Boolean @default(false)
+  lastSuccessAt DateTime?
+  lastError String?
+  origin String @default("real")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  household Household? @relation(fields:[householdId],references:[id],onDelete:SetNull)
+  snapshots CalendarSnapshot[]
+  events CalendarEvent[]
+  mutations CalendarMutation[]
+  @@index([userId])
+  @@index([householdId])
+}
+model CalendarEvent {
+  connectionId String
+  externalId String
+  startsAt DateTime
+  endsAt DateTime
+  payload Json
+  connection CalendarConnection @relation(fields:[connectionId],references:[id],onDelete:Cascade)
+  @@id([connectionId,externalId,startsAt])
+  @@index([connectionId,startsAt,endsAt])
+  @@index([endsAt])
+}
+model CalendarSnapshot {
+  id String @id @default(cuid())
+  connectionId String
+  from DateTime
+  to DateTime
+  payload Json
+  fetchedAt DateTime @default(now())
+  expiresAt DateTime
+  connection CalendarConnection @relation(fields:[connectionId],references:[id],onDelete:Cascade)
+  @@unique([connectionId,from,to])
+  @@index([connectionId,fetchedAt])
+}
+model CalendarOAuthState {
+  hash String @id
+  userId String
+  sessionId String
+  provider String
+  secret String
+  settings Json
+  expiresAt DateTime
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  session Session @relation(fields:[sessionId],references:[id],onDelete:Cascade)
+  @@index([expiresAt])
+}
+model CalendarMutation {
+  connectionId String
+  requestId String
+  inputHash String
+  result Json?
+  createdAt DateTime @default(now())
+  connection CalendarConnection @relation(fields:[connectionId],references:[id],onDelete:Cascade)
+  @@id([connectionId,requestId])
+}
+model ParcelBookmark {
+  id String @id @default(cuid())
+  userId String
+  householdId String?
+  carrier String
+  label String
+  codeHash String
+  secret String
+  origin String @default("real")
+  createdAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  household Household? @relation(fields:[householdId],references:[id],onDelete:SetNull)
+  @@unique([userId,carrier,codeHash])
+  @@index([householdId])
+}
+
+model HomeIntegration {
+  id String @id @default(cuid())
+  userId String
+  key String @unique
+  kind String
+  name String
+  transport String
+  url String
+  deviceId String?
+  secret String
+  config Json
+  connected Boolean @default(false)
+  automationReady Boolean @default(false)
+  truncated Boolean @default(false)
+  lastSuccessAt DateTime?
+  lastError String?
+  origin String @default("real")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  entities HomeEntity[]
+  actions HomeAction[]
+  rules AutomationRule[]
+  @@index([userId,kind])
+  @@index([deviceId])
+}
+
+model HomeEntity {
+  integrationId String
+  entityId String
+  data Json
+  observedAt DateTime
+  onSinceAt DateTime?
+  integration HomeIntegration @relation(fields:[integrationId],references:[id],onDelete:Cascade)
+  @@id([integrationId,entityId])
+}
+
+model HomeAction {
+  id String @id @default(cuid())
+  userId String
+  integrationId String?
+  entityId String?
+  deviceId String?
+  generation Int?
+  kind String
+  status String @default("queued")
+  priority Int @default(2)
+  requestKey String @unique
+  requestHash String
+  request String
+  result Json?
+  error String?
+  attempts Int @default(0)
+  nextAttemptAt DateTime @default(now())
+  leaseUntil DateTime?
+  claimToken String?
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  finishedAt DateTime?
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  integration HomeIntegration? @relation(fields:[integrationId],references:[id],onDelete:SetNull)
+  @@index([deviceId,generation,status,nextAttemptAt])
+  @@index([status,expiresAt])
+  @@index([status,priority,createdAt])
+  @@index([userId,createdAt])
+}
+
+model AutomationRule {
+  id String @id @default(cuid())
+  userId String
+  integrationId String
+  entityId String
+  name String
+  kind String
+  enabled Boolean @default(true)
+  params Json
+  overrideMode String @default("auto")
+  overrideUntil DateTime?
+    taskStartedAt DateTime?
+    taskCompletedMinutes Float @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  integration HomeIntegration @relation(fields:[integrationId],references:[id],onDelete:Cascade)
+  plans AutomationPlan[]
+  actions AutomationAction[]
+  energy AutomationEnergyDay[]
+  runtime AutomationRuntimeDay[]
+  @@unique([integrationId,entityId])
+  @@index([userId,enabled])
+}
+
+model AutomationPlan {
+  id String @id @default(cuid())
+  ruleId String
+  date String
+  fingerprint String
+  payload Json
+  updatedAt DateTime @updatedAt
+  rule AutomationRule @relation(fields:[ruleId],references:[id],onDelete:Cascade)
+  @@unique([ruleId,date])
+}
+
+model AutomationAction {
+  id String @id @default(cuid())
+  ruleId String
+  key String @unique
+  on Boolean
+  plannedAt DateTime
+  expiresAt DateTime
+  status String @default("queued")
+  attempts Int @default(0)
+  homeActionId String?
+  error String?
+  finishedAt DateTime?
+  rule AutomationRule @relation(fields:[ruleId],references:[id],onDelete:Cascade)
+  @@index([status,plannedAt])
+  @@index([ruleId,plannedAt,id])
+}
+
+model AutomationEnergyDay {
+  ruleId String
+  date String
+  kwh Float @default(0)
+  shiftedKwh Float @default(0)
+  costEur Float @default(0)
+  uniformCostEur Float @default(0)
+  unpricedKwh Float @default(0)
+    unbaselinedKwh Float @default(0)
+  meterReadings Int @default(0)
+  powerReadings Int @default(0)
+  coverageMinutes Float @default(0)
+  rule AutomationRule @relation(fields:[ruleId],references:[id],onDelete:Cascade)
+  @@id([ruleId,date])
+}
+
+model AutomationRuntimeDay {
+  ruleId String
+  date String
+  minutes Float @default(0)
+  rule AutomationRule @relation(fields:[ruleId],references:[id],onDelete:Cascade)
+  @@id([ruleId,date])
+}
+
+model ImageAsset {
+  id String @id @default(cuid())
+  ownerId String
+  owner User @relation(fields:[ownerId],references:[id],onDelete:Cascade)
+  origin String @default("real")
+  label String @default("")
+  sharedWithDevices Boolean @default(false)
+  width Int
+  height Int
+  bytes Int
+  contentType String @default("image/webp")
+  blurhash String
+  sha256 String
+  encryptedBytes Bytes
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([ownerId,createdAt,id])
+  @@index([ownerId,sharedWithDevices,createdAt,id])
+}
+
+model Session {
+  id        String   @id
+  userId    String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  onboardingEligible Boolean @default(false)
+  calendarStates CalendarOAuthState[]
+  @@index([expiresAt])
+  @@index([userId])
+}
+
+model Preferences {
+  adminModeEnabled Boolean @default(true)
+  userId    String @id
+  cityId    String @default("tallinn")
+  sources   Json
+  topics    Json
+  watchlist Json
+  layout    Json
+  language  String @default("et")
+  readingHistoryEnabled Boolean @default(true)
+  digestEmailEnabled Boolean @default(false)
+  energy Json?
+  document Json?
+  revision Int @default(0)
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  city      City @relation(fields: [cityId], references: [id])
+}
+
+model UserClockSetting {
+  userId String @id
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  settings Json
+}
+
+model Article {
+  id          String   @id @default(cuid())
+  sourceId    String
+  guid        String   @unique
+  title       String
+  summary     String
+  url         String   @unique
+  imageUrl    String?
+  topic       String?
+  publishedAt DateTime
+  publishedAtEstimated Boolean @default(false)
+  fetchedAt   DateTime @default(now())
+  firstSeenAt DateTime @default(now())
+  reEmittedAt DateTime?
+  origin String @default("real")
+  normalizedUrl String? @unique
+  normalizedTitle String @default("")
+  region String @default("ee")
+  category String @default("world")
+  storyId String?
+  countries Json @default("[]")
+  primaryCountry String?
+  mentionedCountries Json @default("[]")
+  location Json?
+  geoVersion Int @default(0)
+  source      NewsSource @relation(fields: [sourceId], references: [id])
+  saved       SavedArticle[]
+  story Story? @relation(fields:[storyId],references:[id],onDelete:SetNull)
+  opened ReadingHistory[]
+  classifierExamples ClassifierExample[]
+  classification ArticleClassification?
+  @@index([publishedAt, id])
+  @@index([sourceId, publishedAt])
+  @@index([sourceId,category,publishedAt,id])
+  @@index([sourceId, normalizedTitle])
+  @@index([region, category, publishedAt])
+  @@index([storyId, origin, publishedAt, id])
+  @@index([origin, fetchedAt])
+}
+
+model Story {
+  id String @id @default(cuid())
+  title String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  articles Article[]
+  event WorldEvent?
+  outletObservations EventOutlet[]
+  aliases StoryMerge[]
+  curation StoryCuration?
+}
+
+model StoryMerge {
+  id String @id
+  canonicalId String
+  mergedAt DateTime @default(now())
+  canonical Story @relation(fields:[canonicalId],references:[id],onDelete:Cascade)
+  @@index([canonicalId])
+}
+
+model GazetteerCountry {
+  iso2 String @id
+  iso3 String
+  nameEn String
+  nameEt String
+  nameRu String @default("")
+  lat Float
+  lon Float
+  capital String?
+  aliases Json
+  demonymsEn Json
+  demonymsEt Json
+  cities GazetteerCity[]
+  geoEvents GeoEventCountry[]
+}
+
+model GazetteerCity {
+  id String @id
+  name String
+  nameEt String
+  nameRu String @default("")
+  countryIso2 String
+  lat Float
+  lon Float
+  population Int
+  isCapital Boolean @default(false)
+  aliases Json
+  country GazetteerCountry @relation(fields:[countryIso2],references:[iso2])
+  @@index([countryIso2])
+}
+
+model WorldEvent {
+  id String @id
+  storyId String @unique
+  title String
+  category String
+  importance Int
+  isBreaking Boolean
+  location Json
+  countries Json
+  articleIds Json
+  outletCount Int
+  startedAt DateTime
+  updatedAt DateTime @default(now())
+  signature String
+  story Story @relation(fields:[storyId],references:[id],onDelete:Cascade)
+  @@index([updatedAt,importance])
+}
+
+model EventOutlet {
+  storyId String
+  outletId String
+  countryIso2 String?
+  firstSeenAt DateTime
+  story Story @relation(fields:[storyId],references:[id],onDelete:Cascade)
+  @@id([storyId,outletId])
+  @@index([firstSeenAt])
+}
+
+model StreamMessage {
+  id Int @id @default(autoincrement())
+  type String
+  payload Json
+  symbol String?
+  createdAt DateTime @default(now())
+  origin String @default("real")
+  recipientUserId String?
+  recipientDeviceId String?
+  deviceGeneration Int?
+  recipient User? @relation(fields:[recipientUserId],references:[id],onDelete:Cascade)
+  @@index([recipientUserId,id])
+  @@index([recipientDeviceId,deviceGeneration,id])
+  @@index([createdAt])
+  @@index([symbol,id])
+}
+
+model MarketCandle {
+  symbol String
+  interval String
+  time DateTime
+  open Float
+  high Float
+  low Float
+  close Float
+  volume Float?
+  currency String
+  provider String
+  fetchedAt DateTime @default(now())
+  origin String @default("real")
+  @@id([symbol,interval,time])
+}
+
+model Appliance {
+  id String @id
+  name String
+  nameEn String
+  kwh Float
+  durationMinutes Int
+}
+
+model AccountToken {
+  id String @id
+  userId String
+  kind String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@index([userId,kind])
+  @@index([expiresAt])
+}
+
+model Device {
+  clientErrors ClientError[]
+  releaseAcknowledgements ReleaseAcknowledgement[]
+  id String @id @default(cuid())
+  serialHash String @unique
+  serialSuffix String
+  tokenHash String @unique
+  setupRecoveryHash String? @unique
+  setupBootId String?
+  setupPhoneHash String? @unique
+  setupPhoneUntil DateTime?
+  setupPhoneCodeHash String?
+  setupPreviewedAt DateTime?
+  remoteProfile Json?
+  remoteMode String @default("everyone_view")
+  remoteLockedUntil DateTime?
+  remoteNotifications String @default("daily")
+  ownerId String?
+  generation Int @default(0)
+  name String @default("Hommik")
+  room String?
+  settings Json
+  health Json?
+  lastSeenAt DateTime?
+  createdAt DateTime @default(now())
+  owner User? @relation(fields:[ownerId],references:[id],onDelete:SetNull)
+  codes PairingCode[]
+  setupCodes DeviceSetupCode[]
+  onboardingDrafts OnboardingDraft[]
+  pendingSetupClaim PendingSetupClaim?
+  claimAudit DeviceClaimAudit[]
+  performanceHours DevicePerformanceHour[]
+  remoteCodes DeviceRemoteCode[]
+  remoteSessions DeviceRemoteSession[]
+  remoteChanges DeviceRemoteChange[]
+  remoteShown DeviceRemoteShown[]
+  remoteScans DeviceRemoteScanDay[]
+  rotationTrial DeviceRotationTrial?
+  plans DevicePlan[]
+  actions DeviceAction[]
+  events DeviceEngagement[]
+  shown DeviceShown[]
+  links ShortLink[]
+  householdLink HouseholdDevice?
+  broadcastRecipients AdminBroadcastRecipient[]
+  feedbackReports FeedbackReport[]
+  logConsents DeviceLogConsent[]
+  logRequests DeviceLogRequest[]
+  organizationAssignment OrganizationDevice?
+  @@index([ownerId])
+  @@index([lastSeenAt,id])
+}
+
+model OnboardingDraft {
+  id String @id @db.Uuid
+  tokenHash String @unique
+  deviceId String?
+  setupPhoneHash String?
+  generation Int?
+  bootId String?
+  answers Json @default("{}")
+  progress Json @default("{}")
+  addressSecret String?
+  calendarSecret String?
+  revision Int @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  expiresAt DateTime
+  device Device? @relation(fields: [deviceId], references: [id], onDelete: Cascade)
+  @@index([expiresAt])
+  @@index([deviceId, createdAt])
+}
+
+model DevicePerformanceHour {
+  deviceId String
+  generation Int
+  hour DateTime
+  samples Int
+  droppedSum Float
+  device Device @relation(fields: [deviceId], references: [id], onDelete: Cascade)
+  @@id([deviceId,generation,hour])
+  @@index([hour])
+}
+
+model PendingSetupClaim {
+  userId String @id
+  deviceId String @unique
+  generation Int
+  bootId String
+  phoneHash String
+  screenSize Json
+  orientation String
+  expiresAt DateTime
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  device Device @relation(fields: [deviceId], references: [id], onDelete: Cascade)
+  @@index([expiresAt])
+}
+
+model OnboardingFunnel {
+  step String @id
+  started Int @default(0)
+  completed Int @default(0)
+  skipped Int @default(0)
+  totalDurationMs BigInt @default(0)
+}
+
+model DeviceRemoteCode {
+  hash String @id
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  validFrom DateTime
+  expiresAt DateTime
+  @@index([deviceId,generation])
+  @@index([expiresAt])
+}
+
+model DeviceRemoteSession {
+  hash String @id
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  tokenHash String
+  full Boolean
+  expiresAt DateTime
+  @@index([deviceId,generation])
+  @@index([expiresAt])
+}
+
+model DeviceRemoteChange {
+  id String @id @default(cuid())
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  source String
+  sessionHash String?
+  tokenHash String?
+  fields String[]
+  before Json
+  after Json
+  undoneAt DateTime?
+  createdAt DateTime @default(now())
+  @@index([deviceId,generation,createdAt])
+  @@index([sessionHash,createdAt])
+  @@index([createdAt])
+}
+
+model DeviceRemoteShown {
+  id String @id @default(cuid())
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  sceneId String
+  title String
+  phoneUrl String?
+  shownAt DateTime @default(now())
+  @@index([deviceId,generation,shownAt])
+}
+
+model DeviceRemoteScanDay {
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  date DateTime @db.Date
+  count Int @default(0)
+  @@id([deviceId,generation,date])
+  @@index([date])
+}
+
+model DeviceSetupCode {
+  hash String @id
+  shortCodeHash String @unique
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  expiresAt DateTime
+  model String?
+  screenSize Json?
+  orientation String?
+  @@index([deviceId,expiresAt])
+  @@index([expiresAt])
+}
+
+model DeviceClaimAudit {
+  id String @id @default(cuid())
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  userId String
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  generation Int
+  createdAt DateTime @default(now())
+  @@index([deviceId,createdAt])
+  @@index([userId])
+}
+
+model ClientError {
+  id String @id @default(cuid())
+  userId String?
+  user User? @relation(fields:[userId],references:[id],onDelete:Cascade)
+  deviceId String?
+  device Device? @relation(fields:[deviceId],references:[id],onDelete:SetNull)
+  deviceGeneration Int?
+  origin String @default("real")
+  routeTemplate String
+  version String
+  kind String
+  errorName String
+  frames Json
+  createdAt DateTime @default(now())
+  @@index([origin,createdAt,id])
+  @@index([userId,createdAt])
+  @@index([deviceId,deviceGeneration,createdAt])
+}
+
+model PairingCode {
+  hash String @id
+  deviceId String
+  expiresAt DateTime
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  @@index([deviceId])
+}
+
+model DevicePlan {
+  id String @id @default(cuid())
+  deviceId String
+  generation Int
+  cacheKey String
+  payload Json
+  expiresAt DateTime
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  @@index([deviceId,generation,cacheKey,expiresAt])
+}
+
+model DeviceAction {
+  id String @id @default(cuid())
+  deviceId String
+  generation Int
+  type String
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  status String?
+  error String?
+  requestedBy String?
+  requester User? @relation(fields:[requestedBy],references:[id],onDelete:Cascade)
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  @@index([deviceId,generation,expiresAt])
+  @@index([requestedBy])
+}
+
+model DeviceRotationTrial {
+  id String @id @default(cuid())
+  deviceId String @unique
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  orientation String
+  rotationDegrees Int
+  applied Boolean @default(false)
+  expiresAt DateTime
+  @@index([expiresAt])
+}
+
+model DeviceRelease {
+  id String @id @default(cuid())
+  version String
+  channel String
+  downloadUrl String
+  sha256 String
+  sizeBytes Int
+  rolloutPercent Int
+  rollback Boolean @default(false)
+  active Boolean @default(true)
+  createdAt DateTime @default(now())
+  @@unique([version,channel])
+}
+
+model DeviceEngagement {
+  id String @id
+  deviceId String
+  generation Int
+  type String
+  sceneId String
+  articleId String?
+  occurredAt DateTime
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  @@index([deviceId,generation,occurredAt])
+}
+
+model DeviceShown {
+  deviceId String
+  generation Int
+  storyKey String
+  shownAt DateTime
+  outletCount Int
+  importance Int
+  isBreaking Boolean
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  @@id([deviceId,generation,storyKey])
+}
+
+model InterestWeight {
+  userId String
+  kind String
+  value String
+  weight Float
+  updatedAt DateTime
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@id([userId,kind,value])
+}
+
+model ShortLink {
+  code String @id
+  deviceId String
+  generation Int
+  articleId String
+  scannedAt DateTime?
+  createdAt DateTime @default(now())
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  @@index([deviceId,generation])
+}
+
+model PriceAlert {
+  id String @id @default(cuid())
+  userId String
+  thresholdCentsKwhWithVat Float
+  enabled Boolean @default(true)
+  createdAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  notifications Notification[]
+  @@index([userId])
+}
+
+model Notification {
+  deliveries NotificationDelivery[]
+  pushDeliveries PushDelivery[]
+  id String @id @default(cuid())
+  userId String
+  alertId String?
+  type String @default("electricity")
+  title String
+  body String
+  deliveryDate String
+  createdAt DateTime @default(now())
+  readAt DateTime?
+  ruleId String?
+  severity Int?
+  data Json?
+  householdNoticeId String?
+  householdNotice HouseholdNotice? @relation(fields:[householdNoticeId],references:[id],onDelete:Cascade)
+  rule AlertRule? @relation(fields:[ruleId],references:[id],onDelete:SetNull)
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  alert PriceAlert? @relation(fields:[alertId],references:[id],onDelete:SetNull)
+  @@unique([alertId,deliveryDate])
+  @@index([userId,createdAt])
+}
+
+model NotificationDelivery {
+  notificationId String @id
+  status String @default("queued")
+  attempts Int @default(0)
+  nextAttemptAt DateTime @default(now())
+  completedAt DateTime?
+  notification Notification @relation(fields:[notificationId],references:[id],onDelete:Cascade)
+  @@index([status,nextAttemptAt])
+}
+
+model PushSubscription {
+  id String @id @default(cuid())
+  userId String
+  endpoint String @unique
+  p256dh String
+  auth String
+  origin String @default("real")
+  revision Int @default(1)
+  expiresAt DateTime?
+  lastSeenAt DateTime @default(now())
+  lastSuccessAt DateTime?
+  lastErrorCode String?
+  deliveries PushDelivery[]
+  createdAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@index([userId])
+  @@index([expiresAt])
+  @@index([origin,lastSeenAt])
+}
+
+model PushPreference {
+  userId String @id
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  categories Json
+  updatedAt DateTime @updatedAt
+}
+model PushDelivery {
+  id String @id @default(uuid())
+  notificationId String
+  notification Notification @relation(fields:[notificationId],references:[id],onDelete:Cascade)
+  subscriptionId String
+  subscription PushSubscription @relation(fields:[subscriptionId],references:[id],onDelete:Cascade)
+  revision Int
+  status String @default("queued")
+  attempts Int @default(0)
+  nextAttemptAt DateTime @default(now())
+  deferredForQuiet Boolean @default(false)
+  expiresAt DateTime
+  completedAt DateTime?
+  createdAt DateTime @default(now())
+  leaseToken String?
+  leaseUntil DateTime?
+  @@unique([notificationId,subscriptionId])
+  @@index([status,nextAttemptAt])
+  @@index([expiresAt])
+}
+
+model Holding {
+  id String @id @default(cuid())
+  userId String
+  symbol String
+  quantity Float
+  buyPrice Float
+  currency String
+  boughtAt String
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@index([userId])
+}
+
+model CurrencyRate {
+  date String
+  code String
+  rate Float
+  @@id([date,code])
+  @@index([code,date])
+}
+
+model TransportStop {
+  departures TransitDeparture[]
+  id String @id
+  name String
+  lat Float
+  lon Float
+  code String?
+  favorites FavoriteStop[]
+  @@index([lat,lon])
+}
+
+model TransitFeed {
+  id String @id
+  generation String
+  importedAt DateTime
+  coverageFrom DateTime
+  coverageTo DateTime
+  stopCount Int
+  departureCount Int
+  sourceBytes Int?
+  lastError String?
+  origin String @default("real")
+}
+
+model StorageSample {
+  date DateTime @id @db.Date
+  measuredAt DateTime
+  postgresBytes BigInt
+  files Json
+  tables Json
+}
+
+model TransitDeparture {
+  createdAt DateTime @default(now())
+  id String @id
+  generation String
+  stopId String
+  tripKey String
+  routeId String
+  route String
+  mode String
+  destination String
+  scheduledAt DateTime
+  directionId String?
+  stop TransportStop @relation(fields:[stopId],references:[id],onDelete:Cascade)
+  @@index([generation,stopId,scheduledAt])
+  @@index([stopId])
+  @@index([generation,mode,scheduledAt])
+  @@index([createdAt])
+}
+
+model FavoriteStop {
+  userId String
+  stopId String
+  lineIds Json @default("[]")
+  directionIds Json @default("[]")
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  stop TransportStop @relation(fields:[stopId],references:[id],onDelete:Cascade)
+  @@id([userId,stopId])
+  @@index([stopId])
+}
+
+model TransitLine {
+  generation String
+  id String
+  feedId String
+  shortName String
+  type String
+  color String?
+  directions Json
+  @@id([generation,id])
+  @@index([feedId,generation])
+}
+
+model TransitLineStop {
+  generation String
+  lineId String
+  stopId String
+  directionId String
+  @@id([generation,lineId,stopId,directionId])
+  @@index([generation,stopId])
+}
+
+model TransitShape {
+  generation String
+  lineId String
+  shapeId String
+  directionId String
+  headsign String
+  coordinates Json
+  @@id([generation,lineId,shapeId,directionId])
+}
+
+model Holiday {
+  date String @id
+  name String
+  nameEn String
+}
+
+model Digest {
+  id String @id @default(cuid())
+  userId String
+  date String
+  content Json
+  marketPolicy String @default("legacy")
+  createdAt DateTime @default(now())
+  emailedAt DateTime?
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@unique([userId,date])
+}
+
+model ReadingHistory {
+  userId String
+  articleId String
+  openedAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  article Article @relation(fields:[articleId],references:[id],onDelete:Cascade)
+  @@id([userId,articleId])
+  @@index([userId,openedAt])
+}
+
+model JobRun {
+  id String @id @default(cuid())
+  name String
+  startedAt DateTime @default(now())
+  finishedAt DateTime?
+  status String @default("running")
+  error String?
+  trigger String @default("manual")
+  adminRequest AdminJobRequest?
+  @@index([startedAt])
+  @@index([status,finishedAt])
+  @@index([name,startedAt])
+}
+
+model Organization {
+  id String @id @default(cuid())
+  name String
+  active Boolean @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  members OrganizationMember[]
+  devices OrganizationDevice[]
+}
+
+model OrganizationMember {
+  organizationId String
+  userId String
+  role String @default("editor")
+  active Boolean @default(true)
+  verifiedAt DateTime?
+  createdAt DateTime @default(now())
+  organization Organization @relation(fields:[organizationId],references:[id],onDelete:Cascade)
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@id([organizationId,userId])
+  @@index([userId,active])
+}
+
+model OrganizationDevice {
+  deviceId String @id
+  organizationId String
+  generation Int
+  assignedAt DateTime @default(now())
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  organization Organization @relation(fields:[organizationId],references:[id],onDelete:Cascade)
+  @@index([organizationId])
+}
+
+model AdministrationLock {
+  id String @id
+  revision Int @default(0)
+}
+
+model AdminAudit {
+  before Json?
+  after Json?
+  id String @id @default(cuid())
+  actorId String?
+  actor User? @relation(fields:[actorId],references:[id],onDelete:SetNull)
+  method String
+  action String
+  targetType String?
+  targetId String?
+  requestId String
+  status Int?
+  errorCode String?
+  createdAt DateTime @default(now())
+  finishedAt DateTime?
+  @@index([createdAt,id])
+  @@index([actorId,createdAt])
+  @@index([targetType,targetId])
+}
+
+model FeatureFlag {
+  id String @id @default(cuid())
+  key String
+  environment String
+  scopeType String
+  scopeId String @default("")
+  enabled Boolean
+  rolloutPercent Int @default(100)
+  revision Int @default(1)
+  createdById String?
+  createdBy User? @relation(fields:[createdById],references:[id],onDelete:SetNull)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@unique([key,environment,scopeType,scopeId])
+  @@index([scopeType,scopeId])
+}
+
+model AdminJobRequest {
+  id String @id @default(cuid())
+  name String
+  requestedById String?
+  requestedBy User? @relation(fields:[requestedById],references:[id],onDelete:SetNull)
+  status String @default("queued")
+  jobRunId String? @unique
+  jobRun JobRun? @relation(fields:[jobRunId],references:[id],onDelete:SetNull)
+  errorCode String?
+  attempts Int @default(0)
+  leaseUntil DateTime?
+  createdAt DateTime @default(now())
+  startedAt DateTime?
+  finishedAt DateTime?
+  @@index([status,createdAt])
+  @@index([requestedById,createdAt])
+}
+
+model AdminBroadcast {
+  id String @id @default(cuid())
+  authorId String?
+  author User? @relation(fields:[authorId],references:[id],onDelete:SetNull)
+  text Json
+  targetKind String
+  recipientCount Int
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  cancelledAt DateTime?
+  recipients AdminBroadcastRecipient[]
+  @@index([createdAt,id])
+  @@index([expiresAt])
+  @@index([authorId])
+}
+
+model AdminBroadcastRecipient {
+  broadcastId String
+  broadcast AdminBroadcast @relation(fields:[broadcastId],references:[id],onDelete:Cascade)
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  announcedAt DateTime?
+  @@id([broadcastId,deviceId,generation])
+  @@index([deviceId,generation])
+  @@index([announcedAt])
+}
+
+model StoryCuration {
+  storyId String @id
+  story Story @relation(fields:[storyId],references:[id],onDelete:Cascade)
+  actorId String?
+  actor User? @relation(fields:[actorId],references:[id],onDelete:SetNull)
+  mode String
+  priority Int @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  expiresAt DateTime
+  @@index([expiresAt,mode])
+}
+
+model FeedbackReport {
+  id String @id @default(cuid())
+  reporterKind String
+  reporterUserId String?
+  reporterUser User? @relation(fields:[reporterUserId],references:[id],onDelete:Cascade)
+  reporterDeviceId String?
+  reporterDevice Device? @relation(fields:[reporterDeviceId],references:[id],onDelete:SetNull)
+  generation Int?
+  itemType String
+  itemId String
+  issue String
+  comment String
+  context Json
+  status String @default("open")
+  requestKey String? @unique
+  requestHash String?
+  classifierExample ClassifierExample?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  @@index([status,createdAt,id])
+  @@index([reporterUserId,createdAt])
+  @@index([reporterDeviceId,generation])
+}
+
+model ClassifierExample {
+  id String @id @default(cuid())
+  feedbackId String @unique
+  articleId String
+  origin String @default("real")
+  kind String
+  category String?
+  countryIso2 String?
+  location Json?
+  language String
+  title String
+  summary String
+  contentHash String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  feedback FeedbackReport @relation(fields:[feedbackId],references:[id],onDelete:Cascade)
+  article Article @relation(fields:[articleId],references:[id],onDelete:Cascade)
+  modelLinks ClassifierModelExample[]
+  @@index([origin,kind,updatedAt,id])
+}
+
+model ClassifierModel {
+  id String @id @default(cuid())
+  version String @unique
+  origin String @default("real")
+  kind String
+  baselineVersion String
+  payload Json
+  expectedExamples Int
+  metrics Json
+  corpusHash String
+  createdAt DateTime @default(now())
+  examples ClassifierModelExample[]
+  heads ClassifierHead[]
+  evaluations ClassifierEvaluation[]
+  categoryArticles ArticleClassification[] @relation("CategoryClassifier")
+  locationArticles ArticleClassification[] @relation("LocationClassifier")
+  @@index([origin,kind,createdAt])
+}
+
+model ClassifierHead {
+  origin String @default("real")
+  kind String
+  modelId String?
+  revision Int @default(0)
+  updatedAt DateTime @updatedAt
+  model ClassifierModel? @relation(fields:[modelId],references:[id],onDelete:SetNull)
+  @@id([origin,kind])
+}
+
+model ClassifierModelExample {
+  modelId String
+  exampleId String
+  contentHash String
+  model ClassifierModel @relation(fields:[modelId],references:[id],onDelete:Cascade)
+  example ClassifierExample @relation(fields:[exampleId],references:[id],onDelete:Cascade)
+  @@id([modelId,exampleId])
+  @@index([exampleId])
+}
+
+model ClassifierEvaluation {
+  id String @id @default(cuid())
+  origin String @default("real")
+  kind String
+  mode String
+  status String
+  decision String
+  modelId String?
+  metrics Json
+  corpusHash String
+  createdAt DateTime @default(now())
+  model ClassifierModel? @relation(fields:[modelId],references:[id],onDelete:SetNull)
+  @@index([origin,kind,createdAt,id])
+}
+
+model ArticleClassification {
+  articleId String @id
+  categoryModelId String?
+  locationModelId String?
+  baselineCategory String
+  baselineCountry String?
+  updatedAt DateTime @updatedAt
+  article Article @relation(fields:[articleId],references:[id],onDelete:Cascade)
+  categoryModel ClassifierModel? @relation("CategoryClassifier",fields:[categoryModelId],references:[id],onDelete:SetNull)
+  locationModel ClassifierModel? @relation("LocationClassifier",fields:[locationModelId],references:[id],onDelete:SetNull)
+  @@index([categoryModelId])
+  @@index([locationModelId])
+}
+
+model DeviceLogConsent {
+  id String @id @default(cuid())
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  ownerId String
+  owner User @relation(fields:[ownerId],references:[id],onDelete:Cascade)
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  usedAt DateTime?
+  revokedAt DateTime?
+  request DeviceLogRequest?
+  @@index([deviceId,generation,expiresAt])
+  @@index([ownerId])
+}
+
+model DeviceLogRequest {
+  id String @id @default(cuid())
+  deviceId String
+  device Device @relation(fields:[deviceId],references:[id],onDelete:Cascade)
+  generation Int
+  consentId String @unique
+  consent DeviceLogConsent @relation(fields:[consentId],references:[id],onDelete:Cascade)
+  requestedById String?
+  requestedBy User? @relation(fields:[requestedById],references:[id],onDelete:SetNull)
+  status String @default("pending")
+  reason String?
+  records Json @default("[]")
+  resultHash String?
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  completedAt DateTime?
+  @@index([deviceId,generation,status])
+  @@index([expiresAt])
+}
+
+model UpstreamStatus {
+  name String @id
+  status String
+  checkedAt DateTime @default(now())
+  lastSuccessAt DateTime?
+}
+
+model SavedArticle {
+  userId    String
+  articleId String
+  savedAt   DateTime @default(now())
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  article   Article @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  @@id([userId, articleId])
+}
+
+model NewsSource {
+  timeZone String @default("UTC")
+  id          String @id
+  name        String
+  feedUrl     String
+  language    String
+  active      Boolean @default(true)
+  official    Boolean @default(false)
+  region      String @default("ee")
+  category    String @default("world")
+  countryIso2 String?
+  articles    Article[]
+  fetches FeedFetch[]
+}
+
+model City {
+  id          String @id
+  name        String
+  lat         Float
+  lon         Float
+  preferences Preferences[]
+}
+
+model ElectricityPrice {
+  id          String @id @default(cuid())
+  area        String
+  from        DateTime
+  to          DateTime
+  priceEurMwh Float
+  fetchedAt   DateTime?
+  @@unique([area, from])
+  @@index([area, to])
+}
+
+model ApiCache {
+  key       String @id
+  payload   Json
+  fetchedAt DateTime
+  expiresAt DateTime
+  origin String @default("real")
+}
+
+model Questionnaire {
+  userId String @id
+  revision Int @default(0)
+  answers Json @default("{}")
+  startedAt DateTime?
+  completedAt DateTime?
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@index([startedAt])
+}
+
+model LoanSettings {
+  userId String @id
+  value Json
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+}
+
+model DailyActivitySketch {
+  day String
+  signupWeek String
+  registers Bytes
+  @@id([day,signupWeek])
+  @@index([day])
+}
+
+model FeedFetch {
+  id String @id @default(cuid())
+  sourceId String
+  startedAt DateTime @default(now())
+  finishedAt DateTime?
+  status String @default("running")
+  createdCount Int @default(0)
+  upstreamNewestAt DateTime?
+  error String?
+  source NewsSource @relation(fields:[sourceId],references:[id],onDelete:Cascade)
+  @@index([sourceId,startedAt])
+  @@index([sourceId,status,finishedAt])
+}
+
+model NewsFilter {
+  id String @id @default(cuid())
+  userId String
+  kind String
+  value String
+  createdAt DateTime @default(now())
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  @@unique([userId,kind,value])
+}
+
+model NewsRanking {
+  id String @id @default(cuid())
+  userId String?
+  fingerprint String
+  payload Json
+  request Json @default("{}")
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  @@index([expiresAt])
+  @@index([fingerprint,expiresAt,createdAt])
+}
+
+model QuoteObservation {
+  id         String @id @default(cuid())
+  symbol     String
+  price      Float
+  observedAt DateTime @default(now())
+  @@index([symbol, observedAt])
+}
+
+model NameDay {
+  month Int
+  day   Int
+  names Json
+  @@id([month, day])
+}
+
+model Instrument {
+  symbol String @id
+  name String
+  exchange String
+  currency String
+  kind String @default("stock")
+  providerSymbol String
+  active Boolean @default(true)
+}
+
+model PriceHistory {
+  symbol String
+  time DateTime
+  interval String
+  open Float
+  high Float
+  low Float
+  close Float
+  volume Float?
+  @@id([symbol, interval, time])
+  @@index([symbol, time])
+}
+
+model GeoEvent {
+  id String @id
+  layer String
+  externalId String
+  title String
+  geometry Json
+  properties Json
+  severity Int
+  startedAt DateTime
+  endedAt DateTime?
+  updatedAt DateTime
+  fetchedAt DateTime @default(now())
+  expiresAt DateTime?
+  source String
+  sourceUrl String
+  lat Float
+  lon Float
+  minLat Float
+  maxLat Float
+  minLon Float
+  maxLon Float
+  origin String @default("real")
+  countries GeoEventCountry[]
+  @@unique([layer,externalId])
+  @@index([layer,startedAt])
+  @@index([layer,lat,lon])
+  @@index([layer,minLon,maxLon,minLat,maxLat])
+  @@index([expiresAt])
+}
+
+model BalticIncident {
+  id String @id
+  title String
+  assetIds Json
+  startedAt DateTime
+  endedAt DateTime?
+  severity Int
+  source String
+  sourceUrl String
+  location Json?
+  @@index([startedAt])
+}
+
+model GeoEventCountry {
+  eventId String
+  iso2 String
+  event GeoEvent @relation(fields:[eventId],references:[id],onDelete:Cascade)
+  country GazetteerCountry @relation(fields:[iso2],references:[iso2])
+  @@id([eventId,iso2])
+  @@index([iso2,eventId])
+}
+
+model DataSourceState {
+  id String @id
+  name String
+  attribution String
+  licenseUrl String
+  configured Boolean @default(true)
+  available Boolean @default(false)
+  lastAttemptAt DateTime?
+  lastSuccessAt DateTime?
+  lastError String?
+  nextRequestAt DateTime?
+  requestDay String?
+  requestCount Int @default(0)
+  stats Json?
+}
+
+model GdeltReport {
+  id String @id
+  iso2 String
+  day String
+  rootCode String
+  sourceUrl String
+  observedAt DateTime
+  @@index([day,iso2])
+}
+
+model AisVessel {
+  mmsi String @id
+  name String?
+  shipType Int?
+  flag String?
+  heading Float?
+  lat Float?
+  lon Float?
+  speedKnots Float?
+  course Float?
+  positionAt DateTime?
+  updatedAt DateTime @updatedAt
+  origin String @default("real")
+  @@index([positionAt])
+}
+
+model TariffComponent {
+  id String @id @default(cuid())
+  code String
+  nameEt String
+  nameEn String
+  unit String
+  valueExVat Float
+  validFrom DateTime
+  validTo DateTime?
+  sourceUrl String
+  verifiedAt DateTime
+  @@unique([code,validFrom])
+  @@index([code,validFrom,validTo])
+}
+
+model NetworkTariff {
+  id String @id @default(cuid())
+  operator String
+  operatorName String
+  package String
+  packageName String
+  dayRate Float
+  nightRate Float
+  peakRate Float?
+  weekendPeakRate Float?
+  monthlyFee Json
+  rules Json
+  validFrom DateTime
+  validTo DateTime?
+  sourceUrl String
+  approvedSourceUrl String
+  verifiedAt DateTime
+  @@unique([operator,package,validFrom])
+  @@index([operator,package,validFrom,validTo])
+}
+
+model Chokepoint {
+  id String @id
+  nameEt String
+  nameEn String
+  geometry Json
+  sourceUrl String
+  observations ChokepointObservation[]
+}
+
+model ChokepointObservation {
+  chokepointId String
+  hour DateTime
+  vesselCount Int
+  observedAt DateTime
+  origin String @default("real")
+  chokepoint Chokepoint @relation(fields:[chokepointId],references:[id],onDelete:Cascade)
+  @@id([chokepointId,hour])
+  @@index([hour])
+}
+
+model ShipPresence {
+  mmsi String
+  hour DateTime
+  shipType Int?
+  lastSeenAt DateTime
+  origin String @default("real")
+  @@id([mmsi,hour])
+  @@index([lastSeenAt])
+}
+
+model AlertRule {
+  id String @id @default(cuid())
+  userId String
+  type String
+  params Json
+  minSeverity Int @default(50)
+  enabled Boolean @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  lastEvaluatedAt DateTime?
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  matches AlertRuleMatch[]
+  notifications Notification[]
+  @@index([userId,createdAt])
+  @@index([enabled])
+}
+
+model AlertRuleMatch {
+  ruleId String
+  key String
+  active Boolean
+  severity Int
+  lastNotifiedAt DateTime?
+  rule AlertRule @relation(fields:[ruleId],references:[id],onDelete:Cascade)
+  @@id([ruleId,key])
+}
+
+model SourceQualitySample {
+  id String @id @default(cuid())
+  sourceId String
+  origin String @default("real")
+  observedAt DateTime @default(now())
+  itemCount Int
+  inputCount Int?
+  invalidCount Int?
+  duplicateCount Int?
+  parseError Boolean?
+  success Boolean
+  newestItemAt DateTime?
+  implausible Boolean @default(false)
+  errorCode String?
+  @@index([origin,sourceId,observedAt])
+  @@index([observedAt])
+}
+
+model AnalyticsConsent {
+  userId String @id
+  enabled Boolean @default(false)
+  updatedAt DateTime @updatedAt
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+}
+
+model AnalyticsCounter {
+  origin String @default("real")
+  day String
+  kind String
+  feature String
+  scene String @default("")
+  count BigInt @default(0)
+  @@id([origin,day,kind,feature,scene])
+  @@index([day])
+}
+
+model AnalyticsBatch {
+  origin String @default("real")
+  key String
+  countsHash String
+  expiresAt DateTime
+  @@id([origin,key])
+  @@index([expiresAt])
+}
+
+model SourceQualityAlert {
+  id String @id @default(cuid())
+  sourceId String
+  origin String @default("real")
+  code String
+  severity String
+  openedAt DateTime @default(now())
+  lastSeenAt DateTime @default(now())
+  acknowledgedAt DateTime?
+  resolvedAt DateTime?
+  @@unique([origin,sourceId,code])
+  @@index([origin,resolvedAt,openedAt,id])
+}

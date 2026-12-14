@@ -1,0 +1,119 @@
+{
+  "state": "Stored real projection while a writer is busy, failed, overdue or has newer input; documentation fixtures only",
+  "responses": {
+    "GET /news/stories": {
+      "native": {
+        "stories": [],
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true
+      },
+      "canonical": {
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:news",
+          "type": "derived",
+          "observedAt": null
+        },
+        "data": {
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": true,
+          "items": [],
+          "nextCursor": null,
+          "selection": {
+            "kind": "current-view",
+            "size": 0
+          }
+        }
+      }
+    },
+    "GET /events": {
+      "native": {
+        "events": [],
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true
+      },
+      "canonical": {
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:events",
+          "type": "derived",
+          "observedAt": null
+        },
+        "data": {
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": true,
+          "items": [],
+          "nextCursor": null,
+          "selection": {
+            "kind": "current-view",
+            "size": 0
+          }
+        }
+      }
+    }
+  },
+  "rejectedMixedProvenance": {
+    "GET /news/stories": {
+      "native": {
+        "stories": [],
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true
+      },
+      "canonical": {
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:news",
+          "type": "derived",
+          "observedAt": null
+        },
+        "data": {
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": true,
+          "items": [],
+          "nextCursor": null,
+          "selection": {
+            "kind": "current-view",
+            "size": 0
+          }
+        }
+      }
+    },
+    "GET /events": {
+      "native": {
+        "events": [],
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true
+      },
+      "canonical": {
+        "updatedAt": "2026-12-04T05:30:00.000Z",
+        "stale": true,
+        "locale": "et",
+        "timezone": "Europe/Tallinn",
+        "source": {
+          "id": "hommik:events",
+          "type": "derived",
+          "observedAt": null
+        },
+        "data": {
+          "updatedAt": "2026-12-04T05:30:00.000Z",
+          "stale": true,
+          "items": [],
+          "nextCursor": null,
+          "selection": {
+            "kind": "current-view",
+            "size": 0
+          }
+        }
+      }
+    }
+  }
+}

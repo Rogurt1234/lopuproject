@@ -1,0 +1,82 @@
+import { z } from 'zod';
+import type { Endpoint } from './schemas.js';
+import {
+  introQuerySchema,
+  addressInputSchema,
+  addressResponseSchema,
+  introSchema,
+  adminModeInputSchema,
+  adminModeSchema,
+  questionIdSchema,
+  questionnaireSchema,
+  answerInputSchema,
+  loanSettingsSchema,
+  loanResponseSchema,
+  usageInputSchema,
+  statisticsQuerySchema,
+  userStatisticsSchema,
+  onboardingStatisticsSchema,
+  usageStatisticsSchema,
+  deviceStatisticsSchema,
+  systemStatisticsSchema,
+} from './finalisation-types.js';
+
+export const finalisationEndpoints: Endpoint[] = [
+  {
+    method: 'post',
+    path: '/onboarding/address',
+    auth: true,
+    body: addressInputSchema,
+    response: addressResponseSchema,
+  },
+  { method: 'get', path: '/public/intro', query: introQuerySchema, response: introSchema },
+  { method: 'get', path: '/me/admin-mode', auth: true, response: adminModeSchema },
+  {
+    method: 'put',
+    path: '/me/admin-mode',
+    auth: true,
+    body: adminModeInputSchema,
+    response: adminModeSchema,
+  },
+  { method: 'get', path: '/onboarding/questions', auth: true, response: questionnaireSchema },
+  {
+    method: 'put',
+    path: '/onboarding/answers/:questionId',
+    auth: true,
+    params: z.strictObject({ questionId: questionIdSchema }),
+    body: answerInputSchema,
+    response: questionnaireSchema,
+  },
+  { method: 'get', path: '/me/loan', auth: true, response: loanResponseSchema },
+  {
+    method: 'put',
+    path: '/me/loan',
+    auth: true,
+    body: loanSettingsSchema.partial(),
+    response: loanResponseSchema,
+  },
+  {
+    method: 'post',
+    path: '/me/usage',
+    auth: true,
+    status: 202,
+    body: usageInputSchema,
+    response: z.strictObject({ accepted: z.literal(true) }),
+  },
+  ...Object.entries({
+    users: userStatisticsSchema,
+    onboarding: onboardingStatisticsSchema,
+    usage: usageStatisticsSchema,
+    devices: deviceStatisticsSchema,
+    system: systemStatisticsSchema,
+  }).map(
+    ([name, response]): Endpoint => ({
+      method: 'get',
+      path: '/admin/stats/' + name,
+      auth: true,
+      admin: true,
+      query: statisticsQuerySchema,
+      response,
+    }),
+  ),
+];

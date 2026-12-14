@@ -1,0 +1,99 @@
+input_text:
+  hommik_controlled_loads:
+    name: Hommik controlled loads
+    max: 255
+
+script:
+  hommik_load_guard:
+    alias: Hommik serialized load guard
+    mode: queued
+    max: 30
+    sequence:
+      - variables:
+          loads: "{{ states('input_text.hommik_controlled_loads') | from_json({}) }}"
+          current: "{{ loads.get(load_entity, '') }}"
+      - condition: template
+        value_template: "{{ load_entity is match('^switch\\.[a-z0-9_]+$') }}"
+      - choose:
+          - conditions: "{{ operation == 'start' }}"
+            sequence:
+              - variables:
+                  next_loads: "{{ dict(loads.items() | list + [(load_entity, run_token ~ ':' ~ (as_timestamp(now()) | int + max_runtime_seconds | int) | string)]) }}"
+              - condition: template
+                value_template: "{{ (next_loads | to_json) | length <= 255 }}"
+              - action: input_text.set_value
+                target:
+                  entity_id: input_text.hommik_controlled_loads
+                data:
+                  value: "{{ next_loads | to_json }}"
+              - action: switch.turn_on
+                target:
+                  entity_id: "{{ load_entity }}"
+          - conditions: >-
+              {{ operation == 'stop'
+                 or (operation == 'finish' and current.split(':')[0] == run_token)
+                 or (operation == 'expired' and current != '' and current.split(':')[-1] | int(0) <= as_timestamp(now())) }}
+            sequence:
+              - action: switch.turn_off
+                target:
+                  entity_id: "{{ load_entity }}"
+              - action: input_text.set_value
+                target:
+                  entity_id: input_text.hommik_controlled_loads
+                data:
+                  value: "{{ dict(loads.items() | rejectattr('0', 'equalto', load_entity) | list) | to_json }}"
+
+  hommik_safe_switch:
+    alias: Hommik bounded switch
+    mode: parallel
+    max: 20
+    sequence:
+      - condition: template
+        value_template: "{{ load_entity is match('^switch\\.[a-z0-9_]+$') and run_token is match('^[a-f0-9]{8}$') }}"
+      - choose:
+          - conditions: "{{ on | bool }}"
+            sequence:
+              - condition: template
+                value_template: "{{ max_runtime_seconds | int > 0 and max_runtime_seconds | int <= 86400 }}"
+              - action: script.hommik_load_guard
+                data:
+                  operation: start
+                  load_entity: "{{ load_entity }}"
+                  run_token: "{{ run_token }}"
+                  max_runtime_seconds: "{{ max_runtime_seconds | int }}"
+              - delay:
+                  seconds: "{{ max_runtime_seconds | int }}"
+              - action: script.hommik_load_guard
+                data:
+                  operation: finish
+                  load_entity: "{{ load_entity }}"
+                  run_token: "{{ run_token }}"
+        default:
+          - action: script.hommik_load_guard
+            data:
+              operation: stop
+              load_entity: "{{ load_entity }}"
+              run_token: "{{ run_token }}"
+
+automation:
+  - id: hommik_runtime_recovery
+    alias: Hommik recover loads after restart or script reload
+    mode: queued
+    triggers:
+      - trigger: homeassistant
+        event: start
+        id: restart
+      - trigger: time_pattern
+        minutes: /1
+        id: watchdog
+    actions:
+      - variables:
+          loads: "{{ states('input_text.hommik_controlled_loads') | from_json({}) }}"
+      - repeat:
+          for_each: "{{ loads.keys() | list }}"
+          sequence:
+            - action: script.hommik_load_guard
+              data:
+                operation: "{{ 'stop' if trigger.id == 'restart' else 'expired' }}"
+                load_entity: "{{ repeat.item }}"
+                run_token: recovery

@@ -1,0 +1,275 @@
+{
+  "energySettings": {
+    "operator": "elektrilevi",
+    "package": "vork-2",
+    "fuseAmps": 25,
+    "phaseCount": 3,
+    "contract": "spot",
+    "sellerMarginCentsKwh": 0,
+    "fixedPriceCentsKwh": null,
+    "monthlyConsumptionKwh": 250,
+    "showVat": true
+  },
+  "slot": {
+    "from": "2026-11-30T10:00:00Z",
+    "to": "2026-11-30T10:15:00Z",
+    "spotCentsKwh": 5,
+    "breakdown": {
+      "energy": 5,
+      "sellerMargin": 0,
+      "network": 6.07,
+      "renewable": 0.84,
+      "supplySecurity": 0.758,
+      "balancing": 0.373,
+      "excise": 0.21,
+      "vat": 3.18024
+    },
+    "finalCentsKwh": 16.43124,
+    "networkPeriod": "day",
+    "networkBand": "day",
+    "price": 50,
+    "priceEurMwh": 50,
+    "priceCentsKwh": 5,
+    "priceCentsKwhWithVat": 6.2
+  },
+  "monthlyEstimate": {
+    "month": "2026-11",
+    "consumptionKwh": 250,
+    "estimated": true,
+    "assumptions": [
+      "Demo: uniform consumption over local calendar slots; historical spot reference, not a forecast."
+    ],
+    "spotReference": {
+      "from": "2026-11-01T00:00:00Z",
+      "to": "2026-11-30T00:00:00Z",
+      "avgSpotCentsKwh": 5,
+      "observedSlots": 2784
+    },
+    "breakdownEur": {
+      "energy": 12.5,
+      "sellerMargin": 0,
+      "network": 12,
+      "renewable": 2.1,
+      "supplySecurity": 1.9,
+      "balancing": 0.93,
+      "excise": 0.53,
+      "vat": 7.19
+    },
+    "networkFixedExVatEur": 9.83,
+    "networkFixedVatEur": 2.36,
+    "totalEur": 49.34,
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "components": [
+    {
+      "id": "fixture-tariff-renewable",
+      "code": "renewable",
+      "name_et": "Taastuvenergia tasu",
+      "name_en": "Renewable energy fee",
+      "unit": "c/kWh",
+      "valueExVat": 0.84,
+      "validFrom": "2025-12-31T22:00:00Z",
+      "validTo": "2026-12-31T22:00:00Z",
+      "sourceUrl": "https://www.elering.ee/taastuvenergia-tasu"
+    },
+    {
+      "id": "fixture-tariff-vat",
+      "code": "vat",
+      "name_et": "Käibemaks",
+      "name_en": "VAT",
+      "unit": "%",
+      "valueExVat": 24,
+      "validFrom": "2025-06-30T21:00:00Z",
+      "validTo": null,
+      "sourceUrl": "https://www.emta.ee/ariklient/maksud-ja-tasumine/kaibemaks"
+    }
+  ],
+  "network": {
+    "id": "fixture-network-vork2",
+    "operator": "elektrilevi",
+    "operatorName": "Elektrilevi",
+    "package": "vork-2",
+    "packageName": "Võrk 2",
+    "dayRate": 6.07,
+    "nightRate": 3.51,
+    "peakRate": null,
+    "weekendPeakRate": null,
+    "monthlyFee": [
+      {
+        "phaseCount": 3,
+        "fromAmps": 25,
+        "toAmps": 25,
+        "fixedEur": 9.83,
+        "perAmpEur": 0
+      }
+    ],
+    "rules": {
+      "timezone": "Europe/Tallinn",
+      "day": [
+        {
+          "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+          "weekdays": [1, 2, 3, 4, 5],
+          "from": "07:00",
+          "to": "22:00",
+          "clock": "local",
+          "holidays": false
+        }
+      ],
+      "peak": [],
+      "weekendPeak": []
+    },
+    "validFrom": "2026-05-31T21:00:00Z",
+    "validTo": null,
+    "sourceUrl": "https://www.elektrilevi.ee/et/hinnakirjad",
+    "approvedSourceUrl": "https://www.konkurentsiamet.ee/"
+  },
+  "presets": {
+    "presets": [
+      {
+        "id": "baltic",
+        "name_et": "Läänemeri",
+        "name_en": "Baltic Sea",
+        "bbox": [9, 53, 32, 66],
+        "zoom": 5
+      },
+      {
+        "id": "europe",
+        "name_et": "Euroopa",
+        "name_en": "Europe",
+        "bbox": [-25, 34, 45, 72],
+        "zoom": 4
+      },
+      {
+        "id": "middle-east",
+        "name_et": "Lähis-Ida",
+        "name_en": "Middle East",
+        "bbox": [25, 10, 65, 43],
+        "zoom": 4
+      },
+      {
+        "id": "east-asia",
+        "name_et": "Ida-Aasia",
+        "name_en": "East Asia",
+        "bbox": [95, 0, 155, 55],
+        "zoom": 3
+      },
+      {
+        "id": "americas",
+        "name_et": "Ameerika",
+        "name_en": "Americas",
+        "bbox": [-170, -60, -30, 75],
+        "zoom": 2
+      },
+      {
+        "id": "world",
+        "name_et": "Maailm",
+        "name_en": "World",
+        "bbox": [-180, -90, 180, 90],
+        "zoom": 1
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "chokepoints": {
+    "chokepoints": [
+      {
+        "id": "hormuz",
+        "name_et": "Hormuzi väin",
+        "name_en": "Strait of Hormuz",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [55.5, 25],
+              [57.5, 25],
+              [57.5, 27.5],
+              [55.5, 27.5],
+              [55.5, 25]
+            ]
+          ]
+        },
+        "currentVesselCount": 18,
+        "average7d": 16.5,
+        "observedHours": 168,
+        "complete7d": true,
+        "updatedAt": "2026-11-30T10:00:00Z"
+      }
+    ],
+    "available": true,
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "positions": {
+    "layer": "ships",
+    "collection": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "id": "ships:grid:2:10:5",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [45, 22.5],
+                [67.5, 22.5],
+                [67.5, 45],
+                [45, 45],
+                [45, 22.5]
+              ]
+            ]
+          },
+          "properties": {
+            "id": "ships:grid:2:10:5",
+            "layer": "ships",
+            "title": "18 vessels",
+            "severity": 0,
+            "startedAt": "2026-11-30T10:00:00Z",
+            "updatedAt": "2026-11-30T10:00:00Z",
+            "source": "aisstream",
+            "sourceUrl": "https://aisstream.io/",
+            "data": {
+              "aggregate": true,
+              "count": 18,
+              "dominantType": "cargo",
+              "types": {
+                "cargo": 12,
+                "tanker": 6
+              },
+              "cell": [45, 22.5, 67.5, 45]
+            }
+          }
+        }
+      ],
+      "layer": "ships",
+      "query": {
+        "bbox": [-180, -90, 180, 90],
+        "from": "2026-11-29T10:00:00Z",
+        "to": "2026-11-30T10:00:00Z"
+      },
+      "total": 18,
+      "limit": 1000,
+      "truncated": false,
+      "coverage": {
+        "earliest": "2026-11-30T09:30:00Z",
+        "latest": "2026-11-30T10:00:00Z"
+      },
+      "available": true,
+      "attribution": "AISStream — demo observations",
+      "updatedAt": "2026-11-30T10:00:00Z",
+      "stale": false,
+      "rendering": {
+        "zoom": 2,
+        "mode": "grid",
+        "cellSizeDegrees": 22.5,
+        "pointCount": 18
+      },
+      "unavailableReasons": []
+    },
+    "reset": true,
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  }
+}

@@ -1,0 +1,5 @@
+#!/bin/sh
+/home/hommik/.config/labwc/rotation.sh
+systemctl --user import-environment WAYLAND_DISPLAY XDG_RUNTIME_DIR DBUS_SESSION_BUS_ADDRESS
+systemctl --user restart hommik-agent.service
+systemctl --user start hommik-browser.service

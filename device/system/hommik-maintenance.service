@@ -1,0 +1,12 @@
+[Unit]
+Description=Explicit physical-key maintenance mode
+After=local-fs.target
+ConditionPathExists=/boot/firmware/hommik-maintenance
+ConditionPathExists=/boot/firmware/hommik-maintenance.pub
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/hommik-maintenance
+
+[Install]
+WantedBy=multi-user.target

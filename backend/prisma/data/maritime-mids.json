@@ -1,0 +1,1174 @@
+{
+  "sourceUrl": "https://www.itu.int/gladapp/Allocation/MIDs",
+  "verifiedAt": "2026-11-30T22:10:27.962Z",
+  "allocations": {
+    "201": {
+      "iso2": "AL",
+      "name": "Albania (Republic of)"
+    },
+    "202": {
+      "iso2": "AD",
+      "name": "Andorra (Principality of)"
+    },
+    "203": {
+      "iso2": "AT",
+      "name": "Austria"
+    },
+    "204": {
+      "iso2": null,
+      "name": "Portugal - Azores"
+    },
+    "205": {
+      "iso2": "BE",
+      "name": "Belgium"
+    },
+    "206": {
+      "iso2": "BY",
+      "name": "Belarus (Republic of)"
+    },
+    "207": {
+      "iso2": "BG",
+      "name": "Bulgaria (Republic of)"
+    },
+    "208": {
+      "iso2": "VA",
+      "name": "Vatican City State"
+    },
+    "209": {
+      "iso2": "CY",
+      "name": "Cyprus (Republic of)"
+    },
+    "210": {
+      "iso2": "CY",
+      "name": "Cyprus (Republic of)"
+    },
+    "211": {
+      "iso2": "DE",
+      "name": "Germany (Federal Republic of)"
+    },
+    "212": {
+      "iso2": "CY",
+      "name": "Cyprus (Republic of)"
+    },
+    "213": {
+      "iso2": "GE",
+      "name": "Georgia"
+    },
+    "214": {
+      "iso2": "MD",
+      "name": "Moldova (Republic of)"
+    },
+    "215": {
+      "iso2": "MT",
+      "name": "Malta"
+    },
+    "216": {
+      "iso2": "AM",
+      "name": "Armenia (Republic of)"
+    },
+    "218": {
+      "iso2": "DE",
+      "name": "Germany (Federal Republic of)"
+    },
+    "219": {
+      "iso2": "DK",
+      "name": "Denmark"
+    },
+    "220": {
+      "iso2": "DK",
+      "name": "Denmark"
+    },
+    "224": {
+      "iso2": "ES",
+      "name": "Spain"
+    },
+    "225": {
+      "iso2": "ES",
+      "name": "Spain"
+    },
+    "226": {
+      "iso2": "FR",
+      "name": "France"
+    },
+    "227": {
+      "iso2": "FR",
+      "name": "France"
+    },
+    "228": {
+      "iso2": "FR",
+      "name": "France"
+    },
+    "229": {
+      "iso2": "MT",
+      "name": "Malta"
+    },
+    "230": {
+      "iso2": "FI",
+      "name": "Finland"
+    },
+    "231": {
+      "iso2": null,
+      "name": "Denmark - Faroe Islands"
+    },
+    "232": {
+      "iso2": "GB",
+      "name": "United Kingdom of Great Britain and Northern Ireland"
+    },
+    "233": {
+      "iso2": "GB",
+      "name": "United Kingdom of Great Britain and Northern Ireland"
+    },
+    "234": {
+      "iso2": "GB",
+      "name": "United Kingdom of Great Britain and Northern Ireland"
+    },
+    "235": {
+      "iso2": "GB",
+      "name": "United Kingdom of Great Britain and Northern Ireland"
+    },
+    "236": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Gibraltar"
+    },
+    "237": {
+      "iso2": "GR",
+      "name": "Greece"
+    },
+    "238": {
+      "iso2": "HR",
+      "name": "Croatia (Republic of)"
+    },
+    "239": {
+      "iso2": "GR",
+      "name": "Greece"
+    },
+    "240": {
+      "iso2": "GR",
+      "name": "Greece"
+    },
+    "241": {
+      "iso2": "GR",
+      "name": "Greece"
+    },
+    "242": {
+      "iso2": "MA",
+      "name": "Morocco (Kingdom of)"
+    },
+    "243": {
+      "iso2": "HU",
+      "name": "Hungary"
+    },
+    "244": {
+      "iso2": "NL",
+      "name": "Netherlands (Kingdom of the)"
+    },
+    "245": {
+      "iso2": "NL",
+      "name": "Netherlands (Kingdom of the)"
+    },
+    "246": {
+      "iso2": "NL",
+      "name": "Netherlands (Kingdom of the)"
+    },
+    "247": {
+      "iso2": "IT",
+      "name": "Italy"
+    },
+    "248": {
+      "iso2": "MT",
+      "name": "Malta"
+    },
+    "249": {
+      "iso2": "MT",
+      "name": "Malta"
+    },
+    "250": {
+      "iso2": "IE",
+      "name": "Ireland"
+    },
+    "251": {
+      "iso2": "IS",
+      "name": "Iceland"
+    },
+    "252": {
+      "iso2": "LI",
+      "name": "Liechtenstein (Principality of)"
+    },
+    "253": {
+      "iso2": "LU",
+      "name": "Luxembourg"
+    },
+    "254": {
+      "iso2": "MC",
+      "name": "Monaco (Principality of)"
+    },
+    "255": {
+      "iso2": null,
+      "name": "Portugal - Madeira"
+    },
+    "256": {
+      "iso2": "MT",
+      "name": "Malta"
+    },
+    "257": {
+      "iso2": "NO",
+      "name": "Norway"
+    },
+    "258": {
+      "iso2": "NO",
+      "name": "Norway"
+    },
+    "259": {
+      "iso2": "NO",
+      "name": "Norway"
+    },
+    "261": {
+      "iso2": "PL",
+      "name": "Poland (Republic of)"
+    },
+    "262": {
+      "iso2": "ME",
+      "name": "Montenegro"
+    },
+    "263": {
+      "iso2": "PT",
+      "name": "Portugal"
+    },
+    "264": {
+      "iso2": "RO",
+      "name": "Romania"
+    },
+    "265": {
+      "iso2": "SE",
+      "name": "Sweden"
+    },
+    "266": {
+      "iso2": "SE",
+      "name": "Sweden"
+    },
+    "267": {
+      "iso2": "SK",
+      "name": "Slovak Republic"
+    },
+    "268": {
+      "iso2": "SM",
+      "name": "San Marino (Republic of)"
+    },
+    "269": {
+      "iso2": "CH",
+      "name": "Switzerland (Confederation of)"
+    },
+    "270": {
+      "iso2": "CZ",
+      "name": "Czech Republic"
+    },
+    "271": {
+      "iso2": "TR",
+      "name": "Republic of Türkiye"
+    },
+    "272": {
+      "iso2": "UA",
+      "name": "Ukraine"
+    },
+    "273": {
+      "iso2": "RU",
+      "name": "Russian Federation"
+    },
+    "274": {
+      "iso2": "MK",
+      "name": "North Macedonia (Republic of)"
+    },
+    "275": {
+      "iso2": "LV",
+      "name": "Latvia (Republic of)"
+    },
+    "276": {
+      "iso2": "EE",
+      "name": "Estonia (Republic of)"
+    },
+    "277": {
+      "iso2": "LT",
+      "name": "Lithuania (Republic of)"
+    },
+    "278": {
+      "iso2": "SI",
+      "name": "Slovenia (Republic of)"
+    },
+    "279": {
+      "iso2": "RS",
+      "name": "Serbia (Republic of)"
+    },
+    "301": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Anguilla"
+    },
+    "303": {
+      "iso2": null,
+      "name": "United States of America - Alaska (State of)"
+    },
+    "304": {
+      "iso2": "AG",
+      "name": "Antigua and Barbuda"
+    },
+    "305": {
+      "iso2": "AG",
+      "name": "Antigua and Barbuda"
+    },
+    "306": {
+      "iso2": null,
+      "name": "Netherlands (Kingdom of the) - Sint Maarten (Dutch part)"
+    },
+    "307": {
+      "iso2": null,
+      "name": "Netherlands (Kingdom of the) - Aruba"
+    },
+    "308": {
+      "iso2": "BS",
+      "name": "Bahamas (Commonwealth of the)"
+    },
+    "309": {
+      "iso2": "BS",
+      "name": "Bahamas (Commonwealth of the)"
+    },
+    "310": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Bermuda"
+    },
+    "311": {
+      "iso2": "BS",
+      "name": "Bahamas (Commonwealth of the)"
+    },
+    "312": {
+      "iso2": "BZ",
+      "name": "Belize"
+    },
+    "314": {
+      "iso2": "BB",
+      "name": "Barbados"
+    },
+    "316": {
+      "iso2": "CA",
+      "name": "Canada"
+    },
+    "319": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Cayman Islands"
+    },
+    "321": {
+      "iso2": "CR",
+      "name": "Costa Rica"
+    },
+    "323": {
+      "iso2": "CU",
+      "name": "Cuba"
+    },
+    "325": {
+      "iso2": "DM",
+      "name": "Dominica (Commonwealth of)"
+    },
+    "327": {
+      "iso2": "DO",
+      "name": "Dominican Republic"
+    },
+    "329": {
+      "iso2": null,
+      "name": "France - Guadeloupe (French Department of)"
+    },
+    "330": {
+      "iso2": "GD",
+      "name": "Grenada"
+    },
+    "331": {
+      "iso2": null,
+      "name": "Denmark - Greenland"
+    },
+    "332": {
+      "iso2": "GT",
+      "name": "Guatemala (Republic of)"
+    },
+    "334": {
+      "iso2": "HN",
+      "name": "Honduras (Republic of)"
+    },
+    "336": {
+      "iso2": "HT",
+      "name": "Haiti (Republic of)"
+    },
+    "338": {
+      "iso2": "US",
+      "name": "United States of America"
+    },
+    "339": {
+      "iso2": "JM",
+      "name": "Jamaica"
+    },
+    "341": {
+      "iso2": "KN",
+      "name": "Saint Kitts and Nevis (Federation of)"
+    },
+    "343": {
+      "iso2": "LC",
+      "name": "Saint Lucia"
+    },
+    "345": {
+      "iso2": "MX",
+      "name": "Mexico"
+    },
+    "347": {
+      "iso2": null,
+      "name": "France - Martinique (French Department of)"
+    },
+    "348": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Montserrat"
+    },
+    "350": {
+      "iso2": "NI",
+      "name": "Nicaragua"
+    },
+    "351": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "352": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "353": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "354": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "355": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "356": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "357": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "358": {
+      "iso2": null,
+      "name": "United States of America - Puerto Rico"
+    },
+    "359": {
+      "iso2": "SV",
+      "name": "El Salvador (Republic of)"
+    },
+    "361": {
+      "iso2": null,
+      "name": "France - Saint Pierre and Miquelon (Territorial Collectivity of)"
+    },
+    "362": {
+      "iso2": "TT",
+      "name": "Trinidad and Tobago"
+    },
+    "364": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Turks and Caicos Islands"
+    },
+    "366": {
+      "iso2": "US",
+      "name": "United States of America"
+    },
+    "367": {
+      "iso2": "US",
+      "name": "United States of America"
+    },
+    "368": {
+      "iso2": "US",
+      "name": "United States of America"
+    },
+    "369": {
+      "iso2": "US",
+      "name": "United States of America"
+    },
+    "370": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "371": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "372": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "373": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "374": {
+      "iso2": "PA",
+      "name": "Panama (Republic of)"
+    },
+    "375": {
+      "iso2": "VC",
+      "name": "Saint Vincent and the Grenadines"
+    },
+    "376": {
+      "iso2": "VC",
+      "name": "Saint Vincent and the Grenadines"
+    },
+    "377": {
+      "iso2": "VC",
+      "name": "Saint Vincent and the Grenadines"
+    },
+    "378": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - British Virgin Islands"
+    },
+    "379": {
+      "iso2": null,
+      "name": "United States of America - United States Virgin Islands"
+    },
+    "401": {
+      "iso2": "AF",
+      "name": "Afghanistan"
+    },
+    "403": {
+      "iso2": "SA",
+      "name": "Saudi Arabia (Kingdom of)"
+    },
+    "405": {
+      "iso2": "BD",
+      "name": "Bangladesh (People's Republic of)"
+    },
+    "408": {
+      "iso2": "BH",
+      "name": "Bahrain (Kingdom of)"
+    },
+    "410": {
+      "iso2": "BT",
+      "name": "Bhutan (Kingdom of)"
+    },
+    "412": {
+      "iso2": "CN",
+      "name": "China (People's Republic of)"
+    },
+    "413": {
+      "iso2": "CN",
+      "name": "China (People's Republic of)"
+    },
+    "414": {
+      "iso2": "CN",
+      "name": "China (People's Republic of)"
+    },
+    "416": {
+      "iso2": null,
+      "name": "China (People's Republic of) - Taiwan (Province of China)"
+    },
+    "417": {
+      "iso2": "LK",
+      "name": "Sri Lanka (Democratic Socialist Republic of)"
+    },
+    "419": {
+      "iso2": "IN",
+      "name": "India (Republic of)"
+    },
+    "422": {
+      "iso2": "IR",
+      "name": "Iran (Islamic Republic of)"
+    },
+    "423": {
+      "iso2": "AZ",
+      "name": "Azerbaijan (Republic of)"
+    },
+    "425": {
+      "iso2": "IQ",
+      "name": "Iraq (Republic of)"
+    },
+    "428": {
+      "iso2": "IL",
+      "name": "Israel (State of)"
+    },
+    "431": {
+      "iso2": "JP",
+      "name": "Japan"
+    },
+    "432": {
+      "iso2": "JP",
+      "name": "Japan"
+    },
+    "434": {
+      "iso2": "TM",
+      "name": "Turkmenistan"
+    },
+    "436": {
+      "iso2": "KZ",
+      "name": "Kazakhstan (Republic of)"
+    },
+    "437": {
+      "iso2": "UZ",
+      "name": "Uzbekistan (Republic of)"
+    },
+    "438": {
+      "iso2": "JO",
+      "name": "Jordan (Hashemite Kingdom of)"
+    },
+    "440": {
+      "iso2": "KR",
+      "name": "Korea (Republic of)"
+    },
+    "441": {
+      "iso2": "KR",
+      "name": "Korea (Republic of)"
+    },
+    "443": {
+      "iso2": "PS",
+      "name": "State of Palestine (In accordance with Resolution 99 Rev. Dubai, 2018)"
+    },
+    "445": {
+      "iso2": "KP",
+      "name": "Democratic People's Republic of Korea"
+    },
+    "447": {
+      "iso2": "KW",
+      "name": "Kuwait (State of)"
+    },
+    "450": {
+      "iso2": "LB",
+      "name": "Lebanon"
+    },
+    "451": {
+      "iso2": "KG",
+      "name": "Kyrgyz Republic"
+    },
+    "453": {
+      "iso2": null,
+      "name": "China (People's Republic of) - Macao (Special Administrative Region of China)"
+    },
+    "455": {
+      "iso2": "MV",
+      "name": "Maldives (Republic of)"
+    },
+    "457": {
+      "iso2": "MN",
+      "name": "Mongolia"
+    },
+    "459": {
+      "iso2": "NP",
+      "name": "Nepal (Federal Democratic Republic of)"
+    },
+    "461": {
+      "iso2": "OM",
+      "name": "Oman (Sultanate of)"
+    },
+    "463": {
+      "iso2": "PK",
+      "name": "Pakistan (Islamic Republic of)"
+    },
+    "466": {
+      "iso2": "QA",
+      "name": "Qatar (State of)"
+    },
+    "468": {
+      "iso2": "SY",
+      "name": "Syrian Arab Republic"
+    },
+    "470": {
+      "iso2": "AE",
+      "name": "United Arab Emirates"
+    },
+    "471": {
+      "iso2": "AE",
+      "name": "United Arab Emirates"
+    },
+    "472": {
+      "iso2": "TJ",
+      "name": "Tajikistan (Republic of)"
+    },
+    "473": {
+      "iso2": "YE",
+      "name": "Yemen (Republic of)"
+    },
+    "475": {
+      "iso2": "YE",
+      "name": "Yemen (Republic of)"
+    },
+    "477": {
+      "iso2": null,
+      "name": "China (People's Republic of) - Hong Kong (Special Administrative Region of China)"
+    },
+    "478": {
+      "iso2": "BA",
+      "name": "Bosnia and Herzegovina"
+    },
+    "501": {
+      "iso2": null,
+      "name": "France - Adelie Land"
+    },
+    "503": {
+      "iso2": "AU",
+      "name": "Australia"
+    },
+    "506": {
+      "iso2": "MM",
+      "name": "Myanmar (Union of)"
+    },
+    "508": {
+      "iso2": null,
+      "name": "Brunei Darussalam"
+    },
+    "510": {
+      "iso2": "FM",
+      "name": "Micronesia (Federated States of)"
+    },
+    "511": {
+      "iso2": "PW",
+      "name": "Palau (Republic of)"
+    },
+    "512": {
+      "iso2": "NZ",
+      "name": "New Zealand"
+    },
+    "514": {
+      "iso2": "KH",
+      "name": "Cambodia (Kingdom of)"
+    },
+    "515": {
+      "iso2": "KH",
+      "name": "Cambodia (Kingdom of)"
+    },
+    "516": {
+      "iso2": null,
+      "name": "Australia - Christmas Island (Indian Ocean)"
+    },
+    "518": {
+      "iso2": null,
+      "name": "New Zealand - Cook Islands"
+    },
+    "520": {
+      "iso2": "FJ",
+      "name": "Fiji (Republic of)"
+    },
+    "523": {
+      "iso2": null,
+      "name": "Australia - Cocos (Keeling) Islands"
+    },
+    "525": {
+      "iso2": "ID",
+      "name": "Indonesia (Republic of)"
+    },
+    "529": {
+      "iso2": "KI",
+      "name": "Kiribati (Republic of)"
+    },
+    "531": {
+      "iso2": "LA",
+      "name": "Lao People's Democratic Republic"
+    },
+    "533": {
+      "iso2": "MY",
+      "name": "Malaysia"
+    },
+    "536": {
+      "iso2": null,
+      "name": "United States of America - Northern Mariana Islands (Commonwealth of the)"
+    },
+    "538": {
+      "iso2": "MH",
+      "name": "Marshall Islands (Republic of the)"
+    },
+    "540": {
+      "iso2": null,
+      "name": "France - New Caledonia"
+    },
+    "542": {
+      "iso2": null,
+      "name": "New Zealand - Niue"
+    },
+    "544": {
+      "iso2": null,
+      "name": "Republic of Naoero"
+    },
+    "546": {
+      "iso2": null,
+      "name": "France - French Polynesia"
+    },
+    "548": {
+      "iso2": "PH",
+      "name": "Philippines (Republic of the)"
+    },
+    "550": {
+      "iso2": "TL",
+      "name": "Timor-Leste (Democratic Republic of)"
+    },
+    "553": {
+      "iso2": "PG",
+      "name": "Papua New Guinea"
+    },
+    "555": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Pitcairn Island"
+    },
+    "557": {
+      "iso2": "SB",
+      "name": "Solomon Islands"
+    },
+    "559": {
+      "iso2": null,
+      "name": "United States of America - American Samoa"
+    },
+    "561": {
+      "iso2": "WS",
+      "name": "Samoa (Independent State of)"
+    },
+    "563": {
+      "iso2": "SG",
+      "name": "Singapore (Republic of)"
+    },
+    "564": {
+      "iso2": "SG",
+      "name": "Singapore (Republic of)"
+    },
+    "565": {
+      "iso2": "SG",
+      "name": "Singapore (Republic of)"
+    },
+    "566": {
+      "iso2": "SG",
+      "name": "Singapore (Republic of)"
+    },
+    "567": {
+      "iso2": "TH",
+      "name": "Thailand"
+    },
+    "570": {
+      "iso2": "TO",
+      "name": "Tonga (Kingdom of)"
+    },
+    "572": {
+      "iso2": "TV",
+      "name": "Tuvalu"
+    },
+    "574": {
+      "iso2": null,
+      "name": "Viet Nam (Socialist Republic of)"
+    },
+    "576": {
+      "iso2": "VU",
+      "name": "Vanuatu (Republic of)"
+    },
+    "577": {
+      "iso2": "VU",
+      "name": "Vanuatu (Republic of)"
+    },
+    "578": {
+      "iso2": null,
+      "name": "France - Wallis and Futuna Islands"
+    },
+    "601": {
+      "iso2": "ZA",
+      "name": "South Africa (Republic of)"
+    },
+    "603": {
+      "iso2": "AO",
+      "name": "Angola (Republic of)"
+    },
+    "605": {
+      "iso2": "DZ",
+      "name": "Algeria (People's Democratic Republic of)"
+    },
+    "607": {
+      "iso2": null,
+      "name": "France - Saint Paul and Amsterdam Islands"
+    },
+    "608": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Ascension Island"
+    },
+    "609": {
+      "iso2": "BI",
+      "name": "Burundi (Republic of)"
+    },
+    "610": {
+      "iso2": "BJ",
+      "name": "Benin (Republic of)"
+    },
+    "611": {
+      "iso2": "BW",
+      "name": "Botswana (Republic of)"
+    },
+    "612": {
+      "iso2": "CF",
+      "name": "Central African Republic"
+    },
+    "613": {
+      "iso2": "CM",
+      "name": "Cameroon (Republic of)"
+    },
+    "615": {
+      "iso2": "CG",
+      "name": "Congo (Republic of the)"
+    },
+    "616": {
+      "iso2": "KM",
+      "name": "Comoros (Union of the)"
+    },
+    "617": {
+      "iso2": "CV",
+      "name": "Cabo Verde (Republic of)"
+    },
+    "618": {
+      "iso2": null,
+      "name": "France - Crozet Archipelago"
+    },
+    "619": {
+      "iso2": "CI",
+      "name": "Côte d'Ivoire (Republic of)"
+    },
+    "620": {
+      "iso2": "KM",
+      "name": "Comoros (Union of the)"
+    },
+    "621": {
+      "iso2": "DJ",
+      "name": "Djibouti (Republic of)"
+    },
+    "622": {
+      "iso2": "EG",
+      "name": "Egypt (Arab Republic of)"
+    },
+    "624": {
+      "iso2": "ET",
+      "name": "Ethiopia (Federal Democratic Republic of)"
+    },
+    "625": {
+      "iso2": "ER",
+      "name": "Eritrea"
+    },
+    "626": {
+      "iso2": "GA",
+      "name": "Gabonese Republic"
+    },
+    "627": {
+      "iso2": "GH",
+      "name": "Ghana"
+    },
+    "629": {
+      "iso2": "GM",
+      "name": "Gambia (Republic of the)"
+    },
+    "630": {
+      "iso2": "GW",
+      "name": "Guinea-Bissau (Republic of)"
+    },
+    "631": {
+      "iso2": "GQ",
+      "name": "Equatorial Guinea (Republic of)"
+    },
+    "632": {
+      "iso2": "GN",
+      "name": "Guinea (Republic of)"
+    },
+    "633": {
+      "iso2": "BF",
+      "name": "Burkina Faso"
+    },
+    "634": {
+      "iso2": "KE",
+      "name": "Kenya (Republic of)"
+    },
+    "635": {
+      "iso2": null,
+      "name": "France - Kerguelen Islands"
+    },
+    "636": {
+      "iso2": "LR",
+      "name": "Liberia (Republic of)"
+    },
+    "637": {
+      "iso2": "LR",
+      "name": "Liberia (Republic of)"
+    },
+    "638": {
+      "iso2": "SS",
+      "name": "South Sudan (Republic of)"
+    },
+    "642": {
+      "iso2": "LY",
+      "name": "Libya (State of)"
+    },
+    "644": {
+      "iso2": "LS",
+      "name": "Lesotho (Kingdom of)"
+    },
+    "645": {
+      "iso2": "MU",
+      "name": "Mauritius (Republic of)"
+    },
+    "647": {
+      "iso2": "MG",
+      "name": "Madagascar (Republic of)"
+    },
+    "649": {
+      "iso2": "ML",
+      "name": "Mali (Republic of)"
+    },
+    "650": {
+      "iso2": "MZ",
+      "name": "Mozambique (Republic of)"
+    },
+    "654": {
+      "iso2": "MR",
+      "name": "Mauritania (Islamic Republic of)"
+    },
+    "655": {
+      "iso2": "MW",
+      "name": "Malawi"
+    },
+    "656": {
+      "iso2": "NE",
+      "name": "Niger (Republic of the)"
+    },
+    "657": {
+      "iso2": "NG",
+      "name": "Nigeria (Federal Republic of)"
+    },
+    "659": {
+      "iso2": "NA",
+      "name": "Namibia (Republic of)"
+    },
+    "660": {
+      "iso2": null,
+      "name": "France - Reunion (French Department of)"
+    },
+    "661": {
+      "iso2": "RW",
+      "name": "Rwanda (Republic of)"
+    },
+    "662": {
+      "iso2": "SD",
+      "name": "Sudan (Republic of the)"
+    },
+    "663": {
+      "iso2": "SN",
+      "name": "Senegal (Republic of)"
+    },
+    "664": {
+      "iso2": "SC",
+      "name": "Seychelles (Republic of)"
+    },
+    "665": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Saint Helena"
+    },
+    "666": {
+      "iso2": "SO",
+      "name": "Somalia (Federal Republic of)"
+    },
+    "667": {
+      "iso2": "SL",
+      "name": "Sierra Leone"
+    },
+    "668": {
+      "iso2": "ST",
+      "name": "Sao Tome and Principe (Democratic Republic of)"
+    },
+    "669": {
+      "iso2": "SZ",
+      "name": "Eswatini (Kingdom of)"
+    },
+    "670": {
+      "iso2": "TD",
+      "name": "Chad (Republic of)"
+    },
+    "671": {
+      "iso2": "TG",
+      "name": "Togolese Republic"
+    },
+    "672": {
+      "iso2": "TN",
+      "name": "Tunisia"
+    },
+    "674": {
+      "iso2": "TZ",
+      "name": "Tanzania (United Republic of)"
+    },
+    "675": {
+      "iso2": "UG",
+      "name": "Uganda (Republic of)"
+    },
+    "676": {
+      "iso2": "CD",
+      "name": "Democratic Republic of the Congo"
+    },
+    "677": {
+      "iso2": "TZ",
+      "name": "Tanzania (United Republic of)"
+    },
+    "678": {
+      "iso2": "ZM",
+      "name": "Zambia (Republic of)"
+    },
+    "679": {
+      "iso2": "ZW",
+      "name": "Zimbabwe (Republic of)"
+    },
+    "701": {
+      "iso2": "AR",
+      "name": "Argentine Republic"
+    },
+    "710": {
+      "iso2": "BR",
+      "name": "Brazil (Federative Republic of)"
+    },
+    "720": {
+      "iso2": "BO",
+      "name": "Bolivia (Plurinational State of)"
+    },
+    "725": {
+      "iso2": "CL",
+      "name": "Chile"
+    },
+    "730": {
+      "iso2": "CO",
+      "name": "Colombia (Republic of)"
+    },
+    "735": {
+      "iso2": "EC",
+      "name": "Ecuador"
+    },
+    "740": {
+      "iso2": null,
+      "name": "United Kingdom of Great Britain and Northern Ireland - Falkland Islands (Malvinas)"
+    },
+    "745": {
+      "iso2": null,
+      "name": "France - Guiana (French Department of)"
+    },
+    "750": {
+      "iso2": "GY",
+      "name": "Guyana"
+    },
+    "755": {
+      "iso2": "PY",
+      "name": "Paraguay (Republic of)"
+    },
+    "760": {
+      "iso2": "PE",
+      "name": "Peru"
+    },
+    "765": {
+      "iso2": "SR",
+      "name": "Suriname (Republic of)"
+    },
+    "770": {
+      "iso2": "UY",
+      "name": "Uruguay (Eastern Republic of)"
+    },
+    "775": {
+      "iso2": "VE",
+      "name": "Venezuela (Bolivarian Republic of)"
+    }
+  }
+}

@@ -1,0 +1,2632 @@
+{
+  "request": {
+    "query": {
+      "pageSize": 200
+    }
+  },
+  "response": {
+    "context": {
+      "kind": "user",
+      "userId": "fixture-user",
+      "deviceId": null,
+      "orgId": null,
+      "region": "EE",
+      "regionSource": "default",
+      "paired": null,
+      "plan": {
+        "id": null,
+        "status": "not_implemented"
+      },
+      "hardware": {
+        "state": "unknown",
+        "lastReportedAt": null,
+        "capabilities": null
+      }
+    },
+    "items": [
+      {
+        "id": "account.preferences",
+        "name": {
+          "et": "Isiklikud seaded",
+          "en": "Personal settings"
+        },
+        "localized": {
+          "name": "Isiklikud seaded",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "account.saved",
+        "name": {
+          "et": "Loe hiljem",
+          "en": "Read later"
+        },
+        "localized": {
+          "name": "Loe hiljem",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "admin.console",
+        "name": {
+          "et": "Haldus",
+          "en": "Administration"
+        },
+        "localized": {
+          "name": "Haldus",
+          "reason": "Vajalik on administraatori õigus."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "ADMIN_REQUIRED",
+            "message": {
+              "et": "Vajalik on administraatori õigus.",
+              "en": "Administrator access is required."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "admin",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "billing.subscription",
+        "name": {
+          "et": "Tellimus",
+          "en": "Subscription"
+        },
+        "localized": {
+          "name": "Tellimus",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "calendar.personal",
+        "name": {
+          "et": "Isiklik kalender",
+          "en": "Personal calendar"
+        },
+        "localized": {
+          "name": "Isiklik kalender",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.analytics",
+        "name": {
+          "et": "Koondkasutuse loendus",
+          "en": "Aggregate usage counters"
+        },
+        "localized": {
+          "name": "Koondkasutuse loendus",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.analytics",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.classifier-learning",
+        "name": {
+          "et": "Uudiste liigitusreeglite õppimine",
+          "en": "News classifier learning"
+        },
+        "localized": {
+          "name": "Uudiste liigitusreeglite õppimine",
+          "reason": "Vajalik on administraatori õigus."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "ADMIN_REQUIRED",
+            "message": {
+              "et": "Vajalik on administraatori õigus.",
+              "en": "Administrator access is required."
+            },
+            "missing": []
+          }
+        ],
+        "flag": {
+          "key": "data.classifier-learning",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "admin",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.countries",
+        "name": {
+          "et": "Riikide andmed",
+          "en": "Country data"
+        },
+        "localized": {
+          "name": "Riikide andmed",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.countries",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.coverage",
+        "name": {
+          "et": "Uudise kajastus",
+          "en": "Story coverage"
+        },
+        "localized": {
+          "name": "Uudise kajastus",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.coverage",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.currency",
+        "name": {
+          "et": "Valuutakursid",
+          "en": "Currency rates"
+        },
+        "localized": {
+          "name": "Valuutakursid",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.currency",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.electricity",
+        "name": {
+          "et": "Elektrihinnad",
+          "en": "Electricity prices"
+        },
+        "localized": {
+          "name": "Elektrihinnad",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.electricity",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": ["EE"],
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.experiments",
+        "name": {
+          "et": "Nõusolekuga katsed",
+          "en": "Consented experiments"
+        },
+        "localized": {
+          "name": "Nõusolekuga katsed",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.experiments",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.markets",
+        "name": {
+          "et": "Turud",
+          "en": "Markets"
+        },
+        "localized": {
+          "name": "Turud",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.markets",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.narration",
+        "name": {
+          "et": "Uudiste ettelugemine",
+          "en": "News narration"
+        },
+        "localized": {
+          "name": "Uudiste ettelugemine",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.narration",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": ["integration.tartunlp-tts", "narration.browser-fallback"],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.news",
+        "name": {
+          "et": "Uudised",
+          "en": "News"
+        },
+        "localized": {
+          "name": "Uudised",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.news",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.signals",
+        "name": {
+          "et": "Signaalid",
+          "en": "Signals"
+        },
+        "localized": {
+          "name": "Signaalid",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.signals",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.summaries",
+        "name": {
+          "et": "Mitme allika lausevalik",
+          "en": "Multi-source sentence selection"
+        },
+        "localized": {
+          "name": "Mitme allika lausevalik",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.summaries",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.translations",
+        "name": {
+          "et": "Uudiste masintõlge",
+          "en": "News machine translation"
+        },
+        "localized": {
+          "name": "Uudiste masintõlge",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.translations",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": ["integration.tartunlp-translation", "integration.argos-translation"],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.transport",
+        "name": {
+          "et": "Transport",
+          "en": "Transport"
+        },
+        "localized": {
+          "name": "Transport",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.transport",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": ["EE"],
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "data.weather",
+        "name": {
+          "et": "Ilm",
+          "en": "Weather"
+        },
+        "localized": {
+          "name": "Ilm",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "data.weather",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "device.broadcasts",
+        "name": {
+          "et": "Teated ekraanile",
+          "en": "Display broadcasts"
+        },
+        "localized": {
+          "name": "Teated ekraanile",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "device.broadcasts",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "device.diagnostics",
+        "name": {
+          "et": "Seadme diagnostika",
+          "en": "Device diagnostics"
+        },
+        "localized": {
+          "name": "Seadme diagnostika",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "device.diagnostics",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "device.release-notes",
+        "name": {
+          "et": "Muudatusteated seadmes",
+          "en": "Device release notes"
+        },
+        "localized": {
+          "name": "Muudatusteated seadmes",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "device.release-notes",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "devices.pair",
+        "name": {
+          "et": "Ekraani sidumine",
+          "en": "Pair a display"
+        },
+        "localized": {
+          "name": "Ekraani sidumine",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "diagnostics.client-errors",
+        "name": {
+          "et": "Veateadete saatmine",
+          "en": "Client error reporting"
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        },
+        "localized": {
+          "name": "Veateadete saatmine",
+          "reason": null
+        }
+      },
+      {
+        "id": "hardware.backlight",
+        "name": {
+          "et": "Ekraani taustvalgus",
+          "en": "Display backlight"
+        },
+        "localized": {
+          "name": "Ekraani taustvalgus",
+          "reason": "Vali oma ekraan või kasuta seadme ühendust."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "DEVICE_REQUIRED",
+            "message": {
+              "et": "Vali oma ekraan või kasuta seadme ühendust.",
+              "en": "Select your display or use a device connection."
+            },
+            "missing": []
+          },
+          {
+            "code": "HARDWARE_UNKNOWN",
+            "message": {
+              "et": "Seade pole selle riistvara tuge teatanud.",
+              "en": "The device has not reported support for this hardware."
+            },
+            "missing": ["backlight"]
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "device",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": "backlight",
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "hardware.touch",
+        "name": {
+          "et": "Puuteekraan",
+          "en": "Touchscreen"
+        },
+        "localized": {
+          "name": "Puuteekraan",
+          "reason": "Vali oma ekraan või kasuta seadme ühendust."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "DEVICE_REQUIRED",
+            "message": {
+              "et": "Vali oma ekraan või kasuta seadme ühendust.",
+              "en": "Select your display or use a device connection."
+            },
+            "missing": []
+          },
+          {
+            "code": "HARDWARE_UNKNOWN",
+            "message": {
+              "et": "Seade pole selle riistvara tuge teatanud.",
+              "en": "The device has not reported support for this hardware."
+            },
+            "missing": ["touch"]
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "device",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": "touch",
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "home.automations",
+        "name": {
+          "et": "Kodu automaatika",
+          "en": "Home automations"
+        },
+        "localized": {
+          "name": "Kodu automaatika",
+          "reason": "Ühenda automaatikaks valmis nutikodu."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "CONNECTION_REQUIRED",
+            "message": {
+              "et": "Ühenda automaatikaks valmis nutikodu.",
+              "en": "Connect a smart home that is ready for automations."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": ["integration.smart-home"],
+          "anyOf": [],
+          "connection": "home",
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "household",
+        "name": {
+          "et": "Leibkond",
+          "en": "Household"
+        },
+        "localized": {
+          "name": "Leibkond",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "images.display",
+        "name": {
+          "et": "Piltide jagamine ekraaniga",
+          "en": "Display image sharing"
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "DEVICE_REQUIRED",
+            "message": {
+              "et": "Vali oma ekraan või kasuta seadme ühendust.",
+              "en": "Select your display or use a device connection."
+            },
+            "missing": []
+          },
+          {
+            "code": "PAIRING_REQUIRED",
+            "message": {
+              "et": "Seo ekraan esmalt oma kontoga.",
+              "en": "Pair the display with your account first."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "paired-device",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        },
+        "localized": {
+          "name": "Piltide jagamine ekraaniga",
+          "reason": "Vali oma ekraan või kasuta seadme ühendust."
+        }
+      },
+      {
+        "id": "images.storage",
+        "name": {
+          "et": "Piltide talletamine",
+          "en": "Image storage"
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        },
+        "localized": {
+          "name": "Piltide talletamine",
+          "reason": null
+        }
+      },
+      {
+        "id": "integration.ais",
+        "name": {
+          "et": "Laevaliiklus",
+          "en": "Ship traffic"
+        },
+        "localized": {
+          "name": "Laevaliiklus",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.ais",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.alpha-vantage",
+        "name": {
+          "et": "Alpha Vantage",
+          "en": "Alpha Vantage"
+        },
+        "localized": {
+          "name": "Alpha Vantage",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.alpha-vantage",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.argos-translation",
+        "name": {
+          "et": "Kohalik Argose tõlge",
+          "en": "Local Argos translation"
+        },
+        "localized": {
+          "name": "Kohalik Argose tõlge",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.argos-translation",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.email",
+        "name": {
+          "et": "E-post",
+          "en": "Email"
+        },
+        "localized": {
+          "name": "E-post",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.email",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.entsoe",
+        "name": {
+          "et": "ENTSO-E",
+          "en": "ENTSO-E"
+        },
+        "localized": {
+          "name": "ENTSO-E",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.entsoe",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.fingrid",
+        "name": {
+          "et": "Fingrid",
+          "en": "Fingrid"
+        },
+        "localized": {
+          "name": "Fingrid",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.fingrid",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.finnhub",
+        "name": {
+          "et": "Finnhub",
+          "en": "Finnhub"
+        },
+        "localized": {
+          "name": "Finnhub",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.finnhub",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.firms",
+        "name": {
+          "et": "NASA FIRMS",
+          "en": "NASA FIRMS"
+        },
+        "localized": {
+          "name": "NASA FIRMS",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.firms",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.forecast",
+        "name": {
+          "et": "Elektrihinna prognoos",
+          "en": "Electricity forecast"
+        },
+        "localized": {
+          "name": "Elektrihinna prognoos",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.forecast",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": ["EE"],
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.google-calendar",
+        "name": {
+          "et": "Google'i kalender",
+          "en": "Google Calendar"
+        },
+        "localized": {
+          "name": "Google'i kalender",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.google-calendar",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.ics",
+        "name": {
+          "et": "iCali kalender",
+          "en": "iCal calendar"
+        },
+        "localized": {
+          "name": "iCali kalender",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.ics",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.official-feeds",
+        "name": {
+          "et": "Ametiasutuste uudistevood",
+          "en": "Official publisher feeds"
+        },
+        "localized": {
+          "name": "Ametiasutuste uudistevood",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.official-feeds",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.opensky",
+        "name": {
+          "et": "Lennuliiklus",
+          "en": "Flight traffic"
+        },
+        "localized": {
+          "name": "Lennuliiklus",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.opensky",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.outlook-calendar",
+        "name": {
+          "et": "Outlooki kalender",
+          "en": "Outlook Calendar"
+        },
+        "localized": {
+          "name": "Outlooki kalender",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.outlook-calendar",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.smart-home",
+        "name": {
+          "et": "Tark kodu",
+          "en": "Smart home"
+        },
+        "localized": {
+          "name": "Tark kodu",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.smart-home",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.tartunlp-translation",
+        "name": {
+          "et": "TartuNLP tõlge",
+          "en": "TartuNLP translation"
+        },
+        "localized": {
+          "name": "TartuNLP tõlge",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.tartunlp-translation",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.tartunlp-tts",
+        "name": {
+          "et": "TartuNLP sünteeskõne",
+          "en": "TartuNLP synthetic speech"
+        },
+        "localized": {
+          "name": "TartuNLP sünteeskõne",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.tartunlp-tts",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.twelve-data",
+        "name": {
+          "et": "Twelve Data",
+          "en": "Twelve Data"
+        },
+        "localized": {
+          "name": "Twelve Data",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.twelve-data",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "integration.web-push",
+        "name": {
+          "et": "Tõuketeated",
+          "en": "Web Push"
+        },
+        "localized": {
+          "name": "Tõuketeated",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "integration.web-push",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.cables",
+        "name": {
+          "et": "Kaablid ja torud",
+          "en": "Cables and pipelines"
+        },
+        "localized": {
+          "name": "Kaablid ja torud",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.cables",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.conflict",
+        "name": {
+          "et": "Konfliktide kajastus",
+          "en": "Conflict coverage"
+        },
+        "localized": {
+          "name": "Konfliktide kajastus",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.conflict",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.disasters",
+        "name": {
+          "et": "Katastroofid",
+          "en": "Disasters"
+        },
+        "localized": {
+          "name": "Katastroofid",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.disasters",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.earthquakes",
+        "name": {
+          "et": "Maavärinad",
+          "en": "Earthquakes"
+        },
+        "localized": {
+          "name": "Maavärinad",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.earthquakes",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.energy",
+        "name": {
+          "et": "Energiataristu",
+          "en": "Energy infrastructure"
+        },
+        "localized": {
+          "name": "Energiataristu",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.energy",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.flights",
+        "name": {
+          "et": "Lennud",
+          "en": "Flights"
+        },
+        "localized": {
+          "name": "Lennud",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.flights",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": ["integration.opensky"],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.natural",
+        "name": {
+          "et": "Loodussündmused",
+          "en": "Natural events"
+        },
+        "localized": {
+          "name": "Loodussündmused",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.natural",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.news-events",
+        "name": {
+          "et": "Uudissündmused",
+          "en": "News events"
+        },
+        "localized": {
+          "name": "Uudissündmused",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.news-events",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.ships",
+        "name": {
+          "et": "Laevad",
+          "en": "Ships"
+        },
+        "localized": {
+          "name": "Laevad",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.ships",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": ["integration.ais"],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.weather-alerts",
+        "name": {
+          "et": "Ilmahoiatused",
+          "en": "Weather warnings"
+        },
+        "localized": {
+          "name": "Ilmahoiatused",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.weather-alerts",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "layer.wildfires",
+        "name": {
+          "et": "Metsatulekahjud",
+          "en": "Wildfires"
+        },
+        "localized": {
+          "name": "Metsatulekahjud",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "layer.wildfires",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": ["integration.firms"],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "loan",
+        "name": {
+          "et": "Kodulaen",
+          "en": "Home loan"
+        },
+        "localized": {
+          "name": "Kodulaen",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "markets.global",
+        "name": {
+          "et": "Üleilmsed börsihinnad",
+          "en": "Global market quotes"
+        },
+        "localized": {
+          "name": "Üleilmsed börsihinnad",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": null,
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": ["data.markets"],
+          "anyOf": ["integration.finnhub", "integration.alpha-vantage"],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "narration.browser-fallback",
+        "name": {
+          "et": "Brauseri kõnesüntees",
+          "en": "Browser speech fallback"
+        },
+        "localized": {
+          "name": "Brauseri kõnesüntees",
+          "reason": null
+        },
+        "available": true,
+        "reasons": [],
+        "flag": {
+          "key": "narration.browser-fallback",
+          "enabled": true,
+          "available": true,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": "speechSynthesis"
+        }
+      },
+      {
+        "id": "organization.management",
+        "name": {
+          "et": "Organisatsiooni haldus",
+          "en": "Organization management"
+        },
+        "localized": {
+          "name": "Organisatsiooni haldus",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          },
+          {
+            "code": "ORGANIZATION_REQUIRED",
+            "message": {
+              "et": "Vajalik on kinnitatud organisatsiooni liikmesus.",
+              "en": "Verified organization membership is required."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": true,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "photos",
+        "name": {
+          "et": "Fotod",
+          "en": "Photos"
+        },
+        "localized": {
+          "name": "Fotod",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "referrals",
+        "name": {
+          "et": "Soovitused sõpradele",
+          "en": "Referrals"
+        },
+        "localized": {
+          "name": "Soovitused sõpradele",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "solar.setup",
+        "name": {
+          "et": "Päikesejaama seadistus",
+          "en": "Solar installation setup"
+        },
+        "localized": {
+          "name": "Päikesejaama seadistus",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "support.rma",
+        "name": {
+          "et": "Seadme tagastus",
+          "en": "Device returns"
+        },
+        "localized": {
+          "name": "Seadme tagastus",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      },
+      {
+        "id": "support.tickets",
+        "name": {
+          "et": "Kasutajatugi",
+          "en": "Support tickets"
+        },
+        "localized": {
+          "name": "Kasutajatugi",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      }
+    ],
+    "nextCursor": null,
+    "limits": {
+      "maxDevices": {
+        "state": "unlimited",
+        "value": null,
+        "unit": "devices"
+      },
+      "photoStorage": {
+        "state": "unavailable",
+        "value": 0,
+        "unit": "bytes"
+      },
+      "apiRate": {
+        "maxRequests": 300,
+        "windowSeconds": 900,
+        "scope": "ip"
+      },
+      "writeRate": {
+        "maxRequests": 120,
+        "windowSeconds": 60,
+        "scope": "ip"
+      },
+      "requestBodyBytes": 65536,
+      "imageUpload": {
+        "maxDecodedBytes": 3145728,
+        "maxRequestBytes": 4198400,
+        "maxImages": 500,
+        "contentTypes": ["image/jpeg", "image/png", "image/webp", "image/avif"]
+      }
+    },
+    "updatedAt": "2026-12-04T07:30:00+02:00",
+    "stale": false,
+    "source": {
+      "id": "hommik:capabilities",
+      "type": "derived",
+      "observedAt": null
+    }
+  },
+  "scenarios": [
+    {
+      "id": "missing-key",
+      "item": {
+        "id": "integration.finnhub",
+        "name": {
+          "et": "Finnhub",
+          "en": "Finnhub"
+        },
+        "localized": {
+          "name": "Finnhub",
+          "reason": "Andmeallika võti on seadistamata."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "et": "Andmeallika võti on seadistamata.",
+              "en": "A data source key is not configured."
+            },
+            "missing": ["FINNHUB_KEY"]
+          }
+        ],
+        "flag": {
+          "key": "integration.finnhub",
+          "enabled": true,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      }
+    },
+    {
+      "id": "unsupported-country",
+      "item": {
+        "id": "data.electricity",
+        "name": {
+          "et": "Elektrihinnad",
+          "en": "Electricity prices"
+        },
+        "localized": {
+          "name": "Elektrihinnad",
+          "reason": "See funktsioon pole valitud riigis saadaval."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "REGION_UNSUPPORTED",
+            "message": {
+              "et": "See funktsioon pole valitud riigis saadaval.",
+              "en": "This feature is unavailable in the selected country."
+            },
+            "missing": ["EE"]
+          }
+        ],
+        "flag": {
+          "key": "data.electricity",
+          "enabled": true,
+          "available": false,
+          "reason": null,
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": ["EE"],
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      }
+    },
+    {
+      "id": "disabled-flag",
+      "item": {
+        "id": "data.news",
+        "name": {
+          "et": "Uudised",
+          "en": "News"
+        },
+        "localized": {
+          "name": "Uudised",
+          "reason": "See funktsioon on välja lülitatud."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "FEATURE_DISABLED",
+            "message": {
+              "et": "See funktsioon on välja lülitatud.",
+              "en": "This feature is disabled."
+            },
+            "missing": []
+          }
+        ],
+        "flag": {
+          "key": "data.news",
+          "enabled": false,
+          "available": false,
+          "reason": "FEATURE_DISABLED",
+          "matchedScope": null,
+          "revision": null
+        },
+        "requires": {
+          "auth": "none",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      }
+    },
+    {
+      "id": "unpaired-device",
+      "item": {
+        "id": "hardware.touch",
+        "name": {
+          "et": "Puuteekraan",
+          "en": "Touchscreen"
+        },
+        "localized": {
+          "name": "Puuteekraan",
+          "reason": "Seade pole selle riistvara tuge teatanud."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "HARDWARE_UNKNOWN",
+            "message": {
+              "et": "Seade pole selle riistvara tuge teatanud.",
+              "en": "The device has not reported support for this hardware."
+            },
+            "missing": ["touch"]
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "device",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": "touch",
+          "clientCheck": null
+        }
+      }
+    },
+    {
+      "id": "hardware-absent-future",
+      "item": {
+        "id": "hardware.backlight",
+        "name": {
+          "et": "Ekraani taustvalgus",
+          "en": "Display backlight"
+        },
+        "localized": {
+          "name": "Ekraani taustvalgus",
+          "reason": "Vajalikku riistvara ei tuvastatud."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "HARDWARE_NOT_DETECTED",
+            "message": {
+              "et": "Vajalikku riistvara ei tuvastatud.",
+              "en": "The required hardware was not detected."
+            },
+            "missing": ["backlight"]
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "device",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": "backlight",
+          "clientCheck": null
+        }
+      }
+    },
+    {
+      "id": "future-plan-adapter",
+      "item": {
+        "id": "photos",
+        "name": {
+          "et": "Fotod",
+          "en": "Photos"
+        },
+        "localized": {
+          "name": "Fotod",
+          "reason": "Praegune pakett seda funktsiooni ei sisalda."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "PLAN_NOT_INCLUDED",
+            "message": {
+              "et": "Praegune pakett seda funktsiooni ei sisalda.",
+              "en": "The current plan does not include this feature."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      }
+    },
+    {
+      "id": "organization-required",
+      "item": {
+        "id": "organization.management",
+        "name": {
+          "et": "Organisatsiooni haldus",
+          "en": "Organization management"
+        },
+        "localized": {
+          "name": "Organisatsiooni haldus",
+          "reason": "Vajalik on kinnitatud organisatsiooni liikmesus."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "ORGANIZATION_REQUIRED",
+            "message": {
+              "et": "Vajalik on kinnitatud organisatsiooni liikmesus.",
+              "en": "Verified organization membership is required."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": true,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      }
+    },
+    {
+      "id": "not-implemented",
+      "item": {
+        "id": "loan",
+        "name": {
+          "et": "Kodulaen",
+          "en": "Home loan"
+        },
+        "localized": {
+          "name": "Kodulaen",
+          "reason": "Selle funktsiooni serveritugi pole veel valmis."
+        },
+        "available": false,
+        "reasons": [
+          {
+            "code": "NOT_IMPLEMENTED",
+            "message": {
+              "et": "Selle funktsiooni serveritugi pole veel valmis.",
+              "en": "Backend support for this feature is not implemented yet."
+            },
+            "missing": []
+          }
+        ],
+        "flag": null,
+        "requires": {
+          "auth": "user",
+          "organization": false,
+          "regions": null,
+          "allOf": [],
+          "anyOf": [],
+          "connection": null,
+          "hardware": null,
+          "clientCheck": null
+        }
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "kind": "user",
+      "userId": "demo-user",
+      "deviceId": null,
+      "orgId": null,
+      "region": "EE",
+      "regionSource": "default",
+      "paired": null,
+      "plan": {
+        "id": null,
+        "status": "not_implemented"
+      },
+      "hardware": {
+        "state": "unknown",
+        "lastReportedAt": null,
+        "capabilities": null
+      }
+    },
+    {
+      "kind": "device",
+      "userId": null,
+      "deviceId": "demo-unpaired",
+      "orgId": null,
+      "region": "EE",
+      "regionSource": "default",
+      "paired": false,
+      "plan": {
+        "id": null,
+        "status": "not_implemented"
+      },
+      "hardware": {
+        "state": "unknown",
+        "lastReportedAt": null,
+        "capabilities": null
+      }
+    },
+    {
+      "kind": "device",
+      "userId": null,
+      "deviceId": "demo-paired",
+      "orgId": null,
+      "region": "EE",
+      "regionSource": "default",
+      "paired": true,
+      "plan": {
+        "id": null,
+        "status": "not_implemented"
+      },
+      "hardware": {
+        "state": "unknown",
+        "lastReportedAt": null,
+        "capabilities": null
+      }
+    },
+    {
+      "kind": "user",
+      "userId": "demo-org-user",
+      "deviceId": null,
+      "orgId": "demo-organization",
+      "region": "EE",
+      "regionSource": "default",
+      "paired": null,
+      "plan": {
+        "id": null,
+        "status": "not_implemented"
+      },
+      "hardware": {
+        "state": "unknown",
+        "lastReportedAt": null,
+        "capabilities": null
+      }
+    }
+  ]
+}

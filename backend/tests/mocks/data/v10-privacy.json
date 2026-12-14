@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 22,
+  "records": [
+    {
+      "kind": "account",
+      "items": []
+    },
+    {
+      "kind": "sessions",
+      "items": []
+    },
+    {
+      "kind": "securityTokens",
+      "items": []
+    },
+    {
+      "kind": "newsFilters",
+      "items": []
+    },
+    {
+      "kind": "newsRankings",
+      "items": []
+    },
+    {
+      "kind": "interests",
+      "items": []
+    },
+    {
+      "kind": "favoriteStops",
+      "items": []
+    },
+    {
+      "kind": "priceAlerts",
+      "items": []
+    },
+    {
+      "kind": "articleSaves",
+      "items": []
+    },
+    {
+      "kind": "alertRules",
+      "items": []
+    },
+    {
+      "kind": "alertMatches",
+      "items": []
+    },
+    {
+      "kind": "notificationDeliveries",
+      "items": []
+    },
+    {
+      "kind": "pushSubscriptions",
+      "items": []
+    },
+    {
+      "kind": "digests",
+      "items": []
+    },
+    {
+      "kind": "deviceActivity",
+      "items": []
+    },
+    {
+      "kind": "integrations",
+      "items": []
+    },
+    {
+      "kind": "homeActions",
+      "items": []
+    },
+    {
+      "kind": "automationRules",
+      "items": []
+    },
+    {
+      "kind": "automationPlans",
+      "items": []
+    },
+    {
+      "kind": "automationActions",
+      "items": []
+    },
+    {
+      "kind": "automationEnergy",
+      "items": []
+    },
+    {
+      "kind": "automationRuntime",
+      "items": []
+    },
+    {
+      "kind": "calendarConnections",
+      "items": []
+    },
+    {
+      "kind": "calendarSnapshots",
+      "items": []
+    },
+    {
+      "kind": "calendarMutations",
+      "items": []
+    },
+    {
+      "kind": "calendarAuthorizations",
+      "items": []
+    },
+    {
+      "kind": "parcelBookmarks",
+      "items": []
+    },
+    {
+      "kind": "householdMemberships",
+      "items": []
+    },
+    {
+      "kind": "households",
+      "items": []
+    },
+    {
+      "kind": "householdInvitations",
+      "items": []
+    },
+    {
+      "kind": "householdDevices",
+      "items": []
+    },
+    {
+      "kind": "sharedLists",
+      "items": []
+    },
+    {
+      "kind": "sharedItems",
+      "items": []
+    },
+    {
+      "kind": "householdNotes",
+      "items": []
+    },
+    {
+      "kind": "householdReminders",
+      "items": []
+    },
+    {
+      "kind": "householdNotices",
+      "items": []
+    },
+    {
+      "kind": "forecastSettings",
+      "items": []
+    },
+    {
+      "kind": "forecastNotices",
+      "items": []
+    },
+    {
+      "kind": "privateStreamHistory",
+      "items": []
+    },
+    {
+      "kind": "adminActions",
+      "items": []
+    },
+    {
+      "kind": "featureFlags",
+      "items": []
+    },
+    {
+      "kind": "broadcasts",
+      "items": []
+    },
+    {
+      "kind": "storyCurations",
+      "items": []
+    },
+    {
+      "kind": "feedback",
+      "items": []
+    },
+    {
+      "kind": "diagnosticConsents",
+      "items": []
+    },
+    {
+      "kind": "diagnosticRequests",
+      "items": []
+    },
+    {
+      "kind": "adminJobRequests",
+      "items": []
+    },
+    {
+      "kind": "organizationMemberships",
+      "items": []
+    },
+    {
+      "kind": "organizationDevices",
+      "items": []
+    },
+    {
+      "kind": "classifierExamples",
+      "items": []
+    },
+    {
+      "kind": "analyticsConsent",
+      "items": []
+    },
+    {
+      "kind": "emailPreferences",
+      "items": []
+    },
+    {
+      "kind": "emailDeliveries",
+      "items": []
+    },
+    {
+      "kind": "emailSuppressions",
+      "items": []
+    },
+    {
+      "kind": "pushPreferences",
+      "items": []
+    },
+    {
+      "kind": "pushDeliveries",
+      "items": []
+    },
+    {
+      "kind": "releaseAcknowledgements",
+      "items": []
+    },
+    {
+      "kind": "imageAssets",
+      "items": []
+    },
+    {
+      "kind": "clientErrors",
+      "items": []
+    },
+    {
+      "kind": "questionnaire",
+      "items": []
+    },
+    {
+      "kind": "loanSettings",
+      "items": []
+    }
+  ],
+  "excluded": [
+    "passwordHashes",
+    "authenticationSecrets",
+    "otherUsersPrivateCalendars",
+    "historicalSharedAgenda",
+    "cachedPlaylistPayloads",
+    "privateReplayPayloads"
+  ]
+}

@@ -1,0 +1,470 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colour tokens (--paper, --ink, …) come from src/theme/palette.ts through tailwind.config.ts. */
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (min-width: 768px) {
+    /* Hold the desktop page steady as content arrives. On phones the sheet uses the entire viewport. */
+    html.site {
+      scrollbar-gutter: stable;
+    }
+  }
+
+  @media (min-width: 1366px) and (min-height: 640px) {
+    html.site:has([data-overview-frame]) {
+      scrollbar-gutter: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    @apply bg-paper font-sans text-base text-ink antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  a {
+    text-underline-offset: 0.15em;
+  }
+
+  ::selection {
+    background: rgb(var(--accent-soft));
+  }
+
+  /* The system setting, unless the user chose "full motion" in Hommik's display settings. */
+  @media (prefers-reduced-motion: reduce) {
+    html:not([data-motion='full']) *,
+    html:not([data-motion='full']) *::before,
+    html:not([data-motion='full']) *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  /* Reduced motion chosen in Hommik, whatever the system says. */
+  html[data-motion='reduce'] *,
+  html[data-motion='reduce'] *::before,
+  html[data-motion='reduce'] *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * Motion. Durations, easings and distances come from src/motion/tokens.ts (written onto <html> as
+ * --m-*, --ease-*, --d-*). Only transform and opacity animate (plus stroke-dashoffset for line
+ * drawing). Motion explains change; the reduced-motion rules above cut all of it to a swap.
+ */
+
+/* View Transitions: the page cross-fades (theme switch: 200 ms); a module and its detail view morph (300 ms). */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: var(--ease-standard);
+}
+::view-transition-group(module) {
+  animation-duration: 300ms;
+  animation-timing-function: var(--ease-standard);
+}
+::view-transition-old(module),
+::view-transition-new(module) {
+  /* Both snapshots fill the morphing box; the old content fades out quickly, the new one in. */
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+  animation-duration: 300ms;
+}
+::view-transition-old(module) {
+  animation-name: vt-fade-out;
+  animation-duration: 150ms;
+}
+::view-transition-new(module) {
+  animation-name: vt-fade-in;
+  animation-delay: 60ms;
+  animation-duration: 240ms;
+  animation-fill-mode: both;
+}
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+html[data-motion='reduce']::view-transition-group(*),
+html[data-motion='reduce']::view-transition-old(*),
+html[data-motion='reduce']::view-transition-new(*) {
+  animation-duration: 0.01ms !important;
+}
+
+/* Theme switch without View Transitions: colours cross-fade for 200 ms (only while switching). */
+html.theme-fade *,
+html.theme-fade *::before,
+html.theme-fade *::after {
+  transition:
+    background-color 200ms var(--ease-standard),
+    border-color 200ms var(--ease-standard),
+    color 200ms var(--ease-standard),
+    fill 200ms var(--ease-standard),
+    stroke 200ms var(--ease-standard) !important;
+}
+
+/* Overlays (Radix: data-state open/closed). Dialogs fade and settle; sheets rise; menus fade and scale from their origin. */
+.overlay-backdrop[data-state='open'] {
+  animation: fade-in var(--m-fast) var(--ease-standard);
+}
+.overlay-backdrop[data-state='closed'] {
+  animation: fade-out var(--m-fast) var(--ease-exit) forwards;
+}
+.overlay-panel[data-state='open'] {
+  animation: panel-in var(--m-base) var(--ease-standard);
+}
+.overlay-panel[data-state='closed'] {
+  animation: panel-out var(--m-fast) var(--ease-exit) forwards;
+}
+/* While a View Transition morphs the panel, it has no animation of its own. */
+html.vt-morph .overlay-panel,
+html.vt-morph .overlay-backdrop {
+  animation: none !important;
+}
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--d-line)) scale(0.99);
+  }
+}
+@keyframes panel-out {
+  to {
+    opacity: 0;
+    transform: translateY(var(--d-nudge)) scale(0.99);
+  }
+}
+@media (max-width: 767px) {
+  .overlay-panel[data-state='open'] {
+    animation-name: sheet-in;
+  }
+  .overlay-panel[data-state='closed'] {
+    animation-name: sheet-out;
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+@keyframes sheet-out {
+  to {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+.popover-panel {
+  transform-origin: var(--radix-popper-transform-origin, var(--radix-dropdown-menu-content-transform-origin, top));
+}
+.popover-panel[data-state='open'],
+.popover-panel[data-state='delayed-open'],
+.popover-panel[data-state='instant-open'] {
+  animation: pop-in var(--m-fast) var(--ease-standard);
+}
+.popover-panel[data-state='closed'] {
+  animation: fade-out 120ms var(--ease-exit) forwards;
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* Loaded content replacing its skeleton: a short fade in the same box (no movement, no layout shift). */
+.content-in {
+  animation: fade-in var(--m-base) var(--ease-standard);
+}
+
+.dashboard-enter section[aria-labelledby^='module-'] {
+  animation: dashboard-card-in 200ms var(--ease-standard) var(--dashboard-delay, 0ms) both;
+}
+
+@keyframes dashboard-card-in {
+  from {
+    opacity: 0.6;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-enter section[aria-labelledby^='module-'] {
+    animation: none;
+  }
+}
+
+html[data-motion='reduce'] .dashboard-enter section[aria-labelledby^='module-'] {
+  animation: none;
+}
+
+/* Something new arrived in a list: a short drop into place. */
+.slide-in {
+  animation: slide-in var(--m-base) var(--ease-standard) both;
+}
+@keyframes slide-in {
+  from {
+    transform: translateY(calc(-1 * var(--d-line)));
+    opacity: 0;
+  }
+}
+
+/* VÄRSKE: the breaking bar slides down from the top, once. */
+.just-in {
+  animation: just-in var(--m-base) var(--ease-standard);
+}
+@keyframes just-in {
+  from {
+    transform: translateY(-100%);
+  }
+}
+
+/* Onboarding steps move a short way in the direction of travel. */
+.step-forward {
+  animation: step-forward var(--m-fast) var(--ease-standard);
+}
+.step-back {
+  animation: step-back var(--m-fast) var(--ease-standard);
+}
+@keyframes step-forward {
+  from {
+    transform: translateX(var(--d-max));
+    opacity: 0;
+  }
+}
+@keyframes step-back {
+  from {
+    transform: translateX(calc(-1 * var(--d-max)));
+    opacity: 0;
+  }
+}
+.sheet[open] {
+  animation: sheet-in var(--m-base) var(--ease-standard);
+}
+
+/* An item the reader dismissed leaves sideways; the list then closes the gap without animating height. */
+.leave {
+  transition:
+    opacity var(--m-fast) var(--ease-exit),
+    transform var(--m-fast) var(--ease-exit);
+}
+.leave[data-gone='true'] {
+  opacity: 0;
+  transform: translateX(var(--d-max));
+}
+
+
+/* Charts on scene entry: bars grow from the baseline (Web Animations), lines draw along their path. */
+.bar {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.bars-grow .bar {
+  animation: bar-grow var(--m-base) var(--ease-standard) both;
+  animation-delay: calc(var(--bar-start, 0ms) + var(--bar-i, 0) / var(--bar-last, 1) * var(--bar-stagger));
+}
+@keyframes bar-grow {
+  from {
+    transform: scaleY(0);
+  }
+}
+/* Morphing bars (the website's price chart): each segment is a unit rect moved and scaled by transform only. */
+.morph-bar {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  transition: transform var(--m-base) var(--ease-standard);
+  transition-delay: var(--bar-delay, 0ms);
+}
+.line-draw {
+  stroke-dasharray: 1;
+  animation: line-draw var(--m-slow) var(--ease-standard) both;
+}
+@keyframes line-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+/* "Now" moves as time passes, once a minute. */
+.now-marker {
+  transition: transform var(--m-base) var(--ease-standard);
+}
+
+/* Loading: a calm opacity pulse, nothing sweeping across. */
+.skeleton-pulse {
+  animation: skeleton-pulse var(--m-slow) var(--ease-standard) var(--m-base) infinite alternate;
+}
+@keyframes skeleton-pulse {
+  to {
+    opacity: 0.55;
+  }
+}
+
+/* Press feedback: pressed controls sink to 98 % for 100 ms. */
+button:not(:disabled),
+.press {
+  transition: transform var(--m-instant) var(--ease-standard);
+}
+button:not(:disabled):active,
+.press:active {
+  transform: scale(0.98);
+}
+
+/* The ticker is one of the two loops allowed (the other is the wall display's progress line). */
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker var(--ticker-duration, 60s) linear infinite;
+}
+.ticker:hover .ticker-track,
+.ticker:focus-within .ticker-track,
+.ticker[data-paused='true'] .ticker-track {
+  animation-play-state: paused;
+}
+@keyframes ticker {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* MapLibre controls on the globe, in either theme. */
+.globe .maplibregl-ctrl-group {
+  border: 1px solid rgb(var(--rule));
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgb(var(--surface));
+  box-shadow: none;
+}
+.globe .maplibregl-ctrl-group button + button {
+  border-top-color: rgb(var(--rule));
+}
+.dark .globe .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(1);
+}
+
+@layer utilities {
+  /* Swipeable rows on touch screens; the cut-off item already signals there is more. */
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  /* A detail sheet scrolls by itself, never the page behind it. */
+  .overscroll-contain {
+    overscroll-behavior: contain;
+  }
+}
+
+@layer components {
+  /* A module or other bordered surface: 1 px border, 12 px radius, no shadow. */
+  .card {
+    @apply rounded-xl border border-rule bg-surface;
+  }
+  .chip {
+    @apply inline-flex h-8 shrink-0 items-center rounded-md border border-rule bg-surface px-3 text-sm text-muted transition-colors hover:border-rule-strong hover:text-ink;
+  }
+  .chip[aria-pressed='true'],
+  .chip[aria-checked='true'],
+  .chip[aria-current='true'] {
+    @apply border-ink bg-ink text-surface;
+  }
+  /* Segmented control: chips joined in one track. */
+  .segmented {
+    @apply inline-flex rounded-lg border border-rule bg-sunken p-0.5;
+  }
+  .segmented > button {
+    @apply inline-flex h-7 items-center rounded-md px-3 text-sm text-muted hover:text-ink disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .segmented-sm > button {
+    @apply h-6 px-2 text-xs;
+  }
+  .segmented > button[aria-pressed='true'],
+  .segmented > button[aria-checked='true'],
+  .segmented > button[aria-selected='true'] {
+    @apply bg-surface font-medium text-ink ring-1 ring-rule;
+  }
+  /* Controls are at least 44px tall (touch targets). */
+  .field {
+    @apply h-11 w-full rounded-md border border-rule bg-surface px-3 text-ink placeholder:text-muted hover:border-rule-strong focus:border-accent;
+  }
+  /* A 12-hour clock needs room for "11:00 PM" and the picker icon. */
+  .field[type='time'] {
+    min-width: 9rem;
+  }
+  .button {
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-md border border-ink bg-ink px-4 text-sm font-medium text-surface transition-colors hover:bg-ink/85 disabled:opacity-50;
+  }
+  .button-quiet {
+    @apply relative inline-flex h-8 items-center justify-center gap-1.5 rounded-md border border-rule bg-surface px-3 text-sm text-ink transition-colors hover:border-rule-strong hover:bg-sunken disabled:opacity-40;
+  }
+  .icon-button {
+    @apply relative inline-flex size-9 items-center justify-center rounded-md text-muted transition-colors hover:bg-sunken hover:text-ink;
+  }
+  /* The quiet button stays visually small; its hit area reaches 44px. */
+  .button-quiet::after,
+  .hit-44::after {
+    content: '';
+    position: absolute;
+    inset: -6px -2px;
+  }
+  .hit-44 {
+    position: relative;
+  }
+  /* A 16px icon control in the top bar: the hit area grows to 44px tall without moving anything. */
+  .hit-icon {
+    position: relative;
+  }
+  .hit-icon::after {
+    content: '';
+    position: absolute;
+    inset: -14px -8px;
+  }
+  /* The small label above a module's figures. */
+  .eyebrow {
+    @apply text-xs font-medium text-muted;
+  }
+}
+

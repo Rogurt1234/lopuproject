@@ -1,0 +1,435 @@
+{
+  "native": {
+    "sections": {
+      "news": {
+        "status": "ok",
+        "data": {
+          "items": [],
+          "available": false
+        }
+      },
+      "weather": {
+        "status": "stale",
+        "data": {
+          "current": {
+            "tempC": 0,
+            "feelsLikeC": 0,
+            "windMs": 0,
+            "windDir": 0,
+            "precipMm": 0,
+            "code": 0
+          },
+          "hourly": [],
+          "daily": []
+        }
+      },
+      "electricity": {
+        "status": "ok",
+        "data": {
+          "from": "2026-11-30T10:00:00Z",
+          "to": "2026-11-30T10:15:00Z",
+          "spotCentsKwh": 5,
+          "breakdown": {
+            "energy": 5,
+            "sellerMargin": 0,
+            "network": 6.07,
+            "renewable": 0.84,
+            "supplySecurity": 0.758,
+            "balancing": 0.373,
+            "excise": 0.21,
+            "vat": 3.18024
+          },
+          "finalCentsKwh": 16.43124,
+          "networkPeriod": "day",
+          "networkBand": "day",
+          "price": 50,
+          "priceEurMwh": 50,
+          "priceCentsKwh": 5,
+          "priceCentsKwhWithVat": 6.2
+        }
+      },
+      "markets": {
+        "status": "ok",
+        "data": [
+          {
+            "symbol": "VOD.L",
+            "name": "Vodafone",
+            "exchange": "LSE",
+            "price": 99,
+            "currency": "GBp",
+            "change": -1,
+            "changePct": -1,
+            "sparkline": [98, 99]
+          }
+        ]
+      },
+      "currency": {
+        "status": "ok",
+        "data": {
+          "base": "EUR",
+          "date": "2026-12-04",
+          "rates": []
+        }
+      }
+    },
+    "news": {
+      "items": [],
+      "available": false
+    },
+    "weather": {
+      "current": {
+        "tempC": 0,
+        "feelsLikeC": 0,
+        "windMs": 0,
+        "windDir": 0,
+        "precipMm": 0,
+        "code": 0
+      },
+      "hourly": [],
+      "daily": []
+    },
+    "currency": {
+      "base": "EUR",
+      "date": "2026-12-04",
+      "rates": []
+    },
+    "electricity": {
+      "from": "2026-11-30T10:00:00Z",
+      "to": "2026-11-30T10:15:00Z",
+      "spotCentsKwh": 5,
+      "breakdown": {
+        "energy": 5,
+        "sellerMargin": 0,
+        "network": 6.07,
+        "renewable": 0.84,
+        "supplySecurity": 0.758,
+        "balancing": 0.373,
+        "excise": 0.21,
+        "vat": 3.18024
+      },
+      "finalCentsKwh": 16.43124,
+      "networkPeriod": "day",
+      "networkBand": "day",
+      "price": 50,
+      "priceEurMwh": 50,
+      "priceCentsKwh": 5,
+      "priceCentsKwhWithVat": 6.2
+    },
+    "markets": [
+      {
+        "symbol": "VOD.L",
+        "name": "Vodafone",
+        "exchange": "LSE",
+        "price": 99,
+        "currency": "GBp",
+        "change": -1,
+        "changePct": -1,
+        "sparkline": [98, 99]
+      }
+    ],
+    "enabled": ["news", "weather", "electricity", "markets", "currency"],
+    "updatedAt": "2026-12-04T05:30:00.000Z",
+    "stale": true,
+    "cacheOnly": true
+  },
+  "canonical": {
+    "updatedAt": "2026-12-04T05:30:00.000Z",
+    "stale": true,
+    "locale": "et",
+    "timezone": "Europe/Tallinn",
+    "source": {
+      "id": "hommik:onboarding",
+      "type": "derived",
+      "observedAt": null
+    },
+    "data": {
+      "sections": {
+        "news": {
+          "status": "unavailable",
+          "error": {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "message": "Selle jaotise kohta pole andmeid."
+          }
+        },
+        "weather": {
+          "status": "stale",
+          "data": {
+            "current": {
+              "tempC": 0,
+              "feelsLikeC": 0,
+              "windMs": 0,
+              "windDir": 0,
+              "precipMm": 0,
+              "code": 0,
+              "localized": {
+                "description": "Selge"
+              }
+            },
+            "hourly": [],
+            "daily": []
+          }
+        },
+        "electricity": {
+          "status": "ok",
+          "data": {
+            "from": "2026-11-30T10:00:00Z",
+            "to": "2026-11-30T10:15:00Z",
+            "spotWithVat": {
+              "amount": 6.2,
+              "currency": "EUR",
+              "unit": "c/kWh",
+              "incVat": true
+            },
+            "spot": {
+              "amount": 5,
+              "currency": "EUR",
+              "unit": "c/kWh",
+              "incVat": false
+            },
+            "breakdown": {
+              "energy": {
+                "amount": 5,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "sellerMargin": {
+                "amount": 0,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "network": {
+                "amount": 6.07,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "renewable": {
+                "amount": 0.84,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "supplySecurity": {
+                "amount": 0.758,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "balancing": {
+                "amount": 0.373,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "excise": {
+                "amount": 0.21,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": false
+              },
+              "vat": {
+                "amount": 3.18024,
+                "currency": "EUR",
+                "unit": "c/kWh",
+                "incVat": true
+              }
+            },
+            "final": {
+              "amount": 16.43124,
+              "currency": "EUR",
+              "unit": "c/kWh",
+              "incVat": true
+            },
+            "networkPeriod": "day",
+            "networkBand": "day"
+          }
+        },
+        "markets": {
+          "status": "ok",
+          "data": [
+            {
+              "symbol": "VOD.L",
+              "name": "Vodafone",
+              "exchange": "LSE",
+              "price": {
+                "amount": 99,
+                "currency": "GBp",
+                "unit": "quote",
+                "incVat": null
+              },
+              "currency": "GBp",
+              "change": {
+                "amount": -1,
+                "currency": "GBp",
+                "unit": "quote",
+                "incVat": null
+              },
+              "changePct": -1,
+              "sparkline": [
+                {
+                  "amount": 98,
+                  "currency": "GBp",
+                  "unit": "quote",
+                  "incVat": null
+                },
+                {
+                  "amount": 99,
+                  "currency": "GBp",
+                  "unit": "quote",
+                  "incVat": null
+                }
+              ]
+            }
+          ]
+        },
+        "currency": {
+          "status": "ok",
+          "data": {
+            "base": "EUR",
+            "date": "2026-12-04",
+            "rates": []
+          }
+        }
+      },
+      "news": {
+        "items": [],
+        "available": false
+      },
+      "weather": {
+        "current": {
+          "tempC": 0,
+          "feelsLikeC": 0,
+          "windMs": 0,
+          "windDir": 0,
+          "precipMm": 0,
+          "code": 0,
+          "localized": {
+            "description": "Selge"
+          }
+        },
+        "hourly": [],
+        "daily": []
+      },
+      "currency": {
+        "base": "EUR",
+        "date": "2026-12-04",
+        "rates": []
+      },
+      "electricity": {
+        "from": "2026-11-30T10:00:00Z",
+        "to": "2026-11-30T10:15:00Z",
+        "spotWithVat": {
+          "amount": 6.2,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": true
+        },
+        "spot": {
+          "amount": 5,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": false
+        },
+        "breakdown": {
+          "energy": {
+            "amount": 5,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "sellerMargin": {
+            "amount": 0,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "network": {
+            "amount": 6.07,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "renewable": {
+            "amount": 0.84,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "supplySecurity": {
+            "amount": 0.758,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "balancing": {
+            "amount": 0.373,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "excise": {
+            "amount": 0.21,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": false
+          },
+          "vat": {
+            "amount": 3.18024,
+            "currency": "EUR",
+            "unit": "c/kWh",
+            "incVat": true
+          }
+        },
+        "final": {
+          "amount": 16.43124,
+          "currency": "EUR",
+          "unit": "c/kWh",
+          "incVat": true
+        },
+        "networkPeriod": "day",
+        "networkBand": "day"
+      },
+      "markets": [
+        {
+          "symbol": "VOD.L",
+          "name": "Vodafone",
+          "exchange": "LSE",
+          "price": {
+            "amount": 99,
+            "currency": "GBp",
+            "unit": "quote",
+            "incVat": null
+          },
+          "currency": "GBp",
+          "change": {
+            "amount": -1,
+            "currency": "GBp",
+            "unit": "quote",
+            "incVat": null
+          },
+          "changePct": -1,
+          "sparkline": [
+            {
+              "amount": 98,
+              "currency": "GBp",
+              "unit": "quote",
+              "incVat": null
+            },
+            {
+              "amount": 99,
+              "currency": "GBp",
+              "unit": "quote",
+              "incVat": null
+            }
+          ]
+        }
+      ],
+      "enabled": ["news", "weather", "electricity", "markets", "currency"],
+      "updatedAt": "2026-12-04T05:30:00.000Z",
+      "stale": true,
+      "cacheOnly": true
+    }
+  }
+}

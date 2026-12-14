@@ -1,0 +1,811 @@
+{
+  "registration": {
+    "deviceId": "fixture-wall-display",
+    "deviceToken": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+  },
+  "pairing": {
+    "code": "K7Q-4MP",
+    "qrUrl": "http://localhost:5173/seo?code=K7Q-4MP",
+    "expiresAt": "2026-11-30T10:10:00Z"
+  },
+  "settings": {
+    "orientation": "portrait",
+    "rotationDegrees": 0,
+    "screenSize": {
+      "widthPx": 720,
+      "heightPx": 1280,
+      "diagonalInch": 7
+    },
+    "scenes": [
+      {
+        "type": "news",
+        "enabled": true,
+        "durationSec": 30
+      },
+      {
+        "type": "weather",
+        "enabled": true,
+        "durationSec": 30
+      },
+      {
+        "type": "electricity",
+        "enabled": true,
+        "durationSec": 30
+      },
+      {
+        "type": "markets",
+        "enabled": true,
+        "durationSec": 30
+      },
+      {
+        "type": "world-event",
+        "enabled": true,
+        "durationSec": 40
+      },
+      {
+        "type": "baltic",
+        "enabled": true,
+        "durationSec": 30
+      },
+      {
+        "type": "transport",
+        "enabled": true,
+        "durationSec": 20
+      },
+      {
+        "type": "calendar",
+        "enabled": true,
+        "durationSec": 15
+      },
+      {
+        "type": "digest",
+        "enabled": true,
+        "durationSec": 40
+      },
+      {
+        "type": "signals",
+        "enabled": true,
+        "durationSec": 30
+      }
+    ],
+    "sceneOrder": "smart",
+    "fixedZones": {
+      "top": "clock-weather-electricity",
+      "bottom": "ticker"
+    },
+    "idleReturnSec": 30,
+    "nightMode": {
+      "enabled": true,
+      "from": "23:00",
+      "to": "06:30",
+      "behaviour": "dim",
+      "brightness": 10
+    },
+    "dayBrightness": 80,
+    "performance": "auto",
+    "burnInProtection": true,
+    "revision": 1,
+    "updatedAt": "2026-11-30T10:00:00Z"
+  },
+  "health": {
+    "appVersion": "7.0.0",
+    "osVersion": "Raspberry Pi OS Trixie",
+    "uptimeSec": 3600,
+    "cpuTempC": 48.5,
+    "freeDiskBytes": 8000000000,
+    "wifiSignalDbm": -52,
+    "currentScene": "news",
+    "lastError": null
+  },
+  "device": {
+    "id": "fixture-wall-display",
+    "name": "Köögi Hommik",
+    "room": "Köök",
+    "serialSuffix": "DEMO",
+    "paired": true,
+    "createdAt": "2026-11-29T10:00:00Z",
+    "lastSeenAt": "2026-11-30T10:00:00Z",
+    "offline": false,
+    "health": {
+      "appVersion": "7.0.0",
+      "osVersion": "Raspberry Pi OS Trixie",
+      "uptimeSec": 3600,
+      "cpuTempC": 48.5,
+      "freeDiskBytes": 8000000000,
+      "wifiSignalDbm": -52,
+      "currentScene": "news",
+      "lastError": null
+    },
+    "displaySettings": {
+      "orientation": "portrait",
+      "rotationDegrees": 0,
+      "screenSize": {
+        "widthPx": 720,
+        "heightPx": 1280,
+        "diagonalInch": 7
+      },
+      "scenes": [
+        {
+          "type": "news",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "weather",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "electricity",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "markets",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "world-event",
+          "enabled": true,
+          "durationSec": 40
+        },
+        {
+          "type": "baltic",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "transport",
+          "enabled": true,
+          "durationSec": 20
+        },
+        {
+          "type": "calendar",
+          "enabled": true,
+          "durationSec": 15
+        },
+        {
+          "type": "digest",
+          "enabled": true,
+          "durationSec": 40
+        },
+        {
+          "type": "signals",
+          "enabled": true,
+          "durationSec": 30
+        }
+      ],
+      "sceneOrder": "smart",
+      "fixedZones": {
+        "top": "clock-weather-electricity",
+        "bottom": "ticker"
+      },
+      "idleReturnSec": 30,
+      "nightMode": {
+        "enabled": true,
+        "from": "23:00",
+        "to": "06:30",
+        "behaviour": "dim",
+        "brightness": 10
+      },
+      "dayBrightness": 80,
+      "performance": "auto",
+      "burnInProtection": true,
+      "revision": 1,
+      "updatedAt": "2026-11-30T10:00:00Z"
+    }
+  },
+  "action": {
+    "id": "fixture-device-action",
+    "type": "identify",
+    "createdAt": "2026-11-30T10:00:00Z",
+    "expiresAt": "2026-11-30T10:05:00Z"
+  },
+  "events": {
+    "accepted": 1,
+    "duplicates": 0
+  },
+  "ack": {
+    "acknowledged": true
+  },
+  "release": {
+    "id": "fixture-device-release",
+    "version": "7.0.1",
+    "channel": "stable",
+    "downloadUrl": "https://example.org/hommik-demo-7.0.1.tar.gz",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sizeBytes": 1048576,
+    "rolloutPercent": 25,
+    "rollback": false,
+    "active": true,
+    "createdAt": "2026-11-30T10:00:00Z"
+  },
+  "update": {
+    "available": false,
+    "release": null,
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "newsScene": {
+    "id": "fixture-scene-news",
+    "type": "news",
+    "durationSec": 30,
+    "createdAt": "2026-11-30T10:00:00Z",
+    "expiresAt": "2026-11-30T10:30:00Z",
+    "majorUpdate": false,
+    "articleIds": ["fixture-err-et-0"],
+    "data": {
+      "articleId": "fixture-err-et-0",
+      "storyId": null,
+      "headline": "Demo: Eesti taastuvenergia tootmine kasvas",
+      "summary": "Demo: Eesti taastuvenergia tootmine kasvas. Elektrivõrgu andmed avaldati täna hommikul.",
+      "summarySentences": [
+        {
+          "text": "Demo: Eesti taastuvenergia tootmine kasvas.",
+          "articleId": "fixture-err-et-0"
+        },
+        {
+          "text": "Elektrivõrgu andmed avaldati täna hommikul.",
+          "articleId": "fixture-err-et-0"
+        }
+      ],
+      "source": "err-et",
+      "sourceName": "ERR Uudised",
+      "time": "2026-11-30T09:55:00Z",
+      "imageUrl": null,
+      "shortUrl": "http://localhost:3001/api/v1/s/fixture-story",
+      "importance": 65
+    }
+  },
+  "localStatus": {
+    "online": false,
+    "lastSuccessAt": "2026-11-30T12:05:00Z",
+    "lastDataAt": "2026-11-30T12:05:00Z",
+    "offline": true,
+    "statusText_et": "Ühendus puudub · andmed 14:05 seisuga",
+    "statusText_en": "Offline · data as of 14:05",
+    "paired": true,
+    "update": null,
+    "deviceId": "fixture-wall-display"
+  },
+  "wifiScan": {
+    "networks": [
+      {
+        "ssid": "Demo Wi-Fi",
+        "signal": 80,
+        "security": "WPA2",
+        "inUse": true
+      }
+    ],
+    "available": true
+  },
+  "wifiStatus": {
+    "connected": true,
+    "ssid": "Demo Wi-Fi",
+    "ip": "192.0.2.10",
+    "signal": 80
+  },
+  "wifiConnect": {
+    "connected": true,
+    "ssid": "Demo Wi-Fi"
+  },
+  "brightness": {
+    "brightness": 80,
+    "backend": "dsi",
+    "supported": true
+  },
+  "rotation": {
+    "rotationDegrees": 90,
+    "displayTransform": "90",
+    "touchMatrix": [0, -1, 1, 1, 0, 0],
+    "applied": true,
+    "rebootRequired": false
+  },
+  "deviceInfo": {
+    "serial": "00000000DEMODEMO",
+    "agentVersion": "7.0.0",
+    "appVersion": "7.0.0",
+    "osVersion": "Raspberry Pi OS Trixie",
+    "ip": "192.0.2.10",
+    "uptimeSec": 3600,
+    "cpuTempC": 48.5,
+    "screen": {
+      "widthPx": 720,
+      "heightPx": 1280,
+      "diagonalInch": 7
+    },
+    "touchAvailable": true
+  },
+  "challenge": {
+    "challenge": "fixture-long-press-challenge",
+    "notBefore": "2026-11-30T10:00:04Z",
+    "expiresAt": "2026-11-30T10:00:30Z",
+    "requiredHoldMs": 4000
+  },
+  "reset": {
+    "reset": true
+  },
+  "accepted": {
+    "accepted": true
+  },
+  "healthy": {
+    "confirmed": true
+  },
+  "status": {
+    "device": {
+      "id": "fixture-wall-display",
+      "name": "Köögi Hommik",
+      "room": "Köök",
+      "serialSuffix": "DEMO",
+      "paired": true,
+      "createdAt": "2026-11-29T10:00:00Z",
+      "lastSeenAt": "2026-11-30T10:00:00Z",
+      "offline": false,
+      "health": {
+        "appVersion": "7.0.0",
+        "osVersion": "Raspberry Pi OS Trixie",
+        "uptimeSec": 3600,
+        "cpuTempC": 48.5,
+        "freeDiskBytes": 8000000000,
+        "wifiSignalDbm": -52,
+        "currentScene": "news",
+        "lastError": null
+      },
+      "displaySettings": {
+        "orientation": "portrait",
+        "rotationDegrees": 0,
+        "screenSize": {
+          "widthPx": 720,
+          "heightPx": 1280,
+          "diagonalInch": 7
+        },
+        "scenes": [
+          {
+            "type": "news",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "weather",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "electricity",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "markets",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "world-event",
+            "enabled": true,
+            "durationSec": 40
+          },
+          {
+            "type": "baltic",
+            "enabled": true,
+            "durationSec": 30
+          },
+          {
+            "type": "transport",
+            "enabled": true,
+            "durationSec": 20
+          },
+          {
+            "type": "calendar",
+            "enabled": true,
+            "durationSec": 15
+          },
+          {
+            "type": "digest",
+            "enabled": true,
+            "durationSec": 40
+          },
+          {
+            "type": "signals",
+            "enabled": true,
+            "durationSec": 30
+          }
+        ],
+        "sceneOrder": "smart",
+        "fixedZones": {
+          "top": "clock-weather-electricity",
+          "bottom": "ticker"
+        },
+        "idleReturnSec": 30,
+        "nightMode": {
+          "enabled": true,
+          "from": "23:00",
+          "to": "06:30",
+          "behaviour": "dim",
+          "brightness": 10
+        },
+        "dayBrightness": 80,
+        "performance": "auto",
+        "burnInProtection": true,
+        "revision": 1,
+        "updatedAt": "2026-11-30T10:00:00Z"
+      }
+    },
+    "owner": {
+      "displayName": "Demo Mari"
+    },
+    "generation": 1
+  },
+  "devices": {
+    "devices": [
+      {
+        "id": "fixture-wall-display",
+        "name": "Köögi Hommik",
+        "room": "Köök",
+        "serialSuffix": "DEMO",
+        "paired": true,
+        "createdAt": "2026-11-29T10:00:00Z",
+        "lastSeenAt": "2026-11-30T10:00:00Z",
+        "offline": false,
+        "health": {
+          "appVersion": "7.0.0",
+          "osVersion": "Raspberry Pi OS Trixie",
+          "uptimeSec": 3600,
+          "cpuTempC": 48.5,
+          "freeDiskBytes": 8000000000,
+          "wifiSignalDbm": -52,
+          "currentScene": "news",
+          "lastError": null
+        },
+        "displaySettings": {
+          "orientation": "portrait",
+          "rotationDegrees": 0,
+          "screenSize": {
+            "widthPx": 720,
+            "heightPx": 1280,
+            "diagonalInch": 7
+          },
+          "scenes": [
+            {
+              "type": "news",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "weather",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "electricity",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "markets",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "world-event",
+              "enabled": true,
+              "durationSec": 40
+            },
+            {
+              "type": "baltic",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "transport",
+              "enabled": true,
+              "durationSec": 20
+            },
+            {
+              "type": "calendar",
+              "enabled": true,
+              "durationSec": 15
+            },
+            {
+              "type": "digest",
+              "enabled": true,
+              "durationSec": 40
+            },
+            {
+              "type": "signals",
+              "enabled": true,
+              "durationSec": 30
+            }
+          ],
+          "sceneOrder": "smart",
+          "fixedZones": {
+            "top": "clock-weather-electricity",
+            "bottom": "ticker"
+          },
+          "idleReturnSec": 30,
+          "nightMode": {
+            "enabled": true,
+            "from": "23:00",
+            "to": "06:30",
+            "behaviour": "dim",
+            "brightness": 10
+          },
+          "dayBrightness": 80,
+          "performance": "auto",
+          "burnInProtection": true,
+          "revision": 1,
+          "updatedAt": "2026-11-30T10:00:00Z"
+        }
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "fleet": {
+    "devices": [
+      {
+        "id": "fixture-wall-display",
+        "name": "Köögi Hommik",
+        "room": "Köök",
+        "serialSuffix": "DEMO",
+        "paired": true,
+        "createdAt": "2026-11-29T10:00:00Z",
+        "lastSeenAt": "2026-11-30T10:00:00Z",
+        "offline": false,
+        "health": {
+          "appVersion": "7.0.0",
+          "osVersion": "Raspberry Pi OS Trixie",
+          "uptimeSec": 3600,
+          "cpuTempC": 48.5,
+          "freeDiskBytes": 8000000000,
+          "wifiSignalDbm": -52,
+          "currentScene": "news",
+          "lastError": null
+        },
+        "displaySettings": {
+          "orientation": "portrait",
+          "rotationDegrees": 0,
+          "screenSize": {
+            "widthPx": 720,
+            "heightPx": 1280,
+            "diagonalInch": 7
+          },
+          "scenes": [
+            {
+              "type": "news",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "weather",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "electricity",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "markets",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "world-event",
+              "enabled": true,
+              "durationSec": 40
+            },
+            {
+              "type": "baltic",
+              "enabled": true,
+              "durationSec": 30
+            },
+            {
+              "type": "transport",
+              "enabled": true,
+              "durationSec": 20
+            },
+            {
+              "type": "calendar",
+              "enabled": true,
+              "durationSec": 15
+            },
+            {
+              "type": "digest",
+              "enabled": true,
+              "durationSec": 40
+            },
+            {
+              "type": "signals",
+              "enabled": true,
+              "durationSec": 30
+            }
+          ],
+          "sceneOrder": "smart",
+          "fixedZones": {
+            "top": "clock-weather-electricity",
+            "bottom": "ticker"
+          },
+          "idleReturnSec": 30,
+          "nightMode": {
+            "enabled": true,
+            "from": "23:00",
+            "to": "06:30",
+            "behaviour": "dim",
+            "brightness": 10
+          },
+          "dayBrightness": 80,
+          "performance": "auto",
+          "burnInProtection": true,
+          "revision": 1,
+          "updatedAt": "2026-11-30T10:00:00Z"
+        }
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false,
+    "nextCursor": null
+  },
+  "feed": {
+    "deviceId": "fixture-wall-display",
+    "generation": 1,
+    "planId": "fixture-plan",
+    "scenes": [
+      {
+        "id": "fixture-scene-news",
+        "type": "news",
+        "durationSec": 30,
+        "createdAt": "2026-11-30T10:00:00Z",
+        "expiresAt": "2026-11-30T10:30:00Z",
+        "majorUpdate": false,
+        "articleIds": ["fixture-err-et-0"],
+        "data": {
+          "articleId": "fixture-err-et-0",
+          "storyId": null,
+          "headline": "Demo: Eesti taastuvenergia tootmine kasvas",
+          "summary": "Demo: Eesti taastuvenergia tootmine kasvas. Elektrivõrgu andmed avaldati täna hommikul.",
+          "summarySentences": [
+            {
+              "text": "Demo: Eesti taastuvenergia tootmine kasvas.",
+              "articleId": "fixture-err-et-0"
+            },
+            {
+              "text": "Elektrivõrgu andmed avaldati täna hommikul.",
+              "articleId": "fixture-err-et-0"
+            }
+          ],
+          "source": "err-et",
+          "sourceName": "ERR Uudised",
+          "time": "2026-11-30T09:55:00Z",
+          "imageUrl": null,
+          "shortUrl": "http://localhost:3001/api/v1/s/fixture-story",
+          "importance": 65
+        }
+      }
+    ],
+    "displaySettings": {
+      "orientation": "portrait",
+      "rotationDegrees": 0,
+      "screenSize": {
+        "widthPx": 720,
+        "heightPx": 1280,
+        "diagonalInch": 7
+      },
+      "scenes": [
+        {
+          "type": "news",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "weather",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "electricity",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "markets",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "world-event",
+          "enabled": true,
+          "durationSec": 40
+        },
+        {
+          "type": "baltic",
+          "enabled": true,
+          "durationSec": 30
+        },
+        {
+          "type": "transport",
+          "enabled": true,
+          "durationSec": 20
+        },
+        {
+          "type": "calendar",
+          "enabled": true,
+          "durationSec": 15
+        },
+        {
+          "type": "digest",
+          "enabled": true,
+          "durationSec": 40
+        },
+        {
+          "type": "signals",
+          "enabled": true,
+          "durationSec": 30
+        }
+      ],
+      "sceneOrder": "smart",
+      "fixedZones": {
+        "top": "clock-weather-electricity",
+        "bottom": "ticker"
+      },
+      "idleReturnSec": 30,
+      "nightMode": {
+        "enabled": true,
+        "from": "23:00",
+        "to": "06:30",
+        "behaviour": "dim",
+        "brightness": 10
+      },
+      "dayBrightness": 80,
+      "performance": "auto",
+      "burnInProtection": true,
+      "revision": 1,
+      "updatedAt": "2026-11-30T10:00:00Z"
+    },
+    "generatedAt": "2026-11-30T10:00:00Z",
+    "validUntil": "2026-11-30T10:30:00Z",
+    "ownerLeaseExpiresAt": "2026-12-01T10:00:00Z",
+    "available": true,
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "heartbeat": {
+    "serverTime": "2026-11-30T10:00:00Z",
+    "paired": true,
+    "generation": 1,
+    "displayRevision": 1,
+    "actions": []
+  },
+  "actions": {
+    "actions": [
+      {
+        "id": "fixture-device-action",
+        "type": "identify",
+        "createdAt": "2026-11-30T10:00:00Z",
+        "expiresAt": "2026-11-30T10:05:00Z"
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  },
+  "releases": {
+    "releases": [
+      {
+        "id": "fixture-device-release",
+        "version": "7.0.1",
+        "channel": "stable",
+        "downloadUrl": "https://example.org/hommik-demo-7.0.1.tar.gz",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "sizeBytes": 1048576,
+        "rolloutPercent": 25,
+        "rollback": false,
+        "active": true,
+        "createdAt": "2026-11-30T10:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-11-30T10:00:00Z",
+    "stale": false
+  }
+}

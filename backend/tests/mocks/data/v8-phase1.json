@@ -1,0 +1,48 @@
+{
+  "live": {
+    "status": "ok",
+    "uptimeSeconds": 120
+  },
+  "ready": {
+    "status": "ready"
+  },
+  "status": {
+    "version": "8.0.0",
+    "node": "v24.21.0",
+    "uptimeSeconds": 120,
+    "ready": true,
+    "draining": false,
+    "sseClients": 1,
+    "connectedDevices": 1,
+    "deadLetterCount": 1,
+    "locks": [],
+    "circuits": [
+      {
+        "provider": "example.invalid",
+        "state": "open",
+        "failures": 5,
+        "retryAt": "2026-12-01T10:01:00Z"
+      }
+    ],
+    "jobs": [],
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "stale": false
+  },
+  "deadLetters": {
+    "items": [
+      {
+        "id": "fixture-fetch-failure",
+        "provider": "example.invalid",
+        "operation": "3273d98374f4350996fb",
+        "code": "UPSTREAM_UNAVAILABLE",
+        "attempts": 2,
+        "firstFailedAt": "2026-12-01T09:59:00Z",
+        "lastFailedAt": "2026-12-01T10:00:00Z"
+      }
+    ],
+    "nextCursor": null,
+    "updatedAt": "2026-12-01T10:00:00Z",
+    "stale": false
+  },
+  "metrics": "# TYPE hommik_sse_clients gauge\nhommik_sse_clients 1\n# TYPE hommik_connected_devices gauge\nhommik_connected_devices 1\n"
+}

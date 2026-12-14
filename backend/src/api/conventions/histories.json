@@ -1,0 +1,14 @@
+{
+  "version": 27,
+  "histories": {
+    "GET /me/saved": { "field": "items", "time": "savedAt", "identity": "articleId" },
+    "GET /me/history": { "field": "items", "time": "openedAt", "identity": "articleId" },
+    "GET /me/notifications": { "field": "notifications", "time": "createdAt", "identity": "id" },
+    "GET /admin/jobs": {
+      "field": "jobs",
+      "time": "startedAt",
+      "identity": "id",
+      "limitAlias": true
+    }
+  }
+}

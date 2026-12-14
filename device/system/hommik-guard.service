@@ -1,0 +1,20 @@
+[Unit]
+Description=Immutable Hommik update rollback supervisor
+After=local-fs.target
+RequiresMountsFor=/var/lib/hommik
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/node /usr/local/lib/hommik/guard/guard.mjs
+Environment=HOMMIK_DATA_DIR=/var/lib/hommik
+Environment=HOMMIK_KIOSK_UID=@KIOSK_UID@
+Restart=always
+RestartSec=1
+UMask=0077
+ProtectSystem=strict
+ReadWritePaths=/var/lib/hommik /run
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

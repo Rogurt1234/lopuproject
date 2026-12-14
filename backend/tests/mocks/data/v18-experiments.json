@@ -1,0 +1,278 @@
+{
+  "input": {
+    "key": "news-weather-order",
+    "title": {
+      "et": "Uudiste ja ilma järjekord",
+      "en": "News and weather order"
+    },
+    "unit": "device",
+    "kind": "scene_order",
+    "conversion": "tap",
+    "startsAt": "2026-12-01T00:00:00.000Z",
+    "endsAt": "2026-12-20T00:00:00.000Z",
+    "variants": [
+      {
+        "id": "a",
+        "weightBps": 5000,
+        "sceneOrder": ["news", "weather", "electricity"],
+        "durationSec": null
+      },
+      {
+        "id": "b",
+        "weightBps": 5000,
+        "sceneOrder": ["weather", "news", "electricity"],
+        "durationSec": null
+      }
+    ]
+  },
+  "event": {
+    "day": "2026-12-04",
+    "kind": "exposure"
+  },
+  "patch": {
+    "status": "running",
+    "expectedRevision": 1
+  },
+  "list": {
+    "experiments": [
+      {
+        "key": "news-weather-order",
+        "title": {
+          "et": "Uudiste ja ilma järjekord",
+          "en": "News and weather order"
+        },
+        "unit": "device",
+        "kind": "scene_order",
+        "conversion": "tap",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-20T00:00:00.000Z",
+        "variants": [
+          {
+            "id": "a",
+            "weightBps": 5000,
+            "sceneOrder": ["news", "weather", "electricity"],
+            "durationSec": null
+          },
+          {
+            "id": "b",
+            "weightBps": 5000,
+            "sceneOrder": ["weather", "news", "electricity"],
+            "durationSec": null
+          }
+        ],
+        "id": "fixture-experiment-order",
+        "status": "running",
+        "active": true,
+        "revision": 2,
+        "createdAt": "2026-12-01T00:00:00.000Z",
+        "updatedAt": "2026-12-04T00:00:00.000Z"
+      }
+    ],
+    "nextCursor": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "created": {
+    "experiment": {
+      "key": "news-weather-order",
+      "title": {
+        "et": "Uudiste ja ilma järjekord",
+        "en": "News and weather order"
+      },
+      "unit": "device",
+      "kind": "scene_order",
+      "conversion": "tap",
+      "startsAt": "2026-12-01T00:00:00.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z",
+      "variants": [
+        {
+          "id": "a",
+          "weightBps": 5000,
+          "sceneOrder": ["news", "weather", "electricity"],
+          "durationSec": null
+        },
+        {
+          "id": "b",
+          "weightBps": 5000,
+          "sceneOrder": ["weather", "news", "electricity"],
+          "durationSec": null
+        }
+      ],
+      "id": "fixture-experiment-order",
+      "status": "draft",
+      "active": false,
+      "revision": 1,
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "patched": {
+    "experiment": {
+      "key": "news-weather-order",
+      "title": {
+        "et": "Uudiste ja ilma järjekord",
+        "en": "News and weather order"
+      },
+      "unit": "device",
+      "kind": "scene_order",
+      "conversion": "tap",
+      "startsAt": "2026-12-01T00:00:00.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z",
+      "variants": [
+        {
+          "id": "a",
+          "weightBps": 5000,
+          "sceneOrder": ["news", "weather", "electricity"],
+          "durationSec": null
+        },
+        {
+          "id": "b",
+          "weightBps": 5000,
+          "sceneOrder": ["weather", "news", "electricity"],
+          "durationSec": null
+        }
+      ],
+      "id": "fixture-experiment-order",
+      "status": "running",
+      "active": true,
+      "revision": 2,
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "assignments": {
+    "assignments": [],
+    "available": false,
+    "reason": "CONSENT_REQUIRED",
+    "notice": {
+      "et": "Katsetes loendatakse nõusolekul koondatud kasutuspäevi. Usaldusvahemikud on kirjeldavad ega tõesta põhjuslikku mõju.",
+      "en": "Consented experiments count aggregate subject-days. Confidence intervals are descriptive and do not establish causal effects."
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "deviceAssignments": {
+    "assignments": [
+      {
+        "experimentId": "fixture-experiment-order",
+        "key": "news-weather-order",
+        "title": {
+          "et": "Uudiste ja ilma järjekord",
+          "en": "News and weather order"
+        },
+        "unit": "device",
+        "kind": "scene_order",
+        "variant": {
+          "id": "a",
+          "weightBps": 5000,
+          "sceneOrder": ["news", "weather", "electricity"],
+          "durationSec": null
+        },
+        "conversion": "tap",
+        "endsAt": "2026-12-20T00:00:00.000Z",
+        "revision": 2
+      }
+    ],
+    "available": true,
+    "reason": null,
+    "notice": {
+      "et": "Katsetes loendatakse nõusolekul koondatud kasutuspäevi. Usaldusvahemikud on kirjeldavad ega tõesta põhjuslikku mõju.",
+      "en": "Consented experiments count aggregate subject-days. Confidence intervals are descriptive and do not establish causal effects."
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false,
+    "generation": 1
+  },
+  "receipt": {
+    "counted": true,
+    "duplicate": false,
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "duplicateReceipt": {
+    "counted": false,
+    "duplicate": true,
+    "available": true,
+    "reason": null,
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "ignoredReceipt": {
+    "counted": false,
+    "duplicate": false,
+    "available": false,
+    "reason": "CONSENT_REQUIRED",
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  },
+  "results": {
+    "experiment": {
+      "key": "news-weather-order",
+      "title": {
+        "et": "Uudiste ja ilma järjekord",
+        "en": "News and weather order"
+      },
+      "unit": "device",
+      "kind": "scene_order",
+      "conversion": "tap",
+      "startsAt": "2026-12-01T00:00:00.000Z",
+      "endsAt": "2026-12-20T00:00:00.000Z",
+      "variants": [
+        {
+          "id": "a",
+          "weightBps": 5000,
+          "sceneOrder": ["news", "weather", "electricity"],
+          "durationSec": null
+        },
+        {
+          "id": "b",
+          "weightBps": 5000,
+          "sceneOrder": ["weather", "news", "electricity"],
+          "durationSec": null
+        }
+      ],
+      "id": "fixture-experiment-order",
+      "status": "running",
+      "active": true,
+      "revision": 2,
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    },
+    "from": "2026-12-01",
+    "to": "2026-12-04",
+    "timezone": "UTC",
+    "unit": "subject_day",
+    "variants": [
+      {
+        "variantId": "a",
+        "exposures": 0,
+        "conversions": 0,
+        "conversionRate": null,
+        "confidence95": null,
+        "sufficientSample": false
+      },
+      {
+        "variantId": "b",
+        "exposures": 0,
+        "conversions": 0,
+        "conversionRate": null,
+        "confidence95": null,
+        "sufficientSample": false
+      }
+    ],
+    "days": [],
+    "confidenceMethod": "wilson_95_descriptive",
+    "notice": {
+      "et": "Katsetes loendatakse nõusolekul koondatud kasutuspäevi. Usaldusvahemikud on kirjeldavad ega tõesta põhjuslikku mõju.",
+      "en": "Consented experiments count aggregate subject-days. Confidence intervals are descriptive and do not establish causal effects."
+    },
+    "updatedAt": "2026-12-04T00:00:00.000Z",
+    "stale": false
+  }
+}
