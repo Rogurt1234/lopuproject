@@ -22,7 +22,6 @@ vi.mock('node:timers/promises', async (original) => ({
   setTimeout: async () => undefined,
 }));
 const previous = {
-  MOCK_MODE: config.MOCK_MODE,
   ENTSOE_TOKEN: config.ENTSOE_TOKEN,
   FINGRID_API_KEY: config.FINGRID_API_KEY,
   FORECAST_SERVICE_TOKEN: config.FORECAST_SERVICE_TOKEN,
@@ -99,7 +98,6 @@ let sources: Awaited<ReturnType<typeof db.forecastSource.findMany>>;
 beforeAll(async () => {
   sources = await db.forecastSource.findMany();
   Object.assign(config, {
-    MOCK_MODE: false,
     ENTSOE_TOKEN: 'test-only-token',
     FINGRID_API_KEY: 'test-only-key',
   });
@@ -203,7 +201,7 @@ it('retries transient failures, retains the last real rows, and stops denied bac
     (await collectForecastData({ from, to, kinds: ['prices'], force: true })).failures,
   ).toHaveLength(1);
 });
-it('rejects invalid archives, malformed weather, XML intervals and mock ingestion without making requests', async () => {
+it('rejects invalid archives, malformed weather and XML intervals', async () => {
   await expect(collectWeatherRun(new Date('2025-01-01'))).rejects.toThrow(
     'ORIGINAL_WEATHER_ARCHIVE_UNAVAILABLE',
   );
@@ -216,12 +214,6 @@ it('rejects invalid archives, malformed weather, XML intervals and mock ingestio
     'INVALID_ENTSOE_INTERVAL',
   );
   expect(+parseEntsoePrices(xml('PT30M'), 'SE1')[0]!.to - +from).toBe(1800000);
-  config.MOCK_MODE = true;
-  await expect(collectForecastData({ from, to })).rejects.toThrow('mock mode');
-  await expect(
-    forecastFetch('elering-prices', 'https://dashboard.elering.ee/api/nps/price'),
-  ).rejects.toThrow('forbidden');
-  config.MOCK_MODE = false;
   config.ENTSOE_TOKEN = '';
   config.FINGRID_API_KEY = '';
   await initializeForecastSources();
@@ -283,7 +275,5 @@ it('authenticates private RPC, retries temporary failures, bounds responses and 
   });
   config.FORECAST_SERVICE_TOKEN = '';
   await expect(forecastService('/accuracy', parse)).rejects.toThrow('not configured');
-  config.MOCK_MODE = true;
   await expect(forecastService('/accuracy', parse)).rejects.toThrow('not configured');
-  config.MOCK_MODE = false;
 });

@@ -23,7 +23,6 @@ const original = {
   SMTP_FROM: config.SMTP_FROM,
   SMTP_USER: config.SMTP_USER,
   SMTP_PASS: config.SMTP_PASS,
-  MOCK_MODE: config.MOCK_MODE,
 };
 const app = createApp(),
   agent = request.agent(app).set('Origin', 'http://localhost:5173');
@@ -63,7 +62,6 @@ describe('optional outbound delivery', () => {
     await deliverNotification(await storedTestNotice(userId, 'Test', 'Body'));
     config.SMTP_HOST = 'smtp.example.com';
     config.SMTP_FROM = 'hommik@example.com';
-    config.MOCK_MODE = true;
     expect(await sendEmail('user@example.com', 'Daily', 'Body')).toBe(false);
   });
   it('accepts trusted opt-in subscriptions, retries delivery and removes expired subscriptions', async () => {

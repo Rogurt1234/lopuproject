@@ -6,7 +6,7 @@ import raw from './data/v8-phase1.json' with { type: 'json' };
 import { loadHomeFixtures } from './v8-home.js';
 import { loadHouseholdFixtures } from './v8-household.js';
 export async function loadV8Fixtures() {
-  if (config.NODE_ENV !== 'test' && config.NODE_ENV !== 'test')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Fixtures require the isolated test runner or an isolated test process');
   const fixture = raw;
   await loadHomeFixtures();

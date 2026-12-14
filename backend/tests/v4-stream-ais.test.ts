@@ -17,8 +17,7 @@ let server: Server,
   other = '',
   cookie = '',
   otherCookie = '';
-const mode = config.MOCK_MODE,
-  connections: AbortController[] = [];
+const connections: AbortController[] = [];
 async function open(last: number, session = '') {
   const controller = new AbortController();
   connections.push(controller);
@@ -46,7 +45,6 @@ async function through(response: Response, id: number) {
   }
 }
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   server = createApp().listen(0, '127.0.0.1');
   await once(server, 'listening');
@@ -83,7 +81,6 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   closeStreams();
   await new Promise<void>((resolve) => server.close(() => resolve()));
   await db.$disconnect();
@@ -243,7 +240,6 @@ it('authenticates a global AIS subscription, flushes frames, reconnects and shut
   });
   const savedKey = config.AISSTREAM_KEY;
   config.AISSTREAM_KEY = 'unit-test-private-key';
-  config.MOCK_MODE = false;
   const service = new AisService(() => new WebSocket(`ws://127.0.0.1:${a.port}`));
   try {
     vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval'] });
@@ -280,17 +276,13 @@ it('authenticates a global AIS subscription, flushes frames, reconnects and shut
     await new Promise<void>((resolve) => wss.close(() => resolve()));
     await delay(50);
     config.AISSTREAM_KEY = savedKey;
-    config.MOCK_MODE = true;
   }
 });
-it('does not open AIS connections without a key or in mock mode', async () => {
+it('does not open AIS connections without a key', async () => {
   const factory = vi.fn<() => WebSocket>(),
     service = new AisService(factory),
     savedKey = config.AISSTREAM_KEY;
   try {
-    config.MOCK_MODE = true;
-    await service.start();
-    config.MOCK_MODE = false;
     config.AISSTREAM_KEY = '';
     await service.start();
     expect(factory).not.toHaveBeenCalled();
@@ -300,6 +292,5 @@ it('does not open AIS connections without a key or in mock mode', async () => {
   } finally {
     service.stop();
     config.AISSTREAM_KEY = savedKey;
-    config.MOCK_MODE = true;
   }
 });

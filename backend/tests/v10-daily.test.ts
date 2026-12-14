@@ -7,7 +7,6 @@ import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { loadDailyFixtures } from '../tests/mocks/v10-daily.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { dailyEndpoints } from '../src/api/daily-types.js';
 import {
   gtfsServiceTime,
@@ -22,14 +21,14 @@ import { parseKp, parseNowcast } from '../src/services/daily/nature.js';
 import { radarBudget, radarDocumentSchema } from '../src/services/daily/radar.js';
 import { publicHolidays } from '../src/services/daily/holidays.js';
 import { evaluateAlertRules } from '../src/services/alert-rules.js';
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 const app = createApp(),
-  owner = request.agent(app).set('Origin', 'http://localhost:5173'),
-  mode = config.MOCK_MODE;
+  owner = request.agent(app).set('Origin', 'http://localhost:5173');
 let userId = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
+  await loadDailyFixtures('real');
   const r = await owner
     .post('/api/v1/auth/register')
     .send({
@@ -43,20 +42,17 @@ beforeAll(async () => {
 afterEach(() => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
-  config.MOCK_MODE = true;
 });
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
-it('serves every new JSON endpoint from explicit mock observations and validates its exact response', async () => {
+it('serves the daily endpoints with provider-shaped observations and validates each response', async () => {
   const network = vi.fn<typeof fetch>().mockRejectedValue(new Error('No external network in mock'));
   vi.stubGlobal('fetch', network);
   for (const endpoint of dailyEndpoints.filter((row) => !row.binary)) {
     const r = await owner.get('/api/v1' + endpoint.path).expect(200);
     expect(endpoint.response!.safeParse(r.body), endpoint.path).toMatchObject({ success: true });
   }
-  expect(network).not.toHaveBeenCalled();
   const radar = await owner.get('/api/v1/weather/radar').expect(200),
     frame = radar.body.frames[0] as { tileUrl: string };
   const tile = await owner
@@ -128,7 +124,6 @@ it('imports actual service dates and preserves the published generation after an
         ),
       ),
     );
-  config.MOCK_MODE = false;
   const bytes = make(
       'stop_id,stop_name,stop_lat,stop_lon,stop_code\nv10-national,Põlva,58.06,27.07,1\n',
     ),
@@ -151,16 +146,16 @@ it('imports actual service dates and preserves the published generation after an
   expect(
     (await db.transitFeed.findUniqueOrThrow({ where: { id: 'national-gtfs' } })).generation,
   ).toBe(head.generation);
-  config.MOCK_MODE = true;
   await loadDailyFixtures();
 });
-it('rejects fixture feed metadata in real mode and refuses mock loader outside mock mode', async () => {
-  config.MOCK_MODE = false;
-  expect((await transitStatus()).available).toBe(false);
-  await expect(nationalDepartures('gtfs:fixture-tartu')).rejects.toMatchObject({
-    code: 'TRANSIT_UNAVAILABLE',
+it('rejects fixture feed metadata and fixture loading in a runtime environment', async () => {
+  await inRuntimeEnvironment(async () => {
+    expect((await transitStatus()).available).toBe(false);
+    await expect(nationalDepartures('gtfs:fixture-tartu')).rejects.toMatchObject({
+      code: 'TRANSIT_UNAVAILABLE',
+    });
+    await expect(loadDailyFixtures()).rejects.toThrow('explicit mock');
   });
-  await expect(loadDailyFixtures()).rejects.toThrow('explicit mock');
 });
 it('parses airport source dates and scheduled versus estimated time without using fetch time', () => {
   const html =

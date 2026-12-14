@@ -23,7 +23,6 @@ let app = createApp();
 const viewerRequest = authenticatedRequests();
 
 const original = {
-  mock: config.MOCK_MODE,
   enabled: config.CLIENT_ERRORS_ENABLED,
   days: config.CLIENT_ERROR_RETENTION_DAYS,
   max: config.CLIENT_ERROR_MAX_RECORDS,
@@ -57,7 +56,6 @@ const read = (query: Record<string, string | number> = {}, session = cookie) =>
     .query({ version, ...query })
     .set('Cookie', session);
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   const password = 'Cedar-Crash-93!',
     passwordHash = await bcrypt.hash(password, 4);
@@ -102,13 +100,11 @@ beforeAll(async () => {
 });
 beforeEach(() => {
   app = createApp();
-  config.MOCK_MODE = true;
   config.CLIENT_ERRORS_ENABLED = true;
   config.CLIENT_ERROR_RETENTION_DAYS = original.days;
   config.CLIENT_ERROR_MAX_RECORDS = original.max;
 });
 afterEach(() => {
-  config.MOCK_MODE = true;
   config.CLIENT_ERRORS_ENABLED = original.enabled;
   config.CLIENT_ERROR_RETENTION_DAYS = original.days;
   config.CLIENT_ERROR_MAX_RECORDS = original.max;
@@ -117,7 +113,6 @@ afterAll(async () => {
   await db.clientError.deleteMany({ where: { version } });
   await db.device.deleteMany({ where: { id: { in: [device, foreignDevice, unpaired] } } });
   await db.user.deleteMany({ where: { id: { in: [owner, other] } } });
-  config.MOCK_MODE = original.mock;
   await db.$disconnect();
 });
 it('requires login and accepts sanitized user reports without secret text, URLs or filenames', async () => {
@@ -134,7 +129,7 @@ it('requires login and accepts sanitized user reports without secret text, URLs 
     userId: other,
     deviceId: null,
     frames: [{ assetHash: 'Ab12Cd34', line: 48, column: 12 }],
-    origin: 'fixture',
+    origin: 'real',
   });
   const text = JSON.stringify(row);
   for (const privateText of [
@@ -277,9 +272,18 @@ it('restricts admin visibility and paginates with actor/filter-bound cursors', a
   }
 });
 it('does not use fixture reports in real mode, even in a test process', async () => {
-  config.MOCK_MODE = false;
+  const real = await db.clientError.findFirstOrThrow({ where: { origin: 'real' } });
+  await db.clientError.create({
+    data: { ...real, id: 'client-error-origin-fixture', origin: 'fixture', frames: [] },
+  });
   const page = clientErrorPageSchema.parse((await read().expect(200)).body);
-  expect(page.items).toEqual([]);
+  const fixtures = await db.clientError.findMany({
+    where: { origin: 'fixture' },
+    select: { id: true },
+  });
+  expect(fixtures.length).toBeGreaterThan(0);
+  expect(page.items.length).toBeGreaterThan(0);
+  expect(page.items.some((row) => fixtures.some(({ id }) => id === row.id))).toBe(false);
   expect(page.source.type).toBe('derived');
 });
 it('keeps retention on the real clock and removes expired records during intake', async () => {
@@ -288,7 +292,7 @@ it('keeps retention on the real clock and removes expired records during intake'
     data: {
       id,
       version,
-      origin: 'fixture',
+      origin: 'real',
       routeTemplate: '/',
       kind: 'unknown',
       errorName: 'UnknownError',
@@ -306,10 +310,10 @@ it('keeps retention on the real clock and removes expired records during intake'
 });
 it('enforces its bounded report store without evicting newer unrelated records', async () => {
   const others = await db.clientError.findMany({
-    where: { origin: 'fixture', version: { not: version } },
+    where: { origin: 'real', version: { not: version } },
     select: { id: true },
   });
-  const count = await db.clientError.count({ where: { origin: 'fixture' } }),
+  const count = await db.clientError.count({ where: { origin: 'real' } }),
     prefix = 'budget-' + key;
   config.CLIENT_ERROR_MAX_RECORDS = count + 100;
   await db.clientError.createMany({
@@ -317,7 +321,7 @@ it('enforces its bounded report store without evicting newer unrelated records',
       id: prefix + '-' + i,
       userId: owner,
       version,
-      origin: 'fixture',
+      origin: 'real',
       routeTemplate: '/',
       kind: 'unknown',
       errorName: 'UnknownError',
@@ -328,7 +332,7 @@ it('enforces its bounded report store without evicting newer unrelated records',
   try {
     await send({}, cookie).expect(202);
     expect(await db.clientError.count({ where: { id: { startsWith: prefix } } })).toBe(99);
-    expect(await db.clientError.count({ where: { origin: 'fixture' } })).toBe(
+    expect(await db.clientError.count({ where: { origin: 'real' } })).toBe(
       config.CLIENT_ERROR_MAX_RECORDS,
     );
     expect(await db.clientError.count({ where: { id: { in: others.map((row) => row.id) } } })).toBe(

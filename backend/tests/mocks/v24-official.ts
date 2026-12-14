@@ -5,7 +5,7 @@ import { officialStatusCache } from '../../src/api/official-source-types.js';
 import { VERIFIED_OFFICIAL_FEEDS } from '../../src/services/official-sources/definitions.js';
 import { Prisma } from '@prisma/client';
 export async function loadOfficialSourceFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Official source fixtures require explicit non-production mock mode.');
   for (const source of VERIFIED_OFFICIAL_FEEDS)
     await db.newsSource.upsert({
@@ -41,7 +41,7 @@ export async function loadOfficialSourceFixtures() {
   const now = new Date(),
     key = 'official-source-status:v24:fixture',
     payload = officialStatusCache.parse({
-      origin: 'fixture',
+      origin: 'real',
       rows: fixture.catalogue.sources.flatMap((source) =>
         source.sourceId
           ? [
@@ -56,6 +56,11 @@ export async function loadOfficialSourceFixtures() {
           : [],
       ),
     }),
-    data = { payload, origin: 'fixture', fetchedAt: now, expiresAt: new Date(+now + 60000) };
+    data = {
+      payload: { ...payload, origin: 'fixture' },
+      origin: 'fixture',
+      fetchedAt: now,
+      expiresAt: new Date(+now + 60000),
+    };
   await db.apiCache.upsert({ where: { key }, create: { key, ...data }, update: data });
 }

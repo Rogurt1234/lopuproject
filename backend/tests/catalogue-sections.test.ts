@@ -21,7 +21,7 @@ function catalogue(
   app.get(endpoint.path, (_req, res) => res.json(value));
   return request(app).get(endpoint.path).query(query).set('Accept', accept);
 }
-it('validates all ten sample kinds and the exact canonical fixture', async () => {
+it('validates all eleven sample kinds and the exact canonical fixture', async () => {
   expect(model.schema.safeParse(fixtures.canonical).success).toBe(true);
   const response = await catalogue(fixtures.native);
   expect(response.status, response.text).toBe(200);
@@ -30,7 +30,7 @@ it('validates all ten sample kinds and the exact canonical fixture', async () =>
     source: { ...fixtures.canonical.source, type: 'derived' },
   });
   for (const item of response.body.data.items as { id: string; sample: unknown }[])
-    expect(item.sample).toEqual(response.body.data.sections[item.id].data);
+    expect(item.sample).toEqual(response.body.data.sections[item.id].data ?? null);
 });
 it('normalizes grid instants and projects measurements without inventing flows', async () => {
   const input = structuredClone(fixtures.native);
@@ -79,6 +79,7 @@ for (const id of [
   'baltic',
   'signals',
   'transport',
+  'calendar',
   'digest',
 ])
   it('isolates malformed cache samples and clears their item aliases: ' + id, async () => {
@@ -100,13 +101,13 @@ it('retains feature pagination alongside all typed sample sections', async () =>
   const first = await catalogue(fixtures.native, { pageSize: 2 });
   expect(first.status, first.text).toBe(200);
   expect(first.body.data.items).toHaveLength(2);
-  expect(Object.keys(first.body.data.sections)).toHaveLength(10);
+  expect(Object.keys(first.body.data.sections)).toHaveLength(11);
   const second = await catalogue(fixtures.native, {
     cursor: first.body.data.nextCursor,
     pageSize: 200,
   });
   expect(second.status, second.text).toBe(200);
-  expect(second.body.data.items).toHaveLength(8);
+  expect(second.body.data.items).toHaveLength(9);
   expect(second.body.data.nextCursor).toBeNull();
 });
 it('preserves original JSON sample shapes', async () => {
@@ -116,7 +117,7 @@ it('preserves original JSON sample shapes', async () => {
   expect(response.body.sections.baltic.data.data.real[0].timestamp).toBeTypeOf('number');
 });
 it('covers every actual sectioned aggregate and rejects unclassified additions', () => {
-  expect(assertAggregatePolicies(endpoints)).toEqual({ operations: 6, sections: 45 });
+  expect(assertAggregatePolicies(endpoints)).toEqual({ operations: 6, sections: 46 });
   expect(() =>
     assertAggregatePolicies([
       ...endpoints,

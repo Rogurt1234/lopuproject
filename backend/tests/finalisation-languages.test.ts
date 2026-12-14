@@ -2,7 +2,6 @@ import { beforeAll, afterAll, expect, it, vi } from 'vitest';
 import request from 'supertest';
 import { randomBytes, randomUUID } from 'node:crypto';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { createApp } from '../src/app.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
@@ -17,11 +16,9 @@ import { endpoints } from '../src/api/schemas.js';
 import { flushActivity } from '../src/services/activity-sketch.js';
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173');
-const mode = config.MOCK_MODE,
-  network = vi.fn<typeof fetch>();
+const network = vi.fn<typeof fetch>();
 let userId = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal(
     'fetch',
     network.mockRejectedValue(new Error('Language tests use explicit fixtures only')),
@@ -46,7 +43,6 @@ beforeAll(async () => {
 afterAll(async () => {
   closeStreams();
   await flushActivity();
-  config.MOCK_MODE = mode;
   vi.unstubAllGlobals();
   if (userId) await db.user.deleteMany({ where: { id: userId } });
   await db.$disconnect();

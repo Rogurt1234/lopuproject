@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, beforeEach, afterEach, afterAll, it, expect, vi } from 'vitest';
 import request from 'supertest';
@@ -6,7 +7,6 @@ import { DateTime } from 'luxon';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { registerDevice, pairingCode, pairDevice, unpairDevice } from '../src/services/devices.js';
 import { defaultDisplaySettings } from '../src/api/device-types.js';
 import { analyticsEndpoints } from '../src/api/v15-analytics.js';
@@ -304,17 +304,12 @@ it('retains only13 calendar months and expires retry hashes without a personal h
   expect((await db.analyticsCounter.findMany()).map((row) => row.day)).toEqual([cutoff]);
   expect(await db.analyticsBatch.count()).toBe(0);
 });
-it('excludes fixture aggregates in real mode and serves explicit mock totals only when requested', async () => {
-  await expect(loadAnalyticsFixtures()).rejects.toThrow('explicit non-production mock mode');
-  const mode = config.MOCK_MODE;
-  try {
-    config.MOCK_MODE = true;
-    await loadAnalyticsFixtures();
-    const mock = await admin.get('/api/v1/admin/analytics').expect(200);
-    expect(mock.body.totals.sceneViews).toBe(1);
-  } finally {
-    config.MOCK_MODE = mode;
-  }
+it('excludes fixture aggregates from the admin totals', async () => {
+  await expect(inRuntimeEnvironment(loadAnalyticsFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
+  await loadAnalyticsFixtures();
+  expect(await db.analyticsCounter.count({ where: { origin: 'fixture' } })).toBe(1);
   const real = await admin.get('/api/v1/admin/analytics').expect(200);
   expect(real.body.totals.sceneViews).toBe(0);
 });

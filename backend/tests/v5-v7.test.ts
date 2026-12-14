@@ -8,7 +8,6 @@ import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { calculateFinal, tariffCatalog, finalWindow, networkBand } from '../src/services/energy.js';
 import { defaultEnergy } from '../src/api/energy-types.js';
 import { issueAccountToken, tokenHash, strongPassword } from '../src/services/account-security.js';
@@ -31,8 +30,7 @@ const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173'),
   other = request.agent(app).set('Origin', 'http://localhost:5173'),
   password = 'Hommik-7!Cedar_River_92',
-  network = vi.fn<typeof fetch>(),
-  mode = config.MOCK_MODE;
+  network = vi.fn<typeof fetch>();
 let userId = '',
   otherId = '',
   deviceId = '',
@@ -98,7 +96,6 @@ const register = async (agent: ReturnType<typeof request.agent>, name: string) =
 beforeAll(async () => {
   network.mockRejectedValue(new Error('No external network in integration tests'));
   vi.stubGlobal('fetch', network);
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
   userId = (await register(owner, 'v7owner')).user.id;
@@ -110,7 +107,6 @@ beforeAll(async () => {
 afterAll(async () => {
   closeStreams();
   await new Promise<void>((resolve) => server.close(() => resolve()));
-  config.MOCK_MODE = mode;
   vi.unstubAllGlobals();
   await db.$disconnect();
 });
@@ -598,9 +594,14 @@ it('applies strong QR interest once, show-less and quick-swipe negatives while r
   const scene = feed.scenes.find((s) => s.type === 'news')!;
   const category = await db.article.findUniqueOrThrow({ where: { id: scene.articleIds[0]! } });
   expect(scene.data).not.toHaveProperty('shortUrl');
-  await db.shortLink.create({ data: {
-    code: randomUUID(), deviceId, generation: feed.generation, articleId: category.id,
-  } });
+  await db.shortLink.create({
+    data: {
+      code: randomUUID(),
+      deviceId,
+      generation: feed.generation,
+      articleId: category.id,
+    },
+  });
   const events = ['qr.scanned', 'qr.scanned', 'show-less', 'swipe-away'].map((type) => ({
     id: randomUUID(),
     type,
@@ -846,18 +847,21 @@ it('aggregates worldwide points, respects viewports and caps detailed results', 
   replaceTraffic('ships', []);
   expect(trafficPositions('ships').size).toBe(0);
 });
-it.runIf(process.env.HOMMIK_TEST_TIER === 'slow')('delivers the warm 50,000-point world view within 300 ms', async () => {
-  replaceTraffic('ships', trafficFixture(50000));
-  try {
-    await layerCollection('ships', { zoom: 4 });
-    const start = performance.now();
-    const response = await viewerRequest(app).get('/api/v1/layers/ships?zoom=4').expect(200);
-    expect(performance.now() - start).toBeLessThan(300);
-    expect(response.body.rendering.pointCount).toBe(50000);
-  } finally {
-    replaceTraffic('ships', []);
-  }
-});
+it.runIf(process.env.HOMMIK_TEST_TIER === 'slow')(
+  'delivers the warm 50,000-point world view within 300 ms',
+  async () => {
+    replaceTraffic('ships', trafficFixture(50000));
+    try {
+      await layerCollection('ships', { zoom: 4 });
+      const start = performance.now();
+      const response = await viewerRequest(app).get('/api/v1/layers/ships?zoom=4').expect(200);
+      expect(performance.now() - start).toBeLessThan(300);
+      expect(response.body.rendering.pointCount).toBe(50000);
+    } finally {
+      replaceTraffic('ships', []);
+    }
+  },
+);
 it('rejects private image destinations and never leaks secret account fields in exports', async () => {
   for (const ip of [
     '127.0.0.1',

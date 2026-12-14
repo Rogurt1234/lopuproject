@@ -4,7 +4,6 @@ import request from 'supertest';
 import { afterAll, afterEach, beforeAll, beforeEach, expect, it, vi } from 'vitest';
 import { createApp } from '../src/app.js';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import {
@@ -60,7 +59,6 @@ vi.mock('../src/services/news.js', async (original) => {
 });
 const app = createApp();
 const prefix = 'feed-bounds-' + randomUUID();
-const initialMock = config.MOCK_MODE;
 let userId = '',
   otherId = '',
   deviceId = '',
@@ -71,7 +69,6 @@ const feedEndpoint = endpoints.find(
   (row) => row.method === 'get' && row.path === '/devices/:id/feed',
 )!;
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
   for (const suffix of ['', '-other']) {
@@ -111,7 +108,6 @@ afterEach(async () => {
   await immediate();
 });
 afterAll(async () => {
-  config.MOCK_MODE = initialMock;
   await db.device.deleteMany({ where: { id: deviceId } });
   await db.user.deleteMany({ where: { id: { in: [userId, otherId].filter(Boolean) } } });
   await db.$disconnect();

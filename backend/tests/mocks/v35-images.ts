@@ -8,7 +8,7 @@ export async function loadImageFixtures(options?: {
   id: string;
   sharedWithDevices: boolean;
 }) {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Image fixtures require explicit non-production mock mode.');
   const owner = await db.user.findFirst({
     where: options ? { id: options.ownerId } : { email: 'maps@hommik.example' },

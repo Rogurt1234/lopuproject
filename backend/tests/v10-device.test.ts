@@ -6,7 +6,6 @@ import type { Server } from 'node:http';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
-import { config } from '../src/config.js';
 import { createApp } from '../src/app.js';
 import {
   defaultDisplaySettings,
@@ -31,13 +30,11 @@ import { tokenHash } from '../src/services/account-security.js';
 import { publishDeviceStream, publishStream, closeStreams } from '../src/services/stream.js';
 import fixtures from '../tests/mocks/data/v10-device.json' with { type: 'json' };
 const app = createApp(),
-  mode = config.MOCK_MODE,
   network = vi.fn<typeof fetch>(),
   realFetch = globalThis.fetch;
 const devices: { id: string; token: string; userId: string }[] = [];
 let server: Server | undefined;
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal(
     'fetch',
     network.mockRejectedValue(new Error('Display tests use cached data only')),
@@ -83,7 +80,6 @@ afterAll(async () => {
   await db.apiCache.deleteMany({
     where: { key: { in: devices.map((d) => 'device:feed-revision:user:' + d.userId) } },
   });
-  config.MOCK_MODE = mode;
   vi.unstubAllGlobals();
   await db.$disconnect();
 });

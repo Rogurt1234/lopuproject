@@ -4,7 +4,7 @@ import { config } from '../../src/config.js';
 import raw from './data/v11-admin.json' with { type: 'json' };
 
 export async function loadAdminFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Administrator fixtures require explicit non-production mock mode.');
   const owner = await db.user.findUniqueOrThrow({ where: { email: 'maps@hommik.example' } }),
     device = await db.device.findUniqueOrThrow({ where: { id: raw.device.id } }),

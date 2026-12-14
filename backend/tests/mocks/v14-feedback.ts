@@ -4,7 +4,7 @@ import raw from './data/v14-feedback.json' with { type: 'json' };
 import { articleContentHash } from '../../src/services/feedback/examples.js';
 
 export async function loadFeedbackFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Feedback fixtures require explicit non-production mock mode.');
   const owner = await db.user.findUniqueOrThrow({ where: { email: 'maps@hommik.example' } }),
     device = await db.device.findUniqueOrThrow({ where: { id: 'fixture-wall-display' } }),

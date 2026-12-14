@@ -3,11 +3,8 @@ import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { getNews, precomputeNewsRankings, ingestFeed } from '../src/services/news.js';
-import { config } from '../src/config.js';
-const mode = config.MOCK_MODE,
-  fetchMock = vi.fn<typeof fetch>();
+const fetchMock = vi.fn<typeof fetch>();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal('fetch', fetchMock.mockRejectedValue(new Error('Reads must not call upstream')));
   await seed();
   await loadFixtures();
@@ -15,7 +12,6 @@ beforeAll(async () => {
 afterAll(async () => {
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
 it('precomputes and reuses a snapshot without fetching RSS or clustering on reads', async () => {
@@ -46,7 +42,6 @@ it('serves stored data as stale when feed metadata expires', async () => {
 it('invalidates old cursors as soon as ingestion stores a new article', async () => {
   const first = await getNews({ limit: 2 });
   const source = await db.newsSource.findUniqueOrThrow({ where: { id: 'bbc' } });
-  config.MOCK_MODE = false;
   fetchMock.mockResolvedValue(
     new Response(
       '<rss version="2.0"><channel><title>News</title><item><title>A distinct performance test report</title><link>https://www.bbc.com/news/performance-test</link><pubDate>' +
@@ -60,5 +55,4 @@ it('invalidates old cursors as soon as ingestion stores a new article', async ()
   });
   const refreshed = await getNews({ limit: 2 });
   expect(refreshed.nextCursor).not.toBe(first.nextCursor);
-  config.MOCK_MODE = true;
 });

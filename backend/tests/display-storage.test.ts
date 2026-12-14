@@ -10,6 +10,8 @@ import { config } from '../src/config.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { refreshScreenSnapshots } from '../src/services/screen.js';
+import { recordSuccessfulFeedFetches } from './helpers/news-feeds.js';
 import {
   defaultPreferences,
   persistPreferences,
@@ -22,9 +24,8 @@ import { prunePublisherImages, publisherImageBytes } from '../src/services/media
 import { readStorageStats, recordStorageSnapshot } from '../src/services/storage-stats.js';
 
 const app = createApp();
-const previous = { mock: config.MOCK_MODE, directory: config.MEDIA_DIR };
+const previous = { directory: config.MEDIA_DIR };
 afterEach(() => {
-  config.MOCK_MODE = previous.mock;
   config.MEDIA_DIR = previous.directory;
 });
 
@@ -46,9 +47,9 @@ async function account(email: string, role = 'user') {
 }
 
 test('enforces gzip transfer budgets on populated demo screens, feeds, agenda and remote pages', async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
+  await recordSuccessfulFeedFetches();
   const { user, cookie } = await account('budget-demo@example.org');
   const defaults = await defaultPreferences();
   await persistPreferences(user.id, defaults);
@@ -142,6 +143,8 @@ test('enforces gzip transfer budgets on populated demo screens, feeds, agenda an
       phoneUrl: 'https://hommik.example/news/' + event.externalId,
     })),
   });
+  await request(app).get('/api/v1/screen?layout=portrait').set('Cookie', cookie).expect(200);
+  await refreshScreenSnapshots();
   const responses = await Promise.all([
     request(app)
       .get('/api/v1/screen?layout=portrait')
@@ -167,7 +170,10 @@ test('enforces gzip transfer budgets on populated demo screens, feeds, agenda an
   expect(responses[0]!.body.rotation.length).toBeGreaterThan(0);
   expect(responses[1]!.body.scenes.length).toBeGreaterThan(0);
   expect(responses[1]!.body.cacheBudgetMb).toBe(500);
-  expect(responses[1]!.body.displayOptions).toMatchObject({ theme: 'dark', heatmaps: { us: false } });
+  expect(responses[1]!.body.displayOptions).toMatchObject({
+    theme: 'dark',
+    heatmaps: { us: false },
+  });
   expect(responses[2]!.body.items).toHaveLength(28);
   expect(responses[3]!.body.nowShowing).toHaveLength(5);
   const labels = ['screen', 'feed', 'agenda', 'remote'];

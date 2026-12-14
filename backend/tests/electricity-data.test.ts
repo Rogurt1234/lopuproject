@@ -4,7 +4,6 @@ import { randomUUID } from 'node:crypto';
 import { createApp } from '../src/app.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import {
@@ -24,15 +23,12 @@ import { getElectricity } from '../src/services/electricity.js';
 import { writeCache } from '../src/services/cache.js';
 import { dayRange } from '../src/lib/time.js';
 const viewer = authenticatedRequests(),
-  app = createApp(),
-  mode = config.MOCK_MODE;
+  app = createApp();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
 it.each([
@@ -177,7 +173,6 @@ it('serves stored official delivery slots stale when the JSON cache is missing a
   const key = 'electricity:' + dayRange('today').start.toISOString(),
     original = await db.apiCache.findUnique({ where: { key } });
   await db.apiCache.deleteMany({ where: { key } });
-  config.MOCK_MODE = false;
   const network = vi.fn<typeof fetch>().mockRejectedValue(new Error('Offline upstream'));
   vi.stubGlobal('fetch', network);
   try {
@@ -187,7 +182,6 @@ it('serves stored official delivery slots stale when the JSON cache is missing a
     expect(network).toHaveBeenCalled();
   } finally {
     vi.unstubAllGlobals();
-    config.MOCK_MODE = true;
     if (original) await writeCache(key, original.payload, 3600000, 'fixture');
   }
 });

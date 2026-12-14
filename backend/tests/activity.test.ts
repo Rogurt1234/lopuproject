@@ -4,7 +4,6 @@ import request from 'supertest';
 import { z } from 'zod';
 import { afterAll, afterEach, beforeAll, expect, it, vi } from 'vitest';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { activityPageSchema, activityQuerySchema } from '../src/api/activity-types.js';
@@ -12,8 +11,7 @@ import { canonicalModel, CANONICAL_JSON } from '../src/api/conventions/represent
 import { endpoints } from '../src/api/schemas.js';
 import fixture from '../tests/mocks/data/v32-activity.json' with { type: 'json' };
 
-const app = createApp(),
-  originalMock = config.MOCK_MODE;
+const app = createApp();
 const key = 'activity-' + randomUUID(),
   at = new Date(Date.now() - 3600000);
 const ids = { owner: '', stranger: '', device: '', household: '', integration: '', calendar: '' };
@@ -22,7 +20,6 @@ let cookie = '',
 const read = (query: Record<string, string | number> = {}) =>
   request(app).get('/api/v1/me/activity').query(query).set('Cookie', cookie);
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   const password = 'Activity-Cedar-93!',
     passwordHash = await bcrypt.hash(password, 4);
@@ -195,10 +192,8 @@ beforeAll(async () => {
 }, 60000);
 afterEach(() => {
   vi.restoreAllMocks();
-  config.MOCK_MODE = true;
 });
 afterAll(async () => {
-  config.MOCK_MODE = originalMock;
   if (ids.device) await db.device.deleteMany({ where: { id: ids.device } });
   await db.user.deleteMany({ where: { id: { in: [ids.owner, ids.stranger] } } });
   await db.$disconnect();
@@ -273,8 +268,7 @@ it('binds cursors to caller/filter', async () => {
     .set('Cookie', strangerCookie)
     .expect(400);
   await read({ cursor, type: 'notification' }).expect(400);
-  await read({ cursor: cursor.slice(0, -3) + 'abc' })
-    .expect(400);
+  await read({ cursor: cursor.slice(0, -3) + 'abc' }).expect(400);
   await read({ cursor, limit: 5 }).expect(200);
 });
 it('invalidates a continuation after a device generation change and hides old commands', async () => {
@@ -349,7 +343,6 @@ it('returns canonical activity with six-language labels in all interface locales
 });
 it('excludes fixture-origin domains in real mode without loading fixture fallbacks', async () => {
   await db.parcelBookmark.updateMany({ where: { userId: ids.owner }, data: { origin: 'fixture' } });
-  config.MOCK_MODE = false;
   try {
     const body = activityPageSchema.parse((await read({ type: 'parcel' }).expect(200)).body);
     expect(body.items).toEqual([]);

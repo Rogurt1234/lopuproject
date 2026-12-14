@@ -5,14 +5,12 @@ import { createApp } from '../src/app.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { clearScreenSnapshots, refreshScreenSnapshots } from '../src/services/screen.js';
 import { invalidateReadSnapshots } from '../src/services/read-snapshots.js';
 const viewer = authenticatedRequests(),
   other = authenticatedRequests(),
   app = createApp();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
 }, 60000);

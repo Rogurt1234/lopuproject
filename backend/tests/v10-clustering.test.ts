@@ -1,23 +1,17 @@
-import { beforeAll, afterAll, it, expect } from 'vitest';
+import { afterAll, it, expect } from 'vitest';
 import { db } from '../src/db/client.js';
 import { storyGroups, sameStory, storySignature } from '../src/lib/story-matching.js';
 import { clusterStories } from '../src/services/stories.js';
 import { synchronizeEvents, eventById } from '../src/services/events.js';
-import { config } from '../src/config.js';
 import fixture from './fixtures/v10-clusters.json' with { type: 'json' };
 import { defaultDisplaySettings } from '../src/api/device-types.js';
 import { displayStoryHistory } from '../src/services/device-story-history.js';
-const now = new Date(),
-  mode = config.MOCK_MODE;
-beforeAll(() => {
-  config.MOCK_MODE = true;
-});
+const now = new Date();
 afterAll(async () => {
   await db.device.deleteMany({ where: { id: 'v10-cluster-display' } });
   await db.article.deleteMany({ where: { sourceId: { startsWith: 'v10-cluster-' } } });
   await db.newsSource.deleteMany({ where: { id: { startsWith: 'v10-cluster-' } } });
   await db.story.deleteMany({ where: { id: { startsWith: 'v10-bridge-' } } });
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
 for (const example of fixture.cases)

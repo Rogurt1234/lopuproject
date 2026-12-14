@@ -24,7 +24,7 @@ const key = (id: MarketIndex, previous: boolean) =>
   'index-heatmap:v38b:' + marketPolicyId() + ':' + id + (previous ? ':previous' : '');
 const refreshAfter = new Map<string, number>();
 
-export function beforeTallinnOpen(at = DateTime.utc()) {
+export function beforeTallinnOpen(at: DateTime = DateTime.utc()) {
   const local = at.setZone('Europe/Tallinn');
   return local.weekday > 5 || local.hour < 10;
 }

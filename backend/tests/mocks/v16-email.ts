@@ -3,7 +3,7 @@ import { config } from '../../src/config.js';
 import raw from './data/v16-email.json' with { type: 'json' };
 import { emailHash, recipientHash } from '../../src/services/email/policy.js';
 export async function loadEmailFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Email fixtures require explicit non-production mock mode.');
   const delivery = raw.deliveries.items[0]!,
     suppression = raw.suppressions.items[0]!;

@@ -20,8 +20,7 @@ const viewerRequest = authenticatedRequests();
 
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173'),
-  other = request.agent(app).set('Origin', 'http://localhost:5173'),
-  previous = config.MOCK_MODE;
+  other = request.agent(app).set('Origin', 'http://localhost:5173');
 let ownerId = '';
 beforeAll(async () => {
   vi.stubGlobal(
@@ -29,8 +28,8 @@ beforeAll(async () => {
     vi.fn().mockRejectedValue(new Error('No external network in forecast contract tests')),
   );
   await seed();
-  config.MOCK_MODE = true;
   await loadFixtures();
+  await loadForecastFixtures();
   ownerId = (
     await owner
       .post('/api/v1/auth/register')
@@ -52,7 +51,6 @@ beforeAll(async () => {
 }, 60000);
 afterAll(async () => {
   if (ownerId) await db.forecastSettings.deleteMany({ where: { userId: ownerId } });
-  config.MOCK_MODE = previous;
   vi.unstubAllGlobals();
   await db.$disconnect();
 });
@@ -108,12 +106,14 @@ it('returns a full week with official tomorrow replacing the model and personali
     8,
   );
 });
-it('publishes accuracy only in explicit mock mode and identifies the fixture', async () => {
+it('reports missing accuracy until an evaluated model is active', async () => {
   const data = forecastAccuracySchema.parse(
     (await viewerRequest(app).get('/api/v1/electricity/forecast/accuracy').expect(200)).body,
   );
   expect(data.metrics).toHaveLength(7);
-  expect(data.warnings).toContain('MOCK_FIXTURE_NOT_BACKTEST_EVIDENCE');
+  expect(data.available).toBe(false);
+  expect(data.metrics.every(({ mae, samples }) => mae === null && samples === 0)).toBe(true);
+  expect(data.warnings).toContain('NO_COMPLETED_BACKTEST');
 });
 it('uses a received official interval even before the conservative historical publication cutoff', async () => {
   const { DateTime } = await import('luxon');
@@ -207,13 +207,12 @@ it('rejects invalid horizons, duration increments, languages and unknown query k
       .expect(400);
 });
 it('does not fall back to forecast fixtures in real mode and refuses a fixture database', async () => {
-  const initial = { MOCK_MODE: config.MOCK_MODE, NODE_ENV: config.NODE_ENV };
+  const initial = { NODE_ENV: config.NODE_ENV };
   const fixtures = await db.forecastSnapshot.count({ where: { origin: 'fixture' } });
   expect(fixtures).toBeGreaterThan(0);
   try {
-    config.MOCK_MODE = false;
     config.NODE_ENV = 'production';
-    await expect(loadForecastFixtures()).rejects.toThrow('dev:mock');
+    await expect(loadForecastFixtures()).rejects.toThrow('isolated test runner');
     await expect(assertDatabaseMode()).rejects.toThrow('fixture-backed');
     const data = await getElectricityForecast(7, undefined, false);
     expect(data.slots.every((slot) => slot.source === 'official')).toBe(true);

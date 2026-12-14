@@ -5,7 +5,6 @@ import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { countryPageSchema } from '../src/api/v4-schemas.js';
 import { countryArticleIds, countryEventIds } from '../src/services/maps/country-records.js';
 import { describeWeather } from '../src/services/weather.js';
@@ -14,13 +13,11 @@ const viewerRequest = authenticatedRequests();
 
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173'),
-  mode = config.MOCK_MODE,
   network = vi.fn<typeof fetch>(),
   now = new Date(),
   prefix = 'v10-country-';
 let ownerId = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal(
     'fetch',
     network.mockRejectedValue(new Error('Country tests use explicit cache fixtures')),
@@ -44,7 +41,6 @@ afterAll(async () => {
   await db.story.deleteMany({ where: { id: { startsWith: prefix } } });
   await db.user.deleteMany({ where: { id: ownerId } });
   await db.apiCache.deleteMany({ where: { key: 'device:feed-revision:user:' + ownerId } });
-  config.MOCK_MODE = mode;
   vi.unstubAllGlobals();
   await db.$disconnect();
 });

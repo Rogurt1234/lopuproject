@@ -20,7 +20,6 @@ const app = createApp(),
   member = request.agent(app).set('Origin', 'http://localhost:5173'),
   stranger = request.agent(app).set('Origin', 'http://localhost:5173');
 const previous = {
-  MOCK_MODE: config.MOCK_MODE,
   INTEGRATIONS_KEY: config.INTEGRATIONS_KEY,
   SMTP_HOST: config.SMTP_HOST,
   SMTP_FROM: config.SMTP_FROM,
@@ -109,7 +108,6 @@ const screen = (method: 'get' | 'post', suffix: string, body?: object) =>
 const path = (suffix = '') => '/api/v1/households/' + groupId + suffix;
 beforeAll(async () => {
   Object.assign(config, {
-    MOCK_MODE: false,
     INTEGRATIONS_KEY: Buffer.alloc(32, 9).toString('base64'),
     SMTP_HOST: 'smtp.example.org',
     SMTP_FROM: 'hommik@example.org',

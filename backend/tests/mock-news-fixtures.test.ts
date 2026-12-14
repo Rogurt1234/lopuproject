@@ -1,6 +1,5 @@
 import { afterAll, beforeAll, expect, it } from 'vitest';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
@@ -9,10 +8,8 @@ import { authenticatedRequests } from './helpers/authenticated-requests.js';
 
 const viewer = authenticatedRequests();
 const app = createApp();
-const mock = config.MOCK_MODE;
 const retiredArticle = 'fixture-the-hindu-0';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await db.article.upsert({
     where: { id: retiredArticle },
@@ -32,7 +29,6 @@ beforeAll(async () => {
 }, 60000);
 
 afterAll(async () => {
-  config.MOCK_MODE = mock;
   await db.$disconnect();
 });
 

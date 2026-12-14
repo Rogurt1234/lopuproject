@@ -3,10 +3,15 @@ import { beforeAll, afterAll, describe, it, expect, vi } from 'vitest';
 import request from 'supertest';
 import { DateTime } from 'luxon';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { loadCoverageFixtures } from './mocks/v22-coverage.js';
+import { loadStorySummaryFixtures } from './mocks/v23-summary.js';
+import { mockChart, mockFx } from './mocks/v3.js';
+import { recordSuccessfulFeedFetches } from './helpers/news-feeds.js';
+import { writeCache } from '../src/services/cache.js';
+import { beginProjection, completeProjection } from '../src/services/story-projection-state.js';
 import { eventSchema, briefingStepSchema } from '../src/api/v3-schemas.js';
 import { synchronizeEvents } from '../src/services/events.js';
 import { upgradeDigestArticles } from '../src/services/digest.js';
@@ -19,15 +24,18 @@ const app = createApp(),
   member = request.agent(app).set('Origin', 'http://localhost:5173'),
   fetchMock = vi.fn<typeof fetch>();
 let eventId = '';
-const original = config.MOCK_MODE;
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal(
     'fetch',
     fetchMock.mockRejectedValue(new Error('Mock mode must not call providers')),
   );
   await seed();
   await loadFixtures();
+  await loadCoverageFixtures();
+  await loadStorySummaryFixtures();
+  await recordSuccessfulFeedFetches();
+  for (const kind of ['stories', 'events'] as const)
+    await completeProjection(kind, await beginProjection(kind, new Date()));
   await member
     .post('/api/v1/auth/register')
     .send({
@@ -38,12 +46,15 @@ beforeAll(async () => {
     .expect(201);
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = original;
   vi.unstubAllGlobals();
   await db.$disconnect();
 });
 describe('globe event and extractive briefing contract', () => {
-  it('serves the dedicated coverage and summary examples after complete mock initialization', async () => {
+  it('serves coverage and summaries for stored observations', async () => {
+    await db.article.updateMany({
+      where: { storyId: { in: ['fixture-coverage-story', 'fixture-summary-story'] } },
+      data: { origin: 'real' },
+    });
     const coverage = await viewerRequest(app)
       .get('/api/v1/news/stories/fixture-coverage-story/coverage')
       .expect(200);
@@ -177,7 +188,7 @@ describe('globe event and extractive briefing contract', () => {
     await viewerRequest(app).get(`/api/v1/events/${eventId}/briefing?language=fr`).expect(400);
   });
 });
-describe('all rich market routes in mock mode', () => {
+describe('market routes backed by stored observations', () => {
   it.each(['1D', '5D', '1M', '6M', '1Y', '5Y'])(
     'serves provider-shaped stored/cache fixtures for range %s',
     async (range) => {
@@ -199,7 +210,11 @@ describe('all rich market routes in mock mode', () => {
     },
   );
   it('supports finer intervals and rejects invalid range/interval/symbol inputs', async () => {
-    await viewerRequest(app).get('/api/v1/markets/AAPL/candles?range=1D&interval=1m').expect(200);
+    await writeCache('v3:chart:AAPL:1D:1m', await mockChart('AAPL', '1D', '1m'), 60000);
+    const result = await viewerRequest(app)
+      .get('/api/v1/markets/AAPL/candles?range=1D&interval=1m')
+      .expect(200);
+    expect(result.body.interval).toBe('1m');
     await viewerRequest(app).get('/api/v1/markets/AAPL/candles?range=5Y&interval=1m').expect(400);
     await viewerRequest(app)
       .get('/api/v1/markets/AAPL/candles?range=1M&interval=wrong')
@@ -249,10 +264,15 @@ describe('all rich market routes in mock mode', () => {
     await viewerRequest(app).get('/api/v1/markets/UNKNOWN/news').expect(404);
   });
   it('retires comparison and computes a cash-dividend/FX-aware euro what-if', async () => {
-    const date = DateTime.utc().minus({ days: 45 }).toISODate()!,
-      investment = await viewerRequest(app)
-        .get(`/api/v1/markets/whatif?symbol=AAPL&amount=1000&date=${date}`)
-        .expect(200);
+    const date = DateTime.utc().minus({ days: 14 }).toISODate()!,
+      to = DateTime.utc().plus({ days: 1 }).toISODate()!;
+    const chart = await mockChart('AAPL', '5Y', '1d', { from: date, to });
+    await writeCache(`v3:chart:AAPL:${date}:${to}:1d`, chart, 60000);
+    const dates = new Set([...chart.candles, ...chart.dividends].map(({ time }) => time.slice(0, 10)));
+    for (const day of dates) await writeCache(`v3:fx:${day}:USD`, mockFx('USD', day), 60000);
+    const investment = await viewerRequest(app)
+      .get(`/api/v1/markets/whatif?symbol=AAPL&amount=1000&date=${date}`)
+      .expect(200);
     expect(investment.body.finalValueEur).toBeCloseTo(
       investment.body.priceValueEur + (investment.body.dividendsEur ?? 0),
     );

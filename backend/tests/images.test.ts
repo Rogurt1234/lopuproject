@@ -26,7 +26,6 @@ const app = createApp(),
   deviceToken = 'd'.repeat(64),
   origin = new URL(config.PUBLIC_APP_URL).origin;
 const original = {
-  mock: config.MOCK_MODE,
   encryption: config.INTEGRATIONS_KEY,
   uploads: config.IMAGE_UPLOADS_ENABLED,
   max: config.IMAGE_STORAGE_BYTES,
@@ -56,7 +55,6 @@ const local = (url: string) => {
   return u.pathname + u.search;
 };
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   const password = 'Images-Cedar-93!',
     passwordHash = await bcrypt.hash(password, 4);
@@ -97,7 +95,6 @@ beforeAll(async () => {
 });
 afterEach(() => {
   vi.restoreAllMocks();
-  config.MOCK_MODE = true;
   config.IMAGE_UPLOADS_ENABLED = original.uploads;
   config.IMAGE_STORAGE_BYTES = original.max;
   config.IMAGE_MAX_ASSETS = original.assets;
@@ -106,7 +103,6 @@ afterEach(() => {
 afterAll(async () => {
   await db.device.deleteMany({ where: { id: device } });
   await db.user.deleteMany({ where: { id: { in: [owner, stranger] } } });
-  config.MOCK_MODE = original.mock;
   await db.$disconnect();
 });
 it('authenticates the upload before parsing its exceptional large body', async () => {
@@ -270,15 +266,24 @@ it('exports only the current owner normalized image bytes and metadata', async (
     (await additionalExport(stranger)).records.find((row) => row.kind === 'imageAssets')?.items,
   ).toEqual([]);
 });
-it('serves explicit mock public variants but never reuses them in real mode', async () => {
+it('does not reuse fixture images when the public provider is unavailable', async () => {
   const query = { url: 'https://images.hommik.example/parity.png', w: 64, format: 'webp' };
+  const fetcher = vi.spyOn(upstream, 'publicFetch').mockResolvedValue(
+    new Response(Uint8Array.from(Buffer.from(base64, 'base64')), {
+      headers: { 'Content-Type': 'image/png' },
+    }),
+  );
   const response = await viewerRequest(app).get('/api/v1/img/info').query(query).expect(200);
   expect(imageInfoSchema.parse(response.body)).toMatchObject({
-    source: { type: 'mock' },
+    source: { type: 'derived' },
     image: { private: false },
   });
-  const fetcher = vi.spyOn(upstream, 'publicFetch').mockRejectedValue(new Error('Unavailable'));
-  config.MOCK_MODE = false;
+  const marked = await db.apiCache.updateMany({
+    where: { key: { startsWith: 'images:v35:real:' }, payload: { path: ['url'], equals: query.url } },
+    data: { origin: 'fixture' },
+  });
+  expect(marked.count).toBe(1);
+  fetcher.mockClear().mockRejectedValue(new Error('Unavailable'));
   await viewerRequest(app).get('/api/v1/img/info').query(query).expect(503);
   expect(fetcher).toHaveBeenCalled();
 });

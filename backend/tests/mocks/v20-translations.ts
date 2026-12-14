@@ -4,7 +4,7 @@ import fixture from './data/v20-translations.json' with { type: 'json' };
 import { translationCache } from '../../src/api/translation-types.js';
 import { translationKey, translationPolicy } from '../../src/services/translations/policy.js';
 export async function loadTranslationFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Translation fixtures require explicit non-production mock mode.');
   const policy = await translationPolicy();
   for (const sample of [fixture.single, fixture.english]) {

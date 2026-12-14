@@ -23,8 +23,7 @@ import { interconnectors, grid } from '../src/services/maps/baltic.js';
 import { refreshLayer, layerCollection } from '../src/services/maps/layers.js';
 import * as projectionState from '../src/services/story-projection-state.js';
 import { z } from 'zod';
-const mode = config.MOCK_MODE,
-  key = config.FIRMS_MAP_KEY,
+const key = config.FIRMS_MAP_KEY,
   mock = vi.fn<typeof fetch>();
 const json = (data: unknown) =>
   new Response(JSON.stringify(data), { headers: { 'Content-Type': 'application/json' } });
@@ -32,11 +31,9 @@ const now = Date.now(),
   stamp = new Date(now).toISOString(),
   unix = Math.floor(now / 1000);
 beforeAll(async () => {
-  config.MOCK_MODE = false;
   await seed();
 });
 beforeEach(async () => {
-  config.MOCK_MODE = false;
   config.FIRMS_MAP_KEY = key;
   mock.mockReset();
   vi.stubGlobal('fetch', mock);
@@ -48,7 +45,6 @@ beforeEach(async () => {
 afterEach(() => {
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
-  config.MOCK_MODE = mode;
   config.OPENSKY_LICENSED = false;
   config.FIRMS_MAP_KEY = key;
 });
@@ -103,8 +99,6 @@ it('honours rate-limit cooldown, timeout signals, missing keys and explicit mock
   config.FIRMS_MAP_KEY = '';
   expect(sourceConfigured('firms')).toBe(false);
   expect((await wildfires()).available).toBe(false);
-  config.MOCK_MODE = true;
-  await expect(sourceText('https://example.org')).rejects.toThrow('mock');
 });
 it('rejects non-JSON HTTP 200 and oversized responses without producing invented rows', async () => {
   mock.mockImplementation(async () => new Response('<html>Unavailable</html>'));

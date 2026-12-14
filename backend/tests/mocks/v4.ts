@@ -15,8 +15,7 @@ import { mockBankDecision } from './central-bank-fixtures.js';
 const ttl = 86400_000;
 const cache = (key: string, data: unknown) => writeCache(`v4:${key}`, data, ttl, 'fixture');
 export async function loadV4Fixtures(now = new Date()) {
-  if (config.NODE_ENV !== 'test' && config.NODE_ENV !== 'test')
-    throw new Error('V4 fixtures require mock mode or tests.');
+  if (config.NODE_ENV !== 'test') throw new Error('V4 fixtures require mock mode or tests.');
   await seedMapReference();
   const stamp = now.toISOString(),
     past = new Date(+now - 3600_000),

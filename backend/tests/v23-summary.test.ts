@@ -1,10 +1,10 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterAll, beforeEach, afterEach, expect, it, vi } from 'vitest';
 import { randomUUID } from 'node:crypto';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { storySummary } from '../src/services/story-summary/service.js';
 import * as summary from '../src/services/story-summary/service.js';
 import { storySummaryResponse, storySummaryCache } from '../src/api/summary-types.js';
@@ -24,7 +24,6 @@ const app = createApp(),
   ids = Array.from({ length: 15 }, (_, i) => prefix + '-' + i),
   sourceIds = [0, 1, 2].map((i) => prefix + '-source-' + i),
   flags: string[] = [],
-  originalMode = config.MOCK_MODE,
   key = 'summary:v23:real:rss-mmr-2:' + storyId;
 let userId = '',
   otherId = '',
@@ -115,13 +114,11 @@ beforeAll(async () => {
   generation = (await db.device.findUniqueOrThrow({ where: { id: deviceId } })).generation;
 });
 beforeEach(() => {
-  config.MOCK_MODE = false;
   invalidateFeatureRules();
 });
 afterEach(async () => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
-  config.MOCK_MODE = originalMode;
   await db.featureFlag.deleteMany({ where: { id: { in: flags.splice(0) } } });
   await db.apiCache.deleteMany({ where: { key: { startsWith: 'summary:v23:' } } });
   await db.storyCuration.deleteMany({ where: { storyId } });
@@ -411,13 +408,14 @@ it.each([false, true])(
     }
   },
 );
-it('serves the documented fixture only in explicit mock mode with no outbound fetch', async () => {
-  await expect(loadStorySummaryFixtures()).rejects.toThrow('explicit non-production mock mode');
+it('rejects a fixture-only story and alias without fetching upstream', async () => {
+  await expect(inRuntimeEnvironment(loadStorySummaryFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
   const fetcher = vi.fn(() => {
     throw new Error('No external call is permitted');
   });
   vi.stubGlobal('fetch', fetcher);
-  config.MOCK_MODE = true;
   await loadStorySummaryFixtures();
   await db.article.updateMany({
     where: { id: { in: fixture.articles.map((row) => row.id) } },
@@ -425,10 +423,9 @@ it('serves the documented fixture only in explicit mock mode with no outbound fe
   });
   await db.storyMerge.create({ data: { id: fixture.summary.storyId, canonicalId: otherStory } });
   await loadStorySummaryFixtures();
-  const data = await storySummary(fixture.summary.storyId);
-  expect(data).toMatchObject({ available: true, outletCount: 3, selectedOutlets: 3 });
-  expect(data.sentences).toEqual(fixture.summary.sentences);
-  config.MOCK_MODE = false;
+  await expect(storySummary(fixture.summary.storyId)).rejects.toMatchObject({
+    code: 'SUMMARY_NOT_FOUND',
+  });
   await get(fixture.summary.storyId).expect(404);
   expect(fetcher).not.toHaveBeenCalled();
 });

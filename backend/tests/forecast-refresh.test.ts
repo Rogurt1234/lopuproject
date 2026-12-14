@@ -38,7 +38,15 @@ vi.mock('../src/services/forecast/service.js', async () => {
       state.calls.push(route);
       const { emptyForecastMetrics } = await import('../src/services/forecast/read.js');
       const version = state.active,
-        timestamp = new Date().toISOString();
+        timestamp = new Date().toISOString(),
+        active = {
+          baselineVersion: version,
+          horizons: { '1': version },
+          decisions: { '1': 'QUALIFIED' },
+          metrics: emptyForecastMetrics(),
+          warnings: [],
+        };
+      if (route === '/ready') return parse({ modelLoaded: true });
       if (route === '/train') return parse({ jobId: 'a'.repeat(32), status: 'queued' });
       if (route.startsWith('/training/'))
         return parse(
@@ -48,11 +56,7 @@ vi.mock('../src/services/forecast/service.js', async () => {
         );
       if (route === '/models/activate')
         return parse({
-          baselineVersion: version,
-          horizons: { '1': version },
-          decisions: { '1': 'QUALIFIED' },
-          metrics: emptyForecastMetrics(),
-          warnings: [],
+          ...active,
           ...(body?.version !== version
             ? {
                 rejectedCandidate: body?.version,
@@ -62,6 +66,7 @@ vi.mock('../src/services/forecast/service.js', async () => {
         });
       if (route === '/accuracy')
         return parse({
+          active,
           report: {
             version: state.badVersion ? 'lgbm-20261201T000001Z-1111111111' : version,
             evaluatedAt: timestamp,
@@ -78,11 +83,11 @@ vi.mock('../src/services/forecast/service.js', async () => {
 });
 const version = 'lgbm-20261201T000000Z-aaaaaaaaaa',
   rejected = 'lgbm-20261201T000002Z-bbbbbbbbbb';
-const previous = { MOCK_MODE: config.MOCK_MODE, FORECAST_DATA_DIR: config.FORECAST_DATA_DIR };
+const previous = { FORECAST_DATA_DIR: config.FORECAST_DATA_DIR };
 let folder = '';
 beforeAll(async () => {
   folder = await mkdtemp(path.resolve('.test-forecast-artifacts-'));
-  Object.assign(config, { MOCK_MODE: false, FORECAST_DATA_DIR: folder });
+  Object.assign(config, { FORECAST_DATA_DIR: folder });
   for (const name of [version, rejected]) {
     const directory = path.join(folder, 'models', name);
     await mkdir(directory, { recursive: true });
@@ -149,13 +154,9 @@ it('runs the training/activation pipeline and records failures without replacing
   ).toBeGreaterThan(0);
   expect((await db.forecastModel.findUniqueOrThrow({ where: { version } })).status).toBe('active');
 });
-it('rejects invalid hashes, activation races and missing artifacts, and does no training in mock mode', async () => {
+it('rejects invalid hashes, activation races and missing artifacts', async () => {
   await expect(registerForecastVersion(version, 'bad')).rejects.toThrow();
   state.badVersion = true;
   await expect(registerForecastVersion(version, 'b'.repeat(64))).rejects.toThrow('activation race');
   await expect(registerForecastVersion('lgbm-20261201T000003Z-cccccccccc')).rejects.toThrow();
-  config.MOCK_MODE = true;
-  expect(await refreshForecastSnapshot()).toBeUndefined();
-  await expect(retrainForecast()).rejects.toThrow('real mode');
-  config.MOCK_MODE = false;
 });

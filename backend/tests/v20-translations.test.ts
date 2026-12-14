@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterAll, beforeEach, afterEach, expect, it, vi } from 'vitest';
 import { randomUUID } from 'node:crypto';
@@ -12,7 +13,7 @@ import {
   translationBatch,
   translationInput,
 } from '../src/api/translation-types.js';
-import { translateArticle, translateArticles } from '../src/services/translations/service.js';
+import { translateArticle } from '../src/services/translations/service.js';
 import { translationKey, translationPolicy } from '../src/services/translations/policy.js';
 import * as provider from '../src/services/translations/provider.js';
 import { reserveTranslationSlot, translationCooldown } from '../src/services/translations/rate.js';
@@ -27,7 +28,6 @@ const viewerRequest = authenticatedRequests();
 const app = createApp(),
   prefix = 'tr-' + randomUUID(),
   snapshot = {
-    MOCK_MODE: config.MOCK_MODE,
     TARTUNLP_ENABLED: config.TARTUNLP_ENABLED,
     TARTUNLP_API_KEY: config.TARTUNLP_API_KEY,
     TRANSLATION_LOCAL_URL: config.TRANSLATION_LOCAL_URL,
@@ -376,27 +376,20 @@ it('rejects a transfer that happens during inference even if the old flag contex
     generation = (await db.device.findUniqueOrThrow({ where: { id: deviceId } })).generation;
   }
 });
-it('separates fixture origins and never contacts a provider in mock mode', async () => {
-  await expect(loadTranslationFixtures()).rejects.toThrow('explicit non-production mock mode');
+it('rejects fixture articles before contacting a translation provider', async () => {
+  await expect(inRuntimeEnvironment(loadTranslationFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
   const call = model();
-  config.MOCK_MODE = true;
   invalidateFeatureRules();
   await loadTranslationFixtures();
-  expect((await translateArticle(fixture.single.articleId, 'et')).translation).toEqual(
-    fixture.single.translation,
-  );
-  expect((await translateArticle(fixture.english.articleId, 'en')).translation).toEqual(
-    fixture.english.translation,
-  );
-  expect((await translateArticles({ articleIds: [ids[0]], language: 'et' })).notFound).toEqual([
-    ids[0],
-  ]);
-  expect(call).not.toHaveBeenCalled();
-  config.MOCK_MODE = false;
-  invalidateFeatureRules();
   await expect(translateArticle(fixture.single.articleId, 'et')).rejects.toMatchObject({
     code: 'TRANSLATION_ARTICLE_NOT_FOUND',
   });
+  await expect(translateArticle(fixture.english.articleId, 'en')).rejects.toMatchObject({
+    code: 'TRANSLATION_ARTICLE_NOT_FOUND',
+  });
+  expect(call).not.toHaveBeenCalled();
 });
 it('validates cached shape, origin and attribution before serving any translation', async () => {
   const row = await db.article.findUniqueOrThrow({

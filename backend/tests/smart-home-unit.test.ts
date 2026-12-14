@@ -12,11 +12,9 @@ import {
 const original = {
   INTEGRATIONS_KEY: config.INTEGRATIONS_KEY,
   INTEGRATIONS_PREVIOUS_KEYS: config.INTEGRATIONS_PREVIOUS_KEYS,
-  MOCK_MODE: config.MOCK_MODE,
 };
 afterEach(() => Object.assign(config, original));
 it('encrypts credentials with fresh nonces, account binding and key rotation', () => {
-  config.MOCK_MODE = false;
   config.INTEGRATIONS_KEY = Buffer.alloc(32, 1).toString('base64');
   config.INTEGRATIONS_PREVIOUS_KEYS = '';
   const secret = { token: 'a-private-long-lived-token' },
@@ -35,7 +33,6 @@ it('encrypts credentials with fresh nonces, account binding and key rotation', (
   expect(() => openIntegration(sealed, 'user-a:ha')).toThrow();
 });
 it('refuses real credential storage without an encryption key', () => {
-  config.MOCK_MODE = false;
   config.INTEGRATIONS_KEY = '';
   expect(() => sealIntegration({ token: 'private' }, 'scope')).toThrow();
 });

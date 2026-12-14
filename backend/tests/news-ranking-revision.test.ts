@@ -1,28 +1,23 @@
 import { beforeAll, afterAll, afterEach, it, expect } from 'vitest';
 import { randomUUID } from 'node:crypto';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { seed } from '../src/db/seed.js';
 import { databaseWrite } from '../src/db/write.js';
 import {
   invalidateNewsRankings,
   newsRankingRevision,
 } from '../src/services/news-ranking-revision.js';
-const previous = config.MOCK_MODE,
-  prefix = 'revision-' + randomUUID(),
+const prefix = 'revision-' + randomUUID(),
   keys = ['news:ranking-revision:v1:real', 'news:ranking-revision:v1:fixture'];
 beforeAll(async () => {
-  config.MOCK_MODE = false;
   await seed();
 });
 afterEach(async () => {
-  config.MOCK_MODE = false;
   await db.apiCache.deleteMany({
     where: { OR: [{ key: { in: keys } }, { key: { startsWith: prefix } }] },
   });
 });
 afterAll(async () => {
-  config.MOCK_MODE = previous;
   await db.$disconnect();
 });
 it('publishes the revision only when its associated database work commits', async () => {
@@ -70,16 +65,21 @@ it('commits concurrent invalidations and all associated rows without bulk rankin
   expect(await db.apiCache.count({ where: { key: { startsWith: prefix } } })).toBe(12);
   expect(tokens).toContain((await newsRankingRevision()).token);
 });
-it('keeps real and fixture revision state separate and validates both cache origins', async () => {
+it('ignores retired fixture revisions and validates both the cache row and payload origins', async () => {
   const real = await databaseWrite(() => db.$transaction((tx) => invalidateNewsRankings(tx)));
-  config.MOCK_MODE = true;
-  const fixture = await databaseWrite(() => db.$transaction((tx) => invalidateNewsRankings(tx)));
-  expect((await newsRankingRevision()).token).toBe(fixture);
-  config.MOCK_MODE = false;
+  const fixture = await db.apiCache.create({
+    data: {
+      key: keys[1]!,
+      origin: 'fixture',
+      payload: { version: 1, origin: 'fixture', token: randomUUID() },
+      fetchedAt: new Date(),
+      expiresAt: new Date(Date.now() + 60_000),
+    },
+  });
   expect((await newsRankingRevision()).token).toBe(real);
-  const row = await db.apiCache.findUniqueOrThrow({ where: { key: keys[1] } });
-  await db.apiCache.update({ where: { key: keys[0] }, data: { payload: row.payload! } });
+  await db.apiCache.update({ where: { key: keys[0] }, data: { payload: fixture.payload! } });
   expect((await newsRankingRevision()).token).toBe('initial');
+  await databaseWrite(() => db.$transaction((tx) => invalidateNewsRankings(tx)));
   await db.apiCache.update({ where: { key: keys[0] }, data: { origin: 'fixture' } });
   expect((await newsRankingRevision()).token).toBe('initial');
 });

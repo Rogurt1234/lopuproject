@@ -9,7 +9,6 @@ import { AisService } from '../src/services/maps/ais-stream.js';
 import { invalidateFeatureRules } from '../src/services/flags/index.js';
 
 const initial = {
-  MOCK_MODE: config.MOCK_MODE,
   HOMMIK_ENVIRONMENT: config.HOMMIK_ENVIRONMENT,
   FINNHUB_KEY: config.FINNHUB_KEY,
   FINNHUB_WS_ENABLED: config.FINNHUB_WS_ENABLED,
@@ -22,7 +21,6 @@ let server: WebSocketServer,
   connections = 0;
 beforeAll(async () => {
   Object.assign(config, {
-    MOCK_MODE: false,
     HOMMIK_ENVIRONMENT: 'live-flags-test',
     FINNHUB_KEY: 'isolated-local-test-key',
     FINNHUB_WS_ENABLED: true,

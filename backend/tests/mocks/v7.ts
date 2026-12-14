@@ -12,7 +12,7 @@ import { replaceTraffic } from '../../src/services/maps/traffic.js';
 import deviceUpdates from './data/v10-device.json' with { type: 'json' };
 import { publishDeviceStream } from '../../src/services/stream.js';
 export async function loadV7Fixtures() {
-  if (config.NODE_ENV !== 'test' && config.NODE_ENV !== 'test')
+  if (config.NODE_ENV !== 'test')
     throw new Error('V5–V7 fixtures require isolated mock/test mode.');
   await seedEnergy();
   await seedChokepoints();

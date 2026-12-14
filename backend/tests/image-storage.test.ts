@@ -8,7 +8,6 @@ import { sealIntegrationBytes, openIntegrationBytes } from '../src/services/inte
 import fixture from '../tests/mocks/data/v35-images.json' with { type: 'json' };
 
 const original = {
-  MOCK_MODE: config.MOCK_MODE,
   INTEGRATIONS_KEY: config.INTEGRATIONS_KEY,
   INTEGRATIONS_PREVIOUS_KEYS: config.INTEGRATIONS_PREVIOUS_KEYS,
 };
@@ -19,7 +18,6 @@ afterAll(async () => {
   await db.$disconnect();
 });
 it('roundtrips authenticated bytes and rejects scope changes, tampering and truncated envelopes', () => {
-  config.MOCK_MODE = true;
   const plain = Buffer.from(fixture.binaries.webp.contentBase64, 'base64'),
     scope = 'image:owner:asset';
   const encrypted = sealIntegrationBytes(plain, scope);
@@ -35,8 +33,7 @@ it('roundtrips authenticated bytes and rejects scope changes, tampering and trun
   expect(() => openIntegrationBytes(damaged, scope)).toThrow();
   expect(() => openIntegrationBytes(encrypted.subarray(0, 37), scope)).toThrow();
 });
-it('reads retained old keys and refuses a fixture-key envelope in real mode', () => {
-  config.MOCK_MODE = false;
+it('reads retained old keys and refuses an envelope after its key is removed', () => {
   config.INTEGRATIONS_KEY = Buffer.alloc(32, 8).toString('base64');
   config.INTEGRATIONS_PREVIOUS_KEYS = '';
   const old = sealIntegrationBytes(Buffer.from('private bytes'), 'rotation');
@@ -45,13 +42,8 @@ it('reads retained old keys and refuses a fixture-key envelope in real mode', ()
   expect(openIntegrationBytes(old, 'rotation').toString()).toBe('private bytes');
   config.INTEGRATIONS_PREVIOUS_KEYS = '';
   expect(() => openIntegrationBytes(old, 'rotation')).toThrow();
-  config.MOCK_MODE = true;
-  const mock = sealIntegrationBytes(Buffer.from('fixture bytes'), 'rotation');
-  config.MOCK_MODE = false;
-  expect(() => openIntegrationBytes(mock, 'rotation')).toThrow();
 });
 it('stores portable encrypted blobs/defaults and cascades bytes when their owner is deleted', async () => {
-  config.MOCK_MODE = true;
   const user = await db.user.create({
     data: {
       email: 'image-storage-' + randomUUID() + '@hommik.test',

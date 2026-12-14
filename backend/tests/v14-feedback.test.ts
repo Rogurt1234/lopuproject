@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { beforeAll, afterEach, afterAll, expect, it, vi } from 'vitest';
 import request from 'supertest';
 import { randomUUID } from 'node:crypto';
@@ -529,11 +530,11 @@ it('erases examples with expired feedback and with account deletion', async () =
     await db.classifierExample.findUnique({ where: { feedbackId: personal.feedback.id } }),
   ).toBeNull();
 });
-it('serves complete feedback examples only when explicit mock loading is enabled', async () => {
-  await expect(loadFeedbackFixtures()).rejects.toThrow('explicit non-production mock mode');
-  const mode = config.MOCK_MODE;
+it('keeps test feedback examples out of the classifier catalogue', async () => {
+  await expect(inRuntimeEnvironment(loadFeedbackFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
   try {
-    config.MOCK_MODE = true;
     await loadFeedbackFixtures();
     const owner = await db.user.findUniqueOrThrow({ where: { email: 'maps@hommik.example' } });
     const history = await ownFeedback(owner.id, {});
@@ -541,10 +542,13 @@ it('serves complete feedback examples only when explicit mock loading is enabled
     expect(history.items.some((item) => item.id === raw.deviceSubmission.feedback.id)).toBe(true);
     const examples = await classifierExamples({ feedbackId: raw.submission.feedback.id });
     feedbackEndpoints[4]!.response!.parse(examples);
-    expect(examples.examples).toHaveLength(1);
-    expect(examples.examples[0]!.current).toBe(true);
+    expect(
+      await db.classifierExample.findUnique({
+        where: { feedbackId: raw.submission.feedback.id },
+      }),
+    ).toMatchObject({ origin: 'fixture' });
+    expect(examples.examples).toEqual([]);
   } finally {
-    config.MOCK_MODE = mode;
     invalidateFeatureRules();
   }
 });

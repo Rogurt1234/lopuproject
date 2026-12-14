@@ -2,21 +2,17 @@ import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterAll, it, expect } from 'vitest';
 import { createApp } from '../src/app.js';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { localizedPlace } from '../src/services/place-names.js';
 const viewerRequest = authenticatedRequests();
 
-const app = createApp(),
-  mode = config.MOCK_MODE;
+const app = createApp();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
 it('localizes country names from the gazetteer without moving coordinates', async () => {

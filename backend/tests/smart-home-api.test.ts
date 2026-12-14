@@ -5,6 +5,7 @@ import { DateTime } from 'luxon';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { createApp } from '../src/app.js';
 import { config } from '../src/config.js';
 import { homeEndpoints } from '../src/api/v8-home.js';
@@ -28,7 +29,7 @@ import { publishStream } from '../src/services/stream.js';
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173'),
   stranger = request.agent(app).set('Origin', 'http://localhost:5173');
-const original = { MOCK_MODE: config.MOCK_MODE, INTEGRATIONS_KEY: config.INTEGRATIONS_KEY };
+const original = { INTEGRATIONS_KEY: config.INTEGRATIONS_KEY };
 let userId = '',
   haId = '',
   shellyId = '',
@@ -95,9 +96,7 @@ const deviceRequest = (method: 'get' | 'post', path: string, body?: object) =>
 beforeAll(async () => {
   vi.stubGlobal('fetch', network);
   await seed();
-  config.MOCK_MODE = true;
   await loadFixtures();
-  config.MOCK_MODE = false;
   config.INTEGRATIONS_KEY = Buffer.alloc(32, 3).toString('base64');
   userId = (
     await owner
@@ -136,7 +135,7 @@ afterAll(async () => {
   vi.unstubAllGlobals();
   await db.$disconnect();
 });
-it('provides a strictly valid fixture for every new endpoint', () => {
+it('provides a strictly valid fixture for every new endpoint', async () => {
   for (const endpoint of homeEndpoints) {
     const key = endpoint.method.toUpperCase() + ' ' + endpoint.path,
       name = homeFixtureDocument.endpointFixtures[key];
@@ -154,22 +153,24 @@ it('provides a strictly valid fixture for every new endpoint', () => {
       ).success,
       type,
     ).toBe(true);
-  expect(() =>
-    executeMockHome(
-      {
-        kind: 'discover',
-        operation: 'discover',
-        url: null,
-        secret: null,
-        entityId: null,
-        on: null,
-        temperatureC: null,
-        maxRuntimeSeconds: null,
-        preferred: [],
-      },
-      '',
+  await expect(
+    inRuntimeEnvironment(() =>
+      executeMockHome(
+        {
+          kind: 'discover',
+          operation: 'discover',
+          url: null,
+          secret: null,
+          entityId: null,
+          on: null,
+          temperatureC: null,
+          maxRuntimeSeconds: null,
+          preferred: [],
+        },
+        '',
+      ),
     ),
-  ).toThrow();
+  ).rejects.toThrow('isolated test runner');
 });
 it('requires account identity and returns honest unconfigured snapshots', async () => {
   await request(app).get('/api/v1/me/integrations').expect(401);

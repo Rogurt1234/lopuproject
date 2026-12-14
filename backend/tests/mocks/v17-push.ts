@@ -2,7 +2,7 @@ import { db } from '../../src/db/client.js';
 import { config } from '../../src/config.js';
 import raw from './data/v17-push.json' with { type: 'json' };
 export async function loadPushFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Push fixtures require explicit non-production mock mode.');
   const owner = await db.user.findUniqueOrThrow({ where: { email: 'maps@hommik.example' } }),
     row = raw.subscriptions.subscriptions[0]!;

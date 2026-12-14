@@ -6,10 +6,9 @@ import { refreshHomeConnections } from '../src/services/home-runtime.js';
 import { sealIntegration } from '../src/services/integration-crypto.js';
 import { invalidateFeatureRules } from '../src/services/flags/index.js';
 const prefix = 'home-refresh-' + randomUUID();
-const initial = { MOCK_MODE: config.MOCK_MODE, HOMMIK_ENVIRONMENT: config.HOMMIK_ENVIRONMENT };
+const initial = { HOMMIK_ENVIRONMENT: config.HOMMIK_ENVIRONMENT };
 const integrationIds = [prefix + '-ha', prefix + '-shelly'];
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   config.HOMMIK_ENVIRONMENT = prefix;
   invalidateFeatureRules();
   await db.user.create({

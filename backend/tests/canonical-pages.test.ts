@@ -46,7 +46,7 @@ it('retains empty terminal pages and native items collections', () => {
   });
 });
 it('covers every actual native page and rejects undocumented page endpoints', () => {
-  expect(assertNativePageCoverage(endpoints)).toBe(25);
+  expect(assertNativePageCoverage(endpoints)).toBe(24);
   expect(() =>
     assertNativePageCoverage([{ method: 'get', path: '/new-page', response: schema }]),
   ).toThrow('Undocumented canonical page: GET /new-page');

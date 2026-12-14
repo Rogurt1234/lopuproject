@@ -8,7 +8,6 @@ import { createApp } from '../src/app.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
-import { config } from '../src/config.js';
 import { endpoints } from '../src/api/schemas.js';
 import { canonicalModel, CANONICAL_JSON } from '../src/api/conventions/representation.js';
 import {
@@ -27,8 +26,7 @@ const viewerRequest = authenticatedRequests();
 const app = createApp(),
   key = 'unified-search-' + randomUUID();
 const privateWord = 'cobalt' + randomUUID().replaceAll('-', '');
-const originalMock = config.MOCK_MODE,
-  network = vi.fn<typeof fetch>();
+const network = vi.fn<typeof fetch>();
 const ids = { owner: '', stranger: '', household: '', otherHousehold: '', item: '' };
 let cookie = '',
   strangerCookie = '';
@@ -39,7 +37,6 @@ const search = (query: Record<string, string | number> = {}) =>
     .query({ q: 'a', ...query })
     .set('Cookie', cookie);
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal(
     'fetch',
     network.mockRejectedValue(new Error('Unified search does not call an upstream')),
@@ -93,11 +90,9 @@ beforeAll(async () => {
 }, 60000);
 afterEach(() => {
   vi.restoreAllMocks();
-  config.MOCK_MODE = true;
 });
 afterAll(async () => {
   vi.unstubAllGlobals();
-  config.MOCK_MODE = originalMock;
   resetSearchCatalog();
   await db.user.deleteMany({ where: { id: { in: [ids.owner, ids.stranger] } } });
   await db.$disconnect();
@@ -208,8 +203,7 @@ it('checks continuation signature/caller/filter/expiry', async () => {
     .query({ q: 'a', resultCursor: cursor })
     .set('Cookie', strangerCookie)
     .expect(400);
-  await search({ resultCursor: cursor.slice(0, -3) + 'bad' })
-    .expect(400);
+  await search({ resultCursor: cursor.slice(0, -3) + 'bad' }).expect(400);
   vi.spyOn(Date, 'now').mockReturnValue(Date.now() + 601000);
   await search({ resultCursor: cursor }).expect(400);
 });
@@ -280,7 +274,6 @@ it('localizes metadata and country names in six locales and preserves independen
 });
 it('omits fixture households in real mode and limits each result type to100 matches', async () => {
   await db.household.update({ where: { id: ids.household }, data: { origin: 'fixture' } });
-  config.MOCK_MODE = false;
   try {
     const results = unifiedSearchSchema.parse(
       (await search({ q: privateWord }).expect(200)).body.results,

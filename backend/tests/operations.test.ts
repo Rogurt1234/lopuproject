@@ -55,9 +55,15 @@ describe('operations, schema documentation and monitoring', () => {
         (endpoint) =>
           endpoint.method + ' /api/v1' + endpoint.path.replace(/:([A-Za-z][A-Za-z0-9_]*)/g, '{$1}'),
       ),
-      ...['/health', '/live', '/ready', '/health/ready', '/metrics', '/api/openapi.json'].map(
-        (path) => 'get ' + path,
-      ),
+      ...[
+        '/health',
+        '/live',
+        '/ready',
+        '/health/ready',
+        '/health/startup',
+        '/metrics',
+        '/api/openapi.json',
+      ].map((path) => 'get ' + path),
     ];
     expect(documented.sort()).toEqual(expected.sort());
     await SwaggerParser.validate(result.body);

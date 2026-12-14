@@ -1,24 +1,22 @@
 import { beforeAll, afterAll, expect, it, vi } from 'vitest';
 import { once } from 'node:events';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { loadTransportFixtures } from './mocks/v38-transport.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { transportVehicles } from '../src/services/transport-live.js';
 import { writeCache } from '../src/services/cache.js';
 import { closeStreams } from '../src/services/stream.js';
 import fixture from '../tests/mocks/data/v38-transport.json' with { type: 'json' };
-const viewer = authenticatedRequests(),
-  mode = config.MOCK_MODE;
+const viewer = authenticatedRequests();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
+  await loadTransportFixtures('real');
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
 it('reconnects an opt-in vehicle subscription with a fresh filtered reset snapshot', async () => {
@@ -27,6 +25,7 @@ it('reconnects an opt-in vehicle subscription with a fresh filtered reset snapsh
   const address = server.address();
   if (!address || typeof address === 'string') throw new Error('No test port');
   const vehicle = fixture.operations['GET /transport/vehicles'].response.vehicles[0]!;
+  await writeCache('transport:vehicles:v38', [vehicle], 60000);
   try {
     for (let attempt = 0; attempt < 2; attempt++) {
       const controller = new AbortController(),
@@ -66,7 +65,6 @@ it('reconnects an opt-in vehicle subscription with a fresh filtered reset snapsh
 it('rejects fixture cache observations when the real GPS source fails', async () => {
   const value = fixture.operations['GET /transport/vehicles'].response.vehicles;
   await writeCache('transport:vehicles:v38', value, 86400000, 'fixture');
-  config.MOCK_MODE = false;
   const network = vi.fn<typeof fetch>().mockRejectedValue(new Error('Source offline'));
   vi.stubGlobal('fetch', network);
   try {
@@ -80,6 +78,5 @@ it('rejects fixture cache observations when the real GPS source fails', async ()
     expect(network).toHaveBeenCalled();
   } finally {
     vi.unstubAllGlobals();
-    config.MOCK_MODE = true;
   }
 });

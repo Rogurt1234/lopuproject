@@ -61,7 +61,10 @@
           "currency": "GBp",
           "change": -1,
           "changePct": -1,
-          "sparkline": [98, 99]
+          "sparkline": [
+            98,
+            99
+          ]
         }
       },
       "currency": {
@@ -144,6 +147,13 @@
           "portfolioChangeEur": 12.34,
           "unavailable": []
         }
+      },
+      "calendar": {
+        "status": "error",
+        "error": {
+          "code": "UPSTREAM_UNAVAILABLE",
+          "message": "Calendar unavailable."
+        }
       }
     },
     "features": [
@@ -188,7 +198,9 @@
         "name_en": "Electricity",
         "description_et": "Elektrihind ja soodsaim aeg",
         "description_en": "Final prices and cheapest windows",
-        "requirements": ["energy-settings"],
+        "requirements": [
+          "energy-settings"
+        ],
         "sample": {
           "from": "2026-11-30T10:00:00Z",
           "to": "2026-11-30T10:15:00Z",
@@ -227,7 +239,10 @@
           "currency": "GBp",
           "change": -1,
           "changePct": -1,
-          "sparkline": [98, 99]
+          "sparkline": [
+            98,
+            99
+          ]
         }
       },
       {
@@ -308,7 +323,9 @@
         "name_en": "Transport",
         "description_et": "Peatuste väljumised",
         "description_en": "Stop departures",
-        "requirements": ["favouriteStops"],
+        "requirements": [
+          "favouriteStops"
+        ],
         "sample": [
           {
             "route": "1",
@@ -320,6 +337,15 @@
             "realtime": false
           }
         ]
+      },
+      {
+        "id": "calendar",
+        "name_et": "Kalender",
+        "name_en": "Calendar",
+        "description_et": "Sinu kalendrisündmused",
+        "description_en": "Your calendar events",
+        "requirements": [],
+        "sample": null
       },
       {
         "id": "digest",
@@ -576,6 +602,13 @@
             },
             "unavailable": []
           }
+        },
+        "calendar": {
+          "status": "error",
+          "error": {
+            "code": "UPSTREAM_UNAVAILABLE",
+            "message": "Andmeallikas pole praegu saadaval."
+          }
         }
       },
       "updatedAt": "2026-12-04T05:30:00.000Z",
@@ -633,7 +666,9 @@
           "name_en": "Electricity",
           "description_et": "Elektrihind ja soodsaim aeg",
           "description_en": "Final prices and cheapest windows",
-          "requirements": ["energy-settings"],
+          "requirements": [
+            "energy-settings"
+          ],
           "sample": {
             "from": "2026-11-30T10:00:00Z",
             "to": "2026-11-30T10:15:00Z",
@@ -845,7 +880,9 @@
           "name_en": "Transport",
           "description_et": "Peatuste väljumised",
           "description_en": "Stop departures",
-          "requirements": ["favouriteStops"],
+          "requirements": [
+            "favouriteStops"
+          ],
           "sample": [
             {
               "route": "1",
@@ -860,6 +897,19 @@
           "localized": {
             "name": "Transport",
             "description": "Peatuste väljumised"
+          }
+        },
+        {
+          "id": "calendar",
+          "name_et": "Kalender",
+          "name_en": "Calendar",
+          "description_et": "Sinu kalendrisündmused",
+          "description_en": "Your calendar events",
+          "requirements": [],
+          "sample": null,
+          "localized": {
+            "name": "Kalender",
+            "description": "Sinu kalendrisündmused"
           }
         },
         {
@@ -895,7 +945,7 @@
       "nextCursor": null,
       "selection": {
         "kind": "current-view",
-        "size": 10
+        "size": 11
       }
     }
   }

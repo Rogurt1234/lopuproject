@@ -24,7 +24,7 @@ const app = createApp(),
   user = request.agent(app).set('Origin', origin);
 const prefix = 'quality-' + randomUUID(),
   sourceId = prefix;
-const original = { JOBS_ENABLED: config.JOBS_ENABLED, MOCK_MODE: config.MOCK_MODE };
+const original = { JOBS_ENABLED: config.JOBS_ENABLED };
 let adminId = '',
   userId = '';
 beforeAll(async () => {
@@ -57,7 +57,6 @@ beforeAll(async () => {
 }, 60000);
 beforeEach(async () => {
   invalidateReadSnapshots(adminId);
-  config.MOCK_MODE = false;
   config.JOBS_ENABLED = true;
   await db.apiCache.deleteMany({ where: { key: { startsWith: 'quality:summary:' } } });
   await db.sourceQualitySample.deleteMany({ where: { sourceId } });

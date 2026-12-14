@@ -16,8 +16,7 @@ import {
 import { LiveMarketService } from '../src/services/market-live.js';
 const viewerRequest = authenticatedRequests();
 let server: Server,
-  base = '',
-  mode = false;
+  base = '';
 const connections: AbortController[] = [];
 async function open(path: string, headers: Record<string, string> = {}) {
   const controller = new AbortController();
@@ -48,8 +47,6 @@ async function until(
   }
 }
 beforeAll(async () => {
-  mode = config.MOCK_MODE;
-  config.MOCK_MODE = true;
   await seed();
   server = createApp().listen(0, '127.0.0.1');
   await once(server, 'listening');
@@ -64,7 +61,6 @@ afterEach(() => {
   vi.useRealTimers();
 });
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   closeStreams();
   await new Promise<void>((resolve) => server.close(() => resolve()));
   await db.$disconnect();
@@ -168,11 +164,9 @@ describe('provider WebSocket integration with a real local test server', () => {
     const address = wsServer.address();
     if (!address || typeof address === 'string') throw new Error('Missing websocket test port');
     const originalKey = config.FINNHUB_KEY,
-      originalMode = config.MOCK_MODE,
       enabled = config.FINNHUB_WS_ENABLED;
     config.FINNHUB_KEY = 'test-only-key';
     config.FINNHUB_WS_ENABLED = true;
-    config.MOCK_MODE = false;
     const subscriptions: string[] = [],
       client = new LiveMarketService(() => new WebSocket(`ws://127.0.0.1:${address.port}`));
     vi.stubGlobal(
@@ -219,7 +213,6 @@ describe('provider WebSocket integration with a real local test server', () => {
       for (const socket of wsServer.clients) socket.terminate();
       await new Promise<void>((resolve) => wsServer.close(() => resolve()));
       config.FINNHUB_KEY = originalKey;
-      config.MOCK_MODE = originalMode;
       config.FINNHUB_WS_ENABLED = enabled;
       vi.unstubAllGlobals();
     }

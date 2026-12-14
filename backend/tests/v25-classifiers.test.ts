@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { beforeAll, afterAll, afterEach, it, expect, vi } from 'vitest';
 import request from 'supertest';
 import { randomUUID } from 'node:crypto';
@@ -37,7 +38,6 @@ const app = createApp(),
   admin = request.agent(app).set('Origin', origin),
   user = request.agent(app).set('Origin', origin),
   original = {
-    MOCK_MODE: config.MOCK_MODE,
     NODE_ENV: config.NODE_ENV,
     HTTP_RETRIES: config.HTTP_RETRIES,
   },
@@ -117,7 +117,6 @@ async function disable(key = 'data.classifier-learning') {
   invalidateFeatureRules();
 }
 beforeAll(async () => {
-  config.MOCK_MODE = false;
   await seed();
   for (const [agent, name] of [
     [admin, 'admin'],
@@ -150,7 +149,6 @@ afterEach(async () => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
   Object.assign(config, original);
-  config.MOCK_MODE = false;
   await db.classifierHead.deleteMany();
   await db.classifierEvaluation.deleteMany();
   await db.classifierModel.deleteMany();
@@ -416,9 +414,7 @@ it('prunes old inactive models independently of the learning flag while keeping 
   ).toBe(obsolete.version);
 });
 it('never accepts fixture cache rows or fixture models in real mode, even in tests', async () => {
-  config.MOCK_MODE = true;
   await loadClassifierFixtures();
-  config.MOCK_MODE = false;
   const mock = await db.apiCache.findUniqueOrThrow({
     where: { key: 'classifiers:v25:fixture:status' },
   });
@@ -437,7 +433,7 @@ it('never accepts fixture cache rows or fixture models in real mode, even in tes
   ).toBe('real');
   expect((await classifierAccuracy({})).evaluations).toHaveLength(0);
   await expect(assertDatabaseMode()).rejects.toThrow('fixture-backed');
-  await expect(loadClassifierFixtures()).rejects.toThrow('mock mode');
+  await expect(inRuntimeEnvironment(loadClassifierFixtures)).rejects.toThrow('mock mode');
 });
 it('uses matching real stale metadata only within the 24-hour bound', async () => {
   await classifierStatusReport();

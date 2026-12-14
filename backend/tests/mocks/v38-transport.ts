@@ -1,7 +1,7 @@
 import { db } from '../../src/db/client.js';
 import { config } from '../../src/config.js';
 import fixture from './data/v38-transport.json' with { type: 'json' };
-export async function loadTransportFixtures() {
+export async function loadTransportFixtures(origin: 'real' | 'fixture' = 'fixture') {
   if (config.NODE_ENV !== 'test') throw new Error('Transport fixtures require explicit mock mode');
   const generation = 'fixture-tallinn-v38',
     now = new Date();
@@ -30,7 +30,7 @@ export async function loadTransportFixtures() {
     coverageTo: new Date(+now + 86400000),
     stopCount: 1,
     departureCount: 0,
-    origin: 'fixture',
+    origin,
   };
   await db.transitFeed.upsert({
     where: { id: 'tallinn-gtfs' },

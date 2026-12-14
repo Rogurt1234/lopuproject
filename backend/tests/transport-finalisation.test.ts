@@ -4,8 +4,9 @@ import { createApp } from '../src/app.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
-import { config } from '../src/config.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { loadTransportFixtures } from './mocks/v38-transport.js';
+import { writeCache } from '../src/services/cache.js';
 import { parseTallinnVehicles, walkingEstimate } from '../src/services/transport-live.js';
 import { subscribedTo } from '../src/services/stream-topics.js';
 import { airportStatus } from '../src/services/daily/airport.js';
@@ -19,15 +20,13 @@ import {
 import { retiredOperations } from '../src/api/retired-operations.js';
 import fixture from '../tests/mocks/data/v38-transport.json' with { type: 'json' };
 const viewer = authenticatedRequests(),
-  app = createApp(),
-  mode = config.MOCK_MODE;
+  app = createApp();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
+  await loadTransportFixtures('real');
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
 it.each(retiredOperations)(
@@ -42,7 +41,12 @@ it.each(retiredOperations)(
     expect(result.body.error.code).toBe('FEATURE_REMOVED');
   },
 );
-it('serves every new transport shape without external requests in mock mode', async () => {
+it('serves the transport results from a published route catalogue and cached GPS data', async () => {
+  await writeCache(
+    'transport:vehicles:v38',
+    fixture.operations['GET /transport/vehicles'].response.vehicles,
+    60000,
+  );
   const network = vi.fn<typeof fetch>().mockRejectedValue(new Error('No external network'));
   vi.stubGlobal('fetch', network);
   try {
@@ -137,7 +141,7 @@ it('estimates walking and only adds weather delay from a real snow/ice observati
   const snow = walkingEstimate(origin, stop, { tempC: -2, precipMm: 1, code: 73 });
   expect(dry.distanceMeters).toBeCloseTo(723, -1);
   expect(dry.minutes).toBe(Math.ceil(dry.distanceMeters! / 80));
-  expect(snow.minutes).toBe(Math.ceil(dry.distanceMeters! * 1.2 / 80));
+  expect(snow.minutes).toBe(Math.ceil((dry.distanceMeters! * 1.2) / 80));
   expect(walkingEstimate(origin, stop, null)).toMatchObject({
     weatherExtraMinutes: 0,
     reason: 'WEATHER_UNAVAILABLE',

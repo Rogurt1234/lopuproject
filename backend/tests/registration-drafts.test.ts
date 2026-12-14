@@ -115,7 +115,7 @@ test('a standalone draft protects its address, records the funnel and transfers 
 test('a linked draft masks the calendar on its own wall and rotates credentials only after verification', async () => {
   config.SMTP_HOST = 'smtp.example.test';
   config.SMTP_FROM = 'hommik@example.test';
-  vi.spyOn(delivery, 'sendEmail').mockResolvedValue(undefined);
+  vi.spyOn(delivery, 'sendEmail').mockResolvedValue(true);
   const icsTime = (time: number) => new Date(time).toISOString().replaceAll(/[-:]|\.\d{3}/g, '');
   const now = Date.now();
   vi.spyOn(upstream, 'publicFetch').mockResolvedValue(

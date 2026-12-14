@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { beforeAll, beforeEach, afterEach, afterAll, it, expect, vi } from 'vitest';
 import request from 'supertest';
 import { randomUUID } from 'node:crypto';
@@ -26,7 +27,6 @@ const original = {
   SMTP_FROM: config.SMTP_FROM,
   SMTP_BOUNCE_SECRET: config.SMTP_BOUNCE_SECRET,
   SMTP_DKIM_SIGNED: config.SMTP_DKIM_SIGNED,
-  MOCK_MODE: config.MOCK_MODE,
 };
 let userId = '',
   adminId = '',
@@ -63,7 +63,6 @@ beforeEach(async () => {
     SMTP_HOST: 'smtp.local-test.invalid',
     SMTP_FROM: 'hommik@hommik.test',
     SMTP_BOUNCE_SECRET: 'test-bounce-secret-with-more-than-32-characters',
-    MOCK_MODE: false,
   });
   vi.spyOn(smtpProvider, 'send').mockResolvedValue(true);
   await db.emailDelivery.deleteMany({ where: { userId: { in: [userId, adminId, otherId] } } });
@@ -330,7 +329,7 @@ it('fences concurrent producer retries, retries transient SMTP failures and reco
   expect(failed.attempts).toBe(2);
   expect(failed.lastError).toBe('SMTP_FAILED');
 });
-it('does not send after opt-out, account disable, a kill switch, mock mode or missing configuration', async () => {
+it('does not send after opt-out, account disable or a kill switch', async () => {
   expect(
     await sendTemplateEmail({
       to: email,
@@ -353,8 +352,6 @@ it('does not send after opt-out, account disable, a kill switch, mock mode or mi
   invalidateFeatureRules();
   expect(await sendTemplateEmail({ to: email, userId, content: reset() })).toBe(false);
   expect((await user.get(path + '/me/email-settings')).body.reason).toBe('FEATURE_DISABLED');
-  config.MOCK_MODE = true;
-  expect(await sendTemplateEmail({ to: email, userId, content: reset() })).toBe(false);
   expect(smtpProvider.send).not.toHaveBeenCalled();
 });
 it('paginates safe admin metadata and serves stale real cache after a query fails', async () => {
@@ -377,15 +374,12 @@ it('paginates safe admin metadata and serves stale real cache after a query fail
   expect(stale.body.stale).toBe(true);
   expect(JSON.stringify(stale.body)).not.toContain('recipientHash');
 });
-it('excludes fixture rows from real mode and loads mock rows only when explicitly selected', async () => {
-  await expect(loadEmailFixtures()).rejects.toThrow('explicit');
-  config.MOCK_MODE = true;
+it('excludes fixture deliveries from the admin report', async () => {
+  await expect(inRuntimeEnvironment(loadEmailFixtures)).rejects.toThrow('explicit');
   await loadEmailFixtures();
-  const mock = await admin.get(path + '/admin/email/deliveries').expect(200);
-  expect(mock.body.items.some((x: { id: string }) => x.id === raw.deliveries.items[0]!.id)).toBe(
-    true,
-  );
-  config.MOCK_MODE = false;
+  expect(
+    await db.emailDelivery.findUnique({ where: { id: raw.deliveries.items[0]!.id } }),
+  ).toMatchObject({ origin: 'fixture' });
   const real = await admin.get(path + '/admin/email/deliveries').expect(200);
   expect(real.body.items.some((x: { id: string }) => x.id === raw.deliveries.items[0]!.id)).toBe(
     false,

@@ -10,7 +10,6 @@ export function testVapidConfig() {
     VAPID_PUBLIC_KEY: curve.getPublicKey().toString('base64url'),
     VAPID_PRIVATE_KEY: privateKey.toString('base64url'),
     VAPID_SUBJECT: 'mailto:owner@hommik.test',
-    MOCK_MODE: false,
   };
 }
 export function testSubscriptionKeys() {

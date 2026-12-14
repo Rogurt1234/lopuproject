@@ -1,7 +1,6 @@
 import { it, expect, vi } from 'vitest';
 import { randomUUID } from 'node:crypto';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { clusterStories } from '../src/services/story-clusters.js';
 import { synchronizeEvents } from '../src/services/events.js';
 function deferred() {
@@ -15,11 +14,9 @@ it('does not delete a story while a materializer holds its earlier story snapsho
   const prefix = 'projection-' + randomUUID(),
     a = prefix + '-a',
     z = prefix + '-z',
-    mode = config.MOCK_MODE,
     read = deferred(),
     resume = deferred(),
     now = new Date();
-  config.MOCK_MODE = true;
   await db.story.createMany({
     data: [
       { id: a, title: a },
@@ -92,7 +89,6 @@ it('does not delete a story while a materializer holds its earlier story snapsho
     resume.done();
     await Promise.allSettled([projection, clustering]);
     capture.mockRestore();
-    config.MOCK_MODE = mode;
     await db.article.deleteMany({ where: { sourceId: { startsWith: prefix } } });
     await db.newsSource.deleteMany({ where: { id: { startsWith: prefix } } });
     await db.story.deleteMany({ where: { id: { in: [a, z] } } });

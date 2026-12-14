@@ -349,7 +349,9 @@
         "requires": {
           "auth": "none",
           "organization": false,
-          "regions": ["EE"],
+          "regions": [
+            "EE"
+          ],
           "allOf": [],
           "anyOf": [],
           "connection": null,
@@ -444,7 +446,10 @@
           "organization": false,
           "regions": null,
           "allOf": [],
-          "anyOf": ["integration.tartunlp-tts", "narration.browser-fallback"],
+          "anyOf": [
+            "integration.tartunlp-tts",
+            "narration.browser-fallback"
+          ],
           "connection": null,
           "hardware": null,
           "clientCheck": null
@@ -568,7 +573,10 @@
           "organization": false,
           "regions": null,
           "allOf": [],
-          "anyOf": ["integration.tartunlp-translation", "integration.argos-translation"],
+          "anyOf": [
+            "integration.tartunlp-translation",
+            "integration.argos-translation"
+          ],
           "connection": null,
           "hardware": null,
           "clientCheck": null
@@ -597,7 +605,9 @@
         "requires": {
           "auth": "none",
           "organization": false,
-          "regions": ["EE"],
+          "regions": [
+            "EE"
+          ],
           "allOf": [],
           "anyOf": [],
           "connection": null,
@@ -803,7 +813,9 @@
               "et": "Seade pole selle riistvara tuge teatanud.",
               "en": "The device has not reported support for this hardware."
             },
-            "missing": ["backlight"]
+            "missing": [
+              "backlight"
+            ]
           }
         ],
         "flag": null,
@@ -844,7 +856,9 @@
               "et": "Seade pole selle riistvara tuge teatanud.",
               "en": "The device has not reported support for this hardware."
             },
-            "missing": ["touch"]
+            "missing": [
+              "touch"
+            ]
           }
         ],
         "flag": null,
@@ -885,7 +899,9 @@
           "auth": "user",
           "organization": false,
           "regions": null,
-          "allOf": ["integration.smart-home"],
+          "allOf": [
+            "integration.smart-home"
+          ],
           "anyOf": [],
           "connection": "home",
           "hardware": null,
@@ -989,15 +1005,26 @@
         },
         "localized": {
           "name": "Laevaliiklus",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "AISSTREAM_KEY"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.ais",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1020,15 +1047,26 @@
         },
         "localized": {
           "name": "Alpha Vantage",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "ALPHAVANTAGE_KEY"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.alpha-vantage",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1051,15 +1089,27 @@
         },
         "localized": {
           "name": "Kohalik Argose tõlge",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "TRANSLATION_LOCAL_URL",
+              "TRANSLATION_SERVICE_TOKEN"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.argos-translation",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1082,15 +1132,27 @@
         },
         "localized": {
           "name": "E-post",
-          "reason": null
+          "reason": "Serveri vajalik seadistus on puudu."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "CONFIGURATION_REQUIRED",
+            "message": {
+              "en": "Required server configuration is missing.",
+              "et": "Serveri vajalik seadistus on puudu."
+            },
+            "missing": [
+              "SMTP_HOST",
+              "SMTP_FROM"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.email",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1113,15 +1175,26 @@
         },
         "localized": {
           "name": "ENTSO-E",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "ENTSOE_TOKEN"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.entsoe",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1144,15 +1217,26 @@
         },
         "localized": {
           "name": "Fingrid",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "FINGRID_API_KEY"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.fingrid",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1175,15 +1259,26 @@
         },
         "localized": {
           "name": "Finnhub",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "FINNHUB_KEY"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.finnhub",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1206,15 +1301,26 @@
         },
         "localized": {
           "name": "NASA FIRMS",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "FIRMS_MAP_KEY"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.firms",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1252,7 +1358,9 @@
         "requires": {
           "auth": "none",
           "organization": false,
-          "regions": ["EE"],
+          "regions": [
+            "EE"
+          ],
           "allOf": [],
           "anyOf": [],
           "connection": null,
@@ -1268,15 +1376,27 @@
         },
         "localized": {
           "name": "Google'i kalender",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "GOOGLE_CALENDAR_CLIENT_ID",
+              "GOOGLE_CALENDAR_CLIENT_SECRET"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.google-calendar",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1361,15 +1481,26 @@
         },
         "localized": {
           "name": "Lennuliiklus",
-          "reason": null
+          "reason": "Andmeallika kasutusluba vajab kinnitamist."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "LICENSE_REQUIRED",
+            "message": {
+              "en": "Data source usage permission needs confirmation.",
+              "et": "Andmeallika kasutusluba vajab kinnitamist."
+            },
+            "missing": [
+              "OPENSKY_LICENSED"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.opensky",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "LICENSE_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1392,15 +1523,27 @@
         },
         "localized": {
           "name": "Outlooki kalender",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "OUTLOOK_CLIENT_ID",
+              "OUTLOOK_CLIENT_SECRET"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.outlook-calendar",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1485,15 +1628,26 @@
         },
         "localized": {
           "name": "TartuNLP sünteeskõne",
-          "reason": null
+          "reason": "Serveri vajalik seadistus on puudu."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "CONFIGURATION_REQUIRED",
+            "message": {
+              "en": "Required server configuration is missing.",
+              "et": "Serveri vajalik seadistus on puudu."
+            },
+            "missing": [
+              "TARTU_TTS_USE_APPROVED"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.tartunlp-tts",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1516,15 +1670,27 @@
         },
         "localized": {
           "name": "Twelve Data",
-          "reason": null
+          "reason": "Andmeallika kasutusluba vajab kinnitamist."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "LICENSE_REQUIRED",
+            "message": {
+              "en": "Data source usage permission needs confirmation.",
+              "et": "Andmeallika kasutusluba vajab kinnitamist."
+            },
+            "missing": [
+              "TWELVE_DATA_KEY",
+              "TWELVE_DATA_EXTERNAL_DISPLAY_APPROVED"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.twelve-data",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "LICENSE_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1547,15 +1713,28 @@
         },
         "localized": {
           "name": "Tõuketeated",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "VAPID_PUBLIC_KEY",
+              "VAPID_PRIVATE_KEY",
+              "VAPID_SUBJECT"
+            ]
+          }
+        ],
         "flag": {
           "key": "integration.web-push",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1733,15 +1912,36 @@
         },
         "localized": {
           "name": "Lennud",
-          "reason": null
+          "reason": "Andmeallika kasutusluba vajab kinnitamist."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "LICENSE_REQUIRED",
+            "message": {
+              "en": "Data source usage permission needs confirmation.",
+              "et": "Andmeallika kasutusluba vajab kinnitamist."
+            },
+            "missing": [
+              "OPENSKY_LICENSED"
+            ]
+          },
+          {
+            "code": "DEPENDENCY_UNAVAILABLE",
+            "message": {
+              "en": "A required related feature is unavailable.",
+              "et": "Vajalik seotud funktsioon pole saadaval."
+            },
+            "missing": [
+              "integration.opensky"
+            ]
+          }
+        ],
         "flag": {
           "key": "layer.flights",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "LICENSE_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1749,7 +1949,9 @@
           "auth": "none",
           "organization": false,
           "regions": null,
-          "allOf": ["integration.opensky"],
+          "allOf": [
+            "integration.opensky"
+          ],
           "anyOf": [],
           "connection": null,
           "hardware": null,
@@ -1826,15 +2028,36 @@
         },
         "localized": {
           "name": "Laevad",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "AISSTREAM_KEY"
+            ]
+          },
+          {
+            "code": "DEPENDENCY_UNAVAILABLE",
+            "message": {
+              "en": "A required related feature is unavailable.",
+              "et": "Vajalik seotud funktsioon pole saadaval."
+            },
+            "missing": [
+              "integration.ais"
+            ]
+          }
+        ],
         "flag": {
           "key": "layer.ships",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1842,7 +2065,9 @@
           "auth": "none",
           "organization": false,
           "regions": null,
-          "allOf": ["integration.ais"],
+          "allOf": [
+            "integration.ais"
+          ],
           "anyOf": [],
           "connection": null,
           "hardware": null,
@@ -1888,15 +2113,36 @@
         },
         "localized": {
           "name": "Metsatulekahjud",
-          "reason": null
+          "reason": "Andmeallika võti on seadistamata."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "MISSING_KEY",
+            "message": {
+              "en": "A data source key is not configured.",
+              "et": "Andmeallika võti on seadistamata."
+            },
+            "missing": [
+              "FIRMS_MAP_KEY"
+            ]
+          },
+          {
+            "code": "DEPENDENCY_UNAVAILABLE",
+            "message": {
+              "en": "A required related feature is unavailable.",
+              "et": "Vajalik seotud funktsioon pole saadaval."
+            },
+            "missing": [
+              "integration.firms"
+            ]
+          }
+        ],
         "flag": {
           "key": "layer.wildfires",
           "enabled": true,
-          "available": true,
-          "reason": null,
+          "available": false,
+          "reason": "CONFIGURATION_REQUIRED",
           "matchedScope": null,
           "revision": null
         },
@@ -1904,7 +2150,9 @@
           "auth": "none",
           "organization": false,
           "regions": null,
-          "allOf": ["integration.firms"],
+          "allOf": [
+            "integration.firms"
+          ],
           "anyOf": [],
           "connection": null,
           "hardware": null,
@@ -1952,17 +2200,34 @@
         },
         "localized": {
           "name": "Üleilmsed börsihinnad",
-          "reason": null
+          "reason": "Vajalik seotud funktsioon pole saadaval."
         },
-        "available": true,
-        "reasons": [],
+        "available": false,
+        "reasons": [
+          {
+            "code": "DEPENDENCY_UNAVAILABLE",
+            "message": {
+              "en": "A required related feature is unavailable.",
+              "et": "Vajalik seotud funktsioon pole saadaval."
+            },
+            "missing": [
+              "integration.finnhub",
+              "integration.alpha-vantage"
+            ]
+          }
+        ],
         "flag": null,
         "requires": {
           "auth": "none",
           "organization": false,
           "regions": null,
-          "allOf": ["data.markets"],
-          "anyOf": ["integration.finnhub", "integration.alpha-vantage"],
+          "allOf": [
+            "data.markets"
+          ],
+          "anyOf": [
+            "integration.finnhub",
+            "integration.alpha-vantage"
+          ],
           "connection": null,
           "hardware": null,
           "clientCheck": null
@@ -2233,7 +2498,12 @@
         "maxDecodedBytes": 3145728,
         "maxRequestBytes": 4198400,
         "maxImages": 500,
-        "contentTypes": ["image/jpeg", "image/png", "image/webp", "image/avif"]
+        "contentTypes": [
+          "image/jpeg",
+          "image/png",
+          "image/webp",
+          "image/avif"
+        ]
       }
     },
     "updatedAt": "2026-12-04T07:30:00+02:00",
@@ -2265,7 +2535,9 @@
               "et": "Andmeallika võti on seadistamata.",
               "en": "A data source key is not configured."
             },
-            "missing": ["FINNHUB_KEY"]
+            "missing": [
+              "FINNHUB_KEY"
+            ]
           }
         ],
         "flag": {
@@ -2308,7 +2580,9 @@
               "et": "See funktsioon pole valitud riigis saadaval.",
               "en": "This feature is unavailable in the selected country."
             },
-            "missing": ["EE"]
+            "missing": [
+              "EE"
+            ]
           }
         ],
         "flag": {
@@ -2322,7 +2596,9 @@
         "requires": {
           "auth": "none",
           "organization": false,
-          "regions": ["EE"],
+          "regions": [
+            "EE"
+          ],
           "allOf": [],
           "anyOf": [],
           "connection": null,
@@ -2394,7 +2670,9 @@
               "et": "Seade pole selle riistvara tuge teatanud.",
               "en": "The device has not reported support for this hardware."
             },
-            "missing": ["touch"]
+            "missing": [
+              "touch"
+            ]
           }
         ],
         "flag": null,
@@ -2430,7 +2708,9 @@
               "et": "Vajalikku riistvara ei tuvastatud.",
               "en": "The required hardware was not detected."
             },
-            "missing": ["backlight"]
+            "missing": [
+              "backlight"
+            ]
           }
         ],
         "flag": null,

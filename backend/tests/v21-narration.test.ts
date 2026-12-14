@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterAll, beforeEach, afterEach, it, expect, vi } from 'vitest';
 import request from 'supertest';
@@ -34,7 +35,6 @@ const app = createApp(),
   flags: string[] = [],
   wav = await readFile(new URL('../tests/mocks/data/audio/v21-example.wav', import.meta.url));
 const original = {
-  MOCK_MODE: config.MOCK_MODE,
   TARTU_TTS_ENABLED: config.TARTU_TTS_ENABLED,
   TARTU_TTS_USE_APPROVED: config.TARTU_TTS_USE_APPROVED,
   NARRATION_DIR: config.NARRATION_DIR,
@@ -141,7 +141,6 @@ beforeAll(async () => {
 beforeEach(() => {
   Object.assign(config, {
     NARRATION_DIR: directory,
-    MOCK_MODE: false,
     TARTU_TTS_ENABLED: true,
     TARTU_TTS_USE_APPROVED: false,
     HTTP_RETRIES: 0,
@@ -424,30 +423,31 @@ it('rejects a transfer during script building before returning either success or
     generation = (await db.device.findUniqueOrThrow({ where: { id: deviceId } })).generation;
   }
 });
-it('keeps fixture audio isolated from real mode and never synthesizes mock requests', async () => {
-  await expect(loadNarrationFixtures()).rejects.toThrow('explicit non-production mock mode');
+it('keeps fixture audio private and never synthesizes a fixture event', async () => {
+  await expect(inRuntimeEnvironment(loadNarrationFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
   const synth = synthesis();
-  config.MOCK_MODE = true;
   invalidateFeatureRules();
   await loadNarrationFixtures();
-  expect((await getNarration('event', raw.event.contextId)).available).toBe(true);
-  expect((await readNarrationAudio(raw.event.audio.id)).bytes).toEqual(wav);
-  expect(synth).not.toHaveBeenCalled();
-  config.MOCK_MODE = false;
+  await expect(
+    inRuntimeEnvironment(() => getNarration('event', raw.event.contextId)),
+  ).rejects.toMatchObject({
+    code: 'EVENT_NOT_FOUND',
+  });
   await approved();
   await expect(readNarrationAudio(raw.event.audio.id)).rejects.toMatchObject({
     code: 'NARRATION_NOT_FOUND',
   });
+  expect(synth).not.toHaveBeenCalled();
 });
 it('omits earlier fixture-only context from a real narration script', async () => {
-  config.MOCK_MODE = true;
   invalidateFeatureRules();
   await loadNarrationFixtures();
   await db.worldEvent.update({
     where: { id: raw.event.contextId },
     data: { startedAt: new Date(Date.now() - 86400000) },
   });
-  config.MOCK_MODE = false;
   invalidateFeatureRules();
   const result = await getNarration('event', storyId);
   expect(result.text).not.toContain('Tere hommikust.');

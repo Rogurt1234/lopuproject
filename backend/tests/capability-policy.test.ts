@@ -19,7 +19,14 @@ function facts(): CapabilityFacts {
     homeReady: false,
     licensedMarkets: false,
     marketEntitlement: null,
-    missingConfiguration: new Map(),
+    missingConfiguration: new Map(
+      example.items.flatMap((entry) => {
+        const reason = entry.reasons.find(({ code }) =>
+          ['CONFIGURATION_REQUIRED', 'MISSING_KEY', 'LICENSE_REQUIRED'].includes(code),
+        );
+        return reason ? [[entry.id, [...reason.missing]] as const] : [];
+      }),
+    ),
   };
 }
 const find = (input: CapabilityFacts, id: string) =>
@@ -49,6 +56,10 @@ for (const locale of UI_LOCALES)
   });
 it('reports missing keys and closes dependent layers without leaking configuration values', () => {
   const input = facts();
+  const layer = input.flags.find(({ key }) => key === 'layer.wildfires')!;
+  layer.available = true;
+  layer.reason = null;
+  input.missingConfiguration.delete('layer.wildfires');
   unavailable(input, 'integration.firms');
   input.missingConfiguration.set('integration.firms', ['FIRMS_MAP_KEY']);
   expect(find(input, 'integration.firms').reasons).toContainEqual({

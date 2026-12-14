@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { beforeAll, beforeEach, afterEach, afterAll, it, expect, vi } from 'vitest';
 import request from 'supertest';
 import { randomUUID } from 'node:crypto';
@@ -26,7 +27,6 @@ const original = {
   VAPID_PUBLIC_KEY: config.VAPID_PUBLIC_KEY,
   VAPID_PRIVATE_KEY: config.VAPID_PRIVATE_KEY,
   VAPID_SUBJECT: config.VAPID_SUBJECT,
-  MOCK_MODE: config.MOCK_MODE,
 };
 let userId = '',
   otherId = '';
@@ -461,20 +461,18 @@ it('exports only requester-owned safe metadata and cascades it on account erasur
   expect(await db.pushPreference.count({ where: { userId: temporary.id } })).toBe(0);
   expect(await db.pushDelivery.count({ where: { subscriptionId: subscription.id } })).toBe(0);
 });
-it('loads fixtures only in explicit mock mode and never sends their subscriptions', async () => {
-  await expect(loadPushFixtures()).rejects.toThrow('explicit');
+it('loads fixtures only in tests and never sends their subscriptions', async () => {
+  await expect(inRuntimeEnvironment(loadPushFixtures)).rejects.toThrow('explicit');
   await db.user.upsert({
     where: { email: 'maps@hommik.example' },
     create: { email: 'maps@hommik.example', displayName: 'Mock owner', passwordHash: 'unusable' },
     update: {},
   });
-  config.MOCK_MODE = true;
   await loadPushFixtures();
   expect(await db.pushSubscription.findUnique({ where: { id: raw.registered.id } })).toMatchObject({
     origin: 'fixture',
   });
   expect(await deliverQueuedPush()).toEqual({ sent: 0, failed: 0, cancelled: 0 });
-  config.MOCK_MODE = false;
   expect((await user.get(base + '/me/push-subscriptions')).body.subscriptions).toEqual([]);
   expect(pushProvider.send).not.toHaveBeenCalled();
 });

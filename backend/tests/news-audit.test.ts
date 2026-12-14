@@ -356,11 +356,9 @@ describe('real mode provenance and feed evidence', () => {
     await expect(assertDatabaseMode()).rejects.toThrow('fixture-backed');
   });
   it('never returns fixture cache data in real mode, but retains real stale data on upstream failure', async () => {
-    const environment = config.NODE_ENV,
-      mode = config.MOCK_MODE;
+    const environment = config.NODE_ENV;
     try {
       config.NODE_ENV = 'production';
-      config.MOCK_MODE = false;
       await writeCache('audit:fixture-denied', { value: 'fixture' }, 60000, 'fixture');
       await expect(
         cached('audit:fixture-denied', 100, z.object({ value: z.string() }).parse, async () => {
@@ -388,7 +386,6 @@ describe('real mode provenance and feed evidence', () => {
       expect(fresh.data.value).toBe('live');
     } finally {
       config.NODE_ENV = environment;
-      config.MOCK_MODE = mode;
     }
   });
   it('records successful and failed fetches, real insert counts and immutable publication dates', async () => {

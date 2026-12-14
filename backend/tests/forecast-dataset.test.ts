@@ -5,11 +5,11 @@ import path from 'node:path';
 import { db } from '../src/db/client.js';
 import { config } from '../src/config.js';
 import { exportForecastDataset } from '../src/services/forecast/dataset.js';
-const previous = { MOCK_MODE: config.MOCK_MODE, FORECAST_DATA_DIR: config.FORECAST_DATA_DIR };
+const previous = { FORECAST_DATA_DIR: config.FORECAST_DATA_DIR };
 let folder = '';
 beforeAll(async () => {
   folder = await mkdtemp(path.resolve('.test-forecast-dataset-'));
-  Object.assign(config, { MOCK_MODE: false, FORECAST_DATA_DIR: folder });
+  Object.assign(config, { FORECAST_DATA_DIR: folder });
   const validAt = new Date('2026-06-01T00:00:00Z');
   for (const [kind, origin, suffix] of [
     ['price', 'real', 'price'],
@@ -68,11 +68,6 @@ it('exports real price/original-forecast rows while excluding observations, cale
   expect(createHash('sha256').update(contents).digest('hex')).toBe(result.id);
   expect(result.rows).toBe(rows.length);
   expect((await exportForecastDataset()).id).toBe(result.id);
-});
-it('rejects fixture-mode export before writing a production dataset', async () => {
-  config.MOCK_MODE = true;
-  await expect(exportForecastDataset()).rejects.toThrow('mock observations');
-  config.MOCK_MODE = false;
 });
 it('continues past a wholly excluded page and refuses an empty real dataset', async () => {
   const row = await db.forecastObservation.findUniqueOrThrow({

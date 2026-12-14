@@ -9,21 +9,42 @@ import { DEFAULT_LAYOUT, seed, SOURCES } from '../src/db/seed.js';
 import { updatePreferences } from '../src/services/preferences.js';
 import * as newsService from '../src/services/news.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
-import { config } from '../src/config.js';
 import { screenSchema } from '../src/api/screen-types.js';
 import { clearScreenSnapshots, getScreen, refreshScreenSnapshots } from '../src/services/screen.js';
 import { invalidateFeatureRules } from '../src/services/flags/index.js';
 import { publishStream, closeStreams } from '../src/services/stream.js';
 import { tokenHash } from '../src/services/account-security.js';
+import { recordSuccessfulFeedFetches } from './helpers/news-feeds.js';
+import { buildIndexHeatmap } from '../src/services/index-heatmaps.js';
+import { indexReference } from '../src/services/index-references.js';
+import { marketPolicyId } from '../src/services/market-policy.js';
+import { writeCache } from '../src/services/cache.js';
 const viewer = authenticatedRequests(),
   other = authenticatedRequests(),
   app = createApp();
 let owner = '',
   second = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
+  await recordSuccessfulFeedFetches();
+  for (const id of ['sp500', 'eurostoxx50', 'omxt'] as const) {
+    const reference = await indexReference(id);
+    const heatmap = buildIndexHeatmap(
+      reference,
+      reference.constituents.map((row, i) => ({
+        symbol: row.symbol,
+        price: 10,
+        changePct: 1,
+        marketCap: i + 1,
+        observedAt: new Date().toISOString(),
+        stale: false,
+      })),
+    );
+    const key = 'index-heatmap:v38b:' + marketPolicyId() + ':' + id;
+    await writeCache(key, heatmap, 3600000);
+    if (id === 'omxt') await writeCache(key + ':previous', heatmap, 3600000);
+  }
   owner = String((await viewer(app).get('/api/v1/auth/me')).body.user.id);
   second = String((await other(app).get('/api/v1/auth/me')).body.user.id);
   const sources = (
@@ -55,16 +76,23 @@ afterAll(async () => {
 it('requires login for every layout', async () => {
   await request(app).get('/api/v1/screen?layout=desktop').expect(401);
 });
+async function populatedScreen(layout = 'desktop') {
+  const url = '/api/v1/screen?layout=' + layout;
+  await viewer(app).get(url).expect(200);
+  await refreshScreenSnapshots();
+  return viewer(app).get(url).expect(200);
+}
 it.each(['desktop', 'portrait', 'landscape', 'mobile'])(
   'serves a complete typed %s snapshot with compact indices',
   async (layout) => {
     const newsReads = vi.spyOn(newsService, 'getNews');
-    const response = await viewer(app).get('/api/v1/screen?layout=' + layout).expect(200);
+    const response = await populatedScreen(layout);
     expect(Number(response.headers['x-server-time-ms'])).toBeGreaterThan(0);
     const value = screenSchema.parse(response.body);
     expect(value.layout).toBe(layout);
     expect(value.sections.header).toMatchObject({
-      status: 'ok', data: { clock: { timezone: 'Europe/Tallinn', settings: { style: 'splitflap' } } },
+      status: 'ok',
+      data: { clock: { timezone: 'Europe/Tallinn', settings: { style: 'splitflap' } } },
     });
     const maps = value.sections.heatmaps;
     if (maps.status !== 'ok' && maps.status !== 'stale') throw new Error(JSON.stringify(maps));
@@ -108,6 +136,9 @@ it('keeps notifications and names separate between owners', async () => {
     },
   });
   try {
+    await getScreen(owner, 'desktop');
+    await getScreen(second, 'desktop');
+    await refreshScreenSnapshots();
     const a = await getScreen(owner, 'desktop'),
       b = await getScreen(second, 'desktop');
     expect(a.sections.header).not.toEqual(b.sections.header);
@@ -124,7 +155,7 @@ it('invalidates settings immediately and retains selected city/language/source c
     .put('/api/v1/me/preferences')
     .send({ city, language: 'en', news: { sources: [] } })
     .expect(200);
-  const value = screenSchema.parse((await viewer(app).get('/api/v1/screen').expect(200)).body);
+  const value = screenSchema.parse((await populatedScreen()).body);
   expect(value.sections.header).toMatchObject({ data: { city: { id: 'tartu' }, language: 'en' } });
   expect(value.sections.news).toMatchObject({ data: { lead: null, headlines: [] } });
   await viewer(app).put('/api/v1/me/preferences').send({ language: 'et' }).expect(200);
@@ -142,7 +173,7 @@ it('does not reuse priced sections after a per-owner market kill switch', async 
   });
   await invalidateFeatureRules();
   try {
-    const value = screenSchema.parse((await viewer(app).get('/api/v1/screen').expect(200)).body);
+    const value = screenSchema.parse((await populatedScreen()).body);
     expect(value.sections.heatmaps).toMatchObject({
       status: 'unavailable',
       error: { code: 'FEATURE_DISABLED' },

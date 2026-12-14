@@ -3,6 +3,14 @@
     "et": "Päeva alguse ülevaade",
     "en": "A briefing to start your day"
   },
+  "Calendar": {
+    "et": "Kalender",
+    "en": "Calendar"
+  },
+  "Your calendar events": {
+    "et": "Sinu kalendrisündmused",
+    "en": "Your calendar events"
+  },
   "Accidents": {
     "et": "Õnnetus",
     "en": "Accidents"

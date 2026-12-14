@@ -20,7 +20,6 @@ const app = createApp(),
   agent = request.agent(app).set('Origin', 'http://localhost:5173');
 const prefix = 'cap-' + randomUUID().slice(0, 12);
 const initial = {
-  MOCK_MODE: config.MOCK_MODE,
   HOMMIK_ENVIRONMENT: config.HOMMIK_ENVIRONMENT,
   FINNHUB_KEY: config.FINNHUB_KEY,
   SMTP_HOST: config.SMTP_HOST,
@@ -35,7 +34,6 @@ let userId = '',
   organizationId = '';
 beforeAll(async () => {
   Object.assign(config, {
-    MOCK_MODE: false,
     HOMMIK_ENVIRONMENT: prefix,
     FINNHUB_KEY: '',
     SMTP_HOST: '',
@@ -93,23 +91,21 @@ afterAll(async () => {
   await db.user.deleteMany({ where: { id: { in: [userId, otherId] } } });
 });
 const read = (body: unknown) => capabilitiesSchema.parse(body);
-it('matches the complete explicit mock fixture through the same scoped evaluator', async () => {
+it('matches the complete capabilities catalogue with optional providers unconfigured', async () => {
   // This fixture describes no flag overrides; the shared suite may have real rules.
   vi.spyOn(db.featureFlag, 'findMany').mockResolvedValue([]);
-  config.MOCK_MODE = true;
   invalidateFeatureRules();
   try {
     const result = read(
       (await viewerRequest(app).get('/api/v1/capabilities?pageSize=200').expect(200)).body,
     );
     expect(result.items).toEqual(fixtures.response.items);
-    expect(result.source.type).toBe('mock');
+    expect(result.source.type).toBe('derived');
   } finally {
-    config.MOCK_MODE = false;
     invalidateFeatureRules();
   }
 });
-it('honors persisted feature rules in mock mode instead of replacing them with fixture defaults', async () => {
+it('honors persisted feature rules over the catalogue defaults', async () => {
   await db.featureFlag.create({
     data: {
       key: 'data.news',
@@ -120,7 +116,6 @@ it('honors persisted feature rules in mock mode instead of replacing them with f
       rolloutPercent: 100,
     },
   });
-  config.MOCK_MODE = true;
   invalidateFeatureRules();
   try {
     const result = read(
@@ -132,7 +127,6 @@ it('honors persisted feature rules in mock mode instead of replacing them with f
       reasons: [{ code: 'FEATURE_DISABLED' }],
     });
   } finally {
-    config.MOCK_MODE = false;
     invalidateFeatureRules();
   }
 });

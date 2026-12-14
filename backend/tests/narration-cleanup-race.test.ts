@@ -22,7 +22,7 @@ vi.mock('node:fs/promises', async (importOriginal) => {
     }),
   };
 });
-const original = { NARRATION_DIR: config.NARRATION_DIR, MOCK_MODE: config.MOCK_MODE },
+const original = { NARRATION_DIR: config.NARRATION_DIR },
   id = 'a'.repeat(64);
 let directory = '',
   real: typeof fs,
@@ -35,7 +35,6 @@ beforeAll(async () => {
 beforeEach(async () => {
   directory = await fs.mkdtemp(path.resolve('.verification-tools/speech-cleanup-race-'));
   config.NARRATION_DIR = directory;
-  config.MOCK_MODE = false;
   await fs.mkdir(path.join(directory, 'real'));
 });
 afterEach(async () => {

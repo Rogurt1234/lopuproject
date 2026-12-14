@@ -3,16 +3,12 @@ import { randomUUID } from 'node:crypto';
 import { z } from 'zod';
 import { db } from '../src/db/client.js';
 import { cached } from '../src/services/cache.js';
-import { config } from '../src/config.js';
 const keys: string[] = [],
-  original = config.MOCK_MODE,
   parse = z.object({ count: z.number() }).parse;
 afterEach(async () => {
-  config.MOCK_MODE = original;
   await db.apiCache.deleteMany({ where: { key: { in: keys.splice(0) } } });
 });
 it('separates strict and legacy in-flight reads of the same key', async () => {
-  config.MOCK_MODE = false;
   const key = 'v24-origin-' + randomUUID();
   keys.push(key);
   await db.apiCache.create({
@@ -33,7 +29,6 @@ it('separates strict and legacy in-flight reads of the same key', async () => {
   expect((await db.apiCache.findUniqueOrThrow({ where: { key } })).origin).toBe('real');
 });
 it('never accepts a fixture stale fallback under the strict policy', async () => {
-  config.MOCK_MODE = false;
   const key = 'v24-origin-' + randomUUID();
   keys.push(key);
   await db.apiCache.create({

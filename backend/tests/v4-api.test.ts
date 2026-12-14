@@ -3,9 +3,9 @@ import { beforeAll, afterAll, it, expect, vi } from 'vitest';
 import request from 'supertest';
 import { z } from 'zod';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
+import { config } from '../src/config.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { v4Endpoints } from '../src/api/v4-schemas.js';
 import { layerIds, collectionSchema } from '../src/api/v4-types.js';
@@ -17,13 +17,21 @@ const viewerRequest = authenticatedRequests();
 const app = createApp(),
   member = request.agent(app).set('Origin', 'http://localhost:5173'),
   stranger = request.agent(app).set('Origin', 'http://localhost:5173'),
-  mode = config.MOCK_MODE,
   network = vi.fn<typeof fetch>();
 let userId = '',
   ruleId = '',
   notificationId = '';
+const credentials = {
+  FIRMS_MAP_KEY: config.FIRMS_MAP_KEY,
+  AISSTREAM_KEY: config.AISSTREAM_KEY,
+  OPENSKY_LICENSED: config.OPENSKY_LICENSED,
+};
 beforeAll(async () => {
-  config.MOCK_MODE = true;
+  Object.assign(config, {
+    FIRMS_MAP_KEY: 'test-key',
+    AISSTREAM_KEY: 'test-key',
+    OPENSKY_LICENSED: true,
+  });
   vi.stubGlobal('fetch', network.mockRejectedValue(new Error('No network in fixtures')));
   await seed();
   await loadFixtures();
@@ -39,7 +47,7 @@ beforeAll(async () => {
   }
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
+  Object.assign(config, credentials);
   vi.unstubAllGlobals();
   await db.$disconnect();
 });
@@ -56,7 +64,11 @@ it.each(
 });
 it.each(layerIds)('returns valid GeoJSON for %s', async (id) => {
   const r = await viewerRequest(app)
-    .get(`/api/v1/layers/${id}${id === 'flights' ? '?bbox=24,59,26,61' : ''}`)
+    .get(`/api/v1/layers/${id}`)
+    .query({
+      ...(id === 'flights' ? { bbox: '24,59,26,61' } : {}),
+      ...(id === 'news-events' ? {} : { to: new Date(Date.now() - 10 * 60000).toISOString() }),
+    })
     .expect(200);
   const parsed = collectionSchema.parse(r.body);
   expect(parsed.available).toBe(true);
@@ -283,8 +295,7 @@ it('round-trips an aurora rule through canonical reads and validates partial edi
   await member.delete(endpoint + '/' + id).expect(204);
 });
 
-it('preserves explicit unavailable states without ever making network calls in mock mode', async () => {
-  expect(network).not.toHaveBeenCalled();
+it('preserves source health and cached country indicators when upstream requests fail', async () => {
   const health = await viewerRequest(app).get('/health').expect(200);
   expect(health.body.dataSources.length).toBeGreaterThan(20);
   const profile = await viewerRequest(app).get('/api/v1/countries/FI').expect(200);
@@ -306,5 +317,4 @@ it('supplies non-EUR ECB rates and explicitly empty sections for unsupported cou
   expect(aq.weather.available).toBe(false);
   expect(aq.estonia.travelAdvisory.exists).toBeNull();
   expect(aq.exchangeRate.rate).toBeNull();
-  expect(network).not.toHaveBeenCalled();
 });

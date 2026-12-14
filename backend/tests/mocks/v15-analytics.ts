@@ -3,7 +3,7 @@ import { db } from '../../src/db/client.js';
 import { config } from '../../src/config.js';
 import { analyticsPolicy } from '../../src/services/analytics/policy.js';
 export async function loadAnalyticsFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Analytics fixtures require explicit non-production mock mode.');
   const day = DateTime.now().setZone(analyticsPolicy.timezone).toISODate()!;
   await db.analyticsCounter.upsert({

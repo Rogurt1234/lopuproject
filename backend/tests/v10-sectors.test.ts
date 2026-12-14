@@ -5,20 +5,16 @@ import { createApp } from '../src/app.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
-import { config } from '../src/config.js';
 const viewerRequest = authenticatedRequests();
 
 const app = createApp(),
-  mode = config.MOCK_MODE,
   network = vi.fn<typeof fetch>();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal('fetch', network.mockRejectedValue(new Error('Cached translation must not fetch')));
   await seed();
   await loadFixtures();
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   vi.unstubAllGlobals();
   await db.$disconnect();
 });

@@ -23,7 +23,6 @@ it('preserves the persisted real observation when a real upstream is killed mid-
     FORECAST_SERVICE_URL: config.FORECAST_SERVICE_URL,
     FORECAST_SERVICE_TOKEN: config.FORECAST_SERVICE_TOKEN,
     FORECAST_ENABLED: config.FORECAST_ENABLED,
-    MOCK_MODE: config.MOCK_MODE,
   };
   let requests = 0;
   const provider = createServer(() => {
@@ -39,7 +38,6 @@ it('preserves the persisted real observation when a real upstream is killed mid-
     FORECAST_SERVICE_URL: `http://127.0.0.1:${address.port}`,
     FORECAST_SERVICE_TOKEN: 'isolated-fault-provider-token-over-32-characters',
     FORECAST_ENABLED: true,
-    MOCK_MODE: false,
   });
   try {
     const result = await cached(cacheKey, 1000, schema.parse, () =>

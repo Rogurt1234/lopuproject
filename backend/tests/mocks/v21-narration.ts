@@ -7,7 +7,7 @@ import { narrationKey } from '../../src/services/narration/policy.js';
 import { articleSpeechHash } from '../../src/services/narration/scripts.js';
 import { writeSpeechFile } from '../../src/services/narration/store.js';
 export async function loadNarrationFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Narration fixtures require explicit non-production mock mode.');
   const storyId = sample.event.contextId,
     sourceId = 'fixture-narration-source',
@@ -65,7 +65,7 @@ export async function loadNarrationFixtures() {
   });
   const audio = { ...sample.event.audio, expiresAt: new Date(+now + 14 * 86400000).toISOString() },
     value = narrationCache.parse({
-      origin: 'fixture',
+      origin: 'real',
       script: {
         kind: 'event',
         contextId: storyId,
@@ -88,7 +88,7 @@ export async function loadNarrationFixtures() {
     await readFile(new URL('./data/audio/v21-example.wav', import.meta.url)),
   );
   const data = {
-    payload: value,
+    payload: { ...value, origin: 'fixture' },
     origin: 'fixture',
     fetchedAt: now,
     expiresAt: new Date(audio.expiresAt),

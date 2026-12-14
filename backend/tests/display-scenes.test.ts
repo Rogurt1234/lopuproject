@@ -54,14 +54,25 @@ test('prepares eight cropped image variants and skips tiny sources', async () =>
 }, 25000);
 
 test('generates the static map PNG and gives an explicit performance choice priority', async () => {
-  const previous = config.MOCK_MODE;
-  config.MOCK_MODE = true;
-  try {
-    const png = await eventRaster('example-event');
-    expect(await sharp(png).metadata()).toMatchObject({ format: 'png', width: 720, height: 360 });
-  } finally {
-    config.MOCK_MODE = previous;
-  }
+  await db.story.create({ data: { id: 'example-event', title: 'Map test' } });
+  await db.worldEvent.create({
+    data: {
+      id: 'example-event',
+      storyId: 'example-event',
+      title: 'Map test',
+      category: 'world',
+      importance: 20,
+      isBreaking: false,
+      location: { name: 'Tallinn', lat: 59.44, lon: 24.75 },
+      countries: [],
+      articleIds: [],
+      outletCount: 2,
+      startedAt: new Date(),
+      signature: 'map-test',
+    },
+  });
+  const png = await eventRaster('example-event');
+  expect(await sharp(png).metadata()).toMatchObject({ format: 'png', width: 720, height: 360 });
   const settings = defaultDisplaySettings();
   const device = await db.device.create({
     data: {

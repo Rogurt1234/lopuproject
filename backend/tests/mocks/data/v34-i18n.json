@@ -929,6 +929,7 @@
         "calendar.agenda": "Päevakava",
         "calendar.allDay": "Kogu päev",
         "data.noSample": "Näidis puudub",
+        "error.DRAFT_NOT_FOUND": "Andmeid ei leitud.",
         "error.ACCOUNT_DISABLED": "Konto on peatatud.",
         "error.ACTION_NOT_FOUND": "Andmeid ei leitud.",
         "error.AGENT_UPDATE_REQUIRED": "Logide jagamiseks uuenda seadme tarkvara.",
@@ -1181,6 +1182,11 @@
         "error.ENERGY_SETTINGS_INCOMPLETE": "Andmeallikas pole praegu saadaval.",
         "error.ADDRESS_NOT_FOUND": "Andmeid ei leitud.",
         "error.ADDRESS_AMBIGUOUS": "Andmed on muutunud; laadi need uuesti.",
+        "error.SETUP_EXPIRED": "Andmeid ei leitud.",
+        "error.SETUP_IN_USE": "Andmed on muutunud; laadi need uuesti.",
+        "error.REMOTE_SESSION_REQUIRED": "Palun logi sisse.",
+        "error.REMOTE_LOCKED": "Selleks toiminguks puudub õigus.",
+        "error.REMOTE_CHANGE_CONFLICT": "Andmed on muutunud; laadi need uuesti.",
         "category.economy": "Majandus",
         "category.tech": "Tehnoloogia",
         "category.science": "Teadus",
@@ -1201,6 +1207,8 @@
         "section.schemaError": "Serveri vastus oli ootamatu.",
         "section.disabled": "See funktsioon on välja lülitatud.",
         "dataLabel.a-briefing-to-start-your-day": "Päeva alguse ülevaade",
+        "dataLabel.calendar": "Kalender",
+        "dataLabel.your-calendar-events": "Sinu kalendrisündmused",
         "dataLabel.accidents": "Õnnetus",
         "dataLabel.active-fires": "Tulekahjud",
         "dataLabel.aggregate-usage-counters": "Koondkasutuse loendus",
@@ -1717,11 +1725,11 @@
         "search.commands.night-off.title": "Lülita öörežiimi ajakava välja",
         "search.commands.night-off.help": "Muuda valitud ekraani öörežiimi ajakava. Säilita kellaajad ja heledus; see valik ei sunni ekraani kohe öörežiimi."
       },
-      "bundleVersion": "127b9e6a429de4bfe47cf0d508221ae4b66457b90229781b528e0d76c868e57c",
+      "bundleVersion": "df266857f06facb5f5a98e06dcdd9b46d21af333e6c8d54d0842a9b3ae09e333",
       "bundles": {
         "core": {
-          "keys": 538,
-          "hash": "109c787fbcc7fc1983d488e6041e2ec737957c0f689b73d1d8935fa355e84598"
+          "keys": 546,
+          "hash": "1eaf5273e9bddad2b09bdf08322b41adf72c18b8357daf623d065168a955a67b"
         },
         "settings": {
           "keys": 261,
@@ -1738,15 +1746,15 @@
       },
       "coverage": {
         "complete": true,
-        "totalKeys": 829,
+        "totalKeys": 837,
         "locales": {
           "et": {
-            "translatedKeys": 829,
+            "translatedKeys": 837,
             "missingKeys": [],
             "invalidKeys": []
           },
           "en": {
-            "translatedKeys": 829,
+            "translatedKeys": 837,
             "missingKeys": [],
             "invalidKeys": []
           }
@@ -1816,6 +1824,7 @@
         "calendar.agenda": "Päevakava",
         "calendar.allDay": "Kogu päev",
         "data.noSample": "Näidis puudub",
+        "error.DRAFT_NOT_FOUND": "Andmeid ei leitud.",
         "error.ACCOUNT_DISABLED": "Konto on peatatud.",
         "error.ACTION_NOT_FOUND": "Andmeid ei leitud.",
         "error.AGENT_UPDATE_REQUIRED": "Logide jagamiseks uuenda seadme tarkvara.",
@@ -2068,6 +2077,11 @@
         "error.ENERGY_SETTINGS_INCOMPLETE": "Andmeallikas pole praegu saadaval.",
         "error.ADDRESS_NOT_FOUND": "Andmeid ei leitud.",
         "error.ADDRESS_AMBIGUOUS": "Andmed on muutunud; laadi need uuesti.",
+        "error.SETUP_EXPIRED": "Andmeid ei leitud.",
+        "error.SETUP_IN_USE": "Andmed on muutunud; laadi need uuesti.",
+        "error.REMOTE_SESSION_REQUIRED": "Palun logi sisse.",
+        "error.REMOTE_LOCKED": "Selleks toiminguks puudub õigus.",
+        "error.REMOTE_CHANGE_CONFLICT": "Andmed on muutunud; laadi need uuesti.",
         "category.economy": "Majandus",
         "category.tech": "Tehnoloogia",
         "category.science": "Teadus",
@@ -2088,6 +2102,8 @@
         "section.schemaError": "Serveri vastus oli ootamatu.",
         "section.disabled": "See funktsioon on välja lülitatud.",
         "dataLabel.a-briefing-to-start-your-day": "Päeva alguse ülevaade",
+        "dataLabel.calendar": "Kalender",
+        "dataLabel.your-calendar-events": "Sinu kalendrisündmused",
         "dataLabel.accidents": "Õnnetus",
         "dataLabel.active-fires": "Tulekahjud",
         "dataLabel.aggregate-usage-counters": "Koondkasutuse loendus",
@@ -2604,11 +2620,11 @@
         "search.commands.night-off.title": "Lülita öörežiimi ajakava välja",
         "search.commands.night-off.help": "Muuda valitud ekraani öörežiimi ajakava. Säilita kellaajad ja heledus; see valik ei sunni ekraani kohe öörežiimi."
       },
-      "bundleVersion": "127b9e6a429de4bfe47cf0d508221ae4b66457b90229781b528e0d76c868e57c",
+      "bundleVersion": "df266857f06facb5f5a98e06dcdd9b46d21af333e6c8d54d0842a9b3ae09e333",
       "bundles": {
         "core": {
-          "keys": 538,
-          "hash": "109c787fbcc7fc1983d488e6041e2ec737957c0f689b73d1d8935fa355e84598"
+          "keys": 546,
+          "hash": "1eaf5273e9bddad2b09bdf08322b41adf72c18b8357daf623d065168a955a67b"
         },
         "settings": {
           "keys": 261,
@@ -2625,15 +2641,15 @@
       },
       "coverage": {
         "complete": true,
-        "totalKeys": 829,
+        "totalKeys": 837,
         "locales": {
           "et": {
-            "translatedKeys": 829,
+            "translatedKeys": 837,
             "missingKeys": [],
             "invalidKeys": []
           },
           "en": {
-            "translatedKeys": 829,
+            "translatedKeys": 837,
             "missingKeys": [],
             "invalidKeys": []
           }
@@ -2692,6 +2708,7 @@
         "calendar.agenda": "Agenda",
         "calendar.allDay": "All day",
         "data.noSample": "Sample unavailable",
+        "error.DRAFT_NOT_FOUND": "The requested record was not found.",
         "error.ACCOUNT_DISABLED": "This account is disabled.",
         "error.ACTION_NOT_FOUND": "The requested record was not found.",
         "error.AGENT_UPDATE_REQUIRED": "Update the device software to share logs.",
@@ -2944,6 +2961,11 @@
         "error.ENERGY_SETTINGS_INCOMPLETE": "The data provider is currently unavailable.",
         "error.ADDRESS_NOT_FOUND": "The requested record was not found.",
         "error.ADDRESS_AMBIGUOUS": "The data changed; reload it.",
+        "error.SETUP_EXPIRED": "The requested record was not found.",
+        "error.SETUP_IN_USE": "The data changed; reload it.",
+        "error.REMOTE_SESSION_REQUIRED": "Please sign in.",
+        "error.REMOTE_LOCKED": "This action is not permitted.",
+        "error.REMOTE_CHANGE_CONFLICT": "The data changed; reload it.",
         "category.economy": "Economy",
         "category.tech": "Technology",
         "category.science": "Science",
@@ -2964,6 +2986,8 @@
         "section.schemaError": "Unexpected response from the server.",
         "section.disabled": "This feature is disabled.",
         "dataLabel.a-briefing-to-start-your-day": "A briefing to start your day",
+        "dataLabel.calendar": "Calendar",
+        "dataLabel.your-calendar-events": "Your calendar events",
         "dataLabel.accidents": "Accidents",
         "dataLabel.active-fires": "Active fires",
         "dataLabel.aggregate-usage-counters": "Aggregate usage counters",
@@ -3480,11 +3504,11 @@
         "search.commands.night-off.title": "Disable night-mode schedule",
         "search.commands.night-off.help": "Change the selected display’s night schedule. Preserve times and brightness; this does not force immediate night mode."
       },
-      "bundleVersion": "127b9e6a429de4bfe47cf0d508221ae4b66457b90229781b528e0d76c868e57c",
+      "bundleVersion": "df266857f06facb5f5a98e06dcdd9b46d21af333e6c8d54d0842a9b3ae09e333",
       "bundles": {
         "core": {
-          "keys": 538,
-          "hash": "109c787fbcc7fc1983d488e6041e2ec737957c0f689b73d1d8935fa355e84598"
+          "keys": 546,
+          "hash": "1eaf5273e9bddad2b09bdf08322b41adf72c18b8357daf623d065168a955a67b"
         },
         "settings": {
           "keys": 261,
@@ -3501,15 +3525,15 @@
       },
       "coverage": {
         "complete": true,
-        "totalKeys": 829,
+        "totalKeys": 837,
         "locales": {
           "et": {
-            "translatedKeys": 829,
+            "translatedKeys": 837,
             "missingKeys": [],
             "invalidKeys": []
           },
           "en": {
-            "translatedKeys": 829,
+            "translatedKeys": 837,
             "missingKeys": [],
             "invalidKeys": []
           }
@@ -3526,24 +3550,24 @@
   },
   "coverageReport": {
     "complete": true,
-    "totalKeys": 829,
+    "totalKeys": 837,
     "locales": {
       "et": {
-        "translatedKeys": 829,
+        "translatedKeys": 837,
         "missingKeys": [],
         "invalidKeys": []
       },
       "en": {
-        "translatedKeys": 829,
+        "translatedKeys": 837,
         "missingKeys": [],
         "invalidKeys": []
       }
     },
-    "bundleVersion": "127b9e6a429de4bfe47cf0d508221ae4b66457b90229781b528e0d76c868e57c",
+    "bundleVersion": "df266857f06facb5f5a98e06dcdd9b46d21af333e6c8d54d0842a9b3ae09e333",
     "bundles": {
       "core": {
-        "keys": 538,
-        "hash": "109c787fbcc7fc1983d488e6041e2ec737957c0f689b73d1d8935fa355e84598"
+        "keys": 546,
+        "hash": "1eaf5273e9bddad2b09bdf08322b41adf72c18b8357daf623d065168a955a67b"
       },
       "settings": {
         "keys": 261,

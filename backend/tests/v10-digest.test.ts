@@ -11,6 +11,7 @@ import { config } from '../src/config.js';
 import { dailyDigest, buildDailyDigests } from '../src/services/digest.js';
 import { digestText } from '../src/services/digest-presentation.js';
 import { getElectricity } from '../src/services/electricity.js';
+import { loadForecastFixtures } from './mocks/v9-forecast.js';
 import { calendarChanged } from '../src/services/calendars/manage.js';
 import * as snapshots from '../src/services/calendars/snapshots.js';
 import * as delivery from '../src/services/delivery.js';
@@ -20,7 +21,6 @@ import fixture from '../tests/mocks/data/v10-digest.json' with { type: 'json' };
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173'),
   original = {
-    MOCK_MODE: config.MOCK_MODE,
     SMTP_HOST: config.SMTP_HOST,
     SMTP_FROM: config.SMTP_FROM,
   },
@@ -29,13 +29,13 @@ let userId = '',
   device: Device,
   sharedId = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal(
     'fetch',
     network.mockRejectedValue(new Error('Digest tests use explicit fixtures')),
   );
   await seed();
   await loadFixtures();
+  await loadForecastFixtures();
   const user = await owner
     .post('/api/v1/auth/register')
     .send({
@@ -59,7 +59,6 @@ beforeAll(async () => {
 afterEach(() => {
   vi.restoreAllMocks();
   Object.assign(config, original);
-  config.MOCK_MODE = true;
 });
 afterAll(async () => {
   vi.unstubAllGlobals();
@@ -232,7 +231,6 @@ it('queues digest email independently of alert email, once per date, and sends r
       },
     })
     .expect(200);
-  config.MOCK_MODE = false;
   config.SMTP_HOST = 'smtp.hommik.test';
   config.SMTP_FROM = 'test@hommik.test';
   await buildDailyDigests();

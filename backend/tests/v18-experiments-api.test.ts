@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, beforeEach, afterEach, afterAll, it, expect, vi } from 'vitest';
 import { randomUUID } from 'node:crypto';
@@ -6,7 +7,6 @@ import { DateTime } from 'luxon';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { registerDevice, pairingCode, pairDevice, unpairDevice } from '../src/services/devices.js';
 import { defaultDisplaySettings } from '../src/api/device-types.js';
 import * as schemas from '../src/api/experiment-types.js';
@@ -357,7 +357,9 @@ it('ignores inactive/expired/mismatched units and never returns fixture experime
     'EXPERIMENT_INACTIVE',
   );
   expect(await db.experimentLedger.count({ where: { experimentId: row.id } })).toBe(0);
-  await expect(loadExperimentFixtures()).rejects.toThrow('explicit non-production mock mode');
+  await expect(inRuntimeEnvironment(loadExperimentFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
 });
 it('retains aggregate totals13months and dedupe metadata48h with cascading cleanup', async () => {
   const row = await running();
@@ -380,18 +382,12 @@ it('retains aggregate totals13months and dedupe metadata48h with cascading clean
   expect(await db.experimentCounter.count({ where: { experimentId: row.id } })).toBe(1);
   expect(await db.experimentLedger.count({ where: { experimentId: row.id } })).toBe(0);
 });
-it('keeps fixture loading guarded and works explicitly in mock mode', async () => {
-  const before = config.MOCK_MODE;
-  try {
-    config.MOCK_MODE = true;
-    await loadExperimentFixtures();
-    experiments.push(raw.patched.experiment.id);
-    expect(
-      (await db.experiment.findUniqueOrThrow({ where: { id: raw.patched.experiment.id } })).origin,
-    ).toBe('fixture');
-  } finally {
-    config.MOCK_MODE = before;
-  }
+it('keeps isolated test experiments marked as fixtures', async () => {
+  await loadExperimentFixtures();
+  experiments.push(raw.patched.experiment.id);
+  expect(
+    (await db.experiment.findUniqueOrThrow({ where: { id: raw.patched.experiment.id } })).origin,
+  ).toBe('fixture');
 });
 it('rejects a real ownership transfer and assigns the new generation under the new owner consent', async () => {
   const row = await running('device'),

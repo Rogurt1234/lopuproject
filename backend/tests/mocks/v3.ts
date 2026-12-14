@@ -37,7 +37,7 @@ export async function mockChart(
   return fixtureChart(instrument, Date.now(), range, interval, period);
 }
 export async function loadV3Fixtures(now: DateTime = DateTime.utc()) {
-  if (config.NODE_ENV !== 'test' && config.NODE_ENV !== 'test')
+  if (config.NODE_ENV !== 'test')
     throw new Error('V3 fixtures require explicit mock mode or an isolated test.');
   const ttl = 24 * 3600_000;
   const groups = [

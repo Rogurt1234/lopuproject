@@ -5,6 +5,7 @@ import { db } from '../src/db/client.js';
 import { config } from '../src/config.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { writeCache } from '../src/services/cache.js';
 import {
   parseEuriborXml,
   annuityPayment,
@@ -16,17 +17,23 @@ import { parseCommoditySeries, commodityEuroPrice } from '../src/services/signal
 import { euriborSchema } from '../src/api/data-finalisation-types.js';
 const viewer = authenticatedRequests(),
   stranger = authenticatedRequests(),
-  app = createApp(),
-  mode = config.MOCK_MODE;
+  app = createApp();
 beforeAll(async () => {
   vi.useFakeTimers({ toFake: ['Date'] });
   vi.setSystemTime(new Date('2026-12-08T10:00:00Z'));
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
+  await writeCache(
+    'v4:euribor:daily:v38',
+    [
+      { date: '2026-12-07', tenorMonths: 3, ratePct: 2 },
+      { date: '2026-12-07', tenorMonths: 6, ratePct: 2.2 },
+      { date: '2026-12-07', tenorMonths: 12, ratePct: 2.4 },
+    ],
+    21600000,
+  );
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   vi.useRealTimers();
   await db.$disconnect();
 });
@@ -142,7 +149,6 @@ it('serves richer signal cards and keeps saved loan context private', async () =
 it('does not contact EMMI sources or disclose cached values without commercial redistribution permission', async () => {
   const commercial = config.MARKET_DATA_COMMERCIAL,
     approved = config.EURIBOR_REDISPLAY_APPROVED;
-  config.MOCK_MODE = false;
   config.MARKET_DATA_COMMERCIAL = true;
   config.EURIBOR_REDISPLAY_APPROVED = false;
   const network = vi
@@ -158,7 +164,6 @@ it('does not contact EMMI sources or disclose cached values without commercial r
     expect(network).not.toHaveBeenCalled();
   } finally {
     vi.unstubAllGlobals();
-    config.MOCK_MODE = true;
     config.MARKET_DATA_COMMERCIAL = commercial;
     config.EURIBOR_REDISPLAY_APPROVED = approved;
   }

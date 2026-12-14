@@ -17,7 +17,6 @@ const original = {
   VAPID_PUBLIC_KEY: config.VAPID_PUBLIC_KEY,
   VAPID_PRIVATE_KEY: config.VAPID_PRIVATE_KEY,
   VAPID_SUBJECT: config.VAPID_SUBJECT,
-  MOCK_MODE: config.MOCK_MODE,
 };
 afterEach(() => Object.assign(config, original));
 it('validates all new/changed fixture shapes and the current portable export', () => {
@@ -40,12 +39,8 @@ it('validates all new/changed fixture shapes and the current portable export', (
   };
   scan(portable);
 });
-it('checks matching VAPID keys/contact and never enables mock sends', () => {
+it('requires matching VAPID keys and a valid contact', () => {
   Object.assign(config, testVapidConfig());
-  expect(pushConfigured()).toBe(true);
-  config.MOCK_MODE = true;
-  expect(pushConfigured()).toBe(false);
-  config.MOCK_MODE = false;
   expect(pushConfigured()).toBe(true);
   config.VAPID_PRIVATE_KEY = testVapidConfig().VAPID_PRIVATE_KEY;
   expect(pushConfigured()).toBe(false);

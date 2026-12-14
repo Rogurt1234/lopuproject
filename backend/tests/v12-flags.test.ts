@@ -32,7 +32,6 @@ const app = createApp(),
 const prefix = 'v12-' + randomUUID(),
   deployment = 'flags-test';
 const initial = {
-  MOCK_MODE: config.MOCK_MODE,
   HOMMIK_ENVIRONMENT: config.HOMMIK_ENVIRONMENT,
   FINNHUB_KEY: config.FINNHUB_KEY,
   MARKET_DATA_COMMERCIAL: config.MARKET_DATA_COMMERCIAL,
@@ -236,7 +235,6 @@ it('validates stored rules and treats corruption as unavailable rather than an i
   expect((await evaluateFeature('data.news')).decision.reason).toBe('FLAGS_UNAVAILABLE');
 });
 it('cannot enable a missing credential and preserves the original provider configuration guard', async () => {
-  config.MOCK_MODE = false;
   config.MARKET_DATA_COMMERCIAL = false;
   config.FINNHUB_KEY = '';
   expect((await evaluateFeature('integration.finnhub')).decision).toMatchObject({
@@ -294,7 +292,6 @@ it('blocks scoped HTTP reads and records intentionally disabled jobs as skipped'
   }
 });
 it('does not reuse a cache of unknown provider provenance after disabling Finnhub', async () => {
-  config.MOCK_MODE = false;
   config.FINNHUB_KEY = 'isolated-test-key';
   config.ALPHAVANTAGE_KEY = '';
   config.MARKET_DATA_COMMERCIAL = false;
@@ -360,7 +357,6 @@ it('does not reuse a cache of unknown provider provenance after disabling Finnhu
   });
 });
 it('blocks configured SMTP without opening a transport for a disabled recipient', async () => {
-  config.MOCK_MODE = false;
   config.SMTP_HOST = 'smtp.example.test';
   config.SMTP_FROM = 'test@example.test';
   await db.featureFlag.create({

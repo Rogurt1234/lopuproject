@@ -14,7 +14,6 @@ const original = {
   VAPID_PUBLIC_KEY: config.VAPID_PUBLIC_KEY,
   VAPID_PRIVATE_KEY: config.VAPID_PRIVATE_KEY,
   VAPID_SUBJECT: config.VAPID_SUBJECT,
-  MOCK_MODE: config.MOCK_MODE,
 };
 afterEach(async () => {
   Object.assign(config, original);
@@ -99,7 +98,7 @@ it('shares a hostname cooldown across subscriptions without another network atte
     'closed',
   );
 });
-it('does not open a provider outage for ordinary expired recipients or send in mock mode', async () => {
+it('does not open a provider outage for ordinary expired recipients', async () => {
   Object.assign(config, testVapidConfig());
   vi.mocked(webPush.sendNotification).mockRejectedValue({ statusCode: 410 });
   for (let i = 0; i < 6; i++)
@@ -109,8 +108,5 @@ it('does not open a provider outage for ordinary expired recipients or send in m
   expect(circuitStatus().find((row) => row.provider === 'fcm.googleapis.com')!.state).toBe(
     'closed',
   );
-  vi.mocked(webPush.sendNotification).mockClear();
-  config.MOCK_MODE = true;
-  expect(await pushProvider.send(subscription(), 'source text', 300)).toEqual({ kind: 'failed' });
-  expect(webPush.sendNotification).not.toHaveBeenCalled();
+  expect(webPush.sendNotification).toHaveBeenCalledTimes(6);
 });

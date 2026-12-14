@@ -1,6 +1,5 @@
-import { readdir, readFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { format, resolveConfig } from 'prettier';
 import {
   collectApiErrors,
   frameworkErrors,
@@ -58,7 +57,8 @@ for (const [code, entry] of inventory) {
     throw new Error('Review HTTP statuses for ' + code + ': ' + statuses.join(','));
 }
 const file = 'src/lib/error-codes.json',
-  previous = JSON.parse(await readFile(file, 'utf8')) as Record<string, number>,
+  source = await readFile(file, 'utf8'),
+  previous = JSON.parse(source) as Record<string, number>,
   defaults = Object.fromEntries(
     Object.entries(documented).map(([code, entry]) => [
       code,
@@ -66,38 +66,16 @@ const file = 'src/lib/error-codes.json',
     ]),
   ),
   value = JSON.stringify(defaults, null, 2) + '\n';
-let markdown =
-  '# HTTP error reference\n\n' +
-  'Generated from the reviewed contract catalogue. OpenAPI exposes the same entries as x-hommik-errors. Canonical error codes are an enum; legacy JSON retains its string schema. Inspect the actual status and code together. A suggested action never authorizes an automatic mutation retry. Include X-Request-ID when reporting a failure; omit credentials and private payloads.\n\n' +
-  'Recovery: correct = fix input; authenticate = establish a valid session/device credential; permissions = check access/feature availability; refresh = reload current state; wait = retry a read later while respecting Retry-After; configure = reconnect/configure the required integration or rights; report = report the request id.\n\n' +
-  'SDK-only transport/handler codes and operational log markers are separate from HTTP errors. GBP, NOK, PLN, SEK and USD are currency symbols. STREAM_INTERRUPTED is a log marker.\n\n' +
-  '| Code | HTTP status | Meaning | Recovery |\n| --- | --- | --- | --- |\n';
-for (const [code, entry] of Object.entries(documented))
-  markdown +=
-    '| `' +
-    code +
-    '` | ' +
-    entry.httpStatuses.join(', ') +
-    ' | ' +
-    entry.meaning.replaceAll('|', '\\|').replace(/[\r\n]/g, ' ') +
-    ' | ' +
-    entry.recovery +
-    ' |\n';
-markdown = await format(markdown, { ...(await resolveConfig('ERRORS.md')), parser: 'markdown' });
 if (process.argv.includes('--write')) {
   await writeFile(file, value);
-  await writeFile('ERRORS.md', markdown);
-  console.log('Recorded ' + inventory.size + ' reviewed HTTP error codes and their reference.');
+  console.log('Recorded ' + inventory.size + ' reviewed HTTP error codes.');
 } else {
-  if (
-    (await readFile(file, 'utf8')) !== value ||
-    (await readFile('ERRORS.md', 'utf8').catch(() => null)) !== markdown
-  )
+  if (source.replaceAll('\r\n', '\n') !== value)
     throw new Error(
-      'Generated HTTP error references differ; run the localization checker with --write and review.',
+      'Generated HTTP error defaults differ; run the localization checker with --write and review.',
     );
   console.log(
-    'Localized catalogue and reference cover ' + inventory.size + ' actual HTTP error codes.',
+    'Localized catalogue and defaults cover ' + inventory.size + ' actual HTTP error codes.',
   );
 }
 const i18nReport = interfaceCatalogueReport();

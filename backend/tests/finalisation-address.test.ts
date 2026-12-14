@@ -2,7 +2,6 @@ import { beforeAll, beforeEach, afterAll, expect, it, vi } from 'vitest';
 import request from 'supertest';
 import { randomBytes, randomUUID } from 'node:crypto';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { createApp } from '../src/app.js';
 import {
   defaultPreferences,
@@ -19,7 +18,6 @@ const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173');
 const network = vi.fn<typeof fetch>(),
   ids: string[] = [];
-const original = config.MOCK_MODE;
 let userId = '';
 const official = {
   pikkaadress: 'Harju maakond, Tallinn, Vesilennuki tn 12',
@@ -28,7 +26,6 @@ const official = {
   viitepunkt_l: '24.736340',
 };
 beforeAll(async () => {
-  config.MOCK_MODE = false;
   vi.stubGlobal('fetch', network);
   await db.city.upsert({
     where: { id: 'tallinn' },
@@ -74,7 +71,6 @@ beforeEach(async () => {
 afterAll(async () => {
   closeStreams();
   await flushActivity();
-  config.MOCK_MODE = original;
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
   await db.user.deleteMany({ where: { id: userId } });

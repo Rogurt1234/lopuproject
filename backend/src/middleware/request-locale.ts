@@ -43,7 +43,6 @@ export function requestLocale(endpoints: Endpoint[]): RequestHandler {
       const search = params.toString();
       req.url = req.url.slice(0, question) + (search ? '?' + search : '');
     }
-    Object.defineProperty(req, 'query', { configurable: true, value: query });
     const context = requestContext.getStore() ?? { requestId: randomUUID() };
     requestContext.run({ ...context, locale, calendar: { timezone } }, next);
   };

@@ -13,7 +13,7 @@ import { registerDevice, pairingCode, pairDevice } from '../src/services/devices
 import { defaultDisplaySettings } from '../src/api/device-types.js';
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173');
-const original = { MOCK_MODE: config.MOCK_MODE, INTEGRATIONS_KEY: config.INTEGRATIONS_KEY };
+const original = { INTEGRATIONS_KEY: config.INTEGRATIONS_KEY };
 const password = 'Privacy!River_Cedar_51294',
   secret = 'never-export-authentication-secret';
 let userId = '',
@@ -27,7 +27,6 @@ let userId = '',
 const now = new Date('2026-12-01T12:00:00Z'),
   ago = (days: number) => new Date(+now - days * 86400000);
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   config.INTEGRATIONS_KEY = Buffer.alloc(32, 7).toString('base64');
   vi.stubGlobal(
     'fetch',
@@ -49,7 +48,7 @@ beforeAll(async () => {
   deviceToken = device.deviceToken;
   await pairDevice((await pairingCode(deviceId)).code, userId);
   groupId = (
-    await db.household.create({ data: { ownerId: otherId, name: 'Shared', origin: 'fixture' } })
+    await db.household.create({ data: { ownerId: otherId, name: 'Shared', origin: 'real' } })
   ).id;
   await db.householdMember.createMany({
     data: [
@@ -101,7 +100,7 @@ beforeAll(async () => {
         url: 'https://home.hommik.test',
         secret,
         config: {},
-        origin: 'fixture',
+        origin: 'real',
       },
     })
   ).id;
@@ -161,7 +160,7 @@ beforeAll(async () => {
         color: '#112233',
         sourceHost: 'calendar.hommik.test',
         secret,
-        origin: 'fixture',
+        origin: 'real',
       },
     });
     await db.calendarSnapshot.create({
@@ -198,7 +197,7 @@ beforeAll(async () => {
   });
   await db.pushSubscription.create({
     data: {
-      origin: 'fixture',
+      origin: 'real',
       userId,
       endpoint: 'https://fcm.googleapis.com/fcm/send/private-capability',
       p256dh: secret,
@@ -263,7 +262,7 @@ beforeAll(async () => {
     },
   });
   await db.streamMessage.create({
-    data: { recipientUserId: userId, type: 'home.updated', payload: { secret }, origin: 'fixture' },
+    data: { recipientUserId: userId, type: 'home.updated', payload: { secret }, origin: 'real' },
   });
   await owner
     .post('/api/v1/me/parcels')

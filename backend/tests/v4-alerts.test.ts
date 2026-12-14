@@ -1,15 +1,12 @@
 import { beforeAll, afterAll, afterEach, it, expect } from 'vitest';
 import { db } from '../src/db/client.js';
-import { config } from '../src/config.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { createRule, evaluateAlertRules, updateRule } from '../src/services/alert-rules.js';
 import { saveObservations } from '../src/services/maps/store.js';
 import { writeCache } from '../src/services/cache.js';
-const mode = config.MOCK_MODE;
 let userId = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
   userId = (
@@ -28,7 +25,6 @@ afterEach(async () => {
   await db.geoEvent.deleteMany({ where: { externalId: { startsWith: 'v4-alert-eval-' } } });
 });
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   await db.$disconnect();
 });
 async function event(id: string, lon = 25, severity = 75) {

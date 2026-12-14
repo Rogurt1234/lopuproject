@@ -5,19 +5,15 @@ import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
 import { featureCatalog } from '../src/services/catalogs.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 const app = createApp(),
-  mode = config.MOCK_MODE,
   network = vi.fn<typeof fetch>();
 const viewerRequest = authenticatedRequests();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal('fetch', network.mockRejectedValue(new Error('Samples must be cache only')));
   await seed();
   await loadFixtures();
 }, 60000);
 afterAll(async () => {
-  config.MOCK_MODE = mode;
   vi.unstubAllGlobals();
   await db.user.deleteMany({ where: { email: 'v10-samples@hommik.test' } });
   await db.$disconnect();

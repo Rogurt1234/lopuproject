@@ -3,6 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { Prisma } from '@prisma/client';
 import { afterAll, afterEach, beforeAll, beforeEach, expect, it, vi } from 'vitest';
 import { db } from '../src/db/client.js';
+import { recordSuccessfulFeedFetches } from './helpers/news-feeds.js';
 import { seed } from '../src/db/seed.js';
 import { config } from '../src/config.js';
 import { createApp } from '../src/app.js';
@@ -25,7 +26,6 @@ const viewerRequest = authenticatedRequests();
 
 const app = createApp(),
   prefix = 'projection-' + randomUUID(),
-  originalMode = config.MOCK_MODE,
   originalEnvironment = config.NODE_ENV,
   observedAt = new Date(Date.now() - 60000),
   sourceIds = Array.from({ length: 4 }, (_, i) => prefix + '-' + i),
@@ -35,14 +35,10 @@ let markerKeys: string[] = [];
 let activeSourceIds: string[] = [];
 
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
-  for (const mockMode of [false, true]) {
-    config.MOCK_MODE = mockMode;
-    for (const kind of ['stories', 'events'] as const)
-      for (const stage of ['attempt', 'completed'] as const)
-        markerKeys.push(projectionKey(kind, stage));
-  }
+  for (const kind of ['stories', 'events'] as const)
+    for (const stage of ['attempt', 'completed'] as const)
+      markerKeys.push(projectionKey(kind, stage));
   previous = await db.apiCache.findMany({ where: { key: { in: markerKeys } } });
   await db.apiCache.deleteMany({ where: { key: { in: markerKeys } } });
   activeSourceIds = (
@@ -97,7 +93,7 @@ beforeAll(async () => {
   });
 });
 beforeEach(async () => {
-  config.MOCK_MODE = true;
+  await recordSuccessfulFeedFetches();
   await db.article.updateMany({
     where: { id: { in: sourceIds } },
     data: { firstSeenAt: observedAt, fetchedAt: observedAt },
@@ -108,7 +104,6 @@ beforeEach(async () => {
 afterEach(async () => {
   vi.restoreAllMocks();
   config.NODE_ENV = originalEnvironment;
-  config.MOCK_MODE = true;
   await db.jobLease.deleteMany({ where: { name: 'story-clustering', owner: leaseOwner } });
 });
 afterAll(async () => {
@@ -124,7 +119,6 @@ afterAll(async () => {
     await db.apiCache.create({
       data: { ...row, payload: row.payload === null ? Prisma.JsonNull : row.payload },
     });
-  config.MOCK_MODE = originalMode;
   await db.$disconnect();
 });
 
@@ -206,13 +200,17 @@ it.each(['missing', 'invalid', 'expired', 'wrong-origin'] as const)(
             ? { payload: {} }
             : state === 'expired'
               ? { expiresAt: new Date(0) }
-              : { origin: 'real' },
+              : { origin: 'fixture' },
       });
     expect((await projectionFreshness('stories', observedAt)).stale).toBe(true);
   },
 );
 it('keeps real marker lookup separate from the fixture marker namespace', async () => {
-  config.MOCK_MODE = false;
+  const key = projectionKey('events', 'completed');
+  await db.apiCache.update({
+    where: { key },
+    data: { key: key.replace(':real:', ':fixture:'), origin: 'fixture' },
+  });
   expect(await projectionFreshness('events', observedAt)).toEqual({
     updatedAt: observedAt.toISOString(),
     stale: true,
@@ -235,7 +233,6 @@ it.each([false, true])(
           publishedAt: observedAt,
         },
       });
-    config.MOCK_MODE = false;
     config.NODE_ENV = 'development';
     try {
       const stories = await viewerRequest(app).get('/api/v1/news/stories').expect(200),

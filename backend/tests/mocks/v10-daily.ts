@@ -4,13 +4,13 @@ import { config } from '../../src/config.js';
 import { writeCache } from '../../src/services/cache.js';
 import { recordSource } from '../../src/services/maps/sources.js';
 import fixture from './data/v10-daily.json' with { type: 'json' };
-export async function loadDailyFixtures() {
+export async function loadDailyFixtures(origin: 'real' | 'fixture' = 'fixture') {
   if (config.NODE_ENV !== 'test') throw new Error('Daily fixtures require explicit mock mode');
   const now = DateTime.now().setZone('Europe/Tallinn'),
     date = now.toISODate()!,
     ttl = 3600000,
     stamp = now.toUTC().toISO()!;
-  const cache = (key: string, value: unknown) => writeCache(key, value, ttl, 'fixture');
+  const cache = (key: string, value: unknown) => writeCache(key, value, ttl, origin);
   for (const stop of fixture.stops)
     await db.transportStop.upsert({ where: { id: stop.id }, create: stop, update: stop });
   const generation = 'fixture-national';
@@ -40,7 +40,7 @@ export async function loadDailyFixtures() {
     stopCount: config.LEGACY_TRAVEL_DATA_ENABLED ? fixture.stops.length : fixture.stops.length - 1,
     departureCount: await db.transitDeparture.count({ where: { generation } }),
     lastError: null,
-    origin: 'fixture',
+    origin,
   };
   await db.transitFeed.upsert({
     where: { id: 'national-gtfs' },
@@ -77,7 +77,7 @@ export async function loadDailyFixtures() {
     generated: Math.floor(+now / 1000),
     radar: { past: [{ time, path: '/v2/radar/fixture' }] },
   });
-  await cache('daily:radar:mock-tile', fixture.radarTile);
+  await cache(`daily:radar-tile:${time}:0:0:0`, fixture.radarTile);
   await cache('v4:daily:kp', {
     ...fixture.kp,
     current: { ...fixture.kp.current, time: now.minus({ hours: 1 }).toUTC().toISO() },

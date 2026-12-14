@@ -3,22 +3,21 @@ import request from 'supertest';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { loadDailyFixtures } from './mocks/v10-daily.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { wordSearchScore, searchFold } from '../src/lib/fuzzy-search.js';
 import { resetSearchCatalog } from '../src/services/search.js';
 import fixture from '../tests/mocks/data/v10-search.json' with { type: 'json' };
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173'),
-  mode = config.MOCK_MODE,
   network = vi.fn<typeof fetch>();
 const id = 'v10-search-article';
 let userId = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal('fetch', network.mockRejectedValue(new Error('Search never calls an upstream')));
   await seed();
   await loadFixtures();
+  await loadDailyFixtures('real');
   resetSearchCatalog();
   const user = await owner
     .post('/api/v1/auth/register')
@@ -46,7 +45,6 @@ beforeAll(async () => {
 }, 60000);
 afterAll(async () => {
   vi.unstubAllGlobals();
-  config.MOCK_MODE = mode;
   if (userId) await db.user.deleteMany({ where: { id: userId } });
   await db.$disconnect();
 });

@@ -9,14 +9,14 @@ vi.mock('node:fs/promises', async (importOriginal) => {
   const actual = await importOriginal<typeof import('node:fs/promises')>();
   return { ...actual, open: vi.fn(actual.open), statfs: vi.fn(actual.statfs) };
 });
-const previous = { NARRATION_DIR: config.NARRATION_DIR, MOCK_MODE: config.MOCK_MODE },
+const previous = { NARRATION_DIR: config.NARRATION_DIR },
   wav = await fs.readFile(new URL('../tests/mocks/data/audio/v21-example.wav', import.meta.url));
 let directory = '';
 beforeAll(async () => {
   await fs.mkdir(path.resolve('.verification-tools'), { recursive: true });
   directory = await fs.mkdtemp(path.resolve('.verification-tools/narration-storage-'));
 });
-beforeEach(() => Object.assign(config, { NARRATION_DIR: directory, MOCK_MODE: false }));
+beforeEach(() => Object.assign(config, { NARRATION_DIR: directory }));
 afterEach(() => {
   vi.restoreAllMocks();
   Object.assign(config, previous);
@@ -32,7 +32,10 @@ afterAll(async () => {
 it('removes partial temporary bytes when a write runs out of disk space', async () => {
   const native = await vi.importActual<typeof import('node:fs/promises')>('node:fs/promises');
   const stats = await native.statfs(directory);
-  vi.spyOn(fs, 'statfs').mockResolvedValue({ ...stats, bavail: Math.ceil(1024 ** 3 / stats.bsize) });
+  vi.spyOn(fs, 'statfs').mockResolvedValue({
+    ...stats,
+    bavail: Math.ceil(1024 ** 3 / stats.bsize),
+  });
   vi.spyOn(fs, 'open').mockImplementation(async (...args) => {
     const handle = await native.open(...args);
     if (String(args[0]).endsWith('.tmp'))

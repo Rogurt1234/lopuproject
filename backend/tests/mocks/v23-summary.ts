@@ -2,7 +2,7 @@ import { db } from '../../src/db/client.js';
 import { config } from '../../src/config.js';
 import fixture from './data/v23-summary.json' with { type: 'json' };
 export async function loadStorySummaryFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Summary fixtures require explicit non-production mock mode.');
   await db.storyMerge.deleteMany({ where: { id: fixture.summary.storyId } });
   await db.story.upsert({

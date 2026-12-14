@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterAll, afterEach, beforeEach, it, expect, vi } from 'vitest';
 import { randomUUID } from 'node:crypto';
@@ -27,7 +28,6 @@ const app = createApp(),
   ids: [string, string] = [VERIFIED_OFFICIAL_FEEDS[0]!.id, VERIFIED_OFFICIAL_FEEDS[1]!.id],
   flags: string[] = [],
   snapshot = {
-    MOCK_MODE: config.MOCK_MODE,
     NODE_ENV: config.NODE_ENV,
     HTTP_RETRIES: config.HTTP_RETRIES,
   };
@@ -53,7 +53,6 @@ beforeAll(async () => {
   await seed();
 });
 beforeEach(() => {
-  config.MOCK_MODE = false;
   config.HTTP_RETRIES = 0;
   invalidateFeatureRules();
 });
@@ -335,20 +334,20 @@ it('evaluates pause policy outside the shared status cache', async () => {
     result.body.sources.find((row: { sourceId: string }) => row.sourceId === ids[0]),
   ).toMatchObject({ available: false, reason: 'FEATURE_DISABLED' });
 });
-it('validates the empty query and protects the explicit mock loader', async () => {
+it('rejects unknown query parameters and ignores fixture source status', async () => {
   await viewerRequest(app).get('/api/v1/reference/official-sources?source=ppa').expect(400);
-  await expect(loadOfficialSourceFixtures()).rejects.toThrow('explicit non-production mock mode');
-  config.MOCK_MODE = true;
+  await expect(inRuntimeEnvironment(loadOfficialSourceFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
   await loadOfficialSourceFixtures();
   const result = await get().expect(200);
-  expect(result.body.sources).toEqual(fixture.catalogue.sources);
   const mockRow = await db.article.findUniqueOrThrow({
     where: { id: fixture.article.id },
     include: { source: true, saved: true },
   });
   expect(serializeArticle(mockRow)).toEqual(fixture.article);
-  config.MOCK_MODE = false;
   const real = await officialSources();
+  expect(result.body.sources).toEqual(real.sources);
   expect(
     real.sources
       .filter((source) => source.sourceId)

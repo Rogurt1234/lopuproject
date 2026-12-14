@@ -107,7 +107,7 @@ it('preserves pattern constraints while adapting the JSON Schema instead of weak
   expect(schema.safeParse(response).success).toBe(false);
 });
 it('covers every fixed dictionary and never falls back to English for a missing custom translation', () => {
-  expect(assertDataLabels()).toEqual({ labels: 149, weatherCodes: 28, outlookStrings: 8 });
+  expect(assertDataLabels()).toEqual({ labels: 151, weatherCodes: 28, outlookStrings: 8 });
   expect(() => assertDataLabels(['A new unreviewed label'])).toThrow(
     'Missing fixed interface label',
   );

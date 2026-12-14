@@ -19,7 +19,6 @@ import { licensedCacheKey } from '../src/services/market-policy.js';
 const viewer = authenticatedRequests(),
   app = createApp();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
 }, 60000);
@@ -164,12 +163,11 @@ const awaitedReference = {
 };
 it('does not expose personal-use cached quotes in commercial mode without a licence', async () => {
   const saved = {
-    MOCK_MODE: config.MOCK_MODE,
     MARKET_DATA_COMMERCIAL: config.MARKET_DATA_COMMERCIAL,
     TWELVE_DATA_KEY: config.TWELVE_DATA_KEY,
   };
   const network = vi.fn<typeof fetch>().mockRejectedValue(new Error('No external access'));
-  Object.assign(config, { MOCK_MODE: false, MARKET_DATA_COMMERCIAL: true, TWELVE_DATA_KEY: '' });
+  Object.assign(config, { MARKET_DATA_COMMERCIAL: true, TWELVE_DATA_KEY: '' });
   vi.stubGlobal('fetch', network);
   try {
     const value = await indexHeatmap('sp500');
@@ -184,7 +182,6 @@ it('does not expose personal-use cached quotes in commercial mode without a lice
 });
 it('fetches approved symbols in one batch and reuses their individual minute caches', async () => {
   const saved = {
-    MOCK_MODE: config.MOCK_MODE,
     MARKET_DATA_COMMERCIAL: config.MARKET_DATA_COMMERCIAL,
     TWELVE_DATA_KEY: config.TWELVE_DATA_KEY,
     TWELVE_DATA_EXTERNAL_DISPLAY_APPROVED: config.TWELVE_DATA_EXTERNAL_DISPLAY_APPROVED,
@@ -192,7 +189,6 @@ it('fetches approved symbols in one batch and reuses their individual minute cac
     TWELVE_DATA_MIN_INTERVAL_MS: config.TWELVE_DATA_MIN_INTERVAL_MS,
   };
   Object.assign(config, {
-    MOCK_MODE: false,
     MARKET_DATA_COMMERCIAL: true,
     TWELVE_DATA_KEY: 'isolated-batch-test-key',
     TWELVE_DATA_EXTERNAL_DISPLAY_APPROVED: true,

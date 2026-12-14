@@ -1,13 +1,13 @@
 import { beforeAll, afterAll, it, expect, vi } from 'vitest';
 import request from 'supertest';
+import { DateTime } from 'luxon';
 import countries from '../prisma/data/gazetteer-countries.json' with { type: 'json' };
 import cities from '../prisma/data/gazetteer-cities.json' with { type: 'json' };
 import { createGeotagger, GEOTAG_VERSION } from '../src/services/geotagging.js';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
-import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { loadNewsFixtures } from './mocks/news-fixtures.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { outletId } from '../src/services/news-ranking.js';
 const tag = createGeotagger(countries, cities);
 const cases: readonly [string, string | null][] = [
@@ -63,15 +63,13 @@ it('retains the actor and secondary country and capital metonyms', () => {
 const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173');
 let userId = '';
-const mode = config.MOCK_MODE;
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal(
     'fetch',
     vi.fn().mockRejectedValue(new Error('No external request in language tests')),
   );
   await seed();
-  await loadFixtures();
+  await loadNewsFixtures(DateTime.utc(), 86400000);
   const r = await owner
     .post('/api/v1/auth/register')
     .send({
@@ -84,7 +82,6 @@ beforeAll(async () => {
 }, 60000);
 afterAll(async () => {
   vi.unstubAllGlobals();
-  config.MOCK_MODE = mode;
   if (userId) await db.user.deleteMany({ where: { id: userId } });
   await db.$disconnect();
 });

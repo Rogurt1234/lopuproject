@@ -21,12 +21,11 @@ import { endpoints } from '../src/api/schemas.js';
 const viewerRequest = authenticatedRequests();
 
 const app = createApp();
-const original = { MOCK_MODE: config.MOCK_MODE, NODE_ENV: config.NODE_ENV };
+const original = { NODE_ENV: config.NODE_ENV };
 const prefix = 'settings-http-' + randomUUID();
 let userId = '',
   cookie = '';
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await db.apiCache.deleteMany({ where: { key: { startsWith: 'settings-schema:v31:' } } });
   resetSettingsCatalogueMemory();
@@ -55,7 +54,6 @@ beforeAll(async () => {
 }, 60000);
 afterEach(() => {
   vi.restoreAllMocks();
-  config.MOCK_MODE = true;
   config.NODE_ENV = 'test';
 });
 afterAll(async () => {
@@ -147,7 +145,7 @@ it.each(['scope=wrong', 'limit=0', 'limit=101', 'surprise=1'])(
 );
 it('falls back within 24h and refuses expired or fixture-origin real-mode snapshots', async () => {
   const baseline = await viewerRequest(app).get('/api/v1/settings/schema?limit=100').expect(200);
-  const key = 'settings-schema:v31:mock';
+  const key = 'settings-schema:v31:real';
   const row = await db.apiCache.findUniqueOrThrow({ where: { key } });
   await db.apiCache.update({ where: { key }, data: { expiresAt: new Date(Date.now() - 1000) } });
   const source = vi
@@ -166,7 +164,6 @@ it('falls back within 24h and refuses expired or fixture-origin real-mode snapsh
     clock.mockRestore();
   }
   resetSettingsCatalogueMemory();
-  config.MOCK_MODE = false;
   config.NODE_ENV = 'production';
   const payload = structuredClone(row.payload);
   if (!payload || typeof payload !== 'object' || Array.isArray(payload))

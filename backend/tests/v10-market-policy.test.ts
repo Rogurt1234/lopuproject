@@ -33,7 +33,6 @@ const viewerRequest = authenticatedRequests();
 const app = createApp(),
   network = vi.fn<typeof fetch>();
 const saved = {
-  MOCK_MODE: config.MOCK_MODE,
   MARKET_DATA_PROVIDER: config.MARKET_DATA_PROVIDER,
   MARKET_DATA_COMMERCIAL: config.MARKET_DATA_COMMERCIAL,
   TWELVE_DATA_KEY: config.TWELVE_DATA_KEY,
@@ -43,14 +42,12 @@ const saved = {
 };
 const record = (endpoint: string) => fixture.records.find((r) => r.endpoint === endpoint)!.data;
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal('fetch', network.mockRejectedValue(new Error('No external network')));
   await seed();
   await loadFixtures();
 }, 60000);
 beforeEach(() => {
   Object.assign(config, {
-    MOCK_MODE: false,
     MARKET_DATA_COMMERCIAL: true,
     MARKET_DATA_PROVIDER: 'legacy',
     TWELVE_DATA_KEY: 'test-display-contract-key',

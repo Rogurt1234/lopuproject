@@ -1,3 +1,4 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterEach, afterAll, it, expect, vi } from 'vitest';
 import request from 'supertest';
@@ -6,7 +7,6 @@ import { DateTime } from 'luxon';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { registerDevice, pairingCode, pairDevice, unpairDevice } from '../src/services/devices.js';
 import { defaultDisplaySettings } from '../src/api/device-types.js';
 import { releaseEndpoints } from '../src/api/v19-releases.js';
@@ -238,7 +238,9 @@ it('blocks future/foreign-origin notes and never loads fixtures in real mode', a
   await expect(
     acknowledgeRelease(actor(), row.id, { version: row.version, channel: 'stable' }),
   ).rejects.toMatchObject({ code: 'RELEASE_NOT_FOUND' });
-  await expect(loadReleaseFixtures()).rejects.toThrow('explicit non-production mock mode');
+  await expect(inRuntimeEnvironment(loadReleaseFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
 });
 it('removes old acknowledgements on transfer and rejects a former generation', async () => {
   const row = await published(),
@@ -288,18 +290,13 @@ it('expires acknowledgement metadata after13calendar months and cascades release
   await db.release.delete({ where: { id: row.id } });
   expect(await db.releaseAcknowledgement.count({ where: { releaseId: row.id } })).toBe(0);
 });
-it('keeps the explicit mock origin separate', async () => {
-  const original = config.MOCK_MODE;
-  try {
-    config.MOCK_MODE = true;
-    await loadReleaseFixtures();
-    rows.push(raw.release.id);
-    expect((await publicReleases({ version: raw.input.version })).releases[0]!.id).toBe(
-      raw.release.id,
-    );
-  } finally {
-    config.MOCK_MODE = original;
-  }
+it('keeps a test-only release out of the public catalogue', async () => {
+  await loadReleaseFixtures();
+  rows.push(raw.release.id);
+  expect(await db.release.findUnique({ where: { id: raw.release.id } })).toMatchObject({
+    origin: 'fixture',
+  });
+  expect((await publicReleases({ version: raw.input.version })).releases).toEqual([]);
 });
 it('rejects publication outside the five-calendar-year and30day bounds', async () => {
   for (const publishedAt of [

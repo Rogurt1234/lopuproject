@@ -1,10 +1,13 @@
 import { beforeAll, afterAll, it, expect, vi } from 'vitest';
 import request from 'supertest';
 import { DateTime } from 'luxon';
+import bcrypt from 'bcryptjs';
 import { db } from '../src/db/client.js';
 import { config } from '../src/config.js';
 import { seed } from '../src/db/seed.js';
 import { loadFixtures } from '../tests/mocks/fixtures.js';
+import { loadForecastFixtures } from './mocks/v9-forecast.js';
+import { mockOptimize } from './mocks/v9-optimizer.js';
 import { createApp } from '../src/app.js';
 import { automationScheduleSchema } from '../src/api/home-types.js';
 import { buildAutomationPlan, automationSavings } from '../src/services/automations.js';
@@ -14,35 +17,42 @@ import {
   significantForecastChange,
 } from '../src/services/forecast/notifications.js';
 import { validSelection } from '../src/services/forecast/optimizer.js';
+import { optimizationInput } from '../src/services/forecast/optimizer.js';
 import { deadlineDate } from '../src/services/forecast/deadline-helpers.js';
 import { forecastSettingsSchema } from '../src/api/forecast-types.js';
 import * as solver from '../src/services/forecast/optimizer.js';
 const app = createApp(),
-  owner = request.agent(app).set('Origin', 'http://localhost:5173'),
-  previous = config.MOCK_MODE;
+  owner = request.agent(app).set('Origin', 'http://localhost:5173');
 let userId = '',
   ruleId = '';
+const serviceToken = config.FORECAST_SERVICE_TOKEN;
 beforeAll(async () => {
+  config.FORECAST_SERVICE_TOKEN = 'isolated-test-forecast-token-32-bytes';
   vi.stubGlobal(
     'fetch',
-    vi.fn().mockRejectedValue(new Error('No external network in automation tests')),
+    vi.fn(async (url: URL, options: RequestInit) => {
+      if (url.pathname !== '/plan') throw new Error('No external network in automation tests');
+      return Response.json(mockOptimize(optimizationInput.parse(JSON.parse(String(options.body)))));
+    }),
   );
   await seed();
-  config.MOCK_MODE = true;
   await loadFixtures();
-  await owner
-    .post('/api/v1/auth/login')
-    .send({ email: 'maps@hommik.example', password: 'Hommik-demo-2026!' })
-    .expect(200);
+  await loadForecastFixtures();
+  const credentials = { email: 'maps@hommik.example', password: 'Test-Forecast-Pine-9537!' };
+  await db.user.update({
+    where: { email: credentials.email },
+    data: { passwordHash: await bcrypt.hash(credentials.password, 4) },
+  });
+  await owner.post('/api/v1/auth/login').send(credentials).expect(200);
   const user = await db.user.findUniqueOrThrow({ where: { email: 'maps@hommik.example' } });
   userId = user.id;
   ruleId = (await db.automationRule.findFirstOrThrow({ where: { userId } })).id;
 }, 60000);
 afterAll(async () => {
+  config.FORECAST_SERVICE_TOKEN = serviceToken;
   if (userId) await db.forecastSettings.deleteMany({ where: { userId } });
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
-  config.MOCK_MODE = previous;
   await db.$disconnect();
 });
 it('plans one remaining task across multiple forecast days and returns a date slice without duplicating its target', async () => {
@@ -67,7 +77,7 @@ it('plans one remaining task across multiple forecast days and returns a date sl
     .expect(200);
   const response = await owner.get('/api/v1/me/automations/' + ruleId + '/schedule').expect(200),
     plan = automationScheduleSchema.parse(response.body);
-  expect(plan.status).toBe('planned');
+  expect(plan.status, JSON.stringify(plan)).toBe('planned');
   expect(plan.tentative).toBe(true);
   expect(
     plan.intervals.reduce((sum, row) => sum + Date.parse(row.to) - Date.parse(row.from), 0),

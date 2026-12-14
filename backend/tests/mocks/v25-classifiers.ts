@@ -3,7 +3,7 @@ import { db } from '../../src/db/client.js';
 import fixture from './data/v25-classifiers.json' with { type: 'json' };
 import { classifierEvaluation, classifierStatus } from '../../src/api/classifier-types.js';
 export async function loadClassifierFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Classifier fixtures require explicit non-production mock mode.');
   const {
       id,

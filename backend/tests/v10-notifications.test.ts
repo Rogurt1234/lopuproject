@@ -20,7 +20,6 @@ const app = createApp(),
   owner = request.agent(app).set('Origin', 'http://localhost:5173'),
   other = request.agent(app).set('Origin', 'http://localhost:5173');
 const original = {
-  MOCK_MODE: config.MOCK_MODE,
   SMTP_HOST: config.SMTP_HOST,
   SMTP_FROM: config.SMTP_FROM,
 };
@@ -28,7 +27,6 @@ let userId = '',
   cookie = '',
   server: Server;
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   await seed();
   await loadFixtures();
   const created = await owner
@@ -60,7 +58,6 @@ afterEach(() => {
   vi.useRealTimers();
   vi.restoreAllMocks();
   Object.assign(config, original);
-  config.MOCK_MODE = true;
 });
 afterAll(async () => {
   vi.useRealTimers();
@@ -153,7 +150,6 @@ it('queues verified opt-in mail once and rechecks quiet hours before sending wit
   vi.setSystemTime(new Date('2026-12-02T10:00:00Z'));
   const send = vi.spyOn(delivery, 'sendEmail').mockResolvedValue(true);
   const row = await notice('v10-email-success');
-  config.MOCK_MODE = false;
   config.SMTP_HOST = 'smtp.hommik.test';
   config.SMTP_FROM = 'test@hommik.test';
   await queueNotificationEmail(row.id);
@@ -195,7 +191,6 @@ it('bounds retries, cancels read or revoked mail and cascades delivery records',
   vi.useFakeTimers({ toFake: ['Date'] });
   vi.setSystemTime(new Date('2026-12-02T10:00:00Z'));
   const send = vi.spyOn(delivery, 'sendEmail').mockResolvedValue(false);
-  config.MOCK_MODE = false;
   config.SMTP_HOST = 'smtp.hommik.test';
   config.SMTP_FROM = 'test@hommik.test';
   const row = await notice('v10-email-retry');
@@ -227,7 +222,6 @@ it('bounds retries, cancels read or revoked mail and cascades delivery records',
   ).toBeNull();
 });
 it('sends a current private unread snapshot after reconnect and rejects public count publication', async () => {
-  config.MOCK_MODE = true;
   await expect(publishStream('notification.unread', fixture.unread)).rejects.toThrow('recipient');
   server = app.listen(0, '127.0.0.1');
   await once(server, 'listening');
@@ -274,7 +268,6 @@ it('sends a current private unread snapshot after reconnect and rejects public c
   }
 });
 it('does not write a delayed unread snapshot after the private stream has closed', async () => {
-  config.MOCK_MODE = true;
   const delayedServer = app.listen(0, '127.0.0.1');
   await once(delayedServer, 'listening');
   const address = delayedServer.address();

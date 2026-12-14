@@ -2,7 +2,7 @@ import { db } from '../../src/db/client.js';
 import { config } from '../../src/config.js';
 import fixture from './data/v22-coverage.json' with { type: 'json' };
 export async function loadCoverageFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Coverage fixtures require explicit non-production mock mode.');
   const data = fixture.coverage;
   await db.storyMerge.deleteMany({ where: { id: data.storyId } });

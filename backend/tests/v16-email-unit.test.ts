@@ -1,4 +1,4 @@
-import { afterEach, it, expect } from 'vitest';
+import { it, expect } from 'vitest';
 import { config } from '../src/config.js';
 import { emailEndpoints } from '../src/api/v16-email.js';
 import {
@@ -17,10 +17,6 @@ import { emailSettingsPatchSchema } from '../src/api/email-types.js';
 import { additionalExportSchema } from '../src/api/privacy-types.js';
 import raw from '../tests/mocks/data/v16-email.json' with { type: 'json' };
 import portable from '../tests/mocks/data/v10-privacy.json' with { type: 'json' };
-const mock = config.MOCK_MODE;
-afterEach(() => {
-  config.MOCK_MODE = mock;
-});
 it('validates every exact email fixture and the version16 portable fixture', () => {
   const fixtures = [
     raw.settings,
@@ -86,8 +82,7 @@ it('rejects external action origins, wrong paths, unexpected data and empty sett
     }).success,
   ).toBe(false);
 });
-it('encrypts randomized recipient/category tokens and rejects tampering, expiry and fixture crossover', () => {
-  config.MOCK_MODE = false;
+it('encrypts randomized recipient/category tokens and rejects tampering and expiry', () => {
   const now = new Date('2026-12-03T08:00:00Z'),
     a = unsubscribeToken('Reader@example.com', 'alerts', now),
     b = unsubscribeToken('Reader@example.com', 'alerts', now);
@@ -105,8 +100,6 @@ it('encrypts randomized recipient/category tokens and rejects tampering, expiry 
   expect(() => readUnsubscribeToken(bytes.toString('base64url'), now)).toThrow(
     'invalid or expired',
   );
-  config.MOCK_MODE = true;
-  expect(() => readUnsubscribeToken(a, now)).toThrow('invalid or expired');
 });
 it('normalizes recipient hashes without retaining addresses and uses calendar-month expiry', () => {
   expect(recipientHash(' READER@example.com ')).toBe(recipientHash('reader@EXAMPLE.COM'));

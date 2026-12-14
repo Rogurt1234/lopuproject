@@ -1,7 +1,6 @@
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterAll, afterEach, expect, it, vi } from 'vitest';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { db } from '../src/db/client.js';
 import { UI_LOCALES } from '../src/lib/ui-locale.js';
 import { collectInterfaceCopy } from '../src/lib/interface-copy.js';
@@ -15,20 +14,16 @@ import fixture from '../tests/mocks/data/v34-i18n.json' with { type: 'json' };
 const viewerRequest = authenticatedRequests();
 
 const app = createApp(),
-  originalMock = config.MOCK_MODE,
   network = vi.fn<typeof fetch>();
 const endpoint = endpoints.find((row) => row.method === 'get' && row.path === '/i18n/:lang')!;
 beforeAll(() => {
-  config.MOCK_MODE = true;
   vi.stubGlobal('fetch', network.mockRejectedValue(new Error('Interface bundles are static')));
 });
 afterEach(() => {
   vi.restoreAllMocks();
-  config.MOCK_MODE = true;
 });
 afterAll(async () => {
   vi.unstubAllGlobals();
-  config.MOCK_MODE = originalMock;
   await db.$disconnect();
 });
 it('matches every complete contract fixture and the CI missing-key report', () => {
@@ -56,7 +51,7 @@ it('keeps content hashes stable across language selection and protects the cache
   expect(interfaceBundle('et').messages['search.commands.night-on.title']).toBe(expected);
   expect(new Set(UI_LOCALES.map((locale) => interfaceBundle(locale).bundleVersion)).size).toBe(1);
 });
-it('publishes the two path-language values and a valid path example', () => {
+it('publishes the two supported values for the required path language', () => {
   expect(openApiDocument()).toMatchObject({
     paths: {
       '/api/v1/i18n/{lang}': {
@@ -65,7 +60,7 @@ it('publishes the two path-language values and a valid path example', () => {
             expect.objectContaining({
               name: 'lang',
               in: 'path',
-              example: 'et',
+              required: true,
               schema: expect.objectContaining({ enum: [...UI_LOCALES] }),
             }),
           ]),
@@ -148,7 +143,6 @@ it('expands the existing catalogue in both representations and keeps its native 
   await viewerRequest(app).get('/api/v1/catalog/i18n?language=fi').expect(400);
 });
 it('serves derived static strings in real mode without a fixture fallback', async () => {
-  config.MOCK_MODE = false;
   const response = await viewerRequest(app).get('/api/v1/i18n/en').expect(200);
   expect(i18nBundleSchema.parse(response.body).source.type).toBe('derived');
   expect(response.body.messages).toEqual(fixture.responses.en.messages);

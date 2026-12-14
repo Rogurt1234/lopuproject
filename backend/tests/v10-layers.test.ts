@@ -19,14 +19,12 @@ const viewerRequest = authenticatedRequests();
 
 const app = createApp(),
   saved = {
-    MOCK_MODE: config.MOCK_MODE,
     FIRMS_MAP_KEY: config.FIRMS_MAP_KEY,
     AISSTREAM_KEY: config.AISSTREAM_KEY,
     OPENSKY_LICENSED: config.OPENSKY_LICENSED,
   },
   network = vi.fn<typeof fetch>();
 beforeAll(async () => {
-  config.MOCK_MODE = true;
   vi.stubGlobal('fetch', network.mockRejectedValue(new Error('Map tests are deterministic')));
   await seed();
   await loadFixtures();
@@ -36,7 +34,7 @@ afterAll(async () => {
   vi.unstubAllGlobals();
   await db.$disconnect();
 });
-it('explains unavailable sources in three languages without leaking provider errors', () => {
+it('explains unavailable sources in both interface languages without leaking provider errors', () => {
   const state = {
     id: 'aisstream' as const,
     name: 'AISStream',
@@ -67,9 +65,13 @@ it('explains unavailable sources in three languages without leaking provider err
   }
 });
 it('returns missing-key and permission reasons directly in the public layer catalog', async () => {
+  const credentials = {
+    FIRMS_MAP_KEY: config.FIRMS_MAP_KEY,
+    AISSTREAM_KEY: config.AISSTREAM_KEY,
+    OPENSKY_LICENSED: config.OPENSKY_LICENSED,
+  };
   try {
     Object.assign(config, {
-      MOCK_MODE: false,
       FIRMS_MAP_KEY: '',
       AISSTREAM_KEY: '',
       OPENSKY_LICENSED: false,
@@ -100,7 +102,7 @@ it('returns missing-key and permission reasons directly in the public layer cata
     });
     expect(network).not.toHaveBeenCalled();
   } finally {
-    config.MOCK_MODE = true;
+    Object.assign(config, credentials);
   }
 });
 it('keeps storage truncation visible after a large stored query becomes one grid cell', async () => {

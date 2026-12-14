@@ -1,10 +1,10 @@
+import { inRuntimeEnvironment } from './helpers/runtime-environment.js';
 import { authenticatedRequests } from './helpers/authenticated-requests.js';
 import { beforeAll, afterAll, beforeEach, afterEach, expect, it, vi } from 'vitest';
 import { randomUUID } from 'node:crypto';
 import { db } from '../src/db/client.js';
 import { seed } from '../src/db/seed.js';
 import { createApp } from '../src/app.js';
-import { config } from '../src/config.js';
 import { storyCoverage } from '../src/services/story-coverage/service.js';
 import { coverageResponse, coverageReference } from '../src/api/coverage-types.js';
 import { invalidateFeatureRules } from '../src/services/flags/index.js';
@@ -24,7 +24,6 @@ const app = createApp(),
   ids = Array.from({ length: 15 }, (_, i) => prefix + '-' + i),
   sourceIds = [0, 1, 2].map((i) => prefix + '-source-' + i),
   flags: string[] = [],
-  originalMode = config.MOCK_MODE,
   key = 'coverage:v22:real:' + storyId;
 let userId = '',
   otherId = '',
@@ -106,13 +105,11 @@ beforeAll(async () => {
   generation = (await db.device.findUniqueOrThrow({ where: { id: deviceId } })).generation;
 });
 beforeEach(() => {
-  config.MOCK_MODE = false;
   invalidateFeatureRules();
 });
 afterEach(async () => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
-  config.MOCK_MODE = originalMode;
   await db.featureFlag.deleteMany({ where: { id: { in: flags.splice(0) } } });
   await db.apiCache.deleteMany({ where: { key: { startsWith: 'coverage:v22:' } } });
   await db.storyCuration.deleteMany({ where: { storyId } });
@@ -270,8 +267,9 @@ it.each([false, true])(
   },
 );
 it('never imports or serves fixtures in real mode, including incorrectly labelled cached payloads', async () => {
-  await expect(loadCoverageFixtures()).rejects.toThrow('explicit non-production mock mode');
-  config.MOCK_MODE = true;
+  await expect(inRuntimeEnvironment(loadCoverageFixtures)).rejects.toThrow(
+    'explicit non-production mock mode',
+  );
   await loadCoverageFixtures();
   await db.article.updateMany({
     where: {
@@ -285,9 +283,9 @@ it('never imports or serves fixtures in real mode, including incorrectly labelle
   });
   await db.storyMerge.create({ data: { id: 'fixture-coverage-story', canonicalId: otherStory } });
   await loadCoverageFixtures();
-  const sample = await storyCoverage('fixture-coverage-story');
-  expect(sample.articleCount).toBe(4);
-  config.MOCK_MODE = false;
+  await expect(storyCoverage('fixture-coverage-story')).rejects.toMatchObject({
+    code: 'COVERAGE_NOT_FOUND',
+  });
   await get('fixture-coverage-story').expect(404);
   await get().expect(200);
   const cache = await db.apiCache.findUniqueOrThrow({ where: { key } });

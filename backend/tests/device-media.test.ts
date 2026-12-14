@@ -34,12 +34,11 @@ class ImageResponse extends EventEmitter {
     this.close();
   }
 }
-const saved = { dir: config.MEDIA_DIR, mock: config.MOCK_MODE };
+const saved = { dir: config.MEDIA_DIR };
 let plans: Plan[], directory: string, png: Buffer, active: number, peak: number;
 beforeEach(async () => {
   directory = await mkdtemp(path.join(process.cwd(), '.test-media-'));
   config.MEDIA_DIR = directory;
-  config.MOCK_MODE = false;
   png = await sharp({ create: { width: 120, height: 80, channels: 3, background: '#336699' } })
     .png()
     .toBuffer();
@@ -111,7 +110,6 @@ beforeEach(async () => {
 afterEach(async () => {
   vi.useRealTimers();
   config.MEDIA_DIR = saved.dir;
-  config.MOCK_MODE = saved.mock;
   await rm(directory, { recursive: true, force: true });
 });
 
@@ -217,8 +215,6 @@ it('retries an upstream failure and leaves no partial file after invalid image b
   expect(await prefetchMedia('https://publisher.example/invalid', 50, 50)).toBeNull();
   expect((await readdir(directory)).every((name) => name.endsWith('.webp'))).toBe(true);
   expect(await prefetchMedia(null, 50, 50)).toBeNull();
-  config.MOCK_MODE = true;
-  expect(await prefetchMedia('https://publisher.example/mock', 50, 50)).toBeNull();
 });
 it('terminates an unresponsive image server at its absolute deadline', async () => {
   vi.useFakeTimers();

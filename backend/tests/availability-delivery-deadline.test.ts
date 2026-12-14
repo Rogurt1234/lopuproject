@@ -31,7 +31,6 @@ const original = {
   VAPID_PUBLIC_KEY: config.VAPID_PUBLIC_KEY,
   VAPID_PRIVATE_KEY: config.VAPID_PRIVATE_KEY,
   VAPID_SUBJECT: config.VAPID_SUBJECT,
-  MOCK_MODE: config.MOCK_MODE,
 };
 const userId = 'outbound-deadline-user';
 beforeAll(async () => {
@@ -113,7 +112,6 @@ it('aborts progressing SMTP attempts at the overall deadline and closes their so
   const address = server.address();
   if (!address || typeof address === 'string') throw new Error('Missing SMTP test address');
   Object.assign(config, {
-    MOCK_MODE: false,
     SMTP_HOST: '127.0.0.1',
     SMTP_PORT: address.port,
     SMTP_SECURE: false,

@@ -2,7 +2,7 @@ import { db } from '../../src/db/client.js';
 import { config } from '../../src/config.js';
 import raw from './data/v18-experiments.json' with { type: 'json' };
 export async function loadExperimentFixtures() {
-  if (config.NODE_ENV !== 'test' || config.NODE_ENV === 'production')
+  if (config.NODE_ENV !== 'test')
     throw new Error('Experiment fixtures require explicit non-production mock mode.');
   const { id, status, revision } = raw.patched.experiment;
   await db.experiment.upsert({
