@@ -4,6 +4,7 @@ import { beforeAll, afterAll, beforeEach, afterEach, it, expect, vi } from 'vite
 import request from 'supertest';
 import { readFile, mkdtemp, rm, unlink, writeFile, utimes, mkdir } from 'node:fs/promises';
 import path from 'node:path';
+import { tmpdir } from 'node:os';
 import { randomUUID, createHash } from 'node:crypto';
 import { DateTime } from 'luxon';
 import { db } from '../src/db/client.js';
@@ -65,14 +66,14 @@ async function approved() {
 }
 async function ready() {
   await approved();
-  const first = await getNarration('event', storyId);
+  await getNarration('event', storyId);
   await drainJobs();
-  return first.audio ? first : getNarration('event', storyId);
+  const value = await getNarration('event', storyId);
+  expect(value).toMatchObject({ available: true, reason: null });
+  return value;
 }
 beforeAll(async () => {
   await seed();
-  await mkdir(path.resolve('.verification-tools'), { recursive: true });
-  directory = await mkdtemp(path.resolve('.verification-tools/narration-'));
   const registration = await account
     .post('/api/v1/auth/register')
     .send({
@@ -138,7 +139,8 @@ beforeAll(async () => {
   await pairDevice((await pairingCode(deviceId)).code, userId);
   generation = (await db.device.findUniqueOrThrow({ where: { id: deviceId } })).generation;
 });
-beforeEach(() => {
+beforeEach(async () => {
+  directory = await mkdtemp(path.join(tmpdir(), 'hommik-narration-'));
   Object.assign(config, {
     NARRATION_DIR: directory,
     TARTU_TTS_ENABLED: true,
@@ -164,6 +166,12 @@ afterEach(async () => {
   await db.featureFlag.deleteMany({ where: { id: { in: flags.splice(0) } } });
   Object.assign(config, original);
   invalidateFeatureRules();
+  if (
+    path.dirname(directory) !== path.resolve(tmpdir()) ||
+    !path.basename(directory).startsWith('hommik-narration-')
+  )
+    throw new Error('Invalid owned test directory');
+  await rm(directory, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
 });
 afterAll(async () => {
   await db.device.deleteMany({ where: { id: deviceId } });
@@ -175,12 +183,6 @@ afterAll(async () => {
   await db.newsSource.deleteMany({
     where: { OR: [{ id: { startsWith: prefix } }, { id: 'fixture-narration-source' }] },
   });
-  if (
-    path.dirname(directory) !== path.resolve('.verification-tools') ||
-    !path.basename(directory).startsWith('narration-')
-  )
-    throw new Error('Invalid owned test directory');
-  await rm(directory, { recursive: true, force: true });
   await db.$disconnect();
 });
 it('validates every JSON/binary fixture, including genuine audio bytes', () => {
